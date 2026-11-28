@@ -1,1 +1,23 @@
 
+bakhtiari-project/
+├── docs/
+│   ├── index.html                 ← Docsify + i18n + Analytics + PWA + LocalSearch
+│   ├── manifest.json
+│   ├── sw.js
+│   ├── js/
+│   │   ├── analytics.js
+│   │   └── local-search.js
+│   ├── icons/
+│   ├── search-index.json          ← تولیدشده
+│   └── ...
+├── src/
+│   ├── bakhtiari-book.tex         ← نسخه کتاب A4
+│   ├── bakhtiari-pocket.tex       ← نسخه جیبی A5
+│   ├── bakhtiari.md
+│   └── ...
+├── scripts/
+│   ├── build-search-index.mjs
+│   ├── build-docs.sh
+│   ├── audiobook.sh
+│   └── ...
+└── ...
