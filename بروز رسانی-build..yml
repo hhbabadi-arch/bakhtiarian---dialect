@@ -6,3 +6,28 @@
       dist/bakhtiari-pocket.pdf
       dist/bakhtiari.html
       dist/bakhtiari.epub
+build-pocket:
+  name: Build Pocket Edition (A5)
+  runs-on: ubuntu-latest
+  container:
+    image: texlive/texlive:latest
+  steps:
+    - uses: actions/checkout@v4
+
+    - name: Install dependencies
+      run: |
+        apt-get update -qq
+        apt-get install -y --no-install-recommends makeindex biber curl unzip fonts-sil-charis
+        curl -sL https://github.com/rastikerdar/vazirmatn/releases/latest/download/vazirmatn-fonts.zip -o /tmp/v.zip
+        unzip -j /tmp/v.zip '*/fonts/ttf/*.ttf' -d /usr/share/fonts/truetype/vazirmatn
+        fc-cache -f
+
+    - name: Compile
+      run: make pocket
+
+    - name: Upload artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: bakhtiari-pocket
+        path: dist/bakhtiari-pocket.pdf
+        retention-days: 90
