@@ -1,1 +1,9 @@
 
+pandoc bakhtiari.md \
+  -o bakhtiari.html \
+  --standalone \
+  --toc --toc-depth=2 \
+  --css=custom.css \
+  --include-in-header=<(echo '<meta charset="UTF-8">') \
+  --include-after-body=<(echo '<script src="search.js"></script>') \
+  --metadata title-prefix="فرهنگ جامع گویش بختیاری"
