@@ -1,1 +1,23 @@
+# ریشه
+curl http://localhost:8000/
 
+# همه مدخل‌ها (۵۰ مدخل اول)
+curl http://localhost:8000/lexicon/
+
+# مدخل خاص
+curl http://localhost:8000/lexicon/LEX-2026-TAL-001
+
+# جست‌وجو در عربی
+curl "http://localhost:8000/lexicon/search/شعر?lang=ar"
+
+# فولکلور
+curl http://localhost:8000/folklore/FOLK-KUHRANG-001
+
+# مکان‌ها
+curl http://localhost:8000/locations/LOC-KUHRANG-002
+
+# جست‌وجوی جهانی
+curl "http://localhost:8000/search/?q=مو&lang=fa"
+
+# واژه‌نامه چهارزبانه
+curl http://localhost:8000/glossary/categories
