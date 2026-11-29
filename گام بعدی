@@ -1,1 +1,6 @@
-
+اولویت اقدام
+🔴 بالا تنظیم secrets در Fly.io و استقرار
+🔴 بالا ساخت Stack در Grafana Cloud و import داشبورد
+🟡 متوسط مهاجرت USERS_DB از حافظه به جدول user در SQLite
+🟡 متوسط افزودن refresh_token برای جلسات طولانی
+🟢 پایین SSO با GitHub OAuth برای بازبینان
