@@ -1,1 +1,3 @@
 
+xelatex bakhtiari-project.tex
+xelatex bakhtiari-project.tex   # بار دوم برای ارجاعات
