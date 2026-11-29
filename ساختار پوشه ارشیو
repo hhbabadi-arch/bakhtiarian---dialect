@@ -1,1 +1,13 @@
 
+corpus/
+├── audio/
+│   ├── bqi-SPK01-2026-001.wav
+│   ├── bqi-SPK01-2026-002.wav
+│   └── ...
+├── metadata/
+│   ├── bqi-SPK01-2026-001.eaf      ← ELAN annotation
+│   ├── bqi-SPK01-2026-001.imdi     ← IMDI catalog
+│   └── bundle.json
+├── consent/
+│   └── bqi-SPK01-consent.pdf
+└── README.md
