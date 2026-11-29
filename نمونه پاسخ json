@@ -1,1 +1,36 @@
-
+{
+  "id": "LEX-2026-TAL-001",
+  "lexeme": "تال",
+  "ipa": "/tɒːl/",
+  "transliteration": "tāl",
+  "pos": "noun",
+  "region": "کوهرنگ",
+  "status": "proposed",
+  "ipa_status": "pending_review",
+  "false_friend": false,
+  "revision": null,
+  "folklore_ref": "FOLK-KUHRANG-001",
+  "cultural_note_fa": "نماد پیوند عاطفی و پیمان یادگاری در فرهنگ بختیاری",
+  "cultural_note_en": "Symbol of emotional bond and keepsake pact in Bakhtiari culture",
+  "cultural_note_ar": "رمز الرابطة العاطفية وعهد التذكار في الثقافة البختيارية",
+  "cultural_note_fr": "Symbole de lien émotionnel et de pacte de souvenir dans la culture bakhtiari",
+  "cultural_note_de": "Symbol für emotionale Bindung und Andenken-Pakt in der Bakhtiari-Kultur",
+  "senses": [
+    {
+      "sense_id": 1,
+      "fa": "تار مو، یک رشته مو",
+      "en": "a strand of hair",
+      "ar": "خصلة شعر",
+      "fr": "mèche de cheveux",
+      "de": "Haarsträhne",
+      "example_bqi": "تال یعنی یک عدد مو",
+      "example_fa": "«تال» یعنی یک تار مو",
+      "example_en": "tāl means a strand of hair",
+      "example_ar": "«تال» تعني خصلة شعر",
+      "example_fr": "tāl signifie une mèche de cheveux",
+      "example_de": "tāl bedeutet eine Haarsträhne"
+    }
+  ],
+  "derived": [],
+  "compounds": []
+}
