@@ -1,1 +1,59 @@
 
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+from .config import settings
+from .routes import lexicon, folklore, locations, glossary, search
+
+app = FastAPI(
+    title=settings.APP_NAME,
+    version=settings.APP_VERSION,
+    description=(
+        "API چندزبانه برای «فرهنگ جامع گویش بختیاری»\n\n"
+        "Bilingual/Multilingual API for the Comprehensive Dictionary of the Bakhtiari Dialect\n\n"
+        "زبان‌های پشتیبانی‌شده: `fa`، `en`، `ar`، `fr`، `de`"
+    ),
+    contact={
+        "name": "Bakhtiari Dictionary Project",
+        "url": "https://USER.github.io/REPO/",
+    },
+    license_info={"name": "CC-BY-4.0", "url": "https://creativecommons.org/licenses/by/4.0/"},
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=settings.CORS_ORIGINS,
+    allow_methods=["GET"],
+    allow_headers=["*"],
+)
+
+app.include_router(lexicon.router)
+app.include_router(folklore.router)
+app.include_router(locations.router)
+app.include_router(glossary.router)
+app.include_router(search.router)
+
+
+@app.get("/", tags=["Root"])
+def root():
+    return {
+        "name": settings.APP_NAME,
+        "version": settings.APP_VERSION,
+        "languages": settings.SUPPORTED_LANGS,
+        "docs": "/docs",
+        "endpoints": {
+            "lexicon": "/lexicon",
+            "folklore": "/folklore",
+            "locations": "/locations",
+            "glossary": "/glossary",
+            "search": "/search?q=...",
+        },
+        "motto": {
+            "fa": "صدای زاگرس، میراث فردا.",
+            "en": "Voice of the Zagros, Heritage of Tomorrow.",
+        },
+    }
+
+
+@app.get("/health", tags=["Health"])
+def health():
+    return {"status": "ok"}
