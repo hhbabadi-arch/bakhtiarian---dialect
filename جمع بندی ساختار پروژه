@@ -6,3 +6,17 @@ bakhtiari.md            ← منبع HTML
 custom.css              ← استایل HTML تعاملی
 search.js               ← جست‌وجوی کلاینتی HTML
 bakhtiari.html          ← خروجی نهایی Pandoc
+bakhtiari-project/
+├── .github/
+│   └── workflows/
+│       └── build.yml
+├── src/
+│   ├── bakhtiari-book.tex
+│   ├── references.bib
+│   ├── bakhtiari-book.ist
+│   ├── bakhtiari.md
+│   ├── custom.css
+│   └── search.js
+├── Makefile
+├── .gitignore
+└── README.md
