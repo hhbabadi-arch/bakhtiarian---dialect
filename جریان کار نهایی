@@ -10,3 +10,8 @@ push به main (تغییر src/) build.yml PDF + HTML + EPUB artifacts
 push به main (تغییر docs/) publish-docs.yml سایت منتشرشده در Pages
 tag v* build.yml Release + Zenodo + Figshare + IA
 workflow_dispatch هر دو ساخت دستی
+رویداد jobs اجراشده خروجی
+push به main PDF + HTML + LinkCheck + Pages HTML زنده، بررسی لینک
+pull request PDF + HTML + LinkCheck fail روی لینک شکسته
+tag v1.2 همه + Release + Zenodo PDF/HTML در Releases + DOI
+workflow_dispatch همه (بدون Zenodo) ساخت دستی
