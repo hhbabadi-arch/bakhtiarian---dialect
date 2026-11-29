@@ -1,1 +1,8 @@
 
+bakhtiari-book.tex      ← نسخه کتاب LaTeX (BibTeX + Index)
+references.bib          ← کتاب‌نامه
+bakhtiari-book.ist      ← تنظیمات نمایه
+bakhtiari.md            ← منبع HTML
+custom.css              ← استایل HTML تعاملی
+search.js               ← جست‌وجوی کلاینتی HTML
+bakhtiari.html          ← خروجی نهایی Pandoc
