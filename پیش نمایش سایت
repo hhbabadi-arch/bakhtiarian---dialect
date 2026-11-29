@@ -1,1 +1,20 @@
 
+https://USER.github.io/REPO/
+├── index.html          ← Docsify + i18n + DocSearch
+├── _sidebar.md
+├── _navbar.md
+├── README.md           ← نسخه فارسی
+├── about.md
+├── formal.md
+├── press-release.md
+├── newsletter.md
+├── i18n/fa.json
+├── en/
+│   ├── _sidebar.md
+│   ├── _navbar.md
+│   └── README.md
+├── sitemap.xml
+├── robots.txt
+├── bakhtiari-book.pdf
+├── bakhtiari.html
+└── bakhtiari.epub
