@@ -1,1 +1,60 @@
 
+# فرهنگ جامع گویش بختیاری
+
+**Comprehensive Dictionary of the Bakhtiari Dialect**
+
+> «صدای زاگرس، میراث فردا.» 🌿
+
+---
+
+## معرفی کوتاه
+
+«فرهنگ جامع گویش بختیاری» نخستین پلتفرم دیجیتال جامع برای مستندسازی، حفظ و انتشار گویش بختیاری است که با همکاری ۱۹ گویشور بومی از بیش از ۹ منطقه، بیش از ۲٬۳۶۵ مدخل واژگانی با آوانگاری IPA، صرف افعال، فولکلور غنی و آرشیو صوتی استاندارد ELAR را در ۳۱ فصل و ۳ پیوست سازمان داده است.
+
+::: en
+*Comprehensive Dictionary of the Bakhtiari Dialect* is the first comprehensive digital platform for documenting, preserving and disseminating the Bakhtiari dialect.
+:::
+
+---
+
+## آمار پروژه
+
+| شاخص | مقدار |
+|---|---|
+| مدخل واژگانی | ۲٬۳۶۵ |
+| گویشور بومی | ۱۹ |
+| منطقه | ۹+ |
+| فصل + پیوست | ۳۱ + ۳ |
+| مرجع علمی | ۱۸ |
+| مجوز | CC-BY-4.0 |
+
+---
+
+## دسترسی سریع
+
+- 📄 [دریافت PDF](/bakhtiari-book.pdf)
+- 🌐 [نسخه تعاملی آنلاین](/bakhtiari.html)
+- 📖 [نسخه EPUB](/bakhtiari.epub)
+- 🔗 [DOI — Zenodo](https://doi.org/10.5281/zenodo.XXXXXXX)
+- 🔗 [DOI — Figshare](https://doi.org/10.6084/m9.figshare.XXXXXXX)
+- 🏛 [Internet Archive](https://archive.org/details/bakhtiari-dictionary)
+
+---
+
+## صفحات
+
+- [معرفی رسمی](about.md)
+- [نسخه رسمی پروژه](formal.md)
+- [بیانیه مطبوعاتی](press-release.md)
+- [خبرنامه](newsletter.md)
+- [ترجمه‌ها](translations/ar.md) — [عربی](translations/ar.md) | [فرانسه](translations/fr.md) | [آلمانی](translations/de.md)
+
+---
+
+## استانداردها
+
+LMF · TEI · CLDF · Glottolog `bakh1245` · ISO 639-3 `bqi` · ELAR · CC-BY-4.0
+
+---
+
+**«صدای زاگرس، میراث فردا.»** 🌿
