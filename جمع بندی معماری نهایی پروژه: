@@ -1,1 +1,18 @@
 
+منبع واحد (src/ + docs/)
+        │
+        ├──→ GitHub Actions (۸ + ۲ job)
+        │       ├── build.yml           → PDF, HTML, EPUB, AudioBook
+        │       └── publish-docs.yml    → سایت دوزبانه Docsify
+        │
+        ├──→ انتشار علمی
+        │       ├── Zenodo (DOI 1)
+        │       ├── Figshare (DOI 2)
+        │       └── Internet Archive
+        │
+        ├──→ دسترسی کاربر
+        │       ├── GitHub Pages (fa + en)
+        │       ├── DocSearch (Algolia)
+        │       └── PDF / HTML / EPUB / MP3
+        │
+        └──→ آرشیو صوتی بومی (ELAR — گام بعدی)
