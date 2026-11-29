@@ -1,4 +1,268 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>فرهنگ جامع گویش بختیاری | Comprehensive Dictionary of the Bakhtiari Dialect</title>
+<style>
+  @page { size: A4; margin: 20mm 18mm 18mm 18mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: Vazirmatn, "IRANSans", Tahoma, "Segoe UI", sans-serif;
+    line-height: 1.9; color: #1f2937; font-size: 11.5pt;
+    margin: 0; background: #fff;
+  }
+  .en { direction: ltr; text-align: left; font-family: "Segoe UI", Calibri, Arial, sans-serif; }
+  .ltr { direction: ltr; unicode-bidi: embed; }
+  .ipa { font-family: "Charis SIL", "Doulos SIL", "DejaVu Sans", serif; direction: ltr; unicode-bidi: embed; }
 
+  .cover { text-align: center; padding-top: 32mm; page-break-after: always; }
+  .cover h1 { font-size: 24pt; margin: 0 0 6mm; color: #14532d; }
+  .cover h1.en { font-size: 17pt; color: #166534; margin-bottom: 10mm; }
+  .cover .sub { font-size: 12.5pt; color: #374151; margin-bottom: 3mm; }
+  .cover .sub.en { font-size: 11pt; color: #4b5563; margin-bottom: 12mm; }
+  .cover .motto {
+    font-size: 14pt; color: #166534; font-weight: bold;
+    border-top: 1px solid #d1d5db; border-bottom: 1px solid #d1d5db;
+    display: inline-block; padding: 4mm 10mm;
+  }
+
+  h2 {
+    font-size: 15pt; color: #14532d;
+    border-right: 4px solid #16a34a; padding-right: 3mm;
+    margin: 8mm 0 2mm; page-break-after: avoid;
+  }
+  h2.en {
+    font-size: 12.5pt; color: #166534; border-right: none;
+    border-left: 4px solid #16a34a; padding-right: 0; padding-left: 3mm;
+    margin: 2mm 0 3mm;
+  }
+  h3 { font-size: 12.5pt; color: #166534; margin: 5mm 0 2mm; page-break-after: avoid; }
+  h3.en { font-size: 11pt; margin: 1mm 0 2mm; }
+
+  p { text-align: justify; margin: 0 0 2.5mm; }
+  p.en { text-align: left; }
+  ul { margin: 0 0 3mm; padding-right: 6mm; }
+  ul.en { padding-right: 0; padding-left: 6mm; }
+  li { margin-bottom: 1mm; }
+
+  table { width: 100%; border-collapse: collapse; margin: 3mm 0 5mm; font-size: 10.5pt; page-break-inside: avoid; }
+  th, td { border: 1px solid #d1d5db; padding: 2.5mm 3mm; vertical-align: top; }
+  th { background: #f0fdf4; color: #14532d; width: 32%; text-align: right; }
+  td.en, th.en { direction: ltr; text-align: left; }
+
+  .note {
+    background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 3mm;
+    padding: 3mm 4mm; font-size: 10.5pt; color: #374151; margin-bottom: 4mm;
+  }
+  .warn {
+    background: #fffbeb; border: 1px solid #fcd34d; border-radius: 3mm;
+    padding: 3mm 4mm; font-size: 10.5pt; color: #78350f; margin-bottom: 4mm;
+  }
+  .divider { border-top: 1px dashed #d1d5db; margin: 5mm 0; }
+  .footer {
+    margin-top: 8mm; padding-top: 3mm; border-top: 1px solid #e5e7eb;
+    text-align: center; font-size: 9.5pt; color: #6b7280;
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= COVER ================= -->
+<section class="cover">
+  <h1>فرهنگ جامع گویش بختیاری</h1>
+  <h1 class="en">Comprehensive Dictionary of the Bakhtiari Dialect</h1>
+  <div class="sub">نخستین پلتفرم دیجیتال جامع مستندسازی، حفظ و انتشار گویش بختیاری</div>
+  <div class="sub en">The first comprehensive digital platform for documenting, preserving and disseminating the Bakhtiari dialect</div>
+  <div class="motto">«صدای زاگرس، میراث فردا.» 🌿</div>
+</section>
+
+<!-- ================= INTRO ================= -->
+<h2>معرفی پروژه</h2>
+<h2 class="en">Project Overview</h2>
+<p>
+«فرهنگ جامع گویش بختیاری» نخستین پلتفرم دیجیتال جامع برای مستندسازی، حفظ و انتشار گویش بختیاری است.
+این پروژه با همکاری ۱۹ گویشور بومی از بیش از ۹ منطقه، بیش از ۲٬۳۶۵ مدخل واژگانی با آوانگاری IPA،
+صرف افعال، فولکلور غنی (ضرب‌المثل، بیت و روایت) و آرشیو صوتی استاندارد ELAR را در ۳۱ فصل و ۳ پیوست
+سازمان داده است.
+</p>
+<p class="en">
+The Comprehensive Dictionary of the Bakhtiari Dialect is the first comprehensive digital platform for
+documenting, preserving and disseminating the Bakhtiari dialect. Developed in collaboration with
+19 native speakers from more than 9 regions, it organizes over 2,365 lexical entries with IPA
+transcription, verb conjugation, rich folklore (proverbs, verses and narratives) and an audio archive
+following the ELAR standard, across 31 chapters and 3 appendices.
+</p>
+
+<!-- ================= INFRASTRUCTURE ================= -->
+<h2>زیرساخت فنی</h2>
+<h2 class="en">Technical Infrastructure</h2>
+<ul>
+  <li>API اختصاصی</li>
+  <li>پایگاه داده ۱۸ جدوله</li>
+  <li>هوش مصنوعی مبتنی بر <span class="ltr">RAG + LoRA</span></li>
+  <li><span class="ltr">PWA</span> و اپلیکیشن موبایل</li>
+</ul>
+<ul class="en">
+  <li>Dedicated API</li>
+  <li>18-table relational database</li>
+  <li>AI layer based on <span class="ltr">RAG + LoRA</span></li>
+  <li>Progressive Web App (PWA) and mobile application</li>
+</ul>
+
+<!-- ================= STANDARDS ================= -->
+<h2>استانداردهای علمی و بین‌المللی</h2>
+<h2 class="en">Scientific and International Standards</h2>
+<table>
+  <tr><th>استانداردها / Standards</th><td>LMF، TEI، CLDF</td></tr>
+  <tr><th>شناسه زبانی / Language identifiers</th><td><span class="ltr">Glottolog bakh1245</span> — <span class="ltr">ISO 639-3 bqi</span></td></tr>
+  <tr><th>مجوز انتشار / License</th><td><span class="ltr">CC-BY-4.0</span></td></tr>
+</table>
+
+<!-- ================= OUTPUTS ================= -->
+<h2>خروجی‌ها و وضعیت پروژه</h2>
+<h2 class="en">Outputs and Project Status</h2>
+<ul>
+  <li>کتاب PDF با محتوای جامع واژگانی و فولکلور</li>
+  <li>سایت آنلاین فعال پروژه</li>
+  <li>آرشیو صوتی استاندارد ELAR</li>
+  <li>هدف بلندمدت: ثبت در فهرست میراث ناملموس یونسکو</li>
+</ul>
+<ul class="en">
+  <li>PDF book with comprehensive lexical and folklore content</li>
+  <li>Active online project website</li>
+  <li>Audio archive compliant with the ELAR standard</li>
+  <li>Long-term goal: inscription on the UNESCO Intangible Cultural Heritage list</li>
+</ul>
+
+<!-- ================= UPDATES ================= -->
+<h2>آخرین به‌روزرسانی پروژه</h2>
+<h2 class="en">Latest Project Update</h2>
+<p><strong>تاریخ / Date:</strong> [تاریخ] &nbsp;|&nbsp; <strong>نسخه / Version:</strong> [۱.۲]</p>
+<table>
+  <tr><th>مدخل‌های واژگانی / Lexical entries</th><td>[۲٬۳۶۵] مدخل با آوانگاری IPA</td></tr>
+  <tr><th>آرشیو صوتی ELAR / ELAR audio archive</th><td>[تعداد] فایل — [درصد]٪ پیشرفت</td></tr>
+  <tr><th>فولکلور / Folklore</th><td>[تعداد] ضرب‌المثل، بیت و روایت</td></tr>
+  <tr><th>زیرساخت / Infrastructure</th><td>API فعال، پایگاه داده ۱۸ جدوله، PWA و اپ موبایل ([وضعیت])</td></tr>
+  <tr><th>هوش مصنوعی / AI</th><td><span class="ltr">RAG + LoRA</span> — [آزمایشی/عملیاتی]</td></tr>
+  <tr><th>ثبت یونسکو / UNESCO</th><td>در حال آماده‌سازی پرونده / Dossier in preparation</td></tr>
+</table>
+
+<h3>افزوده‌ها و گام‌های بعدی</h3>
+<h3 class="en">Additions and Next Steps</h3>
+<ul>
+  <li>[افزودن مدخل‌ها و مناطق جدید]</li>
+  <li>[بهبود API، جست‌وجو و اپ موبایل]</li>
+  <li>[بازبینی علمی و یکدست‌سازی آوانگاری]</li>
+  <li>[انتشار نسخه جدید PDF تحت <span class="ltr">CC-BY-4.0</span>]</li>
+</ul>
+<ul class="en">
+  <li>[Add new entries and new regions]</li>
+  <li>[Improve the API, search and mobile app]</li>
+  <li>[Peer review and harmonization of IPA transcription]</li>
+  <li>[Release a new PDF version under <span class="ltr">CC-BY-4.0</span>]</li>
+</ul>
+
+<!-- ================= CORRECTIONS ================= -->
+<h2>تصحیح و مستندسازی مدخل‌ها</h2>
+<h2 class="en">Entry Correction and Documentation</h2>
+<p>
+واژه‌های «دَرَک» و «دِلَک» در گویش بختیاری به معنای «فهمیدن و درک کردن» نیستند و هر یک
+معنای مستقل خود را دارند. معادل کارکردی «درک کردن» در بختیاری عبارت «دَسگیر آویدَن» است.
+</p>
+<p class="en">
+The words <em>darak</em> and <em>delak</em> do not mean “to understand” in the Bakhtiari dialect;
+each carries a distinct meaning. The functional equivalent of “to understand” in Bakhtiari is
+<em>dasgir âvidan</em>.
+</p>
+
+<table>
+  <tr>
+    <th>دَرَک / <span class="ltr">darak</span></th>
+    <td>
+      <span class="ipa">/daˈrak/</span> — «چوب»، به‌ویژه چوب درخت بلوط.<br>
+      کنایه: <strong>بی‌دَرَک</strong> <span class="ipa">/bi-daˈrak/</span> — فرد نپخته و کم‌تجربه؛
+      تشبیه به درختی که چوب محکم ندارد.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" class="en">
+      <em>darak</em> — “wood”, especially oak wood. Idiomatic expression <em>bi-darak</em>
+      <span class="ipa">/bi-daˈrak/</span>: an inexperienced, unripe person; likened to a tree
+      lacking hard wood.
+    </td>
+  </tr>
+
+  <tr>
+    <th>دِلَک / <span class="ltr">delak</span></th>
+    <td>
+      <span class="ipa">/deˈlak/</span> — ۱) سپر و محافظ ۲) تکیه‌گاه ۳) نوعی پوشاک محلی زنان بختیاری.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" class="en">
+      <em>delak</em> — 1) shield / protector 2) support, prop 3) a type of traditional Bakhtiari
+      women’s garment.
+    </td>
+  </tr>
+
+  <tr>
+    <th>دَسگیر آویدَن / <span class="ltr">dasgir âvidan</span></th>
+    <td>
+      <span class="ipa">/dæsˈgir ɒːviˈdæn/</span> — «متوجه شدن، درک کردن».<br>
+      مثال: «دَسگیرِت آوید؟» یعنی «متوجه شدی؟»
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" class="en">
+      <em>dasgir âvidan</em> — “to realize, to understand”. Example: <em>dasgiret âvid?</em>
+      — “Did you understand?”
+    </td>
+  </tr>
+</table>
+
+<div class="warn">
+  ⚠️ «دَرَک» و «دِلَک» هم‌ریخت‌های گمراه‌کننده (false friends) با فارسی «درک» هستند
+  و نباید در مدخل «فهمیدن» ثبت شوند.<br>
+  <span class="ltr">⚠️ <em>darak</em> and <em>delak</em> are false friends of Persian <em>dark</em>
+  (“understanding”) and must not be recorded under the sense “to understand”.</span>
+</div>
+
+<div class="note">
+  <strong>یادداشت مستندسازی / Documentation note:</strong><br>
+  شناسه اصلاح / Revision ID: <span class="ltr">REV-[شماره]</span> —
+  تاریخ / Date: [تاریخ] —
+  نوع / Type: تصحیح معنایی، رفع هم‌ریختی / semantic correction, false-friend resolution —
+  وضعیت / Status: تأییدشده برای نسخه بعدی / approved for next release<br>
+  منبع / Source: گویشور بومی، بازبین علمی / native speaker, scientific reviewer — [نام یا کد گویشور]<br>
+  آوانگاری‌ها در انتظار تأیید نهایی بازبین IPA است. /
+  IPA transcriptions await final approval by the project’s IPA reviewer.
+</div>
+
+<h3>یادداشت فنی برای پایگاه داده</h3>
+<h3 class="en">Technical Note for the Database</h3>
+<p>
+در جدول <span class="ltr">lexeme</span> این سه مدخل جدا نگهداری شوند و در جدول
+<span class="ltr">sense</span> صفت <span class="ltr">false_friend=1</span> ثبت شود.
+نمونه «دَسگیرِت آوید؟» در جدول <span class="ltr">example</span> با ارجاع به
+<span class="ltr">source_id</span> گویشور درج گردد. در خروجی TEI از
+<span class="ltr">&lt;note type="false-friend"&gt;</span> استفاده شود.
+</p>
+<p class="en">
+In the <span class="ltr">lexeme</span> table these three entries must be kept separate; in the
+<span class="ltr">sense</span> table the flag <span class="ltr">false_friend=1</span> must be set.
+The example <em>dasgiret âvid?</em> should be recorded in the <span class="ltr">example</span>
+table with a reference to the speaker’s <span class="ltr">source_id</span>. In TEI output, use
+<span class="ltr">&lt;note type="false-friend"&gt;</span>.
+</p>
+
+<!-- ================= FOOTER ================= -->
+<div class="footer">
+  «صدای زاگرس، میراث فردا.» 🌿 &nbsp;|&nbsp;
+  <span class="ltr">“Voice of the Zagros, Heritage of Tomorrow.”</span>
+</div>
+
+</body>
+</html>
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
