@@ -1,1 +1,5 @@
 
+# این job را از build.yml حذف کنید:
+#  deploy-pages:
+#    name: Deploy HTML to GitHub Pages
+#    ...
