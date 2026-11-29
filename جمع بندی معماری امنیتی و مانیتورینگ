@@ -1,14 +1,4 @@
-# فایل کاربرد
-۱ api/auth.py JWT + نقش‌ها
-۲ api/routes/auth.py /auth/token، /auth/me، /auth/users
-۳ api/routes/lexicon.py (به‌روزشده) POST/PATCH/DELETE
-۴ api/main.py (به‌روزشده) Prometheus + SlowAPI
-۵ api/requirements.txt (به‌روزشده) jose، passlib، slowapi، instrumentator
-۶ prometheus.yml scrape config
-۷ grafana/dashboards/bakhtiari.json داشبورد آماده
-۸ grafana/alerts.yaml هشدارها
-۹ fly-grafana.toml agent روی Fly
-۱۰ scripts/deploy-grafana.sh استقرار agent
+
 ┌────────────────────────────────────────────────────────────┐
 │ کاربر عمومی → GET endpoints (rate-limit 60/min)           │
 └────────────────────────────────────────────────────────────┘
