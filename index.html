@@ -303,7 +303,267 @@
 </script>
 <script src="js/api-client.js"></script>
 <script src="js/local-search.js"></script>
-  
+  #!/usr/bin/env node
+/* ============================================================
+   ساخت ایندکس جست‌وجو از Markdown + glossary.json + lexicon + folklore
+   ============================================================ */
+import { readFileSync, writeFileSync, readdirSync, statSync } from "node:fs";
+import { join, relative, basename, existsSync } from "node:path";
+
+const DOCS_DIR = "docs";
+const OUT_FILE = "dist/site/search-index.json";
+const DATA_DIR = "data";
+
+// ---------- نرمال‌سازی فارسی/عربی/فرانسه/آلمانی ----------
+function normalize(text) {
+  return String(text)
+    .replace(/[يی]/g, "ی")
+    .replace(/[كک]/g, "ک")
+    .replace(/[أإآا]/g, "ا")
+    .replace(/[ةه]/g, "ه")
+    .replace(/[ؤو]/g, "و")
+    .replace(/[éèêë]/g, "e")
+    .replace(/[àâä]/g, "a")
+    .replace(/[îï]/g, "i")
+    .replace(/[ôö]/g, "o")
+    .replace(/[ùûü]/g, "u")
+    .replace(/[ç]/g, "c")
+    .replace(/ß/g, "ss")
+    .replace(/\u200c/g, " ")
+    .replace(/[\u064B-\u065F\u0610-\u061A]/g, "")
+    .replace(/\s+/g, " ")
+    .toLowerCase()
+    .trim();
+}
+
+// ---------- پیمایش Markdown ----------
+function walk(dir, files = []) {
+  for (const entry of readdirSync(dir)) {
+    const full = join(dir, entry);
+    const stat = statSync(full);
+    if (stat.isDirectory()) {
+      if (!entry.startsWith("_") && entry !== "node_modules" && entry !== "icons") {
+        walk(full, files);
+      }
+    } else if (entry.endsWith(".md")) {
+      files.push(full);
+    }
+  }
+  return files;
+}
+
+// ---------- استخراج بخش‌های Markdown ----------
+function extractMarkdownSections(content, filePath) {
+  const lines = content.split("\n");
+  const sections = [];
+  let current = { heading: "", level: 0, body: [] };
+
+  for (const line of lines) {
+    const h = line.match(/^(#{1,6})\s+(.+)$/);
+    if (h) {
+      if (current.body.length > 0 || current.heading) sections.push({ ...current });
+      current = { heading: h[2].trim(), level: h[1].length, body: [] };
+    } else {
+      const cleaned = line
+        .replace(/```[\s\S]*?```/g, "")
+        .replace(/`[^`]+`/g, "")
+        .replace(/!\[([^\]]*)\]\([^)]+\)/g, "$1")
+        .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+        .replace(/[*_~]/g, "")
+        .replace(/^>\s?/gm, "")
+        .replace(/^[-*+]\s+/gm, "")
+        .replace(/^\d+\.\s+/gm, "")
+        .trim();
+      if (cleaned) current.body.push(cleaned);
+    }
+  }
+  if (current.body.length > 0 || current.heading) sections.push(current);
+
+  return sections.map((s, i) => ({
+    id: `${relative(DOCS_DIR, filePath).replace(/\.md$/, "")}#${i}`,
+    path: relative(DOCS_DIR, filePath),
+    url: `#/${relative(DOCS_DIR, filePath).replace(/\.md$/, "")}`,
+    heading: s.heading,
+    level: s.level,
+    text: s.body.join(" "),
+    lang: filePath.startsWith("docs/en/") ? "en" : "fa",
+    source: "markdown",
+  }));
+}
+
+// ---------- استخراج از glossary.json ----------
+function extractGlossary() {
+  const path = join(DATA_DIR, "glossary.json");
+  if (!existsSync(path)) {
+    console.log("⚠ glossary.json یافت نشد");
+    return [];
+  }
+  const data = JSON.parse(readFileSync(path, "utf-8"));
+  const docs = [];
+
+  for (const cat of data.categories || []) {
+    for (const term of cat.terms || []) {
+      const title = term.term_fa || term.term || term.word || term.id || "?";
+      const titleEn = term.term_en || "";
+      const def = term.definition_fa || "";
+      const fa = term.fa || "";
+      const ipa = term.ipa || "";
+      const status = term.status || "";
+      const trans = term.translations ? Object.values(term.translations).join(" ") : "";
+
+      const textParts = [title, titleEn, def, fa, ipa, trans, cat.name_fa, cat.name_en].filter(Boolean);
+
+      docs.push({
+        id: `glossary#${cat.id}#${title}`,
+        path: "glossary.md",
+        url: `#/glossary?id=${encodeURIComponent(cat.id + "-" + title)}`,
+        heading: title,
+        level: 3,
+        text: textParts.join(" | "),
+        lang: "fa",
+        source: "glossary",
+        category: cat.name_fa,
+        category_en: cat.name_en,
+        english: titleEn,
+        status,
+      });
+    }
+  }
+  return docs;
+}
+
+// ---------- استخراج از lexicon JSON ----------
+function extractLexicon() {
+  const candidates = [
+    join(DATA_DIR, "lexicon-quinquelingual.json"),
+    join(DATA_DIR, "lexicon-trilingual.json"),
+  ];
+  const path = candidates.find(p => existsSync(p));
+  if (!path) {
+    console.log("⚠ lexicon JSON یافت نشد");
+    return [];
+  }
+  const data = JSON.parse(readFileSync(path, "utf-8"));
+  const docs = [];
+
+  for (const e of data.entries || []) {
+    const allSenses = (e.senses || [])
+      .map(s => [s.fa, s.en, s.ar, s.fr, s.de].filter(Boolean).join(" · "))
+      .join(" || ");
+    const examples = (e.senses || [])
+      .map(s => [s.example_bqi, s.example_fa, s.example_en, s.example_ar, s.example_fr, s.example_de].filter(Boolean).join(" | "))
+      .join(" || ");
+
+    const textParts = [
+      e.lexeme, e.transliteration, e.ipa, allSenses, examples,
+      e.cultural_note_fa, e.cultural_note_en, e.region, e.revision,
+    ].filter(Boolean);
+
+    docs.push({
+      id: `lexeme#${e.id}`,
+      path: "words-quinquelingual.md",
+      url: `#/words-quinquelingual?id=${e.id}`,
+      heading: e.lexeme,
+      level: 3,
+      text: textParts.join(" | "),
+      lang: "fa",
+      source: "lexicon",
+      ipa: e.ipa,
+      status: e.status,
+    });
+  }
+  return docs;
+}
+
+// ---------- استخراج از folklore JSON ----------
+function extractFolklore() {
+  const path = join(DATA_DIR, "folklore.json");
+  if (!existsSync(path)) {
+    console.log("⚠ folklore.json یافت نشد");
+    return [];
+  }
+  const data = JSON.parse(readFileSync(path, "utf-8"));
+  const docs = [];
+
+  for (const f of data.items || []) {
+    const tr = f.translations || {};
+    const textParts = [
+      f.title_fa, f.title_en, f.title_ar,
+      (f.text_bqi || []).join(" "),
+      (f.ipa || []).join(" "),
+      tr.fa, tr.en, tr.ar, tr.fr, tr.de,
+      (f.cultural_notes || {}).fa,
+      (f.cultural_notes || {}).en,
+    ].filter(Boolean);
+
+    docs.push({
+      id: `folklore#${f.id}`,
+      path: "folklore.md",
+      url: `#/folklore?id=${f.id}`,
+      heading: f.title_fa || f.title_en,
+      level: 3,
+      text: textParts.join(" | "),
+      lang: "fa",
+      source: "folklore",
+      region: f.region,
+      status: f.status,
+    });
+  }
+  return docs;
+}
+
+// ---------- استخراج از locations JSON ----------
+function extractLocations() {
+  const path = join(DATA_DIR, "locations.json");
+  if (!existsSync(path)) return [];
+  const data = JSON.parse(readFileSync(path, "utf-8"));
+  return (data.locations || []).map(l => ({
+    id: `location#${l.id}`,
+    path: "locations.md",
+    url: `#/locations?id=${l.id}`,
+    heading: l.name_fa,
+    level: 3,
+    text: [l.name_fa, l.name_en, l.description_fa, l.description_en, l.period, l.national_registry, l.region]
+      .filter(Boolean).join(" | "),
+    lang: "fa",
+    source: "location",
+  }));
+}
+
+// ---------- ساخت ----------
+const mdFiles = walk(DOCS_DIR);
+const mdDocs = mdFiles.flatMap(f => extractMarkdownSections(readFileSync(f, "utf-8"), f));
+const glossaryDocs = extractGlossary();
+const lexiconDocs = extractLexicon();
+const folkloreDocs = extractFolklore();
+const locationDocs = extractLocations();
+
+const allDocs = [...mdDocs, ...glossaryDocs, ...lexiconDocs, ...folkloreDocs, ...locationDocs]
+  .map(d => ({
+    ...d,
+    heading_norm: normalize(d.heading || ""),
+    text_norm: normalize((d.text || "").slice(0, 1200)),
+  }))
+  .filter(d => d.heading_norm || d.text_norm);
+
+const out = {
+  version: "1.4",
+  generated: new Date().toISOString(),
+  count: allDocs.length,
+  sources: {
+    markdown: mdDocs.length,
+    glossary: glossaryDocs.length,
+    lexicon: lexiconDocs.length,
+    folklore: folkloreDocs.length,
+    locations: locationDocs.length,
+  },
+  docs: allDocs,
+};
+
+writeFileSync(OUT_FILE, JSON.stringify(out));
+const sizeKB = (Buffer.byteLength(JSON.stringify(out)) / 1024).toFixed(1);
+console.log(`✓ Index built: ${allDocs.length} docs, ${sizeKB} KB → ${OUT_FILE}`);
+console.log("  Sources:", out.sources);
     const speakerFiles = [
       'data/speakers/SPK-01-Farhad.json', 'data/speakers/SPK-02-Sajjad.json',
       'data/speakers/SPK-03-Soghra.json', 'data/speakers/SPK-04-Sanaz.json',
