@@ -1,1 +1,22 @@
 
+# فایل کاربرد
+۱ api/main.py FastAPI + Prometheus
+۲ api/auth.py JWT + نقش‌ها
+۳ api/config.py تنظیمات
+۴ api/db.py اتصال SQLite
+۵ api/schemas.py مدل‌های Pydantic
+۶ api/routes/{auth,lexicon,folklore,locations,glossary,search}.py ۶ router
+۷ api/Dockerfile کانتینر API
+۸ api/fly-entrypoint.sh راه‌انداز Fly
+۹ api/requirements.txt وابستگی‌ها
+۱۰ fly.toml تنظیمات Fly.io
+۱۱ fly-grafana.toml agent Grafana
+۱۲ prometheus.yml scrape config
+۱۳ grafana/dashboards/bakhtiari.json داشبورد
+۱۴ grafana/alerts.yaml هشدارها
+۱۵ scripts/deploy-api.sh استقرار API
+۱۶ scripts/deploy-grafana.sh استقرار agent
+۱۷ data/lexicon-quinquelingual-complete.json ۱۴ مدخل پنج‌زبانه
+۱۸ data/glossary-quadrilingual.json واژه‌نامه چهارزبانه
+۱۹ docs/js/api-client.js اتصال Docsify به API
+۲۰ docs/js/local-search.js (به‌روزشده) جست‌وجوی ترکیبی
