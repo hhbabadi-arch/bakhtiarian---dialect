@@ -206,7 +206,23 @@
       <a href="Bakhtiari-lexicon.pdf">📄 دریافت PDF</a>
       <a href="polls-data-1404.csv">📊 داده‌های پرسشنامه</a>
     </div>
-
+<h2>بروزرسانی نسخه ۱.۴ — زیرساخت API و مانیتورینگ</h2>
+<p>
+نسخه ۱.۴ پروژه با افزودن <strong>API چندزبانه</strong> (FastAPI + ۱۲ endpoint)،
+<strong>احراز هویت JWT</strong> با سه نقش، و <strong>مانیتورینگ کامل</strong>
+(Prometheus + Grafana) منتشر شد. API روی Fly.io مستقر شده و آماده اتصال به
+سایت و اپلیکیشن‌های بیرونی است.
+</p>
+<table>
+  <tr><th>API</th><td>FastAPI 0.115 — ۱۲ endpoint چندزبانه + Swagger</td></tr>
+  <tr><th>احراز هویت</th><td>JWT (HS256) + ۳ نقش: admin، reviewer، speaker</td></tr>
+  <tr><th>Rate limiting</th><td>SlowAPI — ۶۰ درخواست/دقیقه</td></tr>
+  <tr><th>مانیتورینگ</th><td>Prometheus Instrumentator + Grafana Cloud + ۳ هشدار</td></tr>
+  <tr><th>استقرار</th><td>Fly.io (فرانکفورت) — HTTPS خودکار، SQLite volume</td></tr>
+  <tr><th>محتوای پنج‌زبانه</th><td>۱۴ مدخل در فارسی، انگلیسی، عربی، فرانسه، آلمانی</td></tr>
+  <tr><th>مستندات</th><td><span class="ltr">bakhtiari-api.fly.dev/docs</span></td></tr>
+  <tr><th>گام بعدی</th><td>استقرار ابری + بازبینی IPA + ضبط میدانی</td></tr>
+</table>
     <footer>
       <p>«صدای زاگرس، میراث فردا.» 🌿</p>
       <p>منتشرشده تحت مجوز <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC-BY-4.0</a></p>
