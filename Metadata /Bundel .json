@@ -1,1 +1,38 @@
 
+{
+  "identifier": "bqi-SPK01-2026-001",
+  "language": {
+    "iso639_3": "bqi",
+    "glottolog": "bakh1245",
+    "name_fa": "بختیاری",
+    "name_en": "Bakhtiari"
+  },
+  "speaker": {
+    "id": "SPK01",
+    "pseudonym": "گویشور ۰۱",
+    "region": "[منطقه]",
+    "age_group": "[۶۰-۷۰]",
+    "gender": "[m/f]",
+    "consent_form": "consent/bqi-SPK01-consent.pdf"
+  },
+  "recording": {
+    "date": "2026-11-16",
+    "duration_sec": 0,
+    "format": "WAV 48kHz/24bit",
+    "device": "[Zoom H6 / …]",
+    "microphone": "[…]",
+    "sample_rate": 48000,
+    "bit_depth": 24
+  },
+  "content": {
+    "genre": "[narration|interview|wordlist|folklore]",
+    "topic_fa": "[…]",
+    "topic_en": "[…]",
+    "transcription": "metadata/bqi-SPK01-2026-001.eaf",
+    "translation_fa": "[…]",
+    "translation_en": "[…]"
+  },
+  "license": "CC-BY-4.0",
+  "access": "open",
+  "checksum_sha256": ""
+}
