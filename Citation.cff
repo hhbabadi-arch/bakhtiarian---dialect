@@ -1,1 +1,29 @@
 
+cff-version: 1.2.0
+message: "If you use this dictionary, please cite it as below."
+type: book
+title: "فرهنگ جامع گویش بختیاری — Comprehensive Dictionary of the Bakhtiari Dialect"
+abstract: >
+  The first comprehensive digital platform for documenting, preserving and
+  disseminating the Bakhtiari dialect, with over 2,365 lexical entries, IPA
+  transcription, verb conjugation, folklore, and an ELAR-compliant audio archive.
+authors:
+  - family-names: "[نام خانوادگی]"
+    given-names: "[نام]"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+    affiliation: "[وابستگی]"
+version: "1.2.0"
+date-released: "2026-11-16"
+license: CC-BY-4.0
+keywords:
+  - Bakhtiari
+  - Iranian languages
+  - language documentation
+  - lexicography
+identifiers:
+  - type: other
+    value: "bqi"
+    description: "ISO 639-3"
+  - type: other
+    value: "bakh1245"
+    description: "Glottolog"
