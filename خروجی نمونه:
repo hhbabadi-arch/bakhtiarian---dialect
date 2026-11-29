@@ -1,1 +1,8 @@
-
+# HELP http_requests_total Total number of requests by method, status and handler.
+# TYPE http_requests_total counter
+http_requests_total{handler="/lexicon/",method="GET",status="2xx"} 42.0
+http_requests_total{handler="/search/",method="GET",status="2xx"} 128.0
+# HELP http_request_duration_seconds Duration of HTTP requests.
+# TYPE http_request_duration_seconds histogram
+http_request_duration_seconds_bucket{handler="/lexicon/",le="0.005"} 10.0
+...
