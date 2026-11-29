@@ -1,1 +1,13 @@
-
+identifiers:
+  - type: doi
+    value: "10.6084/m9.figshare.XXXXXXX"
+    description: "Figshare archive"
+  - type: doi
+    value: "10.5281/zenodo.XXXXXXX"
+    description: "Zenodo archive"
+  - type: other
+    value: "bqi"
+    description: "ISO 639-3"
+  - type: other
+    value: "bakh1245"
+    description: "Glottolog"
