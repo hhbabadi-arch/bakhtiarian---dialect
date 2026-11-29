@@ -1,1 +1,25 @@
 
+
+---
+
+# ۶) جریان کار خلاصه
+
+| رویداد | خروجی |
+|---|---|
+| push به `main` | PDF + HTML ساخته می‌شوند، HTML در Pages منتشر می‌شود |
+| pull request | فقط ساخت (بدون انتشار) — برای بررسی |
+| tag `v1.2` | انتشار خودکار در GitHub Releases با هر دو فایل |
+| `workflow_dispatch` | اجرای دستی از تب Actions |
+
+---
+
+# ۷) نکات مهم
+
+- **کش TeX Live**: `xu-cheng/latex-action` سریع‌تر است، اما به `texlive/texlive` کامل نیاز داریم چون `xepersian`، `xindy` و `biber` باید در دسترس باشند. تصویر `texlive/texlive:latest` همه را دارد.
+- **فونت‌ها**: `fonts-sil-charis` از apt برای آوانگاری IPA؛ `Vazirmatn` از GitHub release. هر دو با `fc-cache` ثبت می‌شوند.
+- **`--embed-resources`** در Pandoc، CSS و JS را داخل HTML تزریق می‌کند تا فایل تک‌فایل خودکفا باشد.
+- **`if: startsWith(github.ref, 'refs/tags/v')`** مانع اجرای release روی push معمولی می‌شود.
+- **`merge-multiple: true`** در `download-artifact` باعث می‌شود PDF و HTML در یک پوشه جمع شوند.
+- اگر GitHub Pages در دسترس نیست، job `deploy-pages` را حذف یا غیرفعال کنید؛ بقیه جریان مستقل کار می‌کند.
+
+اگر بخواهید، گام بعدی می‌تواند **افزودن Dockerfile برای ساخت محلی تکرارپذیر** یا **بادج وضعیت build در README** باشد.
