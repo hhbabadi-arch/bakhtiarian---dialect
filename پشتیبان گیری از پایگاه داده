@@ -1,1 +1,6 @@
+# دانلود دستی
+fly ssh console -a bakhtiari-api -C "cat /data/bakhtiari.db" > backup-$(date +%F).db
 
+# یا با scp
+fly ssh sftp shell -a bakhtiari-api
+# > get /data/bakhtiari.db
