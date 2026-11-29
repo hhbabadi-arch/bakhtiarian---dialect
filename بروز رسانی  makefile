@@ -1,1 +1,11 @@
 
+# ---------- Docs site ----------
+.PHONY: site serve-site
+
+site: pdf html epub
+	@chmod +x scripts/build-docs.sh
+	@bash scripts/build-docs.sh
+
+serve-site: site
+	@echo "→ http://localhost:3000"
+	@cd dist/site && python3 -m http.server 3000
