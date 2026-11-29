@@ -1,1 +1,5 @@
-
+ابزار کارکرد
+Prometheus Instrumentator متریک‌های HTTP در /metrics
+Grafana Cloud داشبورد آماده + هشدارها
+Fly.io Metrics پایش ماشین و ترافیک
+SlowAPI محدودیت نرخ درخواست
