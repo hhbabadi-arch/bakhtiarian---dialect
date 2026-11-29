@@ -1,1 +1,16 @@
 
+# ۱. ثبت‌نام / ورود
+fly auth signup
+
+# ۲. ساخت برنامه
+fly apps create bakhtiari-api
+
+# ۳. ساخت volume
+fly volumes create bakhtiari_data -a bakhtiari-api -r fra -s 1
+
+# ۴. استقرار
+make deploy-api
+
+# ۵. تست
+curl https://bakhtiari-api.fly.dev/health
+curl https://bakhtiari-api.fly.dev/lexicon/LEX-2026-TAL-001
