@@ -1,1 +1,2 @@
 
+xindy -L persian -C utf8 -M texindy bakhtiari-book.idx
