@@ -1,1 +1,16 @@
 
+api/
+├── main.py
+├── config.py
+├── db.py
+├── models.py
+├── schemas.py
+├── routes/
+│   ├── __init__.py
+│   ├── lexicon.py
+│   ├── folklore.py
+│   ├── locations.py
+│   ├── glossary.py
+│   └── search.py
+├── requirements.txt
+└── Dockerfile
