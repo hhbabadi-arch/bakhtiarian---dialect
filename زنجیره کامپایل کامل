@@ -1,1 +1,6 @@
 
+xelatex bakhtiari-book.tex
+biber   bakhtiari-book
+makeindex -s bakhtiari-book.ist bakhtiari-book.idx -o bakhtiari-book.ind
+xelatex bakhtiari-book.tex
+xelatex bakhtiari-book.tex
