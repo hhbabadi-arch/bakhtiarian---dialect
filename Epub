@@ -1,1 +1,5 @@
 
+files: |
+  dist/bakhtiari-book.pdf
+  dist/bakhtiari.html
+  dist/bakhtiari.epub
