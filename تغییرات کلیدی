@@ -1,1 +1,7 @@
 
+مورد توضیح
+BibLaTeX + Biber پشتیبانی کامل RTL با xepersian؛ استایل numeric مرتب بر اساس nyt
+۱۲ ارجاع علمی واقعی Anonby, Lecoq, Windfuhr, Korn, Himmelmann, Bird & Simons, TEI, CLDF, LMF, ELAR, UNESCO, CC-BY, RAG, LoRA
+ارجاع درون‌متنی \cite{} در فصل‌ها به‌جای ذکر خالی استانداردها
+پیوست دوستونی multicols{2} در پیوست الف و ج برای چاپ فشرده
+کتاب‌نامه در فهرست heading=bibintoc
