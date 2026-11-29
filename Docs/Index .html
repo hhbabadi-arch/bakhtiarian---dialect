@@ -1,1 +1,206 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>فرهنگ جامع گویش بختیاری</title>
+  <meta name="description" content="نخستین پلتفرم دیجیتال جامع مستندسازی، حفظ و انتشار گویش بختیاری">
 
+  <!-- Open Graph -->
+  <meta property="og:title" content="فرهنگ جامع گویش بختیاری">
+  <meta property="og:description" content="«صدای زاگرس، میراث فردا.»">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Docsify theme -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+
+  <!-- Algolia DocSearch (پس از تأیید — بخش ب) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap">
+
+  <style>
+    :root {
+      --theme-color: #14532d;
+      --accent: #16a34a;
+      --deep: #14532d;
+      --mid: #166534;
+    }
+
+    body {
+      font-family: Vazirmatn, Tahoma, sans-serif;
+    }
+
+    /* ---------- Sidebar ---------- */
+    .sidebar {
+      background: #f0fdf4;
+      border-left: 1px solid #d1d5db;
+    }
+    .sidebar a { color: var(--mid); }
+    .sidebar a.active { color: var(--accent); font-weight: bold; }
+    .app-name { color: var(--deep); font-weight: 700; }
+
+    /* ---------- Markdown ---------- */
+    .markdown-section h1 {
+      color: var(--deep);
+      border-right: 4px solid var(--accent);
+      padding-right: 10px;
+    }
+    .markdown-section h2 { color: var(--deep); }
+    .markdown-section table th { background: #f0fdf4; color: var(--deep); }
+    .markdown-section code {
+      direction: ltr;
+      font-family: "Charis SIL", "Doulos SIL", monospace;
+    }
+    .markdown-section blockquote {
+      border-right: 4px solid var(--accent);
+      background: #f0fdf4;
+    }
+
+    /* ---------- RTL for LTR block ---------- */
+    .en {
+      direction: ltr;
+      text-align: left;
+      background: #f9fafb;
+      padding: 10px 14px;
+      border-radius: 6px;
+    }
+
+    /* ---------- Language toggle ---------- */
+    .lang-toggle {
+      display: inline-flex;
+      gap: 6px;
+      padding: 8px 14px;
+      margin: 8px;
+      border-radius: 6px;
+    }
+    .lang-toggle a {
+      padding: 4px 10px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      color: var(--mid);
+      background: #fff;
+      border: 1px solid #d1d5db;
+    }
+    .lang-toggle a.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    /* ---------- DocSearch button ---------- */
+    .DocSearch-Button {
+      margin: 8px;
+      width: calc(100% - 16px);
+    }
+
+    /* ---------- Mobile ---------- */
+    @media (max-width: 768px) {
+      .sidebar { background: #fff; }
+    }
+  </style>
+</head>
+<body>
+  <div id="app">در حال بارگذاری…</div>
+
+  <script>
+    // ==================== تنظیمات i18n ====================
+    const lang = (location.pathname.match(/^\/(en|fa)\//) || [, 'fa'])[1];
+
+    window.$docsify = {
+      name: lang === 'en'
+        ? 'Bakhtiari Dictionary'
+        : 'فرهنگ جامع گویش بختیاری',
+
+      // ---------- i18n ----------
+      homepage: lang === 'en' ? 'en/README.md' : 'README.md',
+      loadSidebar: true,
+      loadNavbar: true,
+      alias: {
+        // sidebar per language
+        '/_sidebar.md':       lang === 'en' ? '/en/_sidebar.md'       : '/_sidebar.md',
+        '/_navbar.md':        lang === 'en' ? '/en/_navbar.md'        : '/_navbar.md',
+      },
+      subMaxLevel: 2,
+      auto2top: true,
+      rtl: lang === 'fa',
+
+      // ---------- Search (fallback) ----------
+      search: {
+        placeholder: lang === 'en' ? 'Search…' : 'جست‌وجو…',
+        noData:      lang === 'en' ? 'No results' : 'نتیجه‌ای یافت نشد',
+        paths: 'auto',
+        depth: 3
+      },
+
+      // ---------- DocSearch (Algolia) ----------
+      // فقط در صورتی فعال کنید که appId و apiKey دارید (بخش ب)
+      // docsearch: {
+      //   appId: 'YOUR_APP_ID',
+      //   apiKey: 'YOUR_SEARCH_API_KEY',
+      //   indexName: 'bakhtiari',
+      //   placeholder: lang === 'en' ? 'Search…' : 'جست‌وجو…',
+      //   translations: {
+      //     button: {
+      //       buttonText: lang === 'en' ? 'Search' : 'جست‌وجو',
+      //       buttonAriaLabel: lang === 'en' ? 'Search' : 'جست‌وجو'
+      //     }
+      //   }
+      // },
+
+      // ---------- Copy code ----------
+      copyCode: {
+        buttonText: lang === 'en' ? 'Copy' : 'کپی',
+        errorText:  lang === 'en' ? 'Error' : 'خطا',
+        successText: lang === 'en' ? 'Copied' : 'کپی شد'
+      },
+
+      // ---------- Pagination ----------
+      pagination: {
+        previousText: lang === 'en' ? 'PREVIOUS' : 'قبلی',
+        nextText:     lang === 'en' ? 'NEXT'     : 'بعدی',
+        crossChapter: true,
+        crossChapterText: true
+      },
+
+      // ---------- Plugins ----------
+      plugins: [
+        // Language switcher (بالا سمت چپ)
+        function(hook, vm) {
+          hook.mounted(function() {
+            const nav = document.querySelector('.app-nav');
+            if (nav && !nav.querySelector('.lang-toggle')) {
+              const div = document.createElement('div');
+              div.className = 'lang-toggle';
+              div.innerHTML = `
+                <a href="/fa/" class="${lang === 'fa' ? 'active' : ''}">فارسی</a>
+                <a href="/en/" class="${lang === 'en' ? 'active' : ''}">English</a>
+              `;
+              nav.appendChild(div);
+            }
+          });
+        }
+      ]
+    };
+  </script>
+
+  <!-- Docsify core -->
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
+
+  <!-- Search plugin (fallback native) -->
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+
+  <!-- Pagination -->
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/pagination.min.js"></script>
+
+  <!-- Copy code -->
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/copy-code.min.js"></script>
+
+  <!-- Algolia DocSearch — پس از تأیید فعال می‌شود -->
+  <script src="https://cdn.jsdelivr.net/npm/@docsearch/js@3"></script>
+</body>
+</html>
