@@ -1,1 +1,25 @@
 
+
+> **جایگزینی**: `USER` و `REPO` را با نام حساب و مخزن خود عوض کنید.
+
+---
+
+# ۷) به‌روزرسانی `Makefile` برای کش Docker
+
+قبل از `all:` این را اضافه کنید:
+
+```makefile
+# ---------- Docker ----------
+.PHONY: docker docker-pdf docker-html docker-shell
+
+docker: ## ساخت با Docker (PDF + HTML)
+	docker compose up --build
+
+docker-pdf:
+	docker compose up --build pdf
+
+docker-html:
+	docker compose up --build html
+
+docker-shell:
+	docker compose run --rm builder bash
