@@ -1,1 +1,28 @@
 
+bakhtiari-project/
+├── .github/
+│   └── workflows/
+│       ├── build.yml
+│       └── publish-docs.yml          ← جدید
+├── docs/                              ← جدید
+│   ├── index.md                       ← صفحه اصلی دوزبانه
+│   ├── about.md                       ← معرفی رسمی
+│   ├── formal.md                      ← نسخه رسمی سه‌سطحی
+│   ├── press-release.md               ← بیانیه مطبوعاتی
+│   ├── newsletter.md                  ← خبرنامه ایمیلی
+│   ├── translations/
+│   │   ├── ar.md
+│   │   ├── fr.md
+│   │   └── de.md
+│   └── _sidebar.md                    ← منوی ناوبری
+├── src/
+│   ├── bakhtiari-book.tex
+│   ├── references.bib
+│   ├── bakhtiari.md
+│   ├── custom.css
+│   └── search.js
+├── scripts/
+│   ├── build-docs.sh                  ← جدید
+│   └── audiobook.sh
+├── Makefile
+└── docker-compose.yml
