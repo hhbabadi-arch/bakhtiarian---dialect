@@ -1,1 +1,16 @@
 
+app = "bakhtiari-grafana-agent"
+primary_region = "fra"
+
+[build]
+  image = "grafana/agent:latest"
+
+[env]
+  REMOTE_WRITE_URL = "https://prometheus-prod-XX.grafana.net/api/prom/push"
+  REMOTE_WRITE_USER = "123456"
+  SCRAPE_TARGET = "https://bakhtiari-api.fly.dev/metrics"
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory_mb = 256
