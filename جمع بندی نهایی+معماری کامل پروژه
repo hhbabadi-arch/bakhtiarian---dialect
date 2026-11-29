@@ -1,1 +1,11 @@
-
+منبع واحد (src/bakhtiari.md + src/bakhtiari-book.tex)
+        │
+        ├── make pdf    → dist/bakhtiari-book.pdf
+        ├── make html   → dist/bakhtiari.html    → GitHub Pages
+        ├── make epub   → dist/bakhtiari.epub    ┐
+        ├── make audiobook → dist/audio/*.mp3    ├→ GitHub Releases
+        └── link-check                          ┘
+                │
+                ├→ Zenodo (DOI 1)
+                ├→ Figshare (DOI 2)
+                └→ Internet Archive (آرشیو)
