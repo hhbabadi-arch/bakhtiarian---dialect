@@ -1,1 +1,36 @@
 
+<section id="official-intro">
+  <h2>معرفی رسمی پروژه</h2>
+  <p>
+    «فرهنگ جامع گویش بختیاری» نخستین پلتفرم دیجیتال جامع برای مستندسازی، حفظ و انتشار
+    گویش بختیاری است. این پروژه با همکاری ۱۹ گویشور بومی از بیش از ۹ منطقه، بیش از
+    ۲٬۳۶۵ مدخل واژگانی با آوانگاری IPA، صرف افعال، فولکلور غنی (ضرب‌المثل، بیت و روایت)
+    و آرشیو صوتی استاندارد ELAR را در ۳۱ فصل و ۳ پیوست سازمان داده است.
+    زیرساخت فنی پروژه شامل API، پایگاه داده ۱۸ جدوله، هوش مصنوعی
+    <span class="ltr">RAG+LoRA</span>، <span class="ltr">PWA</span> و اپ موبایل است و از
+    استانداردهای علمی بین‌المللی <span class="ltr">LMF</span>، <span class="ltr">TEI</span>،
+    <span class="ltr">CLDF</span>، <span class="ltr">Glottolog bakh1245</span> و
+    <span class="ltr">ISO 639-3 bqi</span> بهره می‌گیرد. کتاب PDF پروژه تحت مجوز
+    <span class="ltr">CC-BY-4.0</span> منتشر می‌شود، سایت آنلاین فعال است و هدف بلندمدت
+    آن ثبت در فهرست میراث ناملموس یونسکو است.
+  </p>
+  <div class="motto">«صدای زاگرس، میراث فردا.» 🌿</div>
+
+  <div class="en">
+    <p>
+      <em>Comprehensive Dictionary of the Bakhtiari Dialect</em> is the first
+      comprehensive digital platform for documenting, preserving and disseminating
+      the Bakhtiari dialect. Developed with 19 native speakers from over 9 regions,
+      it organizes more than 2,365 lexical entries with IPA transcription, verb
+      conjugation, rich folklore (proverbs, verses and narratives) and an
+      ELAR-compliant audio archive across 31 chapters and 3 appendices. Its
+      technical infrastructure includes a dedicated API, an 18-table database,
+      a RAG+LoRA AI layer, a PWA and a mobile app. The project follows
+      international standards (LMF, TEI, CLDF, Glottolog <code>bakh1245</code>,
+      ISO 639-3 <code>bqi</code>), releases its PDF book under CC-BY-4.0,
+      maintains an active website, and pursues the long-term goal of UNESCO
+      Intangible Cultural Heritage inscription.
+    </p>
+    <p><em>“Voice of the Zagros, Heritage of Tomorrow.”</em></p>
+  </div>
+</section>
