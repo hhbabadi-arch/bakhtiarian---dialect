@@ -1,1 +1,6 @@
 
+رویداد jobs خروجی
+push به main PDF + HTML + EPUB + LinkCheck + Pages HTML زنده، بررسی لینک
+pull request PDF + HTML + EPUB + LinkCheck fail روی لینک شکسته
+tag v* همه + Audiobook + Release + Zenodo + Figshare + Internet Archive ۴ فایل در Releases، ۳ DOI، آرشیو IA
+workflow_dispatch همه (بدون انتشار) ساخت دستی
