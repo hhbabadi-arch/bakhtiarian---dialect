@@ -1,1 +1,7 @@
 
+pandoc bakhtiari.md \
+  -o bakhtiari.html \
+  --standalone --embed-resources \
+  --toc --toc-depth=2 \
+  --css=custom.css \
+  --include-after-body=search.js
