@@ -233,7 +233,16 @@ try {
 } catch (e) { console.warn("خطا در خواندن واژه‌نامه سه‌زبانه", e); }
 
 // بارگذاری واژه‌نامه پنج‌زبانه
+try {// بارگذاری ۱۵۰ واژه پنج‌زبانه
 try {
+  const words150Res = await fetch('data/lexicon/150-words.json');
+  if (words150Res.ok) {
+    const words150Data = await words150Res.json();
+    for (const [fa, bqi] of Object.entries(words150Data.entries)) {
+      allVocab.push({ farsi: fa, bakhtiari: bqi, speaker: words150Data.category });
+    }
+  }
+} catch (e) { console.warn("خطا در خواندن ۱۵۰ واژه", e); }
   const quinRes = await fetch('data/lexicon/lexicon-quinquelingual.json');
   if (quinRes.ok) {
     const quinData = await quinRes.json();
