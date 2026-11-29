@@ -5,3 +5,8 @@ publish-docs.yml سایت دوزبانه منتشر می‌شود
 Algolia crawler (روزانه) ایندکس جست‌وجو به‌روز می‌شود
 کاربر fa/ نسخه فارسی RTL با جست‌وجو
 کاربر en/ نسخه انگلیسی LTR با جست‌وجو
+رویداد workflow خروجی
+push به main (تغییر src/) build.yml PDF + HTML + EPUB artifacts
+push به main (تغییر docs/) publish-docs.yml سایت منتشرشده در Pages
+tag v* build.yml Release + Zenodo + Figshare + IA
+workflow_dispatch هر دو ساخت دستی
