@@ -1,1 +1,9 @@
-
+# فایل کاربرد
+۱ docs/js/api-client.js اتصال اختیاری به API
+۲ docs/js/local-search.js (به‌روزشده) جست‌وجوی ترکیبی
+۳ fly.toml تنظیمات Fly.io
+۴ api/fly-entrypoint.sh راه‌انداز API در Fly
+۵ api/Dockerfile (به‌روزشده) build برای Fly
+۶ scripts/deploy-api.sh اسکریپت استقرار
+۷ .github/workflows/deploy-api.yml CI/CD
+۸ .github/workflows/backup-api.yml پشتیبان خودکار
