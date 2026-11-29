@@ -1,1 +1,23 @@
 
+{
+  "title": "فرهنگ جامع گویش بختیاری — Comprehensive Dictionary of the Bakhtiari Dialect",
+  "description": "<p>نخستین پلتفرم دیجیتال جامع مستندسازی، حفظ و انتشار گویش بختیاری. شامل بیش از ۲٬۳۶۵ مدخل واژگانی با آوانگاری IPA، صرف افعال، فولکلور غنی و آرشیو صوتی استاندارد ELAR.</p><p>The first comprehensive digital platform for documenting, preserving and disseminating the Bakhtiari dialect.</p>",
+  "keywords": [
+    "Bakhtiari",
+    "Iranian languages",
+    "language documentation",
+    "lexicography",
+    "dialectology",
+    "bqi",
+    "bakh1245"
+  ],
+  "categories": [4, 35, 41],
+  "license": 1,
+  "authors": [
+    { "name": "[نام سرپرست پروژه]" }
+  ],
+  "references": [
+    "https://glottolog.org/resource/languoid/id/bakh1245",
+    "https://iso639-3.sil.org/code/bqi"
+  ]
+}
