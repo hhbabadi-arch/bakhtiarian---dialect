@@ -1,1 +1,40 @@
-
+{
+  "index_name": "bakhtiari",
+  "start_urls": [
+    {
+      "url": "https://USER.github.io/REPO/",
+      "selectors_key": "fa"
+    },
+    {
+      "url": "https://USER.github.io/REPO/en/",
+      "selectors_key": "en"
+    }
+  ],
+  "sitemap_urls": ["https://USER.github.io/REPO/sitemap.xml"],
+  "selectors": {
+    "fa": {
+      "lvl0": { "selector": ".sidebar .app-name", "global": true, "default_value": "فرهنگ جامع گویش بختیاری" },
+      "lvl1": ".markdown-section h1",
+      "lvl2": ".markdown-section h2",
+      "lvl3": ".markdown-section h3",
+      "lvl4": ".markdown-section h4",
+      "lvl5": ".markdown-section h5",
+      "text": ".markdown-section p, .markdown-section li"
+    },
+    "en": {
+      "lvl0": { "selector": ".sidebar .app-name", "global": true, "default_value": "Bakhtiari Dictionary" },
+      "lvl1": ".markdown-section h1",
+      "lvl2": ".markdown-section h2",
+      "lvl3": ".markdown-section h3",
+      "lvl4": ".markdown-section h4",
+      "lvl5": ".markdown-section h5",
+      "text": ".markdown-section p, .markdown-section li"
+    }
+  },
+  "strip_chars": " .,;:#",
+  "custom_settings": {
+    "separatorsToIndex": "_",
+    "attributesForFaceting": ["language", "version", "type", "docusaurus_tag"],
+    "attributesToRetrieve": ["hierarchy", "content", "anchor", "url", "url_without_anchor", "type"]
+  }
+}
