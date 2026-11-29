@@ -1,1 +1,6 @@
 
+رویداد jobs خروجی
+push به main PDF + HTML + EPUB + LinkCheck + Pages HTML زنده، بررسی لینک
+pull request PDF + HTML + EPUB + LinkCheck fail روی لینک شکسته
+tag v1.2 همه + Release + Zenodo + Figshare PDF/HTML/EPUB در Releases + دو DOI
+workflow_dispatch همه (بدون انتشار) ساخت دستی
