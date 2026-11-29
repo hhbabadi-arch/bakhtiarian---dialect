@@ -1,1 +1,9 @@
+# افزایش RAM (به ۵۱۲MB)
+fly scale memory 512 -a bakhtiari-api
 
+# افزایش ماشین‌ها (۲ replica)
+fly scale count 2 -a bakhtiari-api
+
+# تغییر منطقه به تهران (اگر راه‌اندازی شد)
+# Iran در Fly.io هنوز نیست؛ نزدیک‌ترین: fra یا ist (استانبول)
+fly regions add ist -a bakhtiari-api
