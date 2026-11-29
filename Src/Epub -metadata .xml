@@ -1,1 +1,19 @@
-
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="bookid">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:identifier id="bookid">urn:uuid:00000000-0000-0000-0000-000000000000</dc:identifier>
+    <dc:title>فرهنگ جامع گویش بختیاری</dc:title>
+    <dc:title id="en">Comprehensive Dictionary of the Bakhtiari Dialect</dc:title>
+    <dc:creator>[تیم پروژه]</dc:creator>
+    <dc:language>fa</dc:language>
+    <dc:rights>CC-BY-4.0</dc:rights>
+    <dc:subject>Bakhtiari</dc:subject>
+    <dc:subject>Iranian languages</dc:subject>
+    <dc:subject>Language documentation</dc:subject>
+    <meta property="dcterms:modified">2026-11-16T00:00:00Z</meta>
+    <meta name="cover" content="cover-image"/>
+  </metadata>
+  <guide>
+    <reference type="toc" title="فهرست مطالب" href="nav.xhtml"/>
+  </guide>
+</package>
