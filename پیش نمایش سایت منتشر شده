@@ -1,1 +1,16 @@
 
+https://USER.github.io/REPO/
+├── index.html          ← صفحه اصلی Docsify
+├── _sidebar.md         ← منوی ناوبری
+├── about.md            ← معرفی رسمی
+├── formal.md           ← نسخه رسمی
+├── press-release.md    ← بیانیه مطبوعاتی
+├── newsletter.md       ← خبرنامه
+├── translations/
+│   ├── ar.md
+│   ├── fr.md
+│   └── de.md
+├── bakhtiari-book.pdf  ← از artifact
+├── bakhtiari.html      ← نسخه تعاملی
+├── bakhtiari.epub      ← کتاب‌خوان
+└── 404.html            ← بازگشت به صفحه اصلی
