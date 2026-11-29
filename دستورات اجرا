@@ -1,1 +1,15 @@
+# محلی
+uvicorn api.main:app --reload --port 8000
 
+# توکن
+TOKEN=$(curl -s -X POST http://localhost:8000/auth/token \
+  -d "username=admin&password=change-me" | jq -r .access_token)
+
+# متریک‌ها
+curl http://localhost:8000/metrics | head
+
+# استقرار
+fly secrets set BAKHTIARI_SECRET_KEY="$(openssl rand -hex 32)" -a bakhtiari-api
+fly secrets set BAKHTIARI_ADMIN_PASSWORD="$(openssl rand -base64 24)" -a bakhtiari-api
+make deploy-api
+bash scripts/deploy-grafana.sh
