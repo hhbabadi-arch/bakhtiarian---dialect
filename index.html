@@ -291,7 +291,13 @@
     </div>
   </div>
 
-  <script>
+  <script> <script>
+  // اگر می‌خواهید API محلی تست کنید، تغییر دهید:
+  window.BAKHTIARI_API =
+    location.hostname === "localhost"
+      ? "http://localhost:8000"
+      : "https://bakhtiari-api.fly.dev";
+</script>
     const speakerFiles = [
       'data/speakers/SPK-01-Farhad.json', 'data/speakers/SPK-02-Sajjad.json',
       'data/speakers/SPK-03-Soghra.json', 'data/speakers/SPK-04-Sanaz.json',
