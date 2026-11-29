@@ -1,1 +1,386 @@
 
+% !TEX program = xelatex
+% ============================================================
+%  فرهنگ جامع گویش بختیاری — نسخه کتاب (دوزبانه)
+%  Comprehensive Dictionary of the Bakhtiari Dialect — Book Edition
+%  Compile with XeLaTeX (twice, for TOC)
+% ============================================================
+\documentclass[11pt,a4paper,openany]{book}
+
+\usepackage[a4paper,margin=22mm,top=24mm,bottom=22mm]{geometry}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{titletoc}
+\usepackage[most]{tcolorbox}
+\usepackage{fontspec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[hidelinks]{hyperref}
+
+% --- xepersian باید آخرین بسته باشد ---
+\usepackage{xepersian}
+
+% ================= فونت‌ها =================
+\IfFontExistsTF{Vazirmatn}{
+  \settextfont[Scale=1.05]{Vazirmatn}
+}{
+  \IfFontExistsTF{XB Niloofar}{\settextfont[Scale=1.05]{XB Niloofar}}{\settextfont[Scale=1.05]{Nazli}}
+}
+\setlatintextfont{TeX Gyre Termes}
+
+\IfFontExistsTF{Charis SIL}{\newfontfamily\ipafont{Charis SIL}}{
+  \IfFontExistsTF{Doulos SIL}{\newfontfamily\ipafont{Doulos SIL}}{\newfontfamily\ipafont{DejaVu Serif}}
+}
+
+% ================= رنگ‌ها =================
+\definecolor{deepgreen}{HTML}{14532D}
+\definecolor{midgreen}{HTML}{166534}
+\definecolor{accentgreen}{HTML}{16A34A}
+\definecolor{notebg}{HTML}{F9FAFB}
+\definecolor{noteline}{HTML}{E5E7EB}
+\definecolor{warnbg}{HTML}{FFFBEB}
+\definecolor{warnline}{HTML}{FCD34D}
+\definecolor{warntext}{HTML}{78350F}
+
+% ================= سرصفحه و پاصفحه =================
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\small\color{midgreen}فرهنگ جامع گویش بختیاری}
+\fancyhead[L]{\small\color{midgreen}\leftmark}
+\fancyfoot[C]{\small\color{gray}\thepage\ / \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyfoot[C]{\small\color{gray}\thepage\ / \pageref{LastPage}}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+% ================= سبک فصل‌ها =================
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\color{deepgreen}}
+  {\filleft\large فصل \thechapter}
+  {1mm}
+  {\Huge\filright}
+  [\vspace{2mm}{\color{accentgreen}\titlerule[1.2pt]}]
+\titlespacing*{\chapter}{0pt}{-5mm}{10mm}
+
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{deepgreen}}{}{0pt}{}
+  [\vspace{1mm}{\color{accentgreen}\titlerule[0.8pt]}]
+\titlespacing*{\section}{0pt}{6mm}{2mm}
+
+% ================= جعبه‌ها =================
+\newtcolorbox{notebox}{
+  colback=notebg, colframe=noteline, boxrule=0.4pt,
+  arc=2mm, left=3mm, right=3mm, top=2mm, bottom=2mm, fontupper=\small
+}
+\newtcolorbox{warnbox}{
+  colback=warnbg, colframe=warnline, boxrule=0.4pt,
+  arc=2mm, left=3mm, right=3mm, top=2mm, bottom=2mm,
+  fontupper=\small\color{warntext}
+}
+
+% ================= تنظیمات عمومی =================
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2mm}
+\renewcommand{\arraystretch}{1.4}
+\setlist[itemize]{itemsep=0pt, topsep=1mm, parsep=0pt}
+
+\newcommand{\leaf}{\textcolor{midgreen}{\ensuremath{\ast}}}
+
+% سرتیتر دوزبانه برای بخش‌ها
+\newcommand{\bilingualhead}[2]{%
+  \textbf{\large\color{midgreen} #1}\par
+  \begin{latin}\textbf{\color{midgreen} #2}\end{latin}\vspace{1mm}%
+}
+
+% عنوان دوزبانه فصل
+\newcommand{\chapterbilingual}[2]{%
+  \chapter[#1]{#1\\[2mm]\large\begin{latin}\color{midgreen}#2\end{latin}\end}
+}
+
+% ================= فهرست مطالب =================
+\renewcommand{\contentsname}{فهرست مطالب}
+\titlecontents{chapter}[0pt]
+  {\addvspace{2mm}\bfseries}
+  {\thecontentslabel.\quad}{}
+  {\titlerule*[4pt]{.}\contentspage}
+\titlecontents{section}[6mm]
+  {\addvspace{0.5mm}}
+  {\thecontentslabel\quad}{}
+  {\titlerule*[4pt]{.}\contentspage}
+
+% ============================================================
+\begin{document}
+
+% =================== جلد ===================
+\begin{titlepage}
+\centering
+\vspace*{3cm}
+{\color{deepgreen}\Huge\bfseries فرهنگ جامع گویش بختیاری\par}
+\vspace{6mm}
+\begin{latin}{\color{midgreen}\Large\bfseries Comprehensive Dictionary of the Bakhtiari Dialect\par}\end{latin}
+\vspace{1.4cm}
+{\large نخستین پلتفرم دیجیتال جامع مستندسازی، حفظ و انتشار گویش بختیاری\par}
+\vspace{2mm}
+\begin{latin}{\small\color{gray} The first comprehensive digital platform for documenting, preserving and disseminating the Bakhtiari dialect\par}\end{latin}
+\vspace{2cm}
+\noindent\rule{\linewidth}{0.5pt}
+\vspace{3mm}
+{\color{midgreen}\Large\bfseries «صدای زاگرس، میراث فردا.» \leaf\par}
+\vspace{2mm}
+\begin{latin}{\color{midgreen}\normalsize\bfseries “Voice of the Zagros, Heritage of Tomorrow.”\par}\end{latin}
+\noindent\rule{\linewidth}{0.5pt}
+\vfill
+{\small\color{gray} نسخه [۱.۲] — [تاریخ]\par}
+\begin{latin}{\small\color{gray} Version [1.2] — [Date]\par}\end{latin}
+\end{titlepage}
+
+% =================== پیش‌گفتار ===================
+\frontmatter
+\chapter*{پیش‌گفتار}
+\addcontentsline{toc}{chapter}{پیش‌گفتار}
+\begin{latin}\large\bfseries\color{midgreen}Preface\end{latin}
+
+این کتاب، نسخه مرجع و دوزبانه «فرهنگ جامع گویش بختیاری» است و برای ارائه رسمی،
+بایگانی علمی و همکاری نهادی تدوین شده است. ساختار آن به‌گونه‌ای طراحی شده که هر
+فصل مستقل قابل ارجاع باشد و پیوست‌ها امکان بازبینی و صحت‌سنجی داده‌ها را فراهم کنند.
+
+\begin{latin}
+This volume is the bilingual reference edition of the \emph{Comprehensive Dictionary
+of the Bakhtiari Dialect}, prepared for official presentation, scientific archiving
+and institutional collaboration. Each chapter is designed to be cited independently,
+while the appendices support data review and verification.
+\end{latin}
+
+% =================== فهرست ===================
+\tableofcontents
+
+% =================== متن اصلی ===================
+\mainmatter
+
+% ---------------- فصل ۱ ----------------
+\chapterbilingual{معرفی پروژه}{Project Overview}
+
+«فرهنگ جامع گویش بختیاری» نخستین پلتفرم دیجیتال جامع برای مستندسازی، حفظ و انتشار
+گویش بختیاری است. این پروژه با همکاری ۱۹ گویشور بومی از بیش از ۹ منطقه، بیش از
+۲٬۳۶۵ مدخل واژگانی با آوانگاری \lr{IPA}، صرف افعال، فولکلور غنی (ضرب‌المثل، بیت و روایت)
+و آرشیو صوتی استاندارد \lr{ELAR} را در ۳۱ فصل و ۳ پیوست سازمان داده است.
+
+\begin{latin}
+The Comprehensive Dictionary of the Bakhtiari Dialect is the first comprehensive
+digital platform for documenting, preserving and disseminating the Bakhtiari
+dialect. Developed in collaboration with 19 native speakers from more than 9 regions,
+it organizes over 2,365 lexical entries with IPA transcription, verb conjugation,
+rich folklore (proverbs, verses and narratives) and an audio archive following the
+ELAR standard, across 31 chapters and 3 appendices.
+\end{latin}
+
+% ---------------- فصل ۲ ----------------
+\chapterbilingual{زیرساخت فنی}{Technical Infrastructure}
+
+\begin{itemize}
+  \item \lr{API} اختصاصی
+  \item پایگاه داده ۱۸ جدوله
+  \item هوش مصنوعی مبتنی بر \lr{RAG + LoRA}
+  \item \lr{PWA} و اپلیکیشن موبایل
+\end{itemize}
+
+\begin{latin}
+\begin{itemize}
+  \item Dedicated API
+  \item 18-table relational database
+  \item AI layer based on RAG + LoRA
+  \item Progressive Web App (PWA) and mobile application
+\end{itemize}
+\end{latin}
+
+% ---------------- فصل ۳ ----------------
+\chapterbilingual{استانداردهای علمی و بین‌المللی}{Scientific and International Standards}
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{5cm} X@{}}
+\toprule
+\textbf{استانداردها} & \lr{LMF}، \lr{TEI}، \lr{CLDF} \\
+\textbf{شناسه زبانی} & \lr{Glottolog bakh1245} و \lr{ISO 639-3 bqi} \\
+\textbf{مجوز انتشار} & \lr{CC-BY-4.0} \\
+\bottomrule
+\end{tabularx}
+
+% ---------------- فصل ۴ ----------------
+\chapterbilingual{خروجی‌ها و وضعیت پروژه}{Outputs and Project Status}
+
+\begin{itemize}
+  \item کتاب \lr{PDF} با محتوای جامع واژگانی و فولکلور
+  \item سایت آنلاین فعال پروژه
+  \item آرشیو صوتی استاندارد \lr{ELAR}
+  \item هدف بلندمدت: ثبت در فهرست میراث ناملموس یونسکو
+\end{itemize}
+
+\begin{latin}
+\begin{itemize}
+  \item PDF book with comprehensive lexical and folklore content
+  \item Active online project website
+  \item Audio archive compliant with the ELAR standard
+  \item Long-term goal: inscription on the UNESCO Intangible Cultural Heritage list
+\end{itemize}
+\end{latin}
+
+% ---------------- فصل ۵ ----------------
+\chapterbilingual{آخرین به‌روزرسانی پروژه}{Latest Project Update}
+
+\textbf{تاریخ:} [تاریخ] \hspace{5mm} \textbf{نسخه:} [۱.۲]
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{5cm} X@{}}
+\toprule
+\textbf{مدخل‌های واژگانی} & [۲٬۳۶۵] مدخل با آوانگاری \lr{IPA} \\
+\textbf{آرشیو صوتی \lr{ELAR}} & [تعداد] فایل — [درصد]٪ پیشرفت \\
+\textbf{فولکلور} & [تعداد] ضرب‌المثل، بیت و روایت \\
+\textbf{زیرساخت} & \lr{API} فعال، پایگاه داده ۱۸ جدوله، \lr{PWA} و اپ موبایل ([وضعیت]) \\
+\textbf{هوش مصنوعی} & \lr{RAG + LoRA} — [آزمایشی/عملیاتی] \\
+\textbf{ثبت یونسکو} & در حال آماده‌سازی پرونده \\
+\bottomrule
+\end{tabularx}
+
+\section{افزوده‌ها و گام‌های بعدی}
+\bilingualhead{}{Additions and Next Steps}
+
+\begin{itemize}
+  \item [افزودن مدخل‌ها و مناطق جدید]
+  \item [بهبود \lr{API}، جست‌وجو و اپ موبایل]
+  \item [بازبینی علمی و یکدست‌سازی آوانگاری]
+  \item [انتشار نسخه جدید \lr{PDF} تحت \lr{CC-BY-4.0}]
+\end{itemize}
+
+% ---------------- فصل ۶ ----------------
+\chapterbilingual{تصحیح و مستندسازی مدخل‌ها}{Entry Correction and Documentation}
+
+واژه‌های «دَرَک» و «دِلَک» در گویش بختیاری به معنای «فهمیدن و درک کردن» نیستند و هر یک
+معنای مستقل خود را دارند. معادل کارکردی «درک کردن» در بختیاری عبارت «دَسگیر آویدَن» است.
+
+\begin{latin}
+The words \emph{darak} and \emph{delak} do not mean “to understand” in the Bakhtiari
+dialect; each carries a distinct meaning. The functional equivalent of “to understand”
+in Bakhtiari is \emph{dasgir âvidan}.
+\end{latin}
+
+\section{مدخل‌های اصلاح‌شده}
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.2cm} X@{}}
+\toprule
+\textbf{دَرَک} \lr{(darak)} &
+{\ipafont /daˈrak/} — «چوب»، به‌ویژه چوب درخت بلوط.\newline
+کنایه: \textbf{بی‌دَرَک} {\ipafont /bi-daˈrak/} — فرد نپخته و کم‌تجربه؛ تشبیه به درختی که چوب محکم ندارد.
+\newline\smallskip
+\begin{latin}\small\itshape
+\emph{darak} — “wood”, especially oak wood. Idiomatic expression \emph{bi-darak}: an
+inexperienced, unripe person; likened to a tree lacking hard wood.
+\end{latin}
+\\
+\midrule
+\textbf{دِلَک} \lr{(delak)} &
+{\ipafont /deˈlak/} — ۱) سپر و محافظ ۲) تکیه‌گاه ۳) نوعی پوشاک محلی زنان بختیاری.
+\newline\smallskip
+\begin{latin}\small\itshape
+\emph{delak} — 1) shield / protector 2) support, prop 3) a type of traditional
+Bakhtiari women’s garment.
+\end{latin}
+\\
+\midrule
+\textbf{دَسگیر آویدَن} \lr{(dasgir âvidan)} &
+{\ipafont /dæsˈgir ɒːviˈdæn/} — «متوجه شدن، درک کردن».\newline
+مثال: «دَسگیرِت آوید؟» یعنی «متوجه شدی؟»
+\newline\smallskip
+\begin{latin}\small\itshape
+\emph{dasgir âvidan} — “to realize, to understand”. Example: \emph{dasgiret âvid?}
+— “Did you understand?”
+\end{latin}
+\\
+\bottomrule
+\end{tabularx}
+
+\begin{warnbox}
+\textbf{⚠ «دَرَک» و «دِلَک» هم‌ریخت‌های گمراه‌کننده (\lr{false friends}) با فارسی «درک» هستند
+و نباید در مدخل «فهمیدن» ثبت شوند.}\par\vspace{1mm}
+\begin{latin}
+\emph{darak} and \emph{delak} are false friends of Persian \emph{dark} (“understanding”)
+and must not be recorded under the sense “to understand”.
+\end{latin}
+\end{warnbox}
+
+\section{یادداشت مستندسازی}
+\begin{notebox}
+\textbf{شناسه اصلاح:} \lr{REV-}[شماره] — \textbf{تاریخ:} [تاریخ] — \textbf{نوع:} تصحیح معنایی، رفع هم‌ریختی — \textbf{وضعیت:} تأییدشده برای نسخه بعدی\par
+\textbf{منبع:} گویشور بومی، بازبین علمی — [نام یا کد گویشور]\par
+آوانگاری‌ها در انتظار تأیید نهایی بازبین \lr{IPA} است.\par\vspace{1mm}
+\begin{latin}
+\textbf{Documentation note.} Revision ID: REV-[شماره]; Date: [تاریخ]; Type: semantic
+correction, false-friend resolution; Status: approved for next release; Source: native
+speaker, scientific reviewer — [نام یا کد گویشور]. IPA transcriptions await final
+approval by the project’s IPA reviewer.
+\end{latin}
+\end{notebox}
+
+% ---------------- فصل ۷ ----------------
+\chapterbilingual{یادداشت فنی برای پایگاه داده}{Technical Note for the Database}
+
+در جدول \lr{\texttt{lexeme}} این سه مدخل جدا نگهداری شوند و در جدول
+\lr{\texttt{sense}} صفت \lr{\texttt{false\_friend=1}} ثبت شود. نمونه «دَسگیرِت آوید؟»
+در جدول \lr{\texttt{example}} با ارجاع به \lr{\texttt{source\_id}} گویشور درج گردد.
+در خروجی \lr{TEI} از \lr{\texttt{<note type="false-friend">}} استفاده شود.
+
+\begin{latin}
+In the \texttt{lexeme} table these three entries must be kept separate; in the
+\texttt{sense} table the flag \texttt{false\_friend=1} must be set. The example
+\emph{dasgiret âvid?} should be recorded in the \texttt{example} table with a
+reference to the speaker’s \texttt{source\_id}. In TEI output, use
+\texttt{<note type="false-friend">}.
+\end{latin}
+
+% =================== پیوست‌ها ===================
+\appendix
+\chapterbilingual{پیوست الف — گزارش بازبینی}{Appendix A — Revision Log}
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2cm} p{2.2cm} X p{3cm}@{}}
+\toprule
+\textbf{شناسه} & \textbf{تاریخ} & \textbf{شرح اصلاح} & \textbf{وضعیت} \\
+\midrule
+\lr{REV-001} & [تاریخ] & تصحیح معنای «دَرَک» و «دِلَک»؛ ثبت «دَسگیر آویدَن» به‌عنوان معادل «درک کردن» & تأییدشده \\
+\lr{REV-002} & [تاریخ] & [افزودن/تصحیح مدخل] & [وضعیت] \\
+\lr{REV-003} & [تاریخ] & [افزودن/تصحیح مدخل] & [وضعیت] \\
+\bottomrule
+\end{tabularx}
+
+\chapterbilingual{پیوست ب — سیاهه بازبینی آوانگاری}{Appendix B — IPA Review Checklist}
+
+\begin{itemize}
+  \item تأیید نهایی نمادهای \lr{IPA} برای مدخل‌های اصلاح‌شده
+  \item یکدست‌سازی محل تکیه (\lr{ˈ}) و طول واکه (\lr{ː})
+  \item بررسی هم‌خوانی با جدول آوانگاری مرجع پروژه
+  \item ثبت تأییدیه بازبین \lr{IPA} در جدول \lr{\texttt{revision}}
+  \item تطبیق با استانداردهای \lr{TEI} و \lr{CLDF}
+\end{itemize}
+
+\chapterbilingual{پیوست ج — هم‌ریخت‌های گمراه‌کننده}{Appendix C — False Friends}
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3cm} >{\raggedright\arraybackslash}p{3.5cm} X@{}}
+\toprule
+\textbf{بختیاری} & \textbf{فارسی مشابه} & \textbf{هشدار} \\
+\midrule
+دَرَک \lr{(darak)} & درک (فهم) & معنای «فهمیدن» ندارد؛ «چوب بلوط» \\
+دِلَک \lr{(delak)} & درک (فهم) & معنای «فهمیدن» ندارد؛ «سپر/پوشاک» \\
+\bottomrule
+\end{tabularx}
+
+\vfill
+\begin{center}\small\color{gray}
+«صدای زاگرس، میراث فردا.» \leaf \quad|\quad
+\begin{latin}“Voice of the Zagros, Heritage of Tomorrow.”\end{latin}
+\end{center}
+
+\end{document}
