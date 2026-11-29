@@ -1,1 +1,5 @@
-
+شاخص مسیر
+متریک‌های خام https://bakhtiari-api.fly.dev/metrics
+داشبورد Grafana https://<stack>.grafana.net
+متریک‌های Fly.io https://fly.io/apps/bakhtiari-api/monitoring
+لاگ‌ها fly logs -a bakhtiari-api
