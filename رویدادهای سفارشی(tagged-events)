@@ -1,1 +1,39 @@
 
+// نمونه: ثبت دانلود PDF
+document.querySelectorAll('a[href$=".pdf"]').forEach(a => {
+  a.addEventListener("click", () => {
+    window.plausible?.("Download", { props: { file: "PDF" } });
+  });
+});
+
+// ثبت سوییچ زبان
+document.querySelectorAll('.lang-toggle a').forEach(a => {
+  a.addEventListener("click", () => {
+    window.plausible?.("Language Switch", { props: { to: a.textContent.trim() } });
+  });
+});
+
+// ثبت جست‌وجو (Docsify)
+window.$docsify = {
+  // ...
+  plugins: [
+    function (hook) {
+      hook.doneEach(() => {
+        const search = document.querySelector('input[type="search"]');
+        if (search && !search.dataset.tracked) {
+          search.dataset.tracked = "1";
+          let t;
+          search.addEventListener("input", () => {
+            clearTimeout(t);
+            t = setTimeout(() => {
+              const q = search.value.trim();
+              if (q.length > 2) {
+                window.plausible?.("Search", { props: { query: q } });
+              }
+            }, 800);
+          });
+        }
+      });
+    }
+  ]
+};
