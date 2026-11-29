@@ -1,1 +1,49 @@
 
+// در index.html، بعد از $docsify
+window.$docsify = {
+  // ...
+  plugins: [
+    function (hook, vm) {
+      hook.doneEach(async () => {
+        const hash = vm.route.query || {};
+        if (hash.id && hash.id.startsWith("LEX-")) {
+          const data = await window.BakhtiariAPI?.getLexeme(hash.id);
+          if (data) injectLexeme(data);
+        }
+        if (hash.id && hash.id.startsWith("FOLK-")) {
+          const data = await window.BakhtiariAPI?.getFolklore(hash.id);
+          if (data) injectFolklore(data);
+        }
+      });
+    }
+  ]
+};
+
+function injectLexeme(d) {
+  const main = document.querySelector(".markdown-section");
+  if (!main || main.dataset.injected) return;
+  main.dataset.injected = "1";
+  main.innerHTML = `
+    <h1>${d.lexeme}</h1>
+    <p><code>${d.ipa || ""}</code> — <em>${d.transliteration || ""}</em></p>
+    ${d.senses.map(s => `<p><strong>${s.fa}</strong> | ${s.en} | ${s.ar || ""} | ${s.fr || ""} | ${s.de || ""}</p>`).join("")}
+    ${d.folklore_ref ? `<p>🎭 <a href="#/folklore?id=${d.folklore_ref}">مشاهده بیت مرتبط</a></p>` : ""}
+    <p><span class="badge">${d.status}</span> <span class="badge">${d.ipa_status}</span></p>
+  `;
+}
+
+function injectFolklore(d) {
+  const main = document.querySelector(".markdown-section");
+  if (!main || main.dataset.injected) return;
+  main.dataset.injected = "1";
+  main.innerHTML = `
+    <h1>${d.title_fa}</h1>
+    ${(d.text_bqi || []).map(line => `<blockquote>${line}</blockquote>`).join("")}
+    <h3>ترجمه‌ها</h3>
+    <p>🇮🇷 ${d.translation_fa || ""}</p>
+    <p>🇬🇧 ${d.translation_en || ""}</p>
+    ${d.translation_ar ? `<p>🇸🇦 ${d.translation_ar}</p>` : ""}
+    ${d.translation_fr ? `<p>🇫🇷 ${d.translation_fr}</p>` : ""}
+    ${d.translation_de ? `<p>🇩🇪 ${d.translation_de}</p>` : ""}
+  `;
+}
