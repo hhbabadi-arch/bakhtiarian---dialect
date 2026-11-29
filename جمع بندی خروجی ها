@@ -1,1 +1,12 @@
 
+# فایل محتوا
+۱ data/lexicon-quinquelingual-complete.json ۱۴ مدخل کامل در پنج زبان
+۲ api/main.py FastAPI اصلی
+۳ api/routes/lexicon.py endpoint مدخل‌ها
+۴ api/routes/folklore.py endpoint فولکلور
+۵ api/routes/locations.py endpoint مکان‌ها
+۶ api/routes/glossary.py endpoint واژه‌نامه
+۷ api/routes/search.py جست‌وجوی جهانی
+۸ api/schemas.py مدل‌های Pydantic
+۹ api/Dockerfile کانتینر API
+۱۰ docker-compose.yml سرویس API
