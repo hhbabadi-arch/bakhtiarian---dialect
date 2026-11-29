@@ -794,7 +794,44 @@ try {
 
     document.addEventListener('DOMContentLoaded', loadAllData);
   </script>
+<!-- PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#14532d">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
 
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker
+      .register("sw.js", { scope: "/REPO/" })
+      .then(reg => {
+        // بررسی به‌روزرسانی هر ۶ ساعت
+        setInterval(() => reg.update(), 6 * 60 * 60 * 1000);
+
+        // پیام به‌روزرسانی
+        reg.addEventListener("updatefound", () => {
+          const nw = reg.installing;
+          nw.addEventListener("statechange", () => {
+            if (nw.state === "installed" && navigator.serviceWorker.controller) {
+              showUpdateBanner();
+            }
+          });
+        });
+      })
+      .catch(err => console.warn("[PWA] SW registration failed:", err));
+  });
+}
+
+function showUpdateBanner() {
+  const el = document.createElement("div");
+  el.className = "update-banner";
+  el.innerHTML = `
+    <span>نسخه جدیدی از سایت در دسترس است.</span>
+    <button onclick="location.reload()">به‌روزرسانی</button>
+  `;
+  document.body.appendChild(el);
+}
+</script>
 </body>
 </html>
 از/* ---------- Local Search ---------- */
