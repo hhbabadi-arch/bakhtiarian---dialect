@@ -1,5 +1,21 @@
 
-
+bakhtiari-project/
+├── .github/workflows/build.yml
+├── docker/
+│   ├── Dockerfile
+│   └── entrypoint.sh
+├── src/
+│   ├── bakhtiari-book.tex
+│   ├── references.bib
+│   ├── bakhtiari-book.ist
+│   ├── bakhtiari.md
+│   ├── custom.css
+│   └── search.js
+├── docker-compose.yml
+├── Makefile
+├── .dockerignore
+├── .gitignore
+└── README.md
 ---
 
 # ۶) جریان کار خلاصه
