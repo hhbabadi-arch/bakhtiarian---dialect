@@ -1,1 +1,157 @@
 
+@book{anonby2014bakhtiari,
+  author    = {Anonby, Erik and Asadi, Ashraf},
+  title     = {Bakhtiari: A Vanishing Iranian Language},
+  year      = {2014},
+  publisher = {Carleton University},
+  address   = {Ottawa},
+  note      = {Preliminary documentation and description}
+}
+
+@incollection{lecoq1989bakhtiari,
+  author    = {Lecoq, Pierre},
+  title     = {Les dialectes du sud-ouest de l'Iran},
+  booktitle = {Compendium Linguarum Iranicarum},
+  editor    = {Schmitt, R{\"u}diger},
+  publisher = {Reichert},
+  address   = {Wiesbaden},
+  year      = {1989},
+  pages     = {313--326}
+}
+
+@book{windfuhr2009iranian,
+  editor    = {Windfuhr, Gernot},
+  title     = {The Iranian Languages},
+  publisher = {Routledge},
+  address   = {London},
+  year      = {2009}
+}
+
+@incollection{himmelmann1998documentary,
+  author    = {Himmelmann, Nikolaus P.},
+  title     = {Documentary and descriptive linguistics},
+  journal   = {Linguistics},
+  volume    = {36},
+  number    = {1},
+  pages     = {161--195},
+  year      = {1998},
+  publisher = {De Gruyter}
+}
+
+@article{bird2003seven,
+  author    = {Bird, Steven and Simons, Gary},
+  title     = {Seven dimensions of portability for language documentation and description},
+  journal   = {Language},
+  volume    = {79},
+  number    = {3},
+  pages     = {557--582},
+  year      = {2003}
+}
+
+@misc{tei2024,
+  author       = {{TEI Consortium}},
+  title        = {Guidelines for Electronic Text Encoding and Interchange ({TEI} P5)},
+  year         = {2024},
+  howpublished = {\url{https://tei-c.org/guidelines/p5/}},
+  note         = {Version 4.7.0}
+}
+
+@article{forkel2018cldf,
+  author  = {Forkel, Robert and List, Johann-Mattis and Greenhill, Simon J. and
+             Rzymski, Christoph and Bank, Sebastian and Cysouw, Michael and
+             Hammarstr{\"o}m, Harald and Haspelmath, Martin and Kaiping, Gereon A.
+             and Gray, Russell D.},
+  title   = {Cross-Linguistic Data Formats, advancing data sharing and re-use in comparative linguistics},
+  journal = {Scientific Data},
+  volume  = {5},
+  pages   = {180205},
+  year    = {2018},
+  doi     = {10.1038/sdata.2018.205}
+}
+
+@misc{iso24613,
+  author       = {{International Organization for Standardization}},
+  title        = {{ISO} 24613-1:2024 --- Language resource management --- Lexical Markup Framework ({LMF})},
+  year         = {2024},
+  organization = {ISO},
+  address      = {Geneva}
+}
+
+@misc{iso639bqi,
+  author       = {{SIL International}},
+  title        = {{ISO} 639-3 code \texttt{bqi} (Bakhtiari)},
+  year         = {2007},
+  howpublished = {\url{https://iso639-3.sil.org/code/bqi}}
+}
+
+@misc{glottolog2024,
+  author       = {Hammarstr{\"o}m, Harald and Forkel, Robert and Haspelmath, Martin and Bank, Sebastian},
+  title        = {Glottolog 5.0 --- \texttt{bakh1245} (Bakhtiari)},
+  year         = {2024},
+  publisher    = {Max Planck Institute for Evolutionary Anthropology},
+  address      = {Leipzig},
+  howpublished = {\url{https://glottolog.org/resource/languoid/id/bakh1245}}
+}
+
+@misc{elar,
+  author       = {{Endangered Languages Archive}},
+  title        = {{ELAR}: Standards and deposit guidelines},
+  year         = {2024},
+  organization = {SOAS University of London},
+  howpublished = {\url{https://www.elararchive.org/}}
+}
+
+@misc{unesco2003,
+  author       = {{UNESCO}},
+  title        = {Convention for the Safeguarding of the Intangible Cultural Heritage},
+  year         = {2003},
+  organization = {UNESCO},
+  address      = {Paris},
+  howpublished = {\url{https://ich.unesco.org/en/convention}}
+}
+
+@misc{ccby4,
+  author       = {{Creative Commons}},
+  title        = {Attribution 4.0 International ({CC} {BY} 4.0)},
+  year         = {2013},
+  howpublished = {\url{https://creativecommons.org/licenses/by/4.0/}}
+}
+
+@inproceedings{lewis2020rag,
+  author    = {Lewis, Patrick and Perez, Ethan and Piktus, Aleksandra and Petroni, Fabio and
+               Karpukhin, Vladimir and Goyal, Naman and K{\"u}ttler, Heinrich and Lewis, Mike and
+               Yih, Wen-tau and Rockt{\"a}schel, Tim and Riedel, Sebastian and Kiela, Douwe},
+  title     = {Retrieval-Augmented Generation for Knowledge-Intensive {NLP} Tasks},
+  booktitle = {Advances in Neural Information Processing Systems},
+  volume    = {33},
+  pages     = {9459--9474},
+  year      = {2020}
+}
+
+@inproceedings{hu2021lora,
+  author    = {Hu, Edward J. and Shen, Yelong and Wallis, Phillip and Allen-Zhu, Zeyuan and
+               Li, Yuanzhi and Wang, Shean and Wang, Lu and Chen, Weizhu},
+  title     = {{LoRA}: Low-Rank Adaptation of Large Language Models},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2022}
+}
+
+@book{ethnologue2024,
+  editor    = {Eberhard, David M. and Simons, Gary F. and Fennig, Charles D.},
+  title     = {Ethnologue: Languages of the World},
+  edition   = {27},
+  publisher = {SIL International},
+  address   = {Dallas},
+  year      = {2024}
+}
+
+@incollection{korn2022bakhtiari,
+  author    = {Korn, Agnes},
+  title     = {Bakhtiari},
+  booktitle = {The Oxford Handbook of Persian Linguistics},
+  editor    = {Sedighi, Anousha and Shabani-Jadidi, Pouneh},
+  publisher = {Oxford University Press},
+  address   = {Oxford},
+  year      = {2022},
+  pages     = {312--338}
+}
