@@ -1,1 +1,21 @@
+build-epub:
+  name: Build EPUB
+  runs-on: ubuntu-latest
+  steps:
+    - name: Checkout
+      uses: actions/checkout@v4
 
+    - name: Install Pandoc
+      uses: pandoc/actions/setup@v1
+      with:
+        version: '3.1'
+
+    - name: Compile EPUB
+      run: make epub
+
+    - name: Upload EPUB artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: bakhtiari-epub
+        path: dist/bakhtiari.epub
+        retention-days: 90
