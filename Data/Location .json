@@ -2,15 +2,32 @@
   "version": "1.0",
   "locations": [
     {
+      
+  {
+  "version": "2.0",
+  "locations": [
+    {
       "id": "LOC-KUHRANG-001",
       "name_fa": "دهنو سفلی",
       "name_en": "Dehno Sofla",
-      "type": "village",
+      "type": "tourist_village",
       "coordinates": [32.44333, 50.20139],
       "region": "کوهرنگ، چهارمحال و بختیاری",
-      "description_fa": "روستای هدف گردشگری با چشم‌انداز طبیعی کوهستانی",
-      "description_en": "Tourism village with mountainous natural landscape",
-      "related_lexemes": ["LEX-2026-KUH-001", "LEX-2026-DARAK-001"]
+      "description_fa": "روستایی با چشم‌اندازهای طبیعی و آب‌وهوای کوهستانی، به‌عنوان یکی از مقاصد گردشگری و سیاحتی منطقه کوهرنگ شناخته می‌شود.",
+      "description_en": "A village with natural landscapes and mountainous climate, known as one of the tourist and recreational destinations in the Kuhrang region."
+    },
+    {
+      "id": "LOC-KUHRANG-002",
+      "name_fa": "تنگه قربان",
+      "name_en": "Tang-e Qorban",
+      "type": "tourist_attraction",
+      "coordinates": [32.4397, 50.20139],
+      "region": "کوهرنگ",
+      "description_fa": "یک منطقه طبیعی و گردشگری با چشم‌اندازهای بکر در دل کوه‌های زاگرس، مناسب برای طبیعت‌گردی و سیاحت.",
+      "description_en": "A natural and tourist area with pristine landscapes in the Zagros mountains, suitable for nature tourism and sightseeing."
+    }
+  ]
+}
     },
     {
       "id": "LOC-KUHRANG-002",
