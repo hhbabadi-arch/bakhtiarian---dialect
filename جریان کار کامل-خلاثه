@@ -1,1 +1,6 @@
 
+محیط دستور نتیجه
+بومی make all PDF + HTML در dist/
+Docker docker compose up --build همان، بدون نیاز به نصب دستی
+CI (push) خودکار HTML در Pages + artifact
+CI (tag v*) خودکار انتشار در Releases
