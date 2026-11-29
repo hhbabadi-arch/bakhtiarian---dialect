@@ -1,1 +1,11 @@
+# لاگ زنده
+fly logs -a bakhtiari-api
 
+# وضعیت
+fly status -a bakhtiari-api
+
+# وضعیت ماشین‌ها
+fly machines list -a bakhtiari-api
+
+# مانیتورینگ (Prometheus)
+fly dashboard -a bakhtiari-api
