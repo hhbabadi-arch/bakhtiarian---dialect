@@ -1,1 +1,58 @@
 
+{
+  "title": "Bakhtiari Dictionary API",
+  "panels": [
+    {
+      "title": "Request Rate",
+      "type": "timeseries",
+      "targets": [{
+        "expr": "sum(rate(http_requests_total[5m])) by (handler)",
+        "legendFormat": "{{handler}}"
+      }],
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 0 }
+    },
+    {
+      "title": "P95 Latency",
+      "type": "timeseries",
+      "targets": [{
+        "expr": "histogram_quantile(0.95, sum(rate(http_request_duration_seconds_bucket[5m])) by (le, handler))",
+        "legendFormat": "{{handler}}"
+      }],
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 0 }
+    },
+    {
+      "title": "Error Rate (5xx)",
+      "type": "stat",
+      "targets": [{
+        "expr": "sum(rate(http_requests_total{status=~\"5xx\"}[5m])) / sum(rate(http_requests_total[5m])) * 100"
+      }],
+      "fieldConfig": { "defaults": { "unit": "percent", "thresholds": {
+        "mode": "absolute",
+        "steps": [
+          { "color": "green", "value": null },
+          { "color": "yellow", "value": 1 },
+          { "color": "red", "value": 5 }
+        ]
+      }}},
+      "gridPos": { "h": 4, "w": 6, "x": 0, "y": 8 }
+    },
+    {
+      "title": "Top Endpoints",
+      "type": "bargauge",
+      "targets": [{
+        "expr": "topk(10, sum(rate(http_requests_total[1h])) by (handler))"
+      }],
+      "gridPos": { "h": 8, "w": 18, "x": 6, "y": 8 }
+    },
+    {
+      "title": "Auth Failures",
+      "type": "timeseries",
+      "targets": [{
+        "expr": "sum(rate(http_requests_total{handler=\"/auth/token\",status=\"401\"}[5m]))"
+      }],
+      "gridPos": { "h": 6, "w": 12, "x": 0, "y": 16 }
+    }
+  ],
+  "refresh": "30s",
+  "time": { "from": "now-6h", "to": "now" }
+}
