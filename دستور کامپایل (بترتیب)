@@ -1,1 +1,5 @@
 
+xelatex bakhtiari-book.tex
+biber   bakhtiari-book
+xelatex bakhtiari-book.tex
+xelatex bakhtiari-book.tex
