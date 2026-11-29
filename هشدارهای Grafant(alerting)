@@ -1,1 +1,25 @@
+groups:
+  - name: bakhtiari-api
+    interval: 1m
+    rules:
+      - alert: HighErrorRate
+        expr: sum(rate(http_requests_total{status=~"5xx"}[5m])) / sum(rate(http_requests_total[5m])) > 0.05
+        for: 5m
+        labels: { severity: critical }
+        annotations:
+          summary: "Error rate > 5% برای API بکتیاری"
+          description: "نرخ خطای ۵ دقیقه: {{ $value | humanizePercentage }}"
 
+      - alert: SlowResponses
+        expr: histogram_quantile(0.95, sum(rate(http_request_duration_seconds_bucket[5m])) by (le)) > 2
+        for: 5m
+        labels: { severity: warning }
+        annotations:
+          summary: "P95 latency > ۲ ثانیه"
+
+      - alert: AuthBruteForce
+        expr: increase(http_requests_total{handler="/auth/token",status="401"}[5m]) > 20
+        for: 1m
+        labels: { severity: warning }
+        annotations:
+          summary: "تلاش‌های ناموفق ورود بیش از ۲۰ در ۵ دقیقه"
