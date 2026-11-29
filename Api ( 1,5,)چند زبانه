@@ -1,1 +1,13 @@
-
+Endpoint کاربرد
+GET /lexicon/ فهرست مدخل‌ها با فیلتر زبان/منطقه
+GET /lexicon/{id} مدخل کامل با ۵ ترجمه
+GET /lexicon/search/{q} جست‌وجو در مدخل‌ها
+POST /lexicon/ افزودن مدخل (نیازمند reviewer)
+PATCH /lexicon/{id}/status تأیید/رد مدخل (reviewer)
+DELETE /lexicon/{id} حذف (admin)
+GET /folklore/ فهرست فولکلور
+GET /locations/ فهرست مکان‌ها
+GET /glossary/ واژه‌نامه چهارزبانه
+GET /search/?q= جست‌وجوی جهانی
+GET /metrics متریک‌های Prometheus
+POST /auth/token دریافت JWT
