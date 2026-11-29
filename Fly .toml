@@ -1,1 +1,38 @@
+# fly.toml — Bakhtiari Dictionary API
+app = "bakhtiari-api"
+primary_region = "fra"   # فرانکفورت — نزدیک‌ترین به ایران
 
+[build]
+  dockerfile = "api/Dockerfile"
+
+[env]
+  BAKHTIARI_DB_PATH = "/data/bakhtiari.db"
+  PORT = "8000"
+
+[http_service]
+  internal_port = 8000
+  force_https = true
+  auto_stop_machines = "suspend"
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [http_service.concurrency]
+    type = "requests"
+    soft_limit = 200
+    hard_limit = 250
+
+[[http_service.checks]]
+  grace_period = "10s"
+  interval = "30s"
+  method = "GET"
+  timeout = "5s"
+  path = "/health"
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory_mb = 256
+
+[[mounts]]
+  source = "bakhtiari_data"
+  destination = "/data"
