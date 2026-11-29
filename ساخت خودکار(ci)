@@ -1,1 +1,6 @@
 
+رویداد خروجی
+push به main ساخت PDF + HTML، انتشار HTML در Pages
+pull request فقط ساخت (بدون انتشار)
+tag v* انتشار در GitHub Releases
+workflow_dispatch اجرای دستی از تب Actions
