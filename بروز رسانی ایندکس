@@ -1,1 +1,48 @@
+function extractGlossary() {
+  const files = [
+    { path: join(DATA_DIR, "glossary.json"), fields: ["term_fa", "term_en"] },
+    { path: join(DATA_DIR, "glossary-quadrilingual.json"), fields: ["term"] },
+  ];
+  const docs = [];
 
+  for (const { path, fields } of files) {
+    if (!existsSync(path)) continue;
+    const data = JSON.parse(readFileSync(path, "utf-8"));
+
+    for (const cat of data.categories || []) {
+      const catName = typeof cat.name === "string"
+        ? cat.name
+        : Object.values(cat.name || {}).join(" ");
+      const catEn = typeof cat.name_en === "string" ? cat.name_en : "";
+
+      for (const term of cat.terms || []) {
+        // مدیریت هر دو ساختار (term_fa/term_en یا term:{fa,en,...})
+        const isMultilang = typeof term.term === "object";
+        const title = isMultilang ? term.term.fa : (term.term_fa || term.word || term.id || "?");
+        const titleEn = isMultilang ? term.term.en : (term.term_en || "");
+
+        const defs = isMultilang
+          ? Object.values(term.def || {}).join(" | ")
+          : (term.definition_fa || "");
+
+        const variants = isMultilang
+          ? Object.values(term.term || {}).join(" | ")
+          : "";
+
+        docs.push({
+          id: `glossary#${cat.id}#${title}`,
+          path: "glossary-quadrilingual.md",
+          url: `#/glossary-quadrilingual?id=${encodeURIComponent(cat.id + "-" + title)}`,
+          heading: title,
+          level: 3,
+          text: [title, titleEn, defs, variants, catName, catEn].filter(Boolean).join(" | "),
+          lang: "fa",
+          source: "glossary",
+          category: catName,
+          multilingual: isMultilang,
+        });
+      }
+    }
+  }
+  return docs;
+}
