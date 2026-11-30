@@ -1,1 +1,43 @@
 
+{
+  "speaker_id": "SPK-18",
+  "name": "ایرج علی خانپور",
+  "status": "complete",
+  "personal": {
+    "gender": "male",
+    "age": 64,
+    "job": "بازنشسته",
+    "birthplace": "کوهرنگ",
+    "residence": "شهرکرد",
+    "education": "فوق دیپلم",
+    "tira": "گله دار دهکرد",
+    "tawaefeh": "علی خانی",
+    "branch": "هفت‌لنگ"
+  },
+  "language_profile": {
+    "proficiency": "good",
+    "learned_childhood": true,
+    "home_language": "mixed"
+  },
+  "lexicon": {
+    "آب": "او",
+    "نان": "نو",
+    "مادر": "دا",
+    "سگ": "سگو",
+    "رفتن": "رهد",
+    "آمدن": "اوید",
+    "گفتن": "گد"
+  },
+  "sentences": [],
+  "folklore": {
+    "proverb": "ادم قد کوتاه اینقدر رو زمین بقیه اش تو زمین",
+    "lullaby": "در انتظار تکمیل",
+    "riddle": "در انتظار تکمیل",
+    "foods": ["اوترشی", "هفتن گل", "شولوا شیر"]
+  },
+  "interview_meta": {
+    "duration_min": null,
+    "recording_tool": "notes",
+    "consent_signed": true
+  }
+}
