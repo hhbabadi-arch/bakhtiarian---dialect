@@ -104,6 +104,64 @@
       const filtered = allVocab.filter(v => 
         v.farsi.includes(query) || v.bakhtiari.includes(query)
       );
+      {
+  "speaker_id": "SPK-21",
+  "name": "نادر میر بختیار",
+  "status": "complete",
+  "personal": {
+    "gender": "male",
+    "age": 55,
+    "job": "کاسب",
+    "birthplace": "کیار",
+    "residence": "شهرکرد",
+    "education": "دیپلم",
+    "tira": "زراسوند",
+    "tawaefeh": "میر",
+    "branch": "هفت‌لنگ"
+  },
+  "language_profile": {
+    "proficiency": "excellent",
+    "learned_childhood": true,
+    "home_language": "bqi",
+    "children_speak": "yes"
+  },
+  "lexicon": {
+    "آب": "او",
+    "نان": "نون",
+    "مادر": "دا",
+    "پدر": "بو",
+    "خانه": "حونه",
+    "دست": "دست",
+    "شب": "شو",
+    "روز": "روز",
+    "باران": "بارون",
+    "درخت": "درخت",
+    "سگ": "سی",
+    "خوردن": "خردن",
+    "رفتن": "ردن",
+    "آمدن": "اویدن",
+    "گفتن": "گدن"
+  },
+  "sentences": [
+    { "fa": "من به خانه می‌روم", "bqi": "م رم حونه" },
+    { "fa": "او دیروز آمد", "bqi": "به دوش اود" },
+    { "fa": "هوا خیلی سرد است", "bqi": "هوا قلوه گرمه (کنایه یا لهجه محلی)" },
+    { "fa": "فردا به بازار می‌روم", "bqi": "صوت ارم بازار" },
+    { "fa": "دو فرزند دارم", "bqi": "دوتا اولاد دارم" }
+  ],
+  "folklore": {
+    "proverb": "هر که داره زبون لم ولوسی، پای هم در عزا هم در عروسی",
+    "lullaby": "گرگ ببر دیه نی، کرم نخری خوت دونی",
+    "riddle": "به چنه چنچنکه بال هوا اترکه؟",
+    "foods": ["او گوشتی", "او ترشی"]
+  },
+  "interview_meta": {
+    "duration_min": 15,
+    "recording_tool": "notes",
+    "consent_signed": true,
+    "consent_date": "1405/07/24"
+  }
+}
       renderVocab(filtered);
     });
 
