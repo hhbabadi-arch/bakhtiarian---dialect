@@ -1,1 +1,10 @@
-
+{
+  "speaker_id": "SPK-16",
+  "name": "منیژه اسکندری",
+  "status": "complete",
+  "personal": { "gender": "female", "age": 55, "job": "معلم", "birthplace": "بروجن", "residence": "بروجن", "education": "دیپلم", "tira": "خدری", "tawaefeh": "زراسوند", "branch": "هفت‌لنگ" },
+  "language_profile": { "proficiency": "excellent", "learned_childhood": true, "home_language": "bqi", "children_speak": "yes" },
+  "lexicon": { "آب": "او", "خانه": "حوه", "سگ": "سگ", "آمدن": "اودن", "گفتن": "گودن" },
+  "sentences": [ { "fa": "من به خانه می‌روم", "bqi": "موارد به حوه" } ],
+  "folklore": { "proverb": "یو خط یو نشون", "lullaby": "لالایت کردوم وخوابت نیومد وای بزرگت کردومو یادت نیومد", "riddle": "دیگ به دیگ اگو ریت سیاه", "foods": ["شولوا", "توچری"] }
+}
