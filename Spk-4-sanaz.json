@@ -1,1 +1,35 @@
 
+{
+  "speaker_id": "SPK-04",
+  "name": "ساناز بهرامی",
+  "status": "complete",
+  "personal": {
+    "gender": "female",
+    "age": "[سن]",
+    "branch": "[شاخه ایلی]"
+  },
+  "language_profile": {
+    "proficiency": "excellent",
+    "children_speak": "yes",
+    "home_language": "bqi"
+  },
+  "lexicon": {
+    "آمدن": "اویدن",
+    "گفتن": "گوتن",
+    "سگ": "سگ"
+  },
+  "sentences": [
+    { "fa": "من به خانه می‌روم", "bqi": "مو اِرُم خونه" },
+    { "fa": "او دیروز آمد", "bqi": "دوش اوه" }
+  ],
+  "folklore": {
+    "proverb": "[منتظر داده شما]",
+    "lullaby": "[منتظر داده شما]",
+    "riddle": "[منتظر داده شما]",
+    "foods": ["[منتظر داده شما]"]
+  },
+  "interview_meta": {
+    "consent_signed": "[true/false]",
+    "recording_tool": "[audio/notes]"
+  }
+}
