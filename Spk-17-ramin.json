@@ -1,1 +1,10 @@
-
+{
+  "speaker_id": "SPK-17",
+  "name": "رامین اسکندری",
+  "status": "complete",
+  "personal": { "gender": "male", "age": 53, "job": "بازنشسته", "birthplace": "مسجد سلیمان", "residence": "اصفهان", "education": "دیپلم", "tira": "خدری", "tawaefeh": "زراسوند", "branch": "هفت‌لنگ" },
+  "language_profile": { "proficiency": "excellent", "learned_childhood": true, "home_language": "bqi", "children_speak": "partially", "note": "فرزندان به گویش صحبت نمی‌کنند اما کاملا می‌فهمند" },
+  "lexicon": { "پدر": "بوو", "خانه": "حونه", "باران": "بارون", "رفتن": "رهدن", "آمدن": "اویدن" },
+  "sentences": [ { "fa": "من به خانه می‌روم", "bqi": "مو ب حونه آروم" }, { "fa": "هوا سرد است", "bqi": "هوا خیله سرده" } ],
+  "folklore": { "proverb": "زی حسن تا او حسن صد گز رسم", "lullaby": "لالا لا لا لالائی سر راهت بیا...", "riddle": "خر به کپر گوشاس بدر", "foods": ["برشتوک", "او تفتاله", "توچری", "شوروا دو"] }
+}
