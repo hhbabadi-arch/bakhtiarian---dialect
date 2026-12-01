@@ -1,1 +1,11 @@
 
+{
+  "speaker_id": "SPK-19",
+  "name": "قربانعلی اتابکی",
+  "status": "complete",
+  "personal": { "gender": "male", "age": 60, "job": "مدیر مالی", "birthplace": "بهبهان", "residence": "تهران", "education": "کارشناس حسابداری", "tira": "خدری", "tawaefeh": "زراسوند", "branch": "هفت‌لنگ" },
+  "language_profile": { "proficiency": "excellent", "learned_childhood": true, "home_language": "bqi", "children_speak": "partially" },
+  "lexicon": { "خانه": "حونه", "باران": "بارو", "آمدن": "اوودن" },
+  "sentences": [ { "fa": "من به خانه می‌روم", "bqi": "مو به هونه آروم" }, { "fa": "هوا سرد است", "bqi": "هوا خیلی سرد هد" } ],
+  "folklore": { "proverb": "نه سیر خور زه گوسنه داره نه سوار خور زه پیاده", "riddle": "چته هر جا آری وابات ایا", "foods": ["اوو ترشی ته شیری توله سور کرده"] }
+}
