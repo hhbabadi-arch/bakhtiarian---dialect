@@ -1,1 +1,27 @@
 
+{
+  "speaker_id": "SPK-01",
+  "name": "فرهاد امانی بابادی",
+  "status": "complete",
+  "personal": { 
+    "gender": "male", 
+    "age": 50, 
+    "job": "مهندس", 
+    "branch": "هفت‌لنگ" 
+  },
+  "language_profile": { 
+    "proficiency": "medium", 
+    "learned_childhood": false, 
+    "home_language": "fa" 
+  },
+  "lexicon": { 
+    "آب": "اوو", 
+    "پدر": "بوو", 
+    "گفتن": "گودن" 
+  },
+  "folklore": { 
+    "proverb": "حالا که رهدی ز دینس...", 
+    "lullaby": "ای خدا بارون بوار...", 
+    "riddle": "هو چنه برد سر برد..." 
+  }
+}
