@@ -1,1 +1,32 @@
-
+{
+  "speaker_id": "SPK-03",
+  "name": "صغری میراحمدی",
+  "status": "complete",
+  "personal": {
+    "gender": "female",
+    "age": null, 
+    "job": null, 
+    "branch": null
+  },
+  "language_profile": {
+    "proficiency": "excellent",
+    "learned_childhood": true,
+    "home_language": "bqi"
+  },
+  "sentences": [
+    {"fa": "هوا خیلی سرد است", "bqi": "هوا سَردِه"},
+    {"fa": "فردا به بازار می‌روم", "bqi": "صُبا رُم بازار"},
+    {"fa": "دو فرزند دارم", "bqi": "دو بچه دارُم"}
+  ],
+  "folklore": {
+    "proverb": "کُورِ سَگ کُور، کِلُون سَگ کُور",
+    "lullaby": "لالالا لالالا، لالا گُلِ خوشبویَم / دِلُم پُر خُونِه، نِزارُم داغ بِبینُم / وختِ شادیِه",
+    "riddle": "هَو هَفت جُفتِه، هَفت جُفتَم دَره / نَه سَر دَره، نَه پا، سَرِ افتُو سَرِ پا، یَه؟",
+    "foods": ["بَرَنج کاک", "کاک دو بابِه", "تاس کِلک", "لا و کِلک", "او گُندُم", "نان حَلِک"]
+  },
+  "interview_meta": {
+    "recording_tool": "notes",
+    "consent_signed": true,
+    "date": "1403/08/20"
+  }
+}
