@@ -2,8 +2,8 @@
 
 Comprehensive Dictionary of the Bakhtiari Dialect
 
-صدای زاگرس، میراث فردا.
 
+«از میراث گذشتگان تا میراث دیجیتال جهانی.»
 ---
 
 معرفی
