@@ -1,1 +1,156 @@
 
+{
+  "version": "1.8",
+  "generated": "2026-11-21",
+  "description": "واژگان سنی و جنسی دام کوچک در گویش بختیاری",
+  "entries": [
+    {
+      "id": "LEX-2026-KAVEH-001",
+      "lexeme": "کاوه",
+      "ipa": "/kɒːve/",
+      "transliteration": "kāveh",
+      "pos": "noun",
+      "senses": [
+        {
+          "sense_id": 1,
+          "fa": "بره یک‌ساله (گوسفند نر یا ماده که یک سال از تولدش گذشته)",
+          "en": "one-year-old lamb (male or female sheep that has passed one year of age)",
+          "ar": "حَمَل بعمر سنة (ذكر أو أنثى)",
+          "fr": "agneau d'un an (mâle ou femelle)",
+          "de": "einjähriges Lamm (männlich oder weiblich)"
+        },
+        {
+          "sense_id": 2,
+          "fa": "بزغاله ماده",
+          "en": "female kid (young female goat)",
+          "ar": "عنزة أنثى صغيرة",
+          "fr": "chevrette (jeune chèvre femelle)",
+          "de": "weibliche Ziege (jung)"
+        }
+      ],
+      "age_stage_note_fa": "در تقسیم‌بندی گوسفند، «بره» به نوزاد تا زمان پشم‌چینی گفته می‌شود و پس از آن، «کاوه» نام می‌گیرد.",
+      "related_terms": [
+        {"word": "بره", "ipa": "/bærre/", "fa": "نوزاد گوسفند"},
+        {"word": "شیشک", "ipa": "/ʃiːʃæk/", "fa": "شش‌ماهه تا یک‌ساله"},
+        {"word": "کلار", "ipa": "/kælɒːr/", "fa": "بزغاله ماده (در برخی مناطق)"}
+      ],
+      "region": "چهارمحال و بختیاری",
+      "source_id": "SPK-01",
+      "status": "proposed",
+      "ipa_status": "pending_review"
+    },
+    {
+      "id": "LEX-2026-SHISHAK-001",
+      "lexeme": "شیشک",
+      "ipa": "/ʃiːˈʃæk/",
+      "transliteration": "šīšak",
+      "pos": "noun",
+      "senses": [
+        {
+          "sense_id": 1,
+          "fa": "گوسفند شش‌ماهه تا یک‌ساله که تازه بالغ شده و توانایی تولیدمثل دارد",
+          "en": "sheep aged six months to one year, newly mature and capable of reproduction",
+          "ar": "خروف بعمر ستة أشهر إلى سنة، بالغ حديثًا وقادر على التكاثر",
+          "fr": "mouton âgé de six mois à un an, nouvellement mature et capable de reproduction",
+          "de": "Schaf im Alter von sechs Monaten bis zu einem Jahr, geschlechtsreif"
+        },
+        {
+          "sense_id": 2,
+          "fa": "بره ماده دوساله (در برخی مناطق)",
+          "en": "two-year-old female lamb (in some regions)",
+          "ar": "حَمَلة أنثى بعمر سنتين (في بعض المناطق)",
+          "fr": "agnelle de deux ans (dans certaines régions)",
+          "de": "zweijähriges weibliches Lamm (in einigen Regionen)"
+        }
+      ],
+      "overlap_note_fa": "«شیشک» و «کاوه» تا حدی هم‌پوشانی سنی دارند، اما «شیشک» بر مرحله بلوغ جنسی تأکید دارد.",
+      "etymology_note_fa": "معادل لری «چپش» (بز نر یک‌ساله) در برخی منابع «شیشک» ثبت شده — نشانه هم‌پوشانی واژگانی بین لری و بختیاری.",
+      "related_terms": [
+        {"word": "کاوه", "ipa": "/kɒːve/", "fa": "یک‌ساله"},
+        {"word": "چپش", "ipa": "/tʃæˈpeʃ/", "fa": "بز نر یک‌ساله"}
+      ],
+      "region": "چهارمحال و بختیاری",
+      "source_id": "SPK-01",
+      "status": "proposed",
+      "ipa_status": "pending_review"
+    },
+    {
+      "id": "LEX-2026-DOBOR-001",
+      "lexeme": "دوبر",
+      "ipa": "/doˈbor/",
+      "transliteration": "dobor",
+      "pos": "noun",
+      "senses": [
+        {
+          "sense_id": 1,
+          "fa": "بز نر بالغ و بزرگ (حدود دو سال یا بیشتر)",
+          "en": "mature, large male goat (about two years or older)",
+          "ar": "ذكر الماعز البالغ والكبير (حوالي سنتين أو أكثر)",
+          "fr": "bouc mâle adulte et grand (environ deux ans ou plus)",
+          "de": "ausgewachsener, großer Ziegenbock (etwa zwei Jahre oder älter)"
+        }
+      ],
+      "age_stage_note_fa": "«دوبر» بز نری است که از مرحله «چپش» (بزغاله نر یک‌ساله) گذشته و به سن بالاتر (حدود دو سال) رسیده است.",
+      "etymology_hypothesis_fa": "ریشه واژه احتمالاً به «دُبُر» (پشت) اشاره دارد، چون این بز نر از عقب گله را می‌راند.",
+      "related_terms": [
+        {"word": "چپش", "ipa": "/tʃæˈpeʃ/", "fa": "بز نر یک‌ساله"},
+        {"word": "بیگ", "ipa": "/biːg/", "fa": "بزغاله"}
+      ],
+      "region": "چهارمحال و بختیاری",
+      "source_id": "SPK-01",
+      "status": "proposed",
+      "ipa_status": "pending_review"
+    },
+    {
+      "id": "LEX-2026-BIG-001",
+      "lexeme": "بیگ",
+      "ipa": "/biːg/",
+      "transliteration": "bīg",
+      "pos": "noun",
+      "senses": [
+        {
+          "sense_id": 1,
+          "fa": "بزغاله (نوزاد بز، نر یا ماده)",
+          "en": "kid (young goat, male or female)",
+          "ar": "جَدْي (صغير الماعز)",
+          "fr": "chevreau (jeune chèvre)",
+          "de": "Ziegenjunges (Kitze)"
+        }
+      ],
+      "age_stage_note_fa": "اولین مرحله در توالی سنی بز نر: بیگ → چپش → دوبر.",
+      "related_terms": [
+        {"word": "چپش", "ipa": "/tʃæˈpeʃ/", "fa": "یک‌ساله"},
+        {"word": "دوبر", "ipa": "/doˈbor/", "fa": "بالغ"}
+      ],
+      "region": "چهارمحال و بختیاری",
+      "source_id": "SPK-01",
+      "status": "proposed",
+      "ipa_status": "pending_review"
+    },
+    {
+      "id": "LEX-2026-KALAR-001",
+      "lexeme": "کلار",
+      "ipa": "/kæˈlɒːr/",
+      "transliteration": "kalār",
+      "pos": "noun",
+      "senses": [
+        {
+          "sense_id": 1,
+          "fa": "بزغاله ماده (در برخی مناطق)",
+          "en": "female kid (young female goat, in some regions)",
+          "ar": "عنزة أنثى صغيرة (في بعض المناطق)",
+          "fr": "chevrette (dans certaines régions)",
+          "de": "weibliche Ziege (in einigen Regionen)"
+        }
+      ],
+      "variant_note_fa": "مترادف منطقه‌ای «کاوه» برای بزغاله ماده.",
+      "related_terms": [
+        {"word": "کاوه", "ipa": "/kɒːve/", "fa": "مترادف"}
+      ],
+      "region": "چهارمحال و بختیاری",
+      "source_id": "SPK-01",
+      "status": "proposed",
+      "ipa_status": "pending_review"
+    }
+  ]
+}
