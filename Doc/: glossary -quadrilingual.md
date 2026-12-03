@@ -71,11 +71,7 @@
 ---
 
 «از میراث گذشتگان تا میراث دیجیتال جهانی.»
-### Project Motto · شعار المشروع · Devise du projet · Projektmotto
-
-| زبان | متن |
-|---|---|
-| فارسی | «صدای زاگرس، میراث فردا.» 🌿 |
+### Project Motto · شعار المشروع · Devise du projet |«از میراث گذشتگان تا میراث دیجیتال جهانی.»
 | English | “Voice of the Zagros, Heritage of Tomorrow.” |
 | العربیة | «صوت زاغروس، تراث الغد.» |
 | Français | «La voix du Zagros, le patrimoine de demain.» |
