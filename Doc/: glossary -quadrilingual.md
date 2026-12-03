@@ -1,4 +1,4 @@
-# واژه‌نامه چهارزبانه
+ki# واژه‌نامه چهارزبانه
 
 **Glossary — Persian · English · Arabic · French · German**
 
@@ -72,7 +72,4 @@
 
 «از میراث گذشتگان تا میراث دیجیتال جهانی.»
 ### Project Motto · شعار المشروع · Devise du projet |«از میراث گذشتگان تا میراث دیجیتال جهانی.»
-| English | “Voice of the Zagros, Heritage of Tomorrow.” |
-| العربیة | «صوت زاغروس، تراث الغد.» |
-| Français | «La voix du Zagros, le patrimoine de demain.» |
-| Deutsch | «Die Stimme des Zagros, das Erbe von morgen.» |
+
