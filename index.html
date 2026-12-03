@@ -1099,6 +1099,16 @@ try {
       allVocab.push({ farsi: fa, bakhtiari: bqi, speaker: words150Data.category });
     }
   }
+  // بارگذاری ۵۰ عبارت احوالپرسی و تعارف
+try {
+  const greetRes = await fetch('data/lexicon/greetings.json');
+  if (greetRes.ok) {
+    const greetData = await greetRes.json();
+    for (const [fa, bqi] of Object.entries(greetData.entries)) {
+      allVocab.push({ farsi: fa, bakhtiari: bqi, speaker: greetData.category });
+    }
+  }
+} catch (e) { console.warn("خطا در خواندن عبارات احوالپرسی", e); }
 } catch (e) { console.warn("خطا در خواندن ۱۵۰ واژه", e); }
     const speakerFiles = [
       'data/speakers/SPK-01-Farhad.json', 'data/speakers/SPK-02-Sajjad.json',
