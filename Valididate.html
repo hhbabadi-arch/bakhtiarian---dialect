@@ -1,1 +1,62 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>اعتبارسنجی فایل‌های JSON | پروژه بختیاری</title>
+  <style>
+    body { font-family: Vazirmatn, Tahoma, sans-serif; background: #f4f9f6; padding: 20px; line-height: 1.8; }
+    .container { max-width: 800px; margin: auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+    h1 { color: #1a5c3a; text-align: center; }
+    textarea { width: 100%; height: 300px; padding: 15px; border: 1px solid #ccc; border-radius: 8px; font-family: monospace; direction: ltr; text-align: left; font-size: 14px; margin-top: 10px; box-sizing: border-box; }
+    button { display: block; width: 100%; padding: 12px; background: #1a5c3a; color: white; border: none; border-radius: 8px; font-size: 16px; font-family: inherit; cursor: pointer; margin-top: 15px; transition: 0.3s; }
+    button:hover { background: #2e7d52; }
+    #result { margin-top: 20px; padding: 15px; border-radius: 8px; font-weight: bold; text-align: center; display: none; }
+    .success { background: #e8f5e9; color: #1a5c3a; border: 1px solid #c8e6c9; display: block !important; }
+    .error { background: #ffebee; color: #c62828; border: 1px solid #ffcdd2; display: block !important; text-align: left; direction: ltr; font-family: monospace; }
+    .note { font-size: 0.9rem; color: #666; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🛠️ ابزار اعتبارسنجی JSON</h1>
+    <p>این ابزار به شما کمک می‌کند قبل از آپلود فایل‌های <code>.json</code> در گیت‌هاب، از سالم بودن ساختار آن‌ها مطمئن شوید. کافیست متن JSON خود را در کادر زیر کپی کنید و دکمه را بزنید.</p>
+    
+    <textarea id="jsonInput" placeholder="کدهای JSON خود را اینجا Paste کنید..."></textarea>
+    
+    <button onclick="validateJSON()">بررسی صحت فایل JSON</button>
+    
+    <div id="result"></div>
+    
+    <div class="note">
+      <b>نکته:</b> اگر فایل شما سالم باشد، پیام سبز رنگ می‌بینید. اگر مشکل داشته باشد، متن خطا (به انگلیسی) به شما می‌گوید در کدام خط چه اشکالی (مثلاً کمبود ویرگول) وجود دارد.
+    </div>
+  </div>
+
+  <script>
+    function validateJSON() {
+      const input = document.getElementById('jsonInput').value;
+      const result = document.getElementById('result');
+      
+      result.className = '';
+      result.innerHTML = '';
+      
+      if (!input.trim()) {
+        result.className = 'error';
+        result.innerHTML = 'لطفاً ابتدا کدهای JSON را در کادر بالا Paste کنید.';
+        return;
+      }
+
+      try {
+        JSON.parse(input);
+        result.className = 'success';
+        result.innerHTML = '✅ فایل شما کاملاً سالم است. می‌توانید این کدها را در گیت‌هاب آپلود کنید.';
+      } catch (e) {
+        result.className = 'error';
+        result.innerHTML = '❌ خطا در ساختار JSON:<br>' + e.message;
+      }
+    }
+  </script>
+</body>
+</html>
