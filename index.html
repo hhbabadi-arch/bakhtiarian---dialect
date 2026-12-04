@@ -1108,6 +1108,16 @@ try {
       allVocab.push({ farsi: fa, bakhtiari: bqi, speaker: greetData.category });
     }
   }
+  // بارگذاری ۵۰ فعل ارادی
+try {
+  const verbRes = await fetch('data/lexicon/verbs.json');
+  if (verbRes.ok) {
+    const verbData = await verbRes.json();
+    for (const [fa, bqi] of Object.entries(verbData.entries)) {
+      allVocab.push({ farsi: fa, bakhtiari: bqi, speaker: verbData.category });
+    }
+  }
+} catch (e) { console.warn("خطا در خواندن افعال", e); }
 } catch (e) { console.warn("خطا در خواندن عبارات احوالپرسی", e); }
 } catch (e) { console.warn("خطا در خواندن ۱۵۰ واژه", e); }
     const speakerFiles = [
