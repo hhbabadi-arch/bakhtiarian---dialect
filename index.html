@@ -1099,6 +1099,11 @@ try {
       allVocab.push({ farsi: fa, bakhtiari: bqi, speaker: words150Data.category });
     }
   }
+  // تابع نمایش فقط افعال ارادی
+function showVerbsOnly() {
+  const verbWords = allVocab.filter(v => v.speaker === "افعال ارادی و اختیاری");
+  renderVocab(verbWords);
+}
   // بارگذاری ۵۰ عبارت احوالپرسی و تعارف
 try {
   const greetRes = await fetch('data/lexicon/greetings.json');
