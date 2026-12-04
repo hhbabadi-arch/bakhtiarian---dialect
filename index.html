@@ -1126,6 +1126,16 @@ try {
 } catch (e) { console.warn("خطا در خواندن عبارات احوالپرسی", e); }
 } catch (e) { console.warn("خطا در خواندن ۱۵۰ واژه", e); }
     const speakerFiles = [
+  // بارگذاری ۵۰ واژه ورزش و بازی‌های بومی
+try {
+  const sportsRes = await fetch('data/lexicon/sports.json');
+  if (sportsRes.ok) {
+    const sportsData = await sportsRes.json();
+    for (const [fa, bqi] of Object.entries(sportsData.entries)) {
+      allVocab.push({ farsi: fa, bakhtiari: bqi, speaker: sportsData.category });
+    }
+  }
+} catch (e) { console.warn("خطا در خواندن بازی‌های بومی", e); }
       'data/speakers/SPK-01-Farhad.json', 'data/speakers/SPK-02-Sajjad.json',
       'data/speakers/SPK-03-Soghra.json', 'data/speakers/SPK-04-Sanaz.json',
       'data/speakers/SPK-05-Mehdi.json', 'data/speakers/SPK-06-Anonymous.json',
