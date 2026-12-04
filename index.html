@@ -1127,7 +1127,12 @@ try {
 } catch (e) { console.warn("خطا در خواندن ۱۵۰ واژه", e); }
     const speakerFiles = [
   // بارگذاری ۵۰ واژه ورزش و بازی‌های بومی
-try {
+  
+try {// تابع نمایش فقط بازی‌های بومی
+function showSportsOnly() {
+  const sportsWords = allVocab.filter(v => v.speaker === "ورزش و بازی‌های بومی");
+  renderVocab(sportsWords);
+}
   const sportsRes = await fetch('data/lexicon/sports.json');
   if (sportsRes.ok) {
     const sportsData = await sportsRes.json();
