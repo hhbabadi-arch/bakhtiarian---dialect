@@ -1171,6 +1171,16 @@ function showSportsOnly() {
       allVocab.push({ farsi: fa, bakhtiari: bqi, speaker: sportsData.category });
     }
   }
+  // بارگذاری ۵۰ واژه با ریشه‌شناسی تاریخی
+try {
+  const etymRes = await fetch('data/lexicon/etymology.json');
+  if (etymRes.ok) {
+    const etymData = await etymRes.json();
+    for (const [fa, bqi] of Object.entries(etymData.entries)) {
+      allVocab.push({ farsi: fa, bakhtiari: bqi, speaker: etymData.category });
+    }
+  }
+} catch (e) { console.warn("خطا در خواندن ریشه‌شناسی", e); }
 } catch (e) { console.warn("خطا در خواندن بازی‌های بومی", e); }
       'data/speakers/SPK-01-Farhad.json', 'data/speakers/SPK-02-Sajjad.json',
       'data/speakers/SPK-03-Soghra.json', 'data/speakers/SPK-04-Sanaz.json',
