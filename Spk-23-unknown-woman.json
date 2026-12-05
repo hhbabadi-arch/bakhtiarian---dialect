@@ -1,1 +1,57 @@
-
+{
+  "speaker_id": "SPK-23",
+  "name": "گویشور ناشناس (زن)",
+  "status": "complete",
+  "personal": {
+    "gender": "female",
+    "age": 14,
+    "job": null,
+    "birthplace": null,
+    "residence": null,
+    "education": null,
+    "tira": null,
+    "tawaefeh": null,
+    "branch": "هفت‌لنگ"
+  },
+  "language_profile": {
+    "proficiency": "excellent",
+    "learned_childhood": true,
+    "home_language": null,
+    "children_speak": "no",
+    "father_dialect": "لومون",
+    "mother_dialect": "لومون"
+  },
+  "lexicon": {
+    "آب": "او",
+    "نان": "نون",
+    "مادر": "دا",
+    "پدر": "بو",
+    "خانه": "حونه",
+    "دست": "دست",
+    "شب": "شو",
+    "روز": "روز",
+    "باران": "بارون",
+    "درخت": "درخت",
+    "سگ": "سگ",
+    "خوردن": "خوردن",
+    "رفتن": "رهدن",
+    "آمدن": "اومدین",
+    "گفتن": "گودن"
+  },
+  "sentences": [
+    { "fa": "هوا خیلی سرد است", "bqi": "هوا خیل سرده" },
+    { "fa": "فردا به بازار می‌روم", "bqi": "صبا ارم بازار" },
+    { "fa": "دو فرزند دارم", "bqi": "دو تا بچه دارم" }
+  ],
+  "folklore": {
+    "proverb": "در انتظار تکمیل",
+    "lullaby": "در انتظار تکمیل",
+    "riddle": "در انتظار تکمیل",
+    "foods": ["در انتظار تکمیل"]
+  },
+  "interview_meta": {
+    "duration_min": null,
+    "recording_tool": "notes",
+    "consent_signed": false
+  }
+}
