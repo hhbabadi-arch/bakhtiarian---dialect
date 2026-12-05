@@ -6,3 +6,8 @@
   "foods": ["لوپه", "کله جوش", "سهر کردن", "بنیر او ترشی", "او قارچ"]
 },
 "proverb": "آسیابان ز گسنی مرد اگن سردل کرد | شن بی کس، ارزن بی هالو | یتیم گپ ابوه و خجالتیس امنه سی هالوس",
+const speakerFiles = [
+  // ... (خطوط قبلی) ...
+  'data/speakers/SPK-21-Nader.json', 'data/speakers/SPK-22-Unknown.json',
+  'data/speakers/SPK-23-Unknown-Woman.json' // 👈 خط جدید
+];
