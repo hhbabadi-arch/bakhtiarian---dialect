@@ -1,4 +1,4 @@
-Kimbyhiwenohihu<!DOCTYPE html>
+نهKimbyhiwenohihu<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
@@ -825,7 +825,50 @@ hhbabadi-arch
 Unable to render code block
 
       
-      
+    // ==========================================
+// توابع فیلتر کردن واژه‌ها
+// ==========================================
+
+function showDailyLifeOnly() {
+  const words = allVocab.filter(v => v.speaker === "واژگان زندگی روزمره و اصطلاحات");
+  renderVocab(words);
+}
+
+function showFiveLangOnly() {
+  const words = allVocab.filter(v => v.speaker === "۱۵۰ واژه پنج‌زبانه");
+  renderVocab(words);
+}
+
+function showGreetingsOnly() {
+  const words = allVocab.filter(v => v.speaker === "احوالپرسی و تعارف");
+  renderVocab(words);
+}
+
+function showVerbsOnly() {
+  const words = allVocab.filter(v => v.speaker === "افعال ارادی و اختیاری");
+  renderVocab(words);
+}
+
+function showSportsOnly() {
+  const words = allVocab.filter(v => v.speaker === "ورزش و بازی‌های بومی");
+  renderVocab(words);
+}
+
+function showEtymologyOnly() {
+  const words = allVocab.filter(v => v.speaker === "ریشه‌شناسی تاریخی");
+  renderVocab(words);
+}
+
+function showDigitalOnly() {
+  const words = allVocab.filter(v => v.speaker === "واژگان دیجیتال و فضای مجازی");
+  renderVocab(words);
+}
+
+function showAnimalsOnly() {
+  const words = allVocab.filter(v => v.speaker === "حیوانات وحشی");
+  renderVocab(words);
+}
+// ==========================================  
       <a href="Bakhtiari-lexicon.pdf">📄 دریافت PDF</a>
       <a href="polls-data-1404.csv">📊 داده‌های پرسشنامه</a>
     </div>
