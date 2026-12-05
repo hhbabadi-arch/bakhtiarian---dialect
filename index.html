@@ -1242,6 +1242,16 @@ try {
     }
   }
 } catch (e) { console.warn("خطا در خواندن حیوانات وحشی", e); }
+  // بارگذاری ۴۱ واژه حیوانات وحشی
+try {
+  const animalRes = await fetch('data/lexicon/animals.json');
+  if (animalRes.ok) {
+    const animalData = await animalRes.json();
+    for (const [fa, bqi] of Object.entries(animalData.entries)) {
+      allVocab.push({ farsi: fa, bakhtiari: bqi, speaker: animalData.category });
+    }
+  }
+} catch (e) { console.warn("خطا در خواندن حیوانات وحشی", e); }
     for (const [fa, bqi] of Object.entries(etymData.entries)) {
       allVocab.push({ farsi: fa, bakhtiari: bqi, speaker: etymData.category });
     }
