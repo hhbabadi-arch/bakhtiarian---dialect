@@ -625,7 +625,17 @@ table with a reference to the speaker’s <span class="ltr">source_id</span>. In
     <h3 style="color: var(--mid); margin-top: 20px;">👨‍👩‍👧‍👦 ۵. چرخه معیوب قطع انتقال بین‌نسلی</h3>
     <p>والدین تحصیل‌کرده، خود محصول نظام آموزشی و اجتماعی فوق هستند. آن‌ها اغلب آگاهانه تصمیم می‌گیرند با فرزندانشان فارسی صحبت کنند تا آن‌ها را برای موفقیت در مدرسه و جامعه آماده کنند. یک مصاحبه‌شونده به صراحت می‌گوید: «ما بچه‌هایمان را می‌بریم تا فارسی حرف بزنند». این چرخه، زنجیره انتقال طبیعی گویش را از خانواده به کودک می‌گسلد و مؤثرترین کانال بقای زبان را مسدود می‌کند، زیرا زبانی که در خانه به کار نرود، شانس بسیار کمتری برای بقا دارد.</p>
 
-    <p style="margin-top: 20px; padding: 15px; background: #fef2f2; border-radius: 8px; border-right: 4px solid #ef4444;">
+    // بارگذاری ۴۱ واژه حیوانات وحشی
+try {
+  const animalRes = await fetch('data/lexicon/animals.json');
+  if (animalRes.ok) {
+    const animalData = await animalRes.json();
+    for (const [fa, bqi] of Object.entries(animalData.entries)) {
+      allVocab.push({ farsi: fa, bakhtiari: bqi, speaker: animalData.category });
+    }
+  }
+} catch (e) { console.warn("خطا در خواندن حیوانات وحشی", e); }
+    
       <b>نتیجه‌گیری:</b> در نهایت، این مجموعه عوامل باعث می‌شود گویش بختیاری برای فرد تحصیل‌کرده، به زبانی برای مواقع احساسی و غیررسمی (شوخی، صمیمیت، شعر) تقلیل یابد و در عرصه‌های جدی زندگی (تحصیل، کار، اندیشه) جای خود را به فارسی معیار بدهد.
     </p>
   </div>
