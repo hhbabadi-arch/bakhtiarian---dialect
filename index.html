@@ -396,8 +396,8 @@ await loadLexicon('data/lexicon/routines.json');
 async function loadCSVData() {
   const thead = document.getElementById('csv-thead');
   const tbody = document.getElementById('csv-tbody');
-  const csvPath = 'polls-data-1404.csv'; // نام دقیق فایل در ریشه
   
+  const csvPath = 'Data/polls-data-1404.csv'; // یا هر نام دقیق دیگری که در گیت‌هاب دیدید
   try {
     const response = await fetch(csvPath);
     if (!response.ok) throw new Error(`وضعیت: ${response.status} - فایل پیدا نشد`);
