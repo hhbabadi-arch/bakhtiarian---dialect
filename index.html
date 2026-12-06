@@ -84,7 +84,7 @@ y
     .vocab-table tr:nth-child(even) { background-color: #fafafa; }
 
     /* دکمه‌های فیلتر استاندارد */
-    .filter-btn { 
+    .filter-btn { function showRoutinesOnly() { renderVocab(allVocab.filter(v => v.speaker === "کارهای روزمره")); }
       padding: 8px 14px; 
       color: white; 
       border: none; 
