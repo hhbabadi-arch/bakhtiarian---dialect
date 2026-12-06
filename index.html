@@ -369,7 +369,41 @@ await loadLexicon('data/lexicon/routines.json');
     function showDigitalOnly() { renderVocab(allVocab.filter(v => v.speaker === "واژگان دیجیتال و فضای مجازی")); }
     function showAnimalsOnly() { renderVocab(allVocab.filter(v => v.speaker === "حیوانات وحشی")); }
     function showToolsOnly() { renderVocab(allVocab.filter(v => v.speaker === "ابزار و آلات قدیمی")); }
+    
+// تابع خواندن و نمایش فایل CSV
+async function loadCSVData() {
+  const thead = document.getElementById('csv-thead');
+  const tbody = document.getElementById('csv-tbody');
+  const csvPath = 'polls-data-1404.csv'; // نام دقیق فایل در ریشه
+  
+  try {
+    const response = await fetch(csvPath);
+    if (!response.ok) throw new Error(`وضعیت: ${response.status} - فایل پیدا نشد`);
+    const text = await response.text();
+    
+    const rows = text.split('\n').filter(row => row.trim() !== '');
+    if (rows.length === 0) {
+      tbody.innerHTML = '<tr><td colspan="5">فایل خالی است.</td></tr>';
+      return;
+    }
 
+    const headers = rows[0].split(',');
+    thead.innerHTML = '<tr>' + headers.map(h => `<th>${h.trim()}</th>`).join('') + '</tr>';
+
+    tbody.innerHTML = '';
+    for (let i = 1; i < rows.length; i++) {
+      const cols = rows[i].split(',');
+      const tr = document.createElement('tr');
+      tr.innerHTML = cols.map(c => `<td>${c.trim()}</td>`).join('');
+      tbody.appendChild(tr);
+    }
+  } catch (error) {
+    tbody.innerHTML = `<tr><td colspan="5" style="text-align: center; padding: 20px; color: #c62828; background: #ffebee;">
+      ❌ خطا در بارگذاری فایل: ${error.message}<br>
+      مسیر جستجو شده: <code>${csvPath}</code>
+    </td></tr>`;
+  }
+}
     document.addEventListener('DOMContentLoaded', loadAllData);
   </script>
 
