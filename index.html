@@ -449,7 +449,7 @@ await loadLexicon('data/lexicon/routines.json');
     function showDigitalOnly() { renderVocab(allVocab.filter(v => v.speaker === "واژگان دیجیتال و فضای مجازی")); }
     function showAnimalsOnly() { renderVocab(allVocab.filter(v => v.speaker === "حیوانات وحشی")); }
     function showToolsOnly() { renderVocab(allVocab.filter(v => v.speaker === "ابزار و آلات قدیمی")); }
-    
+    function showFoodsOnly() { renderVocab(allVocab.filter(v => v.speaker === "خوراکی‌ها و غذاهای محلی")); }
 // تابع خواندن و نمایش فایل CSV
 async function loadCSVData() {
   const thead = document.getElementById('csv-thead');
