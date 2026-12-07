@@ -19,6 +19,13 @@
     \label{fig:isogloss_map}
 \end{figure}
 
+% \section{نقشه پیوستار گویشی بختیاری}
+% \begin{figure}[h]
+%     \centering
+%     \includegraphics[width=0.8\textwidth]{map.png} 
+%     \caption{نقشه ایزوگلوس‌های گویش بختیاری (بر اساس داده‌های ۲۴ گویشور)}
+%     \label{fig:isogloss_map}
+% \end{figure}
 % ==========================================
 % شروع پیوست‌ها (فقط یک بار!)
 % ==========================================
