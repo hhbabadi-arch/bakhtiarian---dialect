@@ -433,6 +433,7 @@ y
         <button onclick="showDigitalOnly()" class="filter-btn" style="background: #0ea5e9;">دیجیتال</button>
         <button onclick="showAnimalsOnly()" class="filter-btn" style="background: #78350f;">حیوانات</button>
         <button onclick="showToolsOnly()" class="filter-btn" style="background: #d97706;">ابزارآلات</button>
+        function showPoetryOnly() { renderVocab(allVocab.filter(v => v.speaker === "شعر و بیت بختیاری")); }
         await loadLexicon('data/lexicon/routines.json');
 {
   "category": "خوراکی‌ها و غذاهای محلی",
