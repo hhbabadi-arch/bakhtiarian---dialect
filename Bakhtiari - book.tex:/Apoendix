@@ -19,3 +19,10 @@
 % ... (بقیه پیوست‌ها) ...
 
 \end{document}
+\section{نقشه پیوستار گویشی بختیاری}
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{map.png} % نام فایل عکس نقشه
+    \caption{نقشه ایزوگلوس‌های گویش بختیاری (بر اساس داده‌های ۲۴ گویشور)}
+    \label{fig:isogloss_map}
+\end{figure}
