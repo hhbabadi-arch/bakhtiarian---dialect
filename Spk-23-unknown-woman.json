@@ -1,1 +1,7 @@
 
+const speakerFiles = [
+  // ... (خطوط قبلی SPK-01 تا SPK-22) ...
+  'data/speakers/SPK-21-Nader.json', 
+  'data/speakers/SPK-22-Unknown.json',
+  'data/speakers/SPK-24-Mahnaz-Taheri.json' // 👈 SPK-23 حذف شد و ۲۴ باقی ماند
+];
