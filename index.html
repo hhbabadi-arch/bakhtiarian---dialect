@@ -1203,7 +1203,8 @@ y
 {
        function showMedicineOnly() { renderVocab(allVocab.filter(v => v.speaker === "طب سنتی و درمان محلی")); } 
   "category": "خوراکی‌ها و غذاهای محلی",
-        await loadLexicon('data/lexicon/war-peace.json');
+        
+        await function showKhosraviOnly() { renderVocab(allVocab.filter(v => v.speaker === "فرهنگ خسروی (قائد بختیاری)")); }('data/lexicon/war-peace.json');
   "source_speaker": "پروژه",
   "entries": {
     "نان": "نون",
