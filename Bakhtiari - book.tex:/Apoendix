@@ -1,4 +1,4 @@
-
+داغ
 % !TEX program = xelatex
 % ============================================================
 %  فرهنگ جامع گویش بختیاری — نسخه کتاب (دوزبانه) — v2.0
@@ -384,10 +384,11 @@ long-term goal is inscription on the UNESCO Intangible Cultural Heritage list
 \appendix
 
 \chapterbilingual{پیوست الف — گزارش بازبینی}{Appendix A — Revision Log}
-\input{src/appendices/revision-log.tex}
+
+% \input{src/appendices/revision-log.tex}
+% \input{src/appendices/glossary.tex}
 
 \chapterbilingual{پیوست ب — واژه‌نامه تخصصی و هم‌ریخت‌های گمراه‌کننده}{Appendix B — Glossary and False Friends}
-\input{src/appendices/glossary.tex}
 
 % =================== کتاب‌نامه ===================
 \backmatter
