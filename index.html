@@ -2495,6 +2495,7 @@ await loadLexicon('data/lexicon/routines.json');
     function showProverbsOnly() { renderVocab(allVocab.filter(v => v.speaker === "ضرب‌المثل‌ها")); }
 // تابع خواندن و نمایش فایل CSVfunction showEscapeOnly() { renderVocab(allVocab.filter(v => v.speaker === "اصطلاحات فرار و گریز")); }
     
+    function showWeatherOnly() { renderVocab(allVocab.filter(v => v.speaker === "آب و هوا و پدیده‌های جوی")); }
 async function loadCSVData() {
   const thead = document.getElementById('csv-thead');
   const tbody = document.getElementById('csv-tbody');
