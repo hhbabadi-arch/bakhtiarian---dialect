@@ -2729,7 +2729,8 @@ await loadLexicon('data/lexicon/routines.json');
     
     function showWeatherOnly() { renderVocab(allVocab.filter(v => v.speaker === "آب و هوا و پدیده‌های جوی")); }
 async function loadCSVData() {
-  const thead = document.getElementById('csv-thead');
+  
+  const function showRiverOnly() { renderVocab(allVocab.filter(v => v.speaker === "عبور از رودخانه و ابزارهای آبی")); } = document.getElementById('csv-thead');
   const tbody = document.getElementById('csv-tbody');
   
   const csvPath = 'Data/polls-data-1404.csv'; // یا هر نام دقیق دیگری که در گیت‌هاب دیدید
