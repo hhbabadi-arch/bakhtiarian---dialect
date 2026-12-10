@@ -1,1 +1,91 @@
 
+{
+  "title_fa": "ساختار ایلی بختیاری",
+  "title_en": "Bakhtiari Tribal Structure",
+  "hierarchy": [
+    {"level": 1, "unit_fa": "خانوار", "unit_en": "Household"},
+    {"level": 2, "unit_fa": "اولاد (کُربَو)", "unit_en": "Olad (Korbav)"},
+    {"level": 3, "unit_fa": "تَش", "unit_en": "Tash"},
+    {"level": 4, "unit_fa": "تیره", "unit_en": "Tireh"},
+    {"level": 5, "unit_fa": "طایفه", "unit_en": "Tayefeh"},
+    {"level": 6, "unit_fa": "باب", "unit_en": "Bab"},
+    {"level": 7, "unit_fa": "شاخه", "unit_en": "Branches"},
+    {"level": 8, "unit_fa": "ایل", "unit_en": "Tribe"}
+  ],
+  "leadership": [
+    {"level_fa": "خانوار", "leader_fa": "سرپرست خانواده", "leader_en": "Household head"},
+    {"level_fa": "تیره", "leader_fa": "ریش‌سفید", "leader_en": "Elder (Rish-sefid)"},
+    {"level_fa": "طایفه", "leader_fa": "کدخدا", "leader_en": "Kadkhoda"},
+    {"level_fa": "باب", "leader_fa": "کلانتر", "leader_en": "Kalanter"},
+    {"level_fa": "شاخه/ایل", "leader_fa": "ایلخان", "leader_en": "Ilkhan"}
+  ],
+  "branches": [
+    {
+      "name_fa": "هفت‌لنگ",
+      "name_en": "Haft-Lang",
+      "note_fa": "بزرگ‌ترین شاخه",
+      "bab": [
+        {
+          "name_fa": "بابادی",
+          "name_en": "Babadi",
+          "tayefeh": ["گله", "شهنی", "گمار", "ململی", "مدملیل", "نوروزی"],
+          "tireh_of_norouzi": ["ابراهیم‌وند", "بامیروند", "کمالوند"]
+        },
+        {
+          "name_fa": "بهداروند / بختیاروند",
+          "name_en": "Behdarvand / Bakhtiarvand",
+          "tayefeh": ["چنگایی", "آل جمالی", "مشهدی مرداسی", "عالی‌وند", "بلیوند", "منجزی"]
+        },
+        {
+          "name_fa": "دورکی",
+          "name_en": "Duraki",
+          "tayefeh": ["گندلی", "موری", "زراسوند", "الاسوند", "باباحمدی", "اسپوند"]
+        },
+        {
+          "name_fa": "دیناران",
+          "name_en": "Dinarun",
+          "note_fa": "یکی از چهار باب اصلی هفت‌لنگ"
+        }
+      ]
+    },
+    {
+      "name_fa": "چهارلنگ",
+      "name_en": "Chahar-Lang",
+      "bab": [
+        {
+          "name_fa": "محمود صالح",
+          "name_en": "Mahmud Saleh",
+          "tayefeh": ["حیدر داوود"],
+          "tireh_of_heydar_davoud": ["خوان", "کتکی", "اورش", "آل داود", "ممزایی"]
+        },
+        {
+          "name_fa": "کیانرسی / کیانارثی",
+          "name_en": "Kianarsi",
+          "note_fa": "رقابت تاریخی با هفت‌لنگ"
+        },
+        {
+          "name_fa": "زلکی",
+          "name_en": "Zelki"
+        },
+        {
+          "name_fa": "ممیوند / میوند",
+          "name_en": "Mumivand / Meyvand",
+          "tayefeh": ["صالح"]
+        },
+        {
+          "name_fa": "موگویی",
+          "name_en": "Mogui"
+        }
+      ]
+    }
+  ],
+  "historical_note_fa": "برخی منابع قدیمی‌تر به‌جای اصطلاح «باب» از «تیره» استفاده می‌کنند. سردار اسعد در «تاریخ بختیاری» چهار تیره هفت‌لنگ را دورکی، بابادی، بختیاروند و دنیارانی، و چهار تیره چهارلنگ را محمود صالح، موکوئی، کیومرثی و ممیوند می‌داند. این تفاوت نشان‌دهنده تحول در سازمان‌بندی ایلی در گذر زمان است.",
+  "sources": [
+    {"name_fa": "اسناد رسمی بریتانیا (Qatar Digital Library)", "name_en": "British Official Documents (Qatar Digital Library)"},
+    {"name_fa": "«تاریخ بختیاری» اثر سردار اسعد", "name_en": "Tarikh-e Bakhtiari by Sardar Asad"},
+    {"name_fa": "مقالات Gene R. Garthwaite", "name_en": "Articles by Gene R. Garthwaite"},
+    {"name_fa": "Jean-Pierre Digard, «Une épopée tribale en Iran»", "name_en": "Jean-Pierre Digard, Une épopée tribale en Iran"},
+    {"name_fa": "پایگاه‌های دانشگاهی ایران (SID, Ensani)", "name_en": "Iranian Academic Databases (SID, Ensani)"}
+  ],
+  "license": "CC-BY-4.0"
+}
