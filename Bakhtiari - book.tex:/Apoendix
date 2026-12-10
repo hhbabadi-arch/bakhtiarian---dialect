@@ -161,6 +161,36 @@
 \bottomrule
 \end{tabular}
 \end{center}
+\section{An Example of an 11-Generation Genealogy: Habibi Babadi}
+
+As tangible evidence for the claim of a ``300--400 year historical memory,'' the following is the genealogy of the Habibi Babadi family (from the Babadi tribe, Haft-Lang branch), preserved through \textbf{11 generations} in the oral memory of the family:
+
+\begin{center}
+\begin{tabular}{@{}cl@{}}
+\toprule
+\textbf{Generation} & \textbf{Name} \\
+\midrule
+1  & Aavar (founding ancestor) \\
+2  & Aali-Anvar Babadi \\
+3  & Ataqi \\
+4  & Aahmad (1) \\
+5  & Aahmad (2) \\
+6  & Ahabib \\
+7  & Karbalai Ghorban (main progenitor) \\
+8  & Anbiollah \\
+9  & Ainollah \\
+10 & Amashhadi Saifollah \\
+11 & Hamidreza Habibi Babadi (project founder) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Sub-branches}
+From Karbalai Ghorban (generation 7), four sons branched out: \textbf{Anbiollah}, \textbf{Afaisalullah}, \textbf{Abandali}, and \textbf{Atrab}. The Anbiollah branch contains the direct line to the project founder, while the other three branches form extended families.
+
+\begin{notebox}
+\textbf{Note:} This genealogy is also recorded in the project's digital system (file \lr{data/genealogy/habibi-babadi.json} and page \lr{genealogy.html}) and is available to researchers as a living document of genealogy.
+\end{notebox}
 
 این شجره‌نامه نشان می‌دهد که در فرهنگ بختیاری، نام نیاکان نه به‌عنوان یک فهرست خشک، بلکه به‌عنوان \textbf{سند هویت، مالکیت و مشروعیت اجتماعی} نسل به نسل منتقل می‌شود. نام‌هایی مانند «آور»، «عالی‌انور»، «کربلایی قربان» و «مشهدی سیف‌الله» هر کدام حامل بار تاریخی و فرهنگی هستند.
 
