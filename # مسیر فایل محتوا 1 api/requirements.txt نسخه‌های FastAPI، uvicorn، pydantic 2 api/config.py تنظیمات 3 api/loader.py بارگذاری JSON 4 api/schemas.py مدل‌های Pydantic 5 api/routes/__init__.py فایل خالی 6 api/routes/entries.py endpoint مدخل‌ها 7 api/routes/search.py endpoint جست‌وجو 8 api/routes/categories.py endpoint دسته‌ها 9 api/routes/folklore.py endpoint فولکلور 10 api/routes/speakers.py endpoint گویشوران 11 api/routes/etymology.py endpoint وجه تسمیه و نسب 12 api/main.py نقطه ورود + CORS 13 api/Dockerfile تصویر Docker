@@ -1,13 +1,1 @@
 
-pip install -r api/requirements.txt
-uvicorn api.main:app --reload --port 8000
-آدرس توضیح
-http://localhost:8000/docs Swagger UI — مستندات تعاملی
-http://localhost:8000/stats آمار کل
-http://localhost:8000/entries?limit=10 ۱۰ مدخل اول
-http://localhost:8000/search?q=آب جست‌وجو
-http://localhost:8000/categories لیست دسته‌ها
-http://localhost:8000/speakers لیست گویشوران
-fly apps create bakhtiari-api
-fly deploy
-https://bakhtiari-api.fly.dev/docs
