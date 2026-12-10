@@ -1,4 +1,342 @@
 
+Genealogy of Habibi Babadi — English Version
+
+Three English outputs: JSON file, HTML page, and LaTeX section.
+
+---
+
+📁 Output 1: data/genealogy/habibi-babadi.json (English)
+
+```json
+{
+  "family": "Habibi Babadi",
+  "family_fa": "حبیبی بابادی",
+  "tribe": "Babadi",
+  "branch": "Haft-Lang",
+  "lineage_depth": 11,
+  "direct_line": [
+    { "gen": 1, "name": "Aavar", "father": null, "note": "Founding ancestor" },
+    { "gen": 2, "name": "Aali-Anvar Babadi", "father": "Aavar" },
+    { "gen": 3, "name": "Ataqi", "father": "Aali-Anvar Babadi" },
+    { "gen": 4, "name": "Aahmad (1)", "father": "Ataqi" },
+    { "gen": 5, "name": "Aahmad (2)", "father": "Aahmad (1)" },
+    { "gen": 6, "name": "Ahabib", "father": "Aahmad (2)" },
+    { "gen": 7, "name": "Karbalai Ghorban", "father": "Ahabib", "note": "Main progenitor" },
+    { "gen": 8, "name": "Anbiollah", "father": "Karbalai Ghorban" },
+    { "gen": 9, "name": "Ainollah", "father": "Anbiollah" },
+    { "gen": 10, "name": "Amashhadi Saifollah", "father": "Ainollah" },
+    { "gen": 11, "name": "Hamidreza Habibi Babadi", "father": "Amashhadi Saifollah", "note": "Project founder" }
+  ],
+  "siblings": {
+    "sons_of_aahmad_1": ["Ashir Ali", "Al-Reza", "Aahmad (2)"],
+    "sons_of_aahmad_2": ["Aamanollah", "Ahangir", "Afaramarz", "Ahabib"],
+    "sons_of_ahabib": ["A Haj Ahmad", "Karbalai Ghorban"],
+    "sons_of_hamidreza": ["Ashokrollah", "Amolla", "Asamad", "Aahmad", "Alireza", "Ahabib", "Afarhad"]
+  },
+  "branches": [
+    {
+      "branch": "Branch of Anbiollah",
+      "branch_fa": "شاخه نبی‌الله",
+      "father": "Karbalai Ghorban",
+      "sons": [
+        {
+          "name": "Ainollah",
+          "sons": [
+            {
+              "name": "Amashhadi Saifollah",
+              "sons": ["Ashokrollah", "Amolla", "Asamad", "Aahmad", "Alireza", "Hamidreza", "Ahabib", "Afarhad"]
+            },
+            { "name": "Aidollah" },
+            { "name": "Ansrollah" }
+          ]
+        },
+        {
+          "name": "Altufali",
+          "sons": [{ "name": "Alimardan" }]
+        },
+        { "name": "Aroshn Ali", "note": "no children" },
+        { "name": "Amohammad Ghasem", "note": "no children" }
+      ]
+    },
+    {
+      "branch": "Branch of Afaisalullah",
+      "branch_fa": "شاخه فیصل‌الله",
+      "father": "Karbalai Ghorban",
+      "sons": [
+        {
+          "name": "Ashah Ali",
+          "sons": [
+            {
+              "name": "Allah Gholi",
+              "sons": ["Aghalam", "Amehdi Gholi", "Abbas", "Soltan Ali"]
+            },
+            {
+              "name": "Mohammad Gholi",
+              "sons": ["Ali Akbar", "Ali Askar", "Ali Zamen", "Ali Mirza"]
+            }
+          ]
+        },
+        {
+          "name": "Ali Mohammad",
+          "sons": [{ "name": "Gol Mohammad" }]
+        },
+        { "name": "Ali Naghi", "note": "no children" },
+        {
+          "name": "Ali Karam",
+          "sons": [{ "name": "Amandeh" }]
+        },
+        {
+          "name": "Ali Baba",
+          "sons": ["Abaz Ali", "Ali Baz", "Anaser"]
+        },
+        {
+          "name": "Abdeh",
+          "sons": [{ "name": "Anad Ali" }]
+        },
+        { "name": "Ali Hossein", "note": "no children" }
+      ]
+    },
+    {
+      "branch": "Branch of Abandali",
+      "branch_fa": "شاخه بندعلی",
+      "father": "Karbalai Ghorban",
+      "sons": [
+        {
+          "name": "AKarbalai Abdolazim",
+          "sons": ["Amirzajan", "Janmorad"]
+        },
+        { "name": "Apapa", "note": "no children" },
+        { "name": "Akakayi", "note": "no children" }
+      ]
+    },
+    {
+      "branch": "Branch of Atrab",
+      "branch_fa": "شاخه تراب",
+      "father": "Karbalai Ghorban",
+      "sons": [
+        { "name": "Azohrab", "note": "no children" }
+      ]
+    }
+  ],
+  "source": "Oral family memory; recorded by Hamidreza Habibi Babadi",
+  "source_fa": "حافظه شفاهی خانواده؛ ثبت‌شده توسط حمیدرضا حبیبی بابادی",
+  "note": "An 11-generation genealogy preserved in the collective memory of the family.",
+  "license": "CC-BY-4.0"
+}
+```
+
+Upload path: data/genealogy/habibi-babadi.json
+
+---
+
+🌳 Output 2: genealogy.html (English version)
+
+```html
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Genealogy of Habibi Babadi | Comprehensive Dictionary of the Bakhtiari Dialect</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap">
+  <style>
+    :root { --deep: #1a5c3a; --mid: #2e7d52; --bg: #f4f9f6; --card: #fff; --accent: #e8f5e9; --border: #c8e6c9; }
+    * { box-sizing: border-box; }
+    body { font-family: Inter, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: #222; margin: 0; padding: 30px 20px; line-height: 1.7; }
+    .container { max-width: 950px; margin: auto; background: var(--card); padding: 35px 30px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); margin-bottom: 25px; }
+    h1 { color: var(--deep); text-align: center; font-size: 1.9rem; margin: 0 0 8px; }
+    h1 .fa { font-size: 1.3rem; color: var(--mid); display: block; margin-top: 4px; font-weight: 500; direction: rtl; }
+    .subtitle { text-align: center; color: var(--mid); font-size: 1rem; margin-bottom: 30px; }
+    .direct-line { display: flex; flex-direction: column; align-items: center; gap: 0; margin: 25px 0; }
+    .node { background: var(--accent); border: 2px solid var(--border); border-radius: 10px; padding: 10px 20px; margin: 6px 0; font-weight: 500; color: var(--deep); transition: 0.2s; min-width: 220px; text-align: center; }
+    .node:hover { transform: scale(1.05); box-shadow: 0 4px 10px rgba(0,0,0,0.1); border-color: var(--mid); }
+    .node.founder { background: var(--deep); color: white; border-color: var(--deep); font-weight: 700; font-size: 1.05rem; }
+    .node.root { background: #8b4513; color: white; border-color: #8b4513; font-weight: 700; }
+    .gen-num { display: inline-block; background: rgba(255,255,255,0.4); border-radius: 50%; width: 26px; height: 26px; line-height: 26px; font-size: 0.78rem; margin-left: 8px; font-weight: 600; }
+    .arrow { color: var(--mid); font-size: 1.3rem; margin: -2px 0; user-select: none; }
+    .branches { margin-top: 30px; border-top: 2px dashed var(--border); padding-top: 20px; }
+    .branches h2 { color: var(--deep); font-size: 1.2rem; margin-bottom: 15px; border-left: 4px solid var(--mid); padding-left: 10px; }
+    .branch-card { background: #f9fafb; border: 1px solid var(--border); border-radius: 8px; padding: 15px 20px; margin-bottom: 12px; }
+    .branch-card > strong { color: var(--deep); display: block; margin-bottom: 8px; font-size: 1.05rem; }
+    .branch-card > strong .fa { font-size: 0.9rem; color: var(--mid); margin-left: 8px; direction: rtl; display: inline-block; }
+    .branch-tree { font-size: 0.93rem; color: #444; font-family: "SF Mono", Menlo, Consolas, monospace; }
+    .branch-tree .branch-item { margin-left: 15px; margin-bottom: 4px; }
+    .branch-tree .sub-item { margin-left: 35px; margin-bottom: 2px; font-size: 0.88rem; color: #666; }
+    .no-children { color: #999; font-style: italic; font-size: 0.85rem; }
+    .back-link { display: block; text-align: center; margin-top: 30px; color: var(--deep); text-decoration: none; font-weight: bold; }
+    .back-link:hover { text-decoration: underline; }
+    @media (max-width: 600px) {
+      h1 { font-size: 1.5rem; }
+      .container { padding: 20px 15px; }
+      .node { min-width: 160px; padding: 8px 14px; font-size: 0.9rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Genealogy of Habibi Babadi<span class="fa">سلسله‌نسب حبیبی بابادی</span></h1>
+    <p class="subtitle">11 generations preserved in oral memory — Babadi tribe, Haft-Lang branch</p>
+
+    <div class="direct-line">
+      <div class="node root">Aavar <span class="gen-num">1</span></div>
+      <div class="arrow">↓</div>
+      <div class="node">Aali-Anvar Babadi <span class="gen-num">2</span></div>
+      <div class="arrow">↓</div>
+      <div class="node">Ataqi <span class="gen-num">3</span></div>
+      <div class="arrow">↓</div>
+      <div class="node">Aahmad (1) <span class="gen-num">4</span></div>
+      <div class="arrow">↓</div>
+      <div class="node">Aahmad (2) <span class="gen-num">5</span></div>
+      <div class="arrow">↓</div>
+      <div class="node">Ahabib <span class="gen-num">6</span></div>
+      <div class="arrow">↓</div>
+      <div class="node">Karbalai Ghorban <span class="gen-num">7</span> ★ Main Progenitor</div>
+      <div class="arrow">↓</div>
+      <div class="node">Anbiollah <span class="gen-num">8</span></div>
+      <div class="arrow">↓</div>
+      <div class="node">Ainollah <span class="gen-num">9</span></div>
+      <div class="arrow">↓</div>
+      <div class="node">Amashhadi Saifollah <span class="gen-num">10</span></div>
+      <div class="arrow">↓</div>
+      <div class="node founder">Hamidreza Habibi Babadi <span class="gen-num">11</span> ✦ Project Founder</div>
+    </div>
+
+    <div class="branches">
+      <h2>Sub-branches (Sons of Karbalai Ghorban)</h2>
+
+      <div class="branch-card">
+        <strong>1. Anbiollah <span class="fa">نبی‌الله</span></strong>
+        <div class="branch-tree">
+          <div class="branch-item">├── Ainollah</div>
+          <div class="sub-item">│ ├── Amashhadi Saifollah → (Ashokrollah, Amolla, Asamad, Aahmad, Alireza, Hamidreza, Ahabib, Afarhad)</div>
+          <div class="sub-item">│ ├── Aidollah</div>
+          <div class="sub-item">│ └── Ansrollah</div>
+          <div class="branch-item">├── Altufali → Alimardan</div>
+          <div class="branch-item">├── Aroshn Ali <span class="no-children">(no children)</span></div>
+          <div class="branch-item">└── Amohammad Ghasem <span class="no-children">(no children)</span></div>
+        </div>
+      </div>
+
+      <div class="branch-card">
+        <strong>2. Afaisalullah <span class="fa">فیصل‌الله</span></strong>
+        <div class="branch-tree">
+          <div class="branch-item">├── Ashah Ali</div>
+          <div class="sub-item">│ ├── Allah Gholi → (Aghalam, Amehdi Gholi, Abbas, Soltan Ali)</div>
+          <div class="sub-item">│ └── Mohammad Gholi → (Ali Akbar, Ali Askar, Ali Zamen, Ali Mirza)</div>
+          <div class="branch-item">├── Ali Mohammad → Gol Mohammad</div>
+          <div class="branch-item">├── Ali Naghi <span class="no-children">(no children)</span></div>
+          <div class="branch-item">├── Ali Karam → Amandeh</div>
+          <div class="branch-item">├── Ali Baba → (Abaz Ali, Ali Baz, Anaser)</div>
+          <div class="branch-item">├── Abdeh → Anad Ali</div>
+          <div class="branch-item">└── Ali Hossein <span class="no-children">(no children)</span></div>
+        </div>
+      </div>
+
+      <div class="branch-card">
+        <strong>3. Abandali <span class="fa">بندعلی</span></strong>
+        <div class="branch-tree">
+          <div class="branch-item">├── AKarbalai Abdolazim → (Amirzajan, Janmorad)</div>
+          <div class="branch-item">├── Apapa <span class="no-children">(no children)</span></div>
+          <div class="branch-item">└── Akakayi <span class="no-children">(no children)</span></div>
+        </div>
+      </div>
+
+      <div class="branch-card">
+        <strong>4. Atrab <span class="fa">تراب</span></strong>
+        <div class="branch-tree">
+          <div class="branch-item">└── Azohrab <span class="no-children">(no children)</span></div>
+        </div>
+      </div>
+
+      <div class="branch-card">
+        <strong>Siblings of Ahabib — Generation 5 (sons of Aahmad 2)</strong>
+        <div class="branch-tree">
+          <div class="branch-item">├── Aamanollah</div>
+          <div class="branch-item">├── Ahangir</div>
+          <div class="branch-item">├── Afaramarz</div>
+          <div class="branch-item">└── Ahabib (father of Karbalai Ghorban)</div>
+        </div>
+      </div>
+
+      <div class="branch-card">
+        <strong>Siblings of Aahmad (2) — Generation 4 (sons of Aahmad 1)</strong>
+        <div class="branch-tree">
+          <div class="branch-item">├── Ashir Ali</div>
+          <div class="branch-item">├── Al-Reza</div>
+          <div class="branch-item">└── Aahmad (2) (main line)</div>
+        </div>
+      </div>
+    </div>
+
+    <a href="index.html" class="back-link">← Back to Home</a>
+  </div>
+
+</body>
+</html>
+```
+
+Upload path: genealogy.html (root)
+
+Add link to index.html (in the links section):
+
+```html
+<a href="genealogy.html" target="_blank" style="background: #8b4513;">🌳 Genealogy</a>
+```
+
+---
+
+📖 Output 3: LaTeX section (English, for Chapter 5)
+
+In bakhtiari-book.tex, in Chapter 5 (Genealogy), after the introduction:
+
+```latex
+\section{An Example of an 11-Generation Genealogy: Habibi Babadi}
+
+As tangible evidence for the claim of a ``300--400 year historical memory,'' the following is the genealogy of the Habibi Babadi family (from the Babadi tribe, Haft-Lang branch), preserved through \textbf{11 generations} in the oral memory of the family:
+
+\begin{center}
+\begin{tabular}{@{}cl@{}}
+\toprule
+\textbf{Generation} & \textbf{Name} \\
+\midrule
+1  & Aavar (founding ancestor) \\
+2  & Aali-Anvar Babadi \\
+3  & Ataqi \\
+4  & Aahmad (1) \\
+5  & Aahmad (2) \\
+6  & Ahabib \\
+7  & Karbalai Ghorban (main progenitor) \\
+8  & Anbiollah \\
+9  & Ainollah \\
+10 & Amashhadi Saifollah \\
+11 & Hamidreza Habibi Babadi (project founder) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Sub-branches}
+From Karbalai Ghorban (generation 7), four sons branched out: \textbf{Anbiollah}, \textbf{Afaisalullah}, \textbf{Abandali}, and \textbf{Atrab}. The Anbiollah branch contains the direct line to the project founder, while the other three branches form extended families.
+
+\begin{notebox}
+\textbf{Note:} This genealogy is also recorded in the project's digital system (file \lr{data/genealogy/habibi-babadi.json} and page \lr{genealogy.html}) and is available to researchers as a living document of genealogy.
+\end{notebox}
+```
+
+---
+
+📋 Summary of Actions
+
+# Action Location
+1 Create data/genealogy/habibi-babadi.json (English) GitHub
+2 Create genealogy.html (English, LTR) Root
+3 Add link to index.html Links section
+4 Add English LaTeX section to Chapter 5 bakhtiari-book.tex
+5 Recompile PDF Overleaf
+
+Note: The previous Persian version can remain as a bilingual counterpart. If you want me to keep both (Persian + English) in the same HTML page, tell me and I'll merge them.
+
+Shall I proceed with any modifications, or would you like to upload these files now? 🌿
 گزینه ۳: ثبت کامل سلسله‌نسب در پروژه
 
 سه خروجی آماده کرده‌ام: فایل JSON، صفحه اختصاصی سایت، و بخش LaTeX برای کتاب. به ترتیب:
