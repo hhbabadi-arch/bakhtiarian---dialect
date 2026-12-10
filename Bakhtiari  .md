@@ -2,7 +2,7 @@
 ---
 title: "فرهنگ جامع گویش بختیاری"
 subtitle: "Comprehensive Dictionary of the Bakhtiari Dialect"
-author: " Habibi- Badi hamidreza"
+author: " Habibibabadi hamidreza"
 lang: fa
 dir: rtl
 ---
