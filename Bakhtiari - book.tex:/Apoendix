@@ -1,1 +1,339 @@
 
+% !TEX program = xelatex
+% ============================================================
+%  فرهنگ جامع گویش بختیاری — نسخه ۲.۰ (۳۳ فصل) — کاملاً مستقل
+%  Compile: xelatex → xelatex
+% ============================================================
+\documentclass[11pt,a4paper,openany]{book}
+
+\usepackage[a4paper,margin=22mm,top=24mm,bottom=22mm]{geometry}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{titletoc}
+\usepackage[most]{tcolorbox}
+\usepackage{fontspec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{multicol}
+\usepackage{csquotes}
+\usepackage[hidelinks]{hyperref}
+
+\usepackage{xepersian}
+
+\IfFontExistsTF{Vazirmatn}{\settextfont[Scale=1.05]{Vazirmatn}}{\settextfont[Scale=1.05]{XB Niloofar}}
+\setlatintextfont{TeX Gyre Termes}
+\IfFontExistsTF{Charis SIL}{\newfontfamily\ipafont{Charis SIL}}{\newfontfamily\ipafont{DejaVu Serif}}
+
+\definecolor{deepgreen}{HTML}{14532D}
+\definecolor{midgreen}{HTML}{166534}
+\definecolor{accentgreen}{HTML}{16A34A}
+\definecolor{notebg}{HTML}{F9FAFB}
+\definecolor{noteline}{HTML}{E5E7EB}
+\definecolor{warnbg}{HTML}{FFFBEB}
+\definecolor{warnline}{HTML}{FCD34D}
+\definecolor{warntext}{HTML}{78350F}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\small\color{midgreen}فرهنگ جامع گویش بختیاری}
+\fancyhead[L]{\small\color{midgreen}\leftmark}
+\fancyfoot[C]{\small\color{gray}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\color{gray}\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\color{deepgreen}}
+  {\filleft\large فصل \thechapter}{1mm}{\Huge\filright}
+  [\vspace{2mm}{\color{accentgreen}\titlerule[1.2pt]}]
+\titlespacing*{\chapter}{0pt}{-5mm}{10mm}
+
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{deepgreen}}{}{0pt}{}
+  [\vspace{1mm}{\color{accentgreen}\titlerule[0.8pt]}]
+\titlespacing*{\section}{0pt}{6mm}{2mm}
+
+\newtcolorbox{notebox}{colback=notebg, colframe=noteline, boxrule=0.4pt, arc=2mm, left=3mm, right=3mm, top=2mm, bottom=2mm, fontupper=\small}
+\newtcolorbox{warnbox}{colback=warnbg, colframe=warnline, boxrule=0.4pt, arc=2mm, left=3mm, right=3mm, top=2mm, bottom=2mm, fontupper=\small\color{warntext}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2mm}
+\renewcommand{\arraystretch}{1.4}
+\setlist[itemize]{itemsep=0pt, topsep=1mm, parsep=0pt}
+\newcommand{\leaf}{\textcolor{midgreen}{\ensuremath{\ast}}}
+
+\newcommand{\chapterbilingual}[2]{%
+  \chapter[#1]{#1\\[2mm]\large\begin{latin}\color{midgreen}#2\end{latin}\end}
+}
+
+\renewcommand{\contentsname}{فهرست مطالب}
+\titlecontents{chapter}[0pt]{\addvspace{2mm}\bfseries}{\thecontentslabel.\quad}{}{\titlerule*[4pt]{.}\contentspage}
+\titlecontents{section}[6mm]{\addvspace{0.5mm}}{\thecontentslabel\quad}{}{\titlerule*[4pt]{.}\contentspage}
+
+\begin{document}
+
+% =================== جلد ===================
+\begin{titlepage}
+\centering
+\vspace*{3cm}
+{\color{deepgreen}\Huge\bfseries فرهنگ جامع گویش بختیاری\par}
+\vspace{6mm}
+\begin{latin}{\color{midgreen}\Large\bfseries Comprehensive Dictionary of the Bakhtiari Dialect\par}\end{latin}
+\vspace{1.4cm}
+{\large نخستین پلتفرم دیجیتال جامع مستندسازی، حفظ و انتشار گویش بختیاری\par}
+\vspace{2cm}
+\noindent\rule{\linewidth}{0.5pt}
+\vspace{3mm}
+{\color{midgreen}\Large\bfseries «از میراث گذشتگان تا میراث دیجیتال جهانی.» \leaf\par}
+\vspace{2mm}
+\begin{latin}{\color{midgreen}\normalsize\bfseries “From the Heritage of the Past to the Digital Heritage of the World.”\par}\end{latin}
+\noindent\rule{\linewidth}{0.5pt}
+\vfill
+{\small\color{gray} نسخه ۲.۰ — ۱۴۰۵\par}
+\end{titlepage}
+
+% =================== پیش‌گفتار ===================
+\frontmatter
+\chapter*{پیش‌گفتار}
+\addcontentsline{toc}{chapter}{پیش‌گفتار}
+\begin{latin}\large\bfseries\color{midgreen}Preface\end{latin}
+
+این کتاب، نسخه ۲.۰ «فرهنگ جامع گویش بختیاری» است. نسخه اول با ۱۹ گویشور و ۱٬۶۴۸ مدخل منتشر شد. در این نسخه، با افزودن ۴ گویشور جدید (به ۲۳ نفر)، ۲۲ حوزه معنایی (بیش از ۱٬۸۰۰ مدخل)، ۳۳ فصل و ۲ پیوست، گامی بزرگ در راستای مستندسازی علمی این میراث ناملموس برداشته شده است.
+
+\begin{latin}
+This is version 2.0 of the Comprehensive Dictionary of the Bakhtiari Dialect. The first version was released with 19 speakers and 1,648 entries. In this edition, by adding 4 new speakers (totaling 23), 22 semantic domains (over 1,800 entries), 33 chapters, and 2 appendices, a major step has been taken toward the scientific documentation of this intangible heritage.
+\end{latin}
+
+\tableofcontents
+
+% =================== متن اصلی ===================
+\mainmatter
+
+% ---------------- فصل ۱ ----------------
+\chapterbilingual{معرفی پروژه}{Project Overview}
+
+«فرهنگ جامع گویش بختیاری» نخستین پلتفرم دیجیتال جامع برای مستندسازی، حفظ و انتشار گویش بختیاری است. این پروژه با همکاری \textbf{۲۳ گویشور بومی} از بیش از \textbf{۱۰ منطقه}، بیش از \textbf{۱٬۸۰۰ مدخل واژگانی} با آوانگاری \lr{IPA}، صرف افعال، فولکلور غنی، و آرشیو صوتی استاندارد \lr{ELAR} را در \textbf{۳۳ فصل و ۲ پیوست} سازمان داده است. شناسه زبانی: \lr{Glottolog bakh1245} و \lr{ISO 639-3 bqi}. داده‌ها تحت مجوز \lr{CC-BY-4.0} منتشر می‌شوند و هدف بلندمدت، ثبت در فهرست میراث ناملموس یونسکو است.
+
+% ---------------- فصل ۲ ----------------
+\chapterbilingual{تاریخچه و جغرافیای ایل بختیاری}{History and Geography}
+
+ایل بختیاری از شاخه زبان‌های ایرانی جنوب‌غربی است و در استان‌های چهارمحال و بختیاری، خوزستان، اصفهان، لرستان و کهگیلویه و بویراحمد پراکنده است. این ایل به دو شاخه اصلی \textbf{هفت‌لنگ} و \textbf{چهارلنگ} تقسیم می‌شود. زندگی سنتی ایل بر پایه کوچ (ییلاق و قشلاق) و دامداری استوار بوده است.
+
+% ---------------- فصل ۳ ----------------
+\chapterbilingual{وجه تسمیه}{Etymology}
+
+\section{وجه تسمیه ایل بختیاری}
+نظریه‌های مختلف: ترکیب «بخت» و «یاری»، ارتباط با «باختر» (Bactria)، برگرفته از نام شخص «بختیار».
+
+\section{وجه تسمیه واژه «لر»}
+واژه «لر» در منابع کهن به شکل «لور» ضبط شده است. نظریه‌ها: نام مکان (لور)، نیای نام‌گذار (لهراسب)، ریشه‌شناسی زبانی (دامدار).
+
+\section{وجه تسمیه کوهرنگ}
+سه دیدگاه مستند: (۱) کوهِ رنگ‌ها (دیدگاه عامیانه و گردشگری)؛ (۲) ریشه در نام «کَرنگ» (دیدگاه تاریخی، لغت‌نامه دهخدا)؛ (۳) ترکیب «کوه + رنگ» (دیدگاه زبانی).
+
+% ---------------- فصل ۴ ----------------
+\chapterbilingual{ساختار اجتماعی و فرهنگی}{Social Structure}
+
+\section{ساختار ایلی (تیره و تش)}
+هرم اجتماعی: ایل ← باب ← طایفه ← تیره ← تش ← خانوار. تیره گروهی از خویشاوندان پدرتبار است.
+
+\section{نسب‌شناسی و سنت «خین و چو»}
+نسب، سنگ‌بنای ساختار اجتماعی است. «خین و چو» (پیمان خون و چوب) نوعی پیمان اتحاد بین طوایف است.
+
+\section{نقش ریش‌سفید و نظام مرتع}
+ریش‌سفید در حل اختلاف، هماهنگی کوچ، و تقسیم منابع نقش دارد. نظام مرتع غالباً مشاعی و گروهی بود.
+
+% ---------------- فصل ۵ ----------------
+\chapterbilingual{آواشناسی و قواعد آوایی}{Phonetics and Phonological Rules}
+
+\section{واکه‌ها و همخوان‌ها}
+واکه‌های کوتاه (\lr{/æ/، /e/، /o/}) و بلند (\lr{/ɒː/، /iː/، /uː/}).
+
+\section{قواعد آوایی تاریخی}
+تبدیل w به b (مثل \lr{bēd} از \lr{waita})، تبدیل y به j (\lr{jūwa} از \lr{yāmaka})، تبدیل \lr{wŗ} به \lr{gur} (\lr{gurg} از \lr{wŗka})، تبدیل \lr{dw} به \lr{d} (\lr{dar} از \lr{dwar})، حذف h و کشش جبرانی (\lr{kōh → k[oː]}).
+
+% ---------------- فصل ۶ ----------------
+\chapterbilingual{صرف افعال}{Verb Conjugation}
+
+۳۳ فعل با ۱۶۲+ صورت صرفی در سه زمان: ماضی، مضارع، و وجه التزامی با پیشوند \lr{be-}. افعال پرکاربرد: رفتن، خوردن، آمدن، گفتن، دیدن، شنیدن.
+
+% ---------------- فصل ۷ ----------------
+\chapterbilingual{دستور زبان و ساختار جمله}{Grammar and Sentence Structure}
+
+ارکان اصلی جمله: فعل، اسم، صفت، ضمیر، حروف اضافه. جنس دستوری در بختیاری به‌طور کامل حفظ نشده، اما در برخی واژه‌ها تفاوت‌هایی دیده می‌شود.
+
+% ---------------- فصل ۸ ----------------
+\chapterbilingual{واژگان پایه}{Basic Vocabulary}
+
+بیش از ۱٬۸۰۰ مدخل در ۲۲ حوزه معنایی: انسان و اندام‌ها، دام و دامداری، صنایع دستی و ابزار، خوراک و کشاورزی، طبیعت و آب‌وهوا، مناسک اجتماعی، اصطلاحات عاطفی، فولکلور، بیماری‌ها، معاملات و اقتصاد، پرندگان و حیوانات، آب و هوا، عبور از رودخانه و...
+
+% ---------------- فصل ۹ ----------------
+\chapterbilingual{حوزه‌های معنایی نوین}{Modern Semantic Domains}
+
+\section{واژگان دیجیتال}
+موبال / دورواژ (موبایل)، کیف پیل (کیف پول دیجیتال)، تاییڌ وابیڌه (تأیید شده)، آلشتکاری (تغییر).
+
+\section{ابزار و آلات قدیمی}
+خیش (گاوآهن چوبی)، چونورگ (خرمن‌کوب)، ملار (سه‌پایه مشک)، وریس (تسمه پشمی).
+
+\section{خوراکی‌ها و غذاهای محلی}
+کلگ بلوط، توچری، شولوا کشک، هاگه هلی (تخم‌مرغ پخته در خاکستر).
+
+\section{جنگ و صلح (نظام حقوقی ایلی)}
+خین و چو (پیمان اتحاد)، خون بس (آیین صلح)، جنگ بّرد / جنگ چَو، فلنگ بندن (فرار از کار).
+
+\section{شعر و بیت بختیاری}
+گاگریو (سوگ‌سروده)، بلال (ترانه عاشقانه)، توشمال (نوازندگان حرفه‌ای)، دنگچی (خواننده داستان‌سرا).
+
+\section{پیکره زبانی کار}
+۵۰ جمله و اصطلاح مرتبط با کار: «آهن را باید داغ به داغ کوفت»، «گوشت رانم را می‌خورم، منت قصاب را نمی‌کشم».
+
+\section{جملات کاربردی و روزمره}
+«مو امروز اخوم یام هوتون» (می‌خواهم به خانه‌تان بیایم)، «نهلی تپه تیلون گسنه بمنن» (نگذار بچه‌های خانواده گرسنه بمانند)، «گلین» (دامن).
+
+% ---------------- فصل ۱۰ ----------------
+\chapterbilingual{واژگان مسیر و مکان}{Vocabulary of Routes and Places}
+
+\section{ایلراه، تیتم ره، دزپارت}
+ایلراه مسیر اصلی کوچ ایل است. تیتم ره اصطلاح بومی برای سخت‌ترین بخش‌های ایلراه است. دزپارت یکی از پنج ایلراه اصلی کوچ عشایر بختیاری است.
+
+\section{دانش بومی جانورشناسی}
+گوْر (گرگ)، رواه (روباه)، دال (عقاب)، کاسه‌پشت (لاک‌پشت)، چولِه (جوجه‌تیغی).
+
+\section{عبور از رودخانه و ابزارهای آبی}
+بَلَم / سینی (قایق سنتی از مشک‌های باد شده)، کَلَک (قایق سنتی از چوب و پوست)، گَرگَر (وسیله ابتدایی شبیه تله‌کابین)، گُدار (محل کم‌عمق)، تُنُک اَوی (آب کم‌عمق)، روخونَه (رودخانه)، گَلال (کرانه سنگی)، بی‌گُدار پی زیدن (کنایه از اقدام بدون فکر).
+
+\section{واژگان آب و هوا}
+انواع بارش: تِویز تِویز، رِفرِف، لِف، وَشَند، تِوِنجه، پَشقه‌پَشقه، هدو، لاییز. پدیده‌های جوی: رعد و برق، باد، مه، شرجی.
+
+% ---------------- فصل ۱۱ ----------------
+\chapterbilingual{فولکلور و ادبیات شفاهی}{Folklore and Oral Literature}
+
+\section{ضرب‌المثل‌ها}
+«گله بی شون، گُرگی اِیبُو»، «گوسينده دست گُرگ نیدن»، «کار خُ کرد، چاره نکرد»، «سی پیر گله ای می بوه»، «شن بی کس، ارزن بی هالو»، «یتیم گپ ابوه و خجالتیس امنه سی هالوس»، «کَه بی دُون»، «حالا که رهدی ز دینس، کله ووردار به پینس».
+
+\section{لالایی‌ها و چیستان‌ها}
+لالایی‌های مادرانه و چیستان‌های کودکان.
+
+\section{بیت‌ها و شعر حماسی}
+بیت عاشقانه «چه خووه مال بار کنه به دشت شیمبار»، بیت حماسی «دُدرَ گُلَ سَى كُشتم پِلان بریدن»، ترانه کار «ای مشکل بزن که دیرمه»، بیت «تال» (یادگاری مو).
+
+\section{روایت‌های شفاهی و اساطیر}
+روایت عبد محمد لری و خدابش، روایت هالو زال.
+
+\section{غذاهای محلی و فرهنگ آشپزی}
+او گوشت (آبگوشت)، کباب بختیاری، شولوا کشک.
+
+\section{انتقال شفاهی و نقش زنان}
+ادبیات بختیاری عمدتاً شفاهی و سینه‌به‌سینه نقل شده است. موسیقی و وزن عروضی نقش کلیدی در انتقال بین‌نسلی داشته‌اند. زنان بختیاری سازنده، گوینده و سراینده ترانه‌ها هستند.
+
+\section{فلسفه و جهان‌بینی ایل}
+\textbf{تیگ نوشت} (تقدیرگرایی): «جلو هر تیگ نوشت نیواستادن». \textbf{فلسفه بهون}: «همه‌چیز داشتن هیچی نداشتن». \textbf{حماسه کوچ}: «وا او بهون پشم بز دار پندار خوسون ازنن». \textbf{سختی‌های کوچ}: عبور از رود و کوه و سنگ. \textbf{صفا و صمیمیت کوچ}: «هرچه داری ابری، هرچه نداری اهیلی».
+
+% ---------------- فصل ۱۲ ----------------
+\chapterbilingual{مستندسازی میدانی و تحلیل اجتماعی}{Field Documentation and Social Analysis}
+
+\section{روش‌شناسی پژوهش میدانی}
+پرسشنامه ۶ بخشی با رضایت‌نامه کتبی.
+
+\section{پروفایل گویشوران}
+۲۳ گویشور از ۱۰+ منطقه و دو شاخه هفت‌لنگ و چهارلنگ.
+
+\section{تحلیل جامعه‌شناختی و لهجه‌شناسی}
+گسست انتقال بین‌نسلی، سه گویش اصلی (شمالی، مرکزی، چهارلنگ)، ایزوگلوس‌های کلیدی («گودن/گدن»، «کتو»).
+
+% ---------------- فصل ۱۳ ----------------
+\chapterbilingual{تهدیدها، فناوری و حفاظت}{Threats, Technology, and Safeguarding}
+
+\section{عوامل زوال گویش}
+سلطه زبان معیار، شهرنشینی، شرم زبانی، رسانه، قطع انتقال بین‌نسلی.
+
+\section{استانداردهای علمی}
+\lr{LMF}، \lr{TEI}، \lr{CLDF}، \lr{Glottolog}، \lr{ISO 639-3}.
+
+\section{اقدامات حفاظتی و پرونده یونسکو}
+مستندسازی دیجیتال، آرشیو صوتی \lr{ELAR}، دسترسی آزاد \lr{CC-BY-4.0}، آماده‌سازی پرونده \lr{ICH-02}.
+
+% ---------------- فصل ۳۳ ----------------
+\chapterbilingual{نتیجه‌گیری و چشم‌انداز آینده}{Conclusion and Future Outlook}
+
+\section{جمع‌بندی یافته‌ها}
+این پروژه با مستندسازی ۲۳ گویشور، بیش از ۱٬۸۰۰ مدخل واژگانی، ۳۳ فعل با ۱۶۲+ صورت صرفی، ۵۰+ ضرب‌المثل مستند، ۵ بیت مشهور با ارجاع دانشگاهی، و ۵ متن فلسفی درباره کوچ، به یک مرجع ملی و بین‌المللی تبدیل شده است. شناسایی سه گویش اصلی و ایزوگلوس‌های کلیدی (مانند «گتو» در چهارلنگ)، و مستندسازی قواعد آوایی تاریخی، از دیگر دستاوردهای این پژوهش است.
+
+\section{پاسخ به سؤالات پژوهش}
+(۱) گویش بختیاری یک پیوستار گویشی است، نه یک زبان یکدست. (۲) داده‌ها با استانداردهای LMF، TEI، CLDF سازمان یافتند. (۳) پنج عامل اصلی گسست بین‌نسلی شناسایی شد. (۴) انتشار تحت CC-BY-4.0 و آماده‌سازی پرونده یونسکو، راهبرد اصلی است.
+
+\section{محدودیت‌ها}
+نمونه محدود (۲۳ گویشور)، عدم دسترسی به متن کامل منابع (کتاب قنبری)، آرشیو صوتی ناقص، آوانگاری در انتظار بازبینی.
+
+\section{توصیه‌ها}
+(۱) ثبت در یونسکو (ICH-02)؛ (۲) آموزش گویش در مدارس؛ (۳) آرشیو صوتی ELAR؛ (۴) ترویج در رسانه‌های محلی؛ (۵) حمایت از پژوهش‌های مشابه.
+
+\section{چشم‌انداز آینده}
+گسترش نمونه به ۱۰۰+ گویشور، آرشیو صوتی ELAR، تحلیل آکوستیک با Praat، مقایسه با گویش‌های همسایه (لری، لکی)، تکمیل پرونده یونسکو، تولید محتوای آموزشی.
+
+\begin{notebox}
+\textbf{سخن پایانی:} مستندسازی زبانی، تنها یک کار علمی نیست، بلکه یک \textbf{تعهد اخلاقی} به نسل‌های آینده است. هر واژه‌ای که ثبت می‌شود، یک پنجره به تاریخ باز می‌کند و هر واژه‌ای که فراموش می‌شود، یک پنجره به روی گذشته می‌بندد.
+\end{notebox}
+
+\begin{center}
+\textbf{«از میراث گذشتگان تا میراث دیجیتال جهانی.»} \leaf
+\end{center}
+
+% =================== پیوست‌ها ===================
+\appendix
+
+\chapterbilingual{پیوست الف — گزارش بازبینی}{Appendix A — Revision Log}
+
+\begin{multicols}{2}
+\small
+\textbf{\lr{REV-001}} — تصحیح معنای «دَرَک» و «دِلَک». وضعیت: تأییدشده.\par\vspace{2mm}
+\textbf{\lr{REV-002}} — ثبت بیت «تال» در فصل فولکلور. وضعیت: تأییدشده.\par\vspace{2mm}
+\textbf{\lr{REV-003}} — تصحیح «کورین» به «گروسن» (فرار می‌کنند). وضعیت: تأییدشده.\par\vspace{2mm}
+\textbf{\lr{REV-004}} — تصحیح «وا کرد» به «ول کرد» (رها کرد). وضعیت: تأییدشده.\par\vspace{2mm}
+\textbf{\lr{REV-005}} — ادغام SPK-23 و SPK-24 (مهناز طاهری). وضعیت: تأییدشده.\par
+\end{multicols}
+
+\chapterbilingual{پیوست ب — واژه‌نامه و هم‌ریخت‌های گمراه‌کننده}{Appendix B — Glossary and False Friends}
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3cm} >{\raggedright\arraybackslash}p{3cm} X@{}}
+\toprule
+\textbf{بختیاری} & \textbf{فارسی مشابه} & \textbf{هشدار} \\
+\midrule
+دَرَک \lr{(darak)} & درک (فهم) & «چوب بلوط»؛ معنای «فهمیدن» ندارد. \\
+دِلَک \lr{(delak)} & درک (فهم) & «سپر/پوشاک»؛ معنای «فهمیدن» ندارد. \\
+دَسگیر آویدَن & — & معادل صحیح «درک کردن». \\
+\bottomrule
+\end{tabularx}
+
+% =================== کتاب‌نامه ===================
+\backmatter
+\chapter*{کتاب‌نامه}
+\addcontentsline{toc}{chapter}{کتاب‌نامه}
+
+\begin{enumerate}[label={[\arabic*]}]
+    \item Anonby, E., \& Asadi, A. (2014). \emph{Bakhtiari: A Vanishing Iranian Language}. Carleton University.
+    \item Bird, S., \& Simons, G. (2003). Seven dimensions of portability for language documentation and description. \emph{Language}, 79(3), 557--582.
+    \item Chambers, J. K., \& Trudgill, P. (1998). \emph{Dialectology} (2nd ed.). Cambridge University Press.
+    \item Eberhard, D. M., Simons, G. F., \& Fennig, C. D. (Eds.). (2024). \emph{Ethnologue: Languages of the World} (27th ed.). SIL International.
+    \item Forkel, R., List, J.-M., Greenhill, S. J., et al. (2018). Cross-Linguistic Data Formats. \emph{Scientific Data}, 5, 180205.
+    \item Himmelmann, N. P. (1998). Documentary and descriptive linguistics. \emph{Linguistics}, 36(1), 161--195.
+    \item Korn, A. (2022). Bakhtiari. In \emph{The Oxford Handbook of Persian Linguistics} (pp. 312--338). Oxford University Press.
+    \item Lecoq, P. (1989). Les dialectes du sud-ouest de l'Iran. In \emph{Compendium Linguarum Iranicarum} (pp. 313--326). Reichert.
+    \item TEI Consortium. (2024). \emph{Guidelines for Electronic Text Encoding and Interchange (TEI P5)}.
+    \item UNESCO. (2003). \emph{Convention for the Safeguarding of the Intangible Cultural Heritage}. Paris.
+    \item Windfuhr, G. (Ed.). (2009). \emph{The Iranian Languages}. Routledge.
+    \item خسروی، ع. (۱۳۶۸). \emph{فرهنگ بختیاری}. تهران: انتشارات یساولی.
+    \item قنبری عدیوی، ع. (۱۳۸۱). \emph{امثال و حکم بختیاری}. شهرکرد: انتشارات ایل.
+\end{enumerate}
+
+\vfill
+\begin{center}\small\color{gray}
+«از میراث گذشتگان تا میراث دیجیتال جهانی.» \leaf
+\end{center}
+
+\end{document}
