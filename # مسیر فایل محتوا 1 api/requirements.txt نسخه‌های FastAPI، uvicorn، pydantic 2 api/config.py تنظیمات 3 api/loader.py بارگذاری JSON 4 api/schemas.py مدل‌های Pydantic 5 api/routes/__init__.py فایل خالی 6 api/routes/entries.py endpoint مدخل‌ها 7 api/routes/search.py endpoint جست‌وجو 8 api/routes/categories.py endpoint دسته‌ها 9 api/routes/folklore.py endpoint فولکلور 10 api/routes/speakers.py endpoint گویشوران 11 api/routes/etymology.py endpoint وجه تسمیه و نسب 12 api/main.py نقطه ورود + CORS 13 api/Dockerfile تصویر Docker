@@ -10,3 +10,4 @@ http://localhost:8000/categories لیست دسته‌ها
 http://localhost:8000/speakers لیست گویشوران
 fly apps create bakhtiari-api
 fly deploy
+https://bakhtiari-api.fly.dev/docs
