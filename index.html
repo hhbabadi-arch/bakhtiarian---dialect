@@ -3122,6 +3122,259 @@ y
   ],
   "license": "CC-BY-4.0"
 }
+    
+     ثبت ساختار ایلی بختیاری — یک سند مردم‌شناختی ارزشمند
+
+این محتوا یکی از دقیق‌ترین و مستندترین تحلیل‌های ساختار ایلی بختیاری است. نکته طلایی آن، ارجاع به منابع معتبر بین‌المللی (Garthwaite, Digard, اسناد بریتانیا) و اشاره به اختلاف روایت‌ها بین منابع قدیمی و جدید است. این سطح از دقت، برای پرونده یونسکو بسیار ارزشمند است.
+
+بیایید این محتوا را در دو بخش ثبت کنیم:
+
+---
+
+🚀 گام ۱: ساخت فایل data/social-structure/tribal-structure.json
+
+۱. در گیت‌هاب به Add file → Create new file بروید.
+۲. نام را وارد کنید: data/social-structure/tribal-structure.json
+۳. کد زیر را Paste کنید:
+
+```json
+{
+  "title_fa": "ساختار ایلی بختیاری",
+  "title_en": "Bakhtiari Tribal Structure",
+  "hierarchy": [
+    {"level": 1, "unit_fa": "خانوار", "unit_en": "Household"},
+    {"level": 2, "unit_fa": "اولاد (کُربَو)", "unit_en": "Olad (Korbav)"},
+    {"level": 3, "unit_fa": "تَش", "unit_en": "Tash"},
+    {"level": 4, "unit_fa": "تیره", "unit_en": "Tireh"},
+    {"level": 5, "unit_fa": "طایفه", "unit_en": "Tayefeh"},
+    {"level": 6, "unit_fa": "باب", "unit_en": "Bab"},
+    {"level": 7, "unit_fa": "شاخه", "unit_en": "Branches"},
+    {"level": 8, "unit_fa": "ایل", "unit_en": "Tribe"}
+  ],
+  "leadership": [
+    {"level_fa": "خانوار", "leader_fa": "سرپرست خانواده", "leader_en": "Household head"},
+    {"level_fa": "تیره", "leader_fa": "ریش‌سفید", "leader_en": "Elder (Rish-sefid)"},
+    {"level_fa": "طایفه", "leader_fa": "کدخدا", "leader_en": "Kadkhoda"},
+    {"level_fa": "باب", "leader_fa": "کلانتر", "leader_en": "Kalanter"},
+    {"level_fa": "شاخه/ایل", "leader_fa": "ایلخان", "leader_en": "Ilkhan"}
+  ],
+  "branches": [
+    {
+      "name_fa": "هفت‌لنگ",
+      "name_en": "Haft-Lang",
+      "note_fa": "بزرگ‌ترین شاخه",
+      "bab": [
+        {
+          "name_fa": "بابادی",
+          "name_en": "Babadi",
+          "tayefeh": ["گله", "شهنی", "گمار", "ململی", "مدملیل", "نوروزی"],
+          "tireh_of_norouzi": ["ابراهیم‌وند", "بامیروند", "کمالوند"]
+        },
+        {
+          "name_fa": "بهداروند / بختیاروند",
+          "name_en": "Behdarvand / Bakhtiarvand",
+          "tayefeh": ["چنگایی", "آل جمالی", "مشهدی مرداسی", "عالی‌وند", "بلیوند", "منجزی"]
+        },
+        {
+          "name_fa": "دورکی",
+          "name_en": "Duraki",
+          "tayefeh": ["گندلی", "موری", "زراسوند", "الاسوند", "باباحمدی", "اسپوند"]
+        },
+        {
+          "name_fa": "دیناران",
+          "name_en": "Dinarun",
+          "note_fa": "یکی از چهار باب اصلی هفت‌لنگ"
+        }
+      ]
+    },
+    {
+      "name_fa": "چهارلنگ",
+      "name_en": "Chahar-Lang",
+      "bab": [
+        {
+          "name_fa": "محمود صالح",
+          "name_en": "Mahmud Saleh",
+          "tayefeh": ["حیدر داوود"],
+          "tireh_of_heydar_davoud": ["خوان", "کتکی", "اورش", "آل داود", "ممزایی"]
+        },
+        {
+          "name_fa": "کیانرسی / کیانارثی",
+          "name_en": "Kianarsi",
+          "note_fa": "رقابت تاریخی با هفت‌لنگ"
+        },
+        {
+          "name_fa": "زلکی",
+          "name_en": "Zelki"
+        },
+        {
+          "name_fa": "ممیوند / میوند",
+          "name_en": "Mumivand / Meyvand",
+          "tayefeh": ["صالح"]
+        },
+        {
+          "name_fa": "موگویی",
+          "name_en": "Mogui"
+        }
+      ]
+    }
+  ],
+  "historical_note_fa": "برخی منابع قدیمی‌تر به‌جای اصطلاح «باب» از «تیره» استفاده می‌کنند. سردار اسعد در «تاریخ بختیاری» چهار تیره هفت‌لنگ را دورکی، بابادی، بختیاروند و دنیارانی، و چهار تیره چهارلنگ را محمود صالح، موکوئی، کیومرثی و ممیوند می‌داند. این تفاوت نشان‌دهنده تحول در سازمان‌بندی ایلی در گذر زمان است.",
+  "sources": [
+    {"name_fa": "اسناد رسمی بریتانیا (Qatar Digital Library)", "name_en": "British Official Documents (Qatar Digital Library)"},
+    {"name_fa": "«تاریخ بختیاری» اثر سردار اسعد", "name_en": "Tarikh-e Bakhtiari by Sardar Asad"},
+    {"name_fa": "مقالات Gene R. Garthwaite", "name_en": "Articles by Gene R. Garthwaite"},
+    {"name_fa": "Jean-Pierre Digard, «Une épopée tribale en Iran»", "name_en": "Jean-Pierre Digard, Une épopée tribale en Iran"},
+    {"name_fa": "پایگاه‌های دانشگاهی ایران (SID, Ensani)", "name_en": "Iranian Academic Databases (SID, Ensani)"}
+  ],
+  "license": "CC-BY-4.0"
+}
+```
+
+۴. Commit کنید با پیام: data: add Bakhtiari tribal structure
+
+---
+
+🚀 گام ۲: افزودن بخش «ساختار ایلی» به سایت
+
+۱. فایل index.html را باز کنید و مداد ✏️ را بزنید.
+۲. با Ctrl + F عبارت <!-- پنجره مودال را جستجو کنید.
+۳. دقیقاً بالای آن، این کد را Paste کنید:
+
+```html
+  <!-- بخش ساختار ایلی بختیاری -->
+  <div class="container">
+    <h2 style="color: var(--deep); text-align: center; margin-top: 0;">🏛️ ساختار ایلی بختیاری</h2>
+    <p style="text-align: center; color: #666; font-size: 0.9rem;">از خانوار تا ایل — سلسله‌مراتب اجتماعی و تقسیمات طایفه‌ای</p>
+    <div style="text-align: right; line-height: 2; font-size: 1.05rem;">
+      
+      <h3 style="color: var(--mid); margin-top: 20px;">📊 سلسله‌مراتب</h3>
+      <p>سازمان اجتماعی بختیاری از کوچک‌ترین واحد (خانوار) تا بزرگ‌ترین واحد (ایل) به این ترتیب است:</p>
+      <div style="text-align: center; margin: 15px 0; padding: 15px; background: #f0fdf4; border-radius: 8px;">
+        <b>خانوار</b> ← <b>اولاد (کُربَو)</b> ← <b>تَش</b> ← <b>تیره</b> ← <b>طایفه</b> ← <b>باب</b> ← <b>شاخه</b> ← <b>ایل</b>
+      </div>
+
+      <table class="vocab-table" style="margin-top: 15px;">
+        <thead>
+          <tr>
+            <th>سطح</th>
+            <th>رهبری سنتی</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>خانوار</td><td>سرپرست خانواده</td></tr>
+          <tr><td>تیره</td><td style="font-weight: bold; color: var(--mid);">ریش‌سفید</td></tr>
+          <tr><td>طایفه</td><td style="font-weight: bold; color: var(--mid);">کدخدا</td></tr>
+          <tr><td>باب</td><td style="font-weight: bold; color: var(--mid);">کلانتر</td></tr>
+          <tr><td>شاخه / ایل</td><td style="font-weight: bold; color: var(--mid);">ایلخان</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="color: var(--mid); margin-top: 30px;">🌳 شاخه هفت‌لنگ (بزرگ‌ترین شاخه)</h3>
+      <p><b>چهار باب اصلی:</b></p>
+      <ul style="list-style-type: disc; padding-right: 20px;">
+        <li><b>بابادی:</b> طوایف گله، شهنی، گمار، ململی، مدملیل، نوروزی (تیره‌های نوروزی: ابراهیم‌وند، بامیروند، کمالوند)</li>
+        <li><b>بهداروند / بختیاروند:</b> طوایف چنگایی، آل جمالی، مشهدی مرداسی، عالی‌وند، بلیوند، منجزی</li>
+        <li><b>دورکی:</b> طوایف گندلی، موری، زراسوند، الاسوند، باباحمدی، اسپوند</li>
+        <li><b>دیناران:</b> یکی از چهار باب اصلی</li>
+      </ul>
+
+      <h3 style="color: var(--mid); margin-top: 30px;">🌳 شاخه چهارلنگ</h3>
+      <p><b>پنج باب اصلی:</b></p>
+      <ul style="list-style-type: disc; padding-right: 20px;">
+        <li><b>محمود صالح:</b> طوایف حیدر داوود (تیره‌ها: خوان، کتکی، اورش، آل داود، ممزایی)</li>
+        <li><b>کیانرسی / کیانارثی:</b> رقابت تاریخی با هفت‌لنگ</li>
+        <li><b>زلکی</b></li>
+        <li><b>ممیوند / میوند:</b> طایفه صالح</li>
+        <li><b>موگویی</b></li>
+      </ul>
+
+      <p style="margin-top: 20px; padding: 15px; background: #fffbeb; border-radius: 8px; border-right: 4px solid #f59e0b;">
+        <b>⚠ نکته تاریخی:</b> برخی منابع قدیمی‌تر به‌جای اصطلاح «باب» از «تیره» استفاده می‌کنند. سردار اسعد در «تاریخ بختیاری» چهار تیره هفت‌لنگ را دورکی، بابادی، بختیاروند و دنیارانی، و چهار تیره چهارلنگ را محمود صالح، موکوئی، کیومرثی و ممیوند می‌داند. این تفاوت نشان‌دهنده تحول در سازمان‌بندی ایلی در گذر زمان است.
+      </p>
+
+      <h3 style="color: var(--mid); margin-top: 20px;">📚 منابع کلیدی</h3>
+      <ul style="list-style-type: circle; padding-right: 20px; font-size: 0.95rem;">
+        <li>اسناد رسمی بریتانیا (Qatar Digital Library) — گزارش‌های دوره قاجار و پهلوی</li>
+        <li>«تاریخ بختیاری» اثر سردار اسعد</li>
+        <li>مقالات Gene R. Garthwaite (مرجع آکادمیک مطالعات بختیاری)</li>
+        <li>Jean-Pierre Digard, «Une épopée tribale en Iran» (انسان‌شناس فرانسوی)</li>
+        <li>پایگاه‌های دانشگاهی ایران (SID, Ensani)</li>
+      </ul>
+    </div>
+  </div>
+```
+
+۴. Commit کنید.
+
+---
+
+🚀 گام ۳: افزودن به فصل ۴ کتاب (bakhtiari-book.tex)
+
+در فصل ۴ (ساختار اجتماعی)، بعد از بخش «ساختار ایلی (تیره و تش)»، این بخش را اضافه کنید:
+
+```latex
+\subsection{سلسله‌مراتب کامل و تقسیمات طایفه‌ای}
+
+سازمان اجتماعی بختیاری از کوچک‌ترین واحد (خانوار) تا بزرگ‌ترین واحد (ایل) به این ترتیب است:
+\begin{center}
+\textbf{خانوار ← اولاد (کُربَو) ← تَش ← تیره ← طایفه ← باب ← شاخه ← ایل}
+\end{center}
+
+در رأس هر سطح، رهبری سنتی قرار دارد:
+\begin{itemize}
+    \item خانوار: سرپرست خانواده
+    \item تیره: ریش‌سفید
+    \item طایفه: کدخدا
+    \item باب: کلانتر
+    \item شاخه/ایل: ایلخان
+\end{itemize}
+
+\subsubsection{شاخه هفت‌لنگ (بزرگ‌ترین شاخه)}
+چهار باب اصلی دارد:
+\begin{enumerate}
+    \item \textbf{بابادی:} طوایف گله، شهنی، گمار، ململی، مدملیل، نوروزی (تیره‌های نوروزی: ابراهیم‌وند، بامیروند، کمالوند).
+    \item \textbf{بهداروند / بختیاروند:} طوایف چنگایی، آل جمالی، مشهدی مرداسی، عالی‌وند، بلیوند، منجزی.
+    \item \textbf{دورکی:} طوایف گندلی، موری، زراسوند، الاسوند، باباحمدی، اسپوند.
+    \item \textbf{دیناران:} یکی از چهار باب اصلی.
+\end{enumerate}
+
+\subsubsection{شاخه چهارلنگ}
+پنج باب اصلی دارد:
+\begin{enumerate}
+    \item \textbf{محمود صالح:} طوایف حیدر داوود (تیره‌ها: خوان، کتکی، اورش، آل داود، ممزایی).
+    \item \textbf{کیانرسی / کیانارثی:} رقابت تاریخی با هفت‌لنگ.
+    \item \textbf{زلکی}.
+    \item \textbf{ممیوند / میوند:} طایفه صالح.
+    \item \textbf{موگویی}.
+\end{enumerate}
+
+\begin{warnbox}
+\textbf{نکته تاریخی:} برخی منابع قدیمی‌تر به‌جای اصطلاح «باب» از «تیره» استفاده می‌کنند. سردار اسعد در «تاریخ بختیاری» چهار تیره هفت‌لنگ را دورکی، بابادی، بختیاروند و دنیارانی، و چهار تیره چهارلنگ را محمود صالح، موکوئی، کیومرثی و ممیوند می‌داند. این تفاوت نشان‌دهنده تحول در سازمان‌بندی ایلی در گذر زمان است.
+\end{warnbox}
+```
+
+---
+
+📌 ارزش علمی این بخش برای پرونده یونسکو:
+
+ویژگی چرا مهم است؟
+ارجاع به ۵ منبع معتبر از اسناد بریتانیا تا Garthwaite و Digard — اعتبار بین‌المللی
+اشاره به اختلاف روایت‌ها نشان‌دهنده دقت علمی و پرهیز از سطحی‌نگری
+سلسله‌مراتب کامل ۸ سطحی ثبت دقیق ساختار اجتماعی
+پشتوانه تاریخی اشاره به سردار اسعد و تحولات دوره قاجار
+
+---
+
+✅ خلاصه اقدامات
+
+# اقدام محل
+۱ ساخت data/social-structure/tribal-structure.json گیت‌هاب
+۲ افزودن بخش «ساختار ایلی» به index.html صفحه اصلی
+۳ افزودن بخش LaTeX به فصل ۴ bakhtiari-book.tex
+۴ کامپایل مجدد PDF Overleaf
+
+آیا این سه خروجی را در مخزن قرار می‌دهید؟ اگر در هر مرحله به مشکلی خوردید، بگویید. 🌿
+     
      /* Modal */
     
     
