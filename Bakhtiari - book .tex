@@ -1,1 +1,571 @@
 
+هه
+% !TEX program = xelatex
+% ============================================================
+%  فرهنگ جامع گویش بختیاری — نسخه کتاب (دوزبانه)
+%  Comprehensive Dictionary of the Bakhtiari Dialect — Book Edition
+%  Compile with XeLaTeX (twice, for TOC)
+% ============================================================
+\documentclass[11pt,a4paper,openany]{book}
+
+\usepackage[a4paper,margin=22mm,top=24mm,bottom=22mm]{geometry}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{titletoc}
+\usepackage[most]{tcolorbox}
+\usepackage{fontspec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[hidelinks]{hyperref}
+
+% --- xepersian باید آخرین بسته باشد ---
+\usepackage{xepersian}
+
+% ================= فونت‌ها =================
+\IfFontExistsTF{Vazirmatn}{
+  \settextfont[Scale=1.05]{Vazirmatn}
+}{
+  \IfFontExistsTF{XB Niloofar}{\settextfont[Scale=1.05]{XB Niloofar}}{\settextfont[Scale=1.05]{Nazli}}
+}
+\setlatintextfont{TeX Gyre Termes}
+
+\IfFontExistsTF{Charis SIL}{\newfontfamily\ipafont{Charis SIL}}{
+  \IfFontExistsTF{Doulos SIL}{\newfontfamily\ipafont{Doulos SIL}}{\newfontfamily\ipafont{DejaVu Serif}}
+}
+
+% ================= رنگ‌ها =================
+\definecolor{deepgreen}{HTML}{14532D}
+\definecolor{midgreen}{HTML}{166534}
+\definecolor{accentgreen}{HTML}{16A34A}
+\definecolor{notebg}{HTML}{F9FAFB}
+\definecolor{noteline}{HTML}{E5E7EB}
+\definecolor{warnbg}{HTML}{FFFBEB}
+\definecolor{warnline}{HTML}{FCD34D}
+\definecolor{warntext}{HTML}{78350F}
+
+% ================= سرصفحه و پاصفحه =================
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\small\color{midgreen}فرهنگ جامع گویش بختیاری}
+\fancyhead[L]{\small\color{midgreen}\leftmark}
+\fancyfoot[C]{\small\color{gray}\thepage\ / \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyfoot[C]{\small\color{gray}\thepage\ / \pageref{LastPage}}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+% ================= سبک فصل‌ها =================
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\color{deepgreen}}
+  {\filleft\large فصل \thechapter}
+  {1mm}
+  {\Huge\filright}
+  [\vspace{2mm}{\color{accentgreen}\titlerule[1.2pt]}]
+\titlespacing*{\chapter}{0pt}{-5mm}{10mm}
+
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{deepgreen}}{}{0pt}{}
+  [\vspace{1mm}{\color{accentgreen}\titlerule[0.8pt]}]
+\titlespacing*{\section}{0pt}{6mm}{2mm}
+
+% ================= جعبه‌ها =================
+\newtcolorbox{notebox}{
+  colback=notebg, colframe=noteline, boxrule=0.4pt,
+  arc=2mm, left=3mm, right=3mm, top=2mm, bottom=2mm, fontupper=\small
+}
+\newtcolorbox{warnbox}{
+  colback=warnbg, colframe=warnline, boxrule=0.4pt,
+  arc=2mm, left=3mm, right=3mm, top=2mm, bottom=2mm,
+  fontupper=\small\color{warntext}
+}
+
+% ================= تنظیمات عمومی =================
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2mm}
+\renewcommand{\arraystretch}{1.4}
+\setlist[itemize]{itemsep=0pt, topsep=1mm, parsep=0pt}
+
+\newcommand{\leaf}{\textcolor{midgreen}{\ensuremath{\ast}}}
+
+% سرتیتر دوزبانه برای بخش‌ها
+\newcommand{\bilingualhead}[2]{%
+  \textbf{\large\color{midgreen} #1}\par
+  \begin{latin}\textbf{\color{midgreen} #2}\end{latin}\vspace{1mm}%
+}
+
+% عنوان دوزبانه فصل
+\newcommand{\chapterbilingual}[2]{%
+  \chapter[#1]{#1\\[2mm]\large\begin{latin}\color{midgreen}#2\end{latin}\end}
+}
+
+% ================= فهرست مطالب =================
+\renewcommand{\contentsname}{فهرست مطالب}
+\titlecontents{chapter}[0pt]
+  {\addvspace{2mm}\bfseries}
+  {\thecontentslabel.\quad}{}
+  {\titlerule*[4pt]{.}\contentspage}
+\titlecontents{section}[6mm]
+  {\addvspace{0.5mm}}
+  {\thecontentslabel\quad}{}
+  {\titlerule*[4pt]{.}\contentspage}
+
+% ============================================================
+\begin{document}
+
+% =================== جلد ===================
+\begin{titlepage}
+\centering
+\vspace*{3cm}
+{\color{deepgreen}\Huge\bfseries فرهنگ جامع گویش بختیاری\par}
+\vspace{6mm}
+\begin{latin}{\color{midgreen}\Large\bfseries Comprehensive Dictionary of the Bakhtiari Dialect\par}\end{latin}
+\vspace{1.4cm}
+{\large نخستین پلتفرم دیجیتال جامع مستندسازی، حفظ و انتشار گویش بختیاری\par}
+\vspace{2mm}
+\begin{latin}{\small\color{gray} The first comprehensive digital platform for documenting, preserving and disseminating the Bakhtiari dialect\par}\end{latin}
+\vspace{2cm}
+\noindent\rule{\linewidth}{0.5pt}
+\vspace{3mm}
+{\color{midgreen}\Large\bfseries «صدای زاگرس، میراث فردا.» \leaf\par}
+\vspace{2mm}
+\begin{latin}{\color{midgreen}\normalsize\bfseries “Voice of the Zagros, Heritage of Tomorrow.”\par}\end{latin}
+\noindent\rule{\linewidth}{0.5pt}
+\vfill
+{\small\color{gray} نسخه [۱.۲] — [تاریخ]\par}
+\begin{latin}{\small\color{gray} Version [1.2] — [Date]\par}\end{latin}
+\end{titlepage}
+
+% =================== پیش‌گفتار ===================
+\frontmatter
+\chapter*{پیش‌گفتار}
+\addcontentsline{toc}{chapter}{پیش‌گفتار}
+\begin{latin}\large\bfseries\color{midgreen}Preface\end{latin}
+
+این کتاب، نسخه مرجع و دوزبانه «فرهنگ جامع گویش بختیاری» است و برای ارائه رسمی،
+بایگانی علمی و همکاری نهادی تدوین شده است. ساختار آن به‌گونه‌ای طراحی شده که هر
+فصل مستقل قابل ارجاع باشد و پیوست‌ها امکان بازبینی و صحت‌سنجی داده‌ها را فراهم کنند.
+
+\begin{latin}
+This volume is the bilingual reference edition of the \emph{Comprehensive Dictionary
+of the Bakhtiari Dialect}, prepared for official presentation, scientific archiving
+and institutional collaboration. Each chapter is designed to be cited independently,
+while the appendices support data review and verification.
+\end{latin}
+
+% =================== فهرست ===================
+\tableofcontents
+
+% =================== متن اصلی ===================
+\mainmatter
+
+% ---------------- فصل ۱ ----------------
+\chapterbilingual{معرفی پروژه}{Project Overview}
+
+«فرهنگ جامع گویش بختیاری» نخستین پلتفرم دیجیتال جامع برای مستندسازی، حفظ و انتشار
+گویش بختیاری است. این پروژه با همکاری ۱۹ گویشور بومی از بیش از ۹ منطقه، بیش از
+۲٬۳۶۵ مدخل واژگانی با آوانگاری \lr{IPA}، صرف افعال، فولکلور غنی (ضرب‌المثل، بیت و روایت)
+و آرشیو صوتی استاندارد \lr{ELAR} را در ۳۱ فصل و ۳ پیوست سازمان داده است.
+
+\begin{latin}
+The Comprehensive Dictionary of the Bakhtiari Dialect is the first comprehensive
+digital platform for documenting, preserving and disseminating the Bakhtiari
+dialect. Developed in collaboration with 19 native speakers from more than 9 regions,
+it organizes over 2,365 lexical entries with IPA transcription, verb conjugation,
+rich folklore (proverbs, verses and narratives) and an audio archive following the
+ELAR standard, across 31 chapters and 3 appendices.
+\end{latin}
+
+% ---------------- فصل ۲ ----------------
+\chapterbilingual{زیرساخت فنی}{Technical Infrastructure}
+
+\begin{itemize}
+  \item \lr{API} اختصاصی
+  \item پایگاه داده ۱۸ جدوله
+  \item هوش مصنوعی مبتنی بر \lr{RAG + LoRA}
+  \item \lr{PWA} و اپلیکیشن موبایل
+\end{itemize}
+
+\begin{latin}
+\begin{itemize}
+  \item Dedicated API
+  \item 18-table relational database
+  \item AI layer based on RAG + LoRA
+  \item Progressive Web App (PWA) and mobile application
+\end{itemize}
+\end{latin}
+
+% ---------------- فصل ۳ ----------------
+\chapterbilingual{استانداردهای علمی و بین‌المللی}{Scientific and International Standards}
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{5cm} X@{}}
+\toprule
+\textbf{استانداردها} & \lr{LMF}، \lr{TEI}، \lr{CLDF} \\
+\textbf{شناسه زبانی} & \lr{Glottolog bakh1245} و \lr{ISO 639-3 bqi} \\
+\textbf{مجوز انتشار} & \lr{CC-BY-4.0} \\
+\bottomrule
+\end{tabularx}
+
+🏔️ وجه تسمیه کوهرنگ
+سه دیدگاه مستند درباره ریشه نام «کوهرنگ»
+
+۱. دیدگاه عامیانه: «کوهِ رنگ‌ها»
+رایج‌ترین تفسیر این است که نام «کوهرنگ» به دلیل تنوع رنگ کوهستان‌ها در این منطقه انتخاب شده است. در فصل بهار، بخشی از کوه‌ها به دلیل پوشش برف سفید، بخشی به خاطر رویش گیاهان سبز، و بخشی دیگر به دلیل خاک و صخره‌ها به رنگ‌های قهوه‌ای و قرمز دیده می‌شوند. این ویژگی باعث شده این منطقه به «شهر کوه‌های رنگی» یا «شهر هزار رنگ» معروف شود.
+
+منابع: خبرگزاری مهر، ایسنا، ایکنا، سایت صنعت و توریسم
+
+۲. دیدگاه تاریخی: ریشه در نام «کَرنگ»
+برخی منابع پژوهشی و لغت‌نامه‌ها ریشه‌ای قدیمی‌تر را مطرح می‌کنند. بر اساس این نظر، «کوهرنگ» در اصل مخفف یا تغییریافته‌ی نام «کَرنگ» است. «کَرنگ» در قدیم نام بلوکی در کوه‌های بختیاری و همچنین نام شهری در کوهستان بختیاری بوده که به آن «وهشت هرمز» یا «بهشت هرمز» نیز می‌گفته‌اند. سپس نام رودخانه و کوه «کرنگ» از نام آن شهر گرفته شده و در نهایت به شکل «کوهرنگ» درآمده است.
+
+منابع: لغت‌نامه دهخدا (ذیل مدخل «کرنگ»)
+
+۳. دیدگاه زبانی: ترکیب «کوه + رنگ»
+برخی تحلیل‌های زبانی، نام «کوهرنگ» را ترکیبی از دو جزء «کوه» + «رنگ» می‌دانند. این دیدگاه با دیدگاه اول (کوهِ رنگ‌ها) همسو است، اما بر جنبه ساختار واژگانی نام تأکید دارد.
+
+نتیجه‌گیری: اگرچه هیچ‌کدام از این نظریه‌ها به‌طور قطعی اثبات نشده‌اند، اما دیدگاه «کوه‌های رنگی» بیشترین بازتاب را در منابع عمومی و گردشگری دارد، در حالی که دیدگاه مربوط به «کَرنگ» ریشه‌ای تاریخی‌تر را پیشنهاد می‌کند.
+\begin{table}[h]
+\centering
+\caption{مقایسه دیدگاه‌های وجه تسمیه کوهرنگ}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3cm} >{\raggedright\arraybackslash}p{4cm} X@{}}
+\toprule
+\textbf{دیدگاه} & \textbf{منبع} & \textbf{خلاصه} \\
+\midrule
+کوهِ رنگ‌ها & مهر، ایسنا، ایکنا & تنوع رنگ کوهستان در فصل بهار \\
+ریشه در «کَرنگ» & لغت‌نامه دهخدا & مخفف نام قدیمی «کرنگ» (بلوک بختیاری) \\
+ترکیب «کوه + رنگ» & تحلیل زبانی & ساختار واژگانی نام \\
+\bottomrule
+\end{tabularx}
+\end{table}
+% ---------------- فصل ۴ ----------------
+\chapterbilingual{خروجی‌ها و وضعیت پروژه}{Outputs and Project Status}
+
+\begin{itemize}
+  \item کتاب \lr{PDF} با محتوای جامع واژگانی و فولکلور
+  \item سایت آنلاین فعال پروژه
+  \item آرشیو صوتی استاندارد \lr{ELAR}
+  \item هدف بلندمدت: ثبت در فهرست میراث ناملموس یونسکو
+\end{itemize}
+
+\begin{latin}
+\begin{itemize}
+  \item PDF book with comprehensive lexical and folklore content
+  \item Active online project website
+  \item Audio archive compliant with the ELAR standard
+  \item Long-term goal: inscription on the UNESCO Intangible Cultural Heritage list
+\end{itemize}
+\end{latin}
+
+% ---------------- فصل ۵ ----------------
+\chapterbilingual{آخرین به‌روزرسانی پروژه}{Latest Project Update}
+
+\textbf{تاریخ:} [تاریخ] \hspace{5mm} \textbf{نسخه:} [۱.۲]
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{5cm} X@{}}
+\toprule
+\textbf{مدخل‌های واژگانی} & [۲٬۳۶۵] مدخل با آوانگاری \lr{IPA} \\
+\textbf{آرشیو صوتی \lr{ELAR}} & [تعداد] فایل — [درصد]٪ پیشرفت \\
+\textbf{فولکلور} & [تعداد] ضرب‌المثل، بیت و روایت \\
+\textbf{زیرساخت} & \lr{API} فعال، پایگاه داده ۱۸ جدوله، \lr{PWA} و اپ موبایل ([وضعیت]) \\
+\textbf{هوش مصنوعی} & \lr{RAG + LoRA} — [آزمایشی/عملیاتی] \\
+\textbf{ثبت یونسکو} & در حال آماده‌سازی پرونده \\
+\bottomrule
+\end{tabularx}
+
+\section{افزوده‌ها و گام‌های بعدی}
+\bilingualhead{}{Additions and Next Steps}
+
+\begin{itemize}
+  \item [افزودن مدخل‌ها و مناطق جدید]
+  \item [بهبود \lr{API}، جست‌وجو و اپ موبایل]
+  \item [بازبینی علمی و یکدست‌سازی آوانگاری]
+  \item [انتشار نسخه جدید \lr{PDF} تحت \lr{CC-BY-4.0}]
+\end{itemize}
+
+% ---------------- فصل ۶ ----------------
+\chapterbilingual{تصحیح و مستندسازی مدخل‌ها}{Entry Correction and Documentation}
+
+واژه‌های «دَرَک» و «دِلَک» در گویش بختیاری به معنای «فهمیدن و درک کردن» نیستند و هر یک
+معنای مستقل خود را دارند. معادل کارکردی «درک کردن» در بختیاری عبارت «دَسگیر آویدَن» است.
+
+\begin{latin}
+The words \emph{darak} and \emph{delak} do not mean “to understand” in the Bakhtiari
+dialect; each carries a distinct meaning. The functional equivalent of “to understand”
+in Bakhtiari is \emph{dasgir âvidan}.
+\end{latin}
+
+\section{مدخل‌های اصلاح‌شده}
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.2cm} X@{}}
+\toprule
+\textbf{دَرَک} \lr{(darak)} &
+{\ipafont /daˈrak/} — «چوب»، به‌ویژه چوب درخت بلوط.\newline
+کنایه: \textbf{بی‌دَرَک} {\ipafont /bi-daˈrak/} — فرد نپخته و کم‌تجربه؛ تشبیه به درختی که چوب محکم ندارد.
+\newline\smallskip
+\begin{latin}\small\itshape
+\emph{darak} — “wood”, especially oak wood. Idiomatic expression \emph{bi-darak}: an
+inexperienced, unripe person; likened to a tree lacking hard wood.
+\end{latin}
+\\
+\midrule
+\textbf{دِلَک} \lr{(delak)} &
+{\ipafont /deˈlak/} — ۱) سپر و محافظ ۲) تکیه‌گاه ۳) نوعی پوشاک محلی زنان بختیاری.
+\newline\smallskip
+\begin{latin}\small\itshape
+\emph{delak} — 1) shield / protector 2) support, prop 3) a type of traditional
+Bakhtiari women’s garment.
+\end{latin}
+\\
+\midrule
+\textbf{دَسگیر آویدَن} \lr{(dasgir âvidan)} &
+{\ipafont /dæsˈgir ɒːviˈdæn/} — «متوجه شدن، درک کردن».\newline
+مثال: «دَسگیرِت آوید؟» یعنی «متوجه شدی؟»
+\newline\smallskip
+\begin{latin}\small\itshape
+\emph{dasgir âvidan} — “to realize, to understand”. Example: \emph{dasgiret âvid?}
+— “Did you understand?”
+\end{latin}
+\\
+\bottomrule
+\end{tabularx}
+
+\begin{warnbox}
+\textbf{⚠ «دَرَک» و «دِلَک» هم‌ریخت‌های گمراه‌کننده (\lr{false friends}) با فارسی «درک» هستند
+و نباید در مدخل «فهمیدن» ثبت شوند.}\par\vspace{1mm}
+\begin{latin}
+\emph{darak} and \emph{delak} are false friends of Persian \emph{dark} (“understanding”)
+and must not be recorded under the sense “to understand”.
+\end{latin}
+\end{warnbox}
+
+\section{یادداشت مستندسازی}
+\begin{notebox}
+\textbf{شناسه اصلاح:} \lr{REV-}[شماره] — \textbf{تاریخ:} [تاریخ] — \textbf{نوع:} تصحیح معنایی، رفع هم‌ریختی — \textbf{وضعیت:} تأییدشده برای نسخه بعدی\par
+\textbf{منبع:} گویشور بومی، بازبین علمی — [نام یا کد گویشور]\par
+آوانگاری‌ها در انتظار تأیید نهایی بازبین \lr{IPA} است.\par\vspace{1mm}
+\begin{latin}
+\textbf{Documentation note.} Revision ID: REV-[شماره]; Date: [تاریخ]; Type: semantic
+correction, false-friend resolution; Status: approved for next release; Source: native
+speaker, scientific reviewer — [نام یا کد گویشور]. IPA transcriptions await final
+approval by the project’s IPA reviewer.
+\end{latin}
+\end{notebox}
+
+% ---------------- فصل ۷ ----------------
+\chapterbilingual{یادداشت فنی برای پایگاه داده}{Technical Note for the Database}
+
+در جدول \lr{\texttt{lexeme}} این سه مدخل جدا نگهداری شوند و در جدول
+\lr{\texttt{sense}} صفت \lr{\texttt{false\_friend=1}} ثبت شود. نمونه «دَسگیرِت آوید؟»
+در جدول \lr{\texttt{example}} با ارجاع به \lr{\texttt{source\_id}} گویشور درج گردد.
+در خروجی \lr{TEI} از \lr{\texttt{<note type="false-friend">}} استفاده شود.
+
+\begin{latin}
+In the \texttt{lexeme} table these three entries must be kept separate; in the
+\texttt{sense} table the flag \texttt{false\_friend=1} must be set. The example
+\emph{dasgiret âvid?} should be recorded in the \texttt{example} table with a
+reference to the speaker’s \texttt{source\_id}. In TEI output, use
+\texttt{<note type="false-friend">}.
+\end{latin}
+
+% ---------------- فصل ۳۳ ----------------
+\chapterbilingual{نتیجه‌گیری و چشم‌انداز آینده}{Conclusion and Future Outlook}
+
+\section{جمع‌بندی یافته‌ها}
+
+پروژه «فرهنگ جامع گویش بختیاری» با هدف مستندسازی جامع، علمی و دیجیتال این گویش کهن ایرانی آغاز شد و در نسخه ۲.۰ به بلوغی رسید که می‌توان آن را یک مرجع ملی و بین‌المللی دانست. یافته‌های کلیدی این پژوهش عبارت‌اند از:
+
+\begin{itemize}
+    \item \textbf{مستندسازی میدانی:} ۲۳ گویشور بومی از ۱۰+ منطقه در استان‌های چهارمحال و بختیاری، خوزستان، اصفهان و تهران، با تنوع شاخه ایلی (هفت‌لنگ و چهارلنگ)، جنسیت، سن (۱۴ تا ۸۰ سال) و تحصیلات.
+    \item \textbf{غنای واژگانی:} بیش از ۱٬۸۰۰ مدخل واژگانی در ۲۲ فایل تخصصی (شامل واژگان روزمره، پنج‌زبانه، احوالپرسی، افعال، بازی‌های بومی، ریشه‌شناسی، دیجیتال، حیوانات وحشی، ابزارآلات، کارهای روزمره، خوراکی‌ها، جنگ و صلح، شعر و بیت، پیکره کار، طب سنتی، ضرب‌المثل‌ها، وجه تسمیه کوهرنگ، آب و هوا، عبور از رودخانه و...).
+    \item \textbf{صرف افعال:} ۳۳ فعل پرکاربرد با بیش از ۱۶۲ صورت صرفی در سه زمان ماضی، مضارع و التزامی.
+    \item \textbf{فولکلور و ادبیات شفاهی:} ۵۰+ ضرب‌المثل مستند به منابع دانشگاهی (خسروی ۱۳۶۸؛ قنبری عدیوی ۱۳۸۱)، ۵ بیت مشهور با ارجاع به منابع (حسینی، پوره، خسروی)، و متن‌های فلسفی درباره کوچ (تیگ نوشت، فلسفه بهون، حماسه کوچ، سختی‌های کوچ، صفا و صمیمیت کوچ).
+    \item \textbf{تحلیل لهجه‌ای:} شناسایی سه گویش اصلی (شمالی/کوهرنگ، مرکزی/اردل و کیار، چهارلنگ/ایذه) و ترسیم ایزوگلوس‌های کلیدی مانند «گودن/گدن» و واژه اختصاصی «کتو» در چهارلنگ.
+    \item \textbf{قواعد آوایی:} شناسایی و مستندسازی قوانین تحول آوایی مانند تبدیل w به b، dw به d، و حذف h با کشش جبرانی.
+    \item \textbf{زیرساخت دیجیتال:} راه‌اندازی سایت تعاملی دوزبانه (فارسی/انگلیسی) با جست‌وجوی پنج‌زبانه، ۲۳+ دکمه فیلتر موضوعی، نقشه ایزوگلوس، و ابزار اعتبارسنجی JSON.
+    \item \textbf{استانداردهای علمی:} انطباق با LMF، TEI، CLDF، Glottolog (bakh1245)، ISO 639-3 (bqi) و ELAR.
+\end{itemize}
+
+\begin{latin}
+The Comprehensive Dictionary of the Bakhtiari Dialect was initiated with the goal of comprehensive, scientific, and digital documentation of this ancient Iranian dialect. Version 2.0 has reached a level of maturity that qualifies it as a national and international reference. Key findings include: 23 native speakers from 10+ regions; over 1,800 lexical entries in 22 specialized files; 33 verbs with 162+ conjugational forms; 50+ documented proverbs and 5 famous verses with academic citations; identification of three main dialect varieties and key isoglosses; documentation of phonological rules; and the establishment of a bilingual interactive website with five-language search and compliance with international standards (LMF, TEI, CLDF, Glottolog, ISO 639-3, ELAR).
+\end{latin}
+
+\section{پاسخ به سؤالات پژوهش}
+
+\subsection{تنوع آوایی، واژگانی و صرفی گویش بختیاری چگونه است؟}
+داده‌های ۲۳ گویشور نشان می‌دهد که گویش بختیاری یک «زبان یکدست» نیست، بلکه مجموعه‌ای از گونه‌های زنده در قالب یک پیوستار گویشی است. سه گویش اصلی شناسایی شد: شمالی (کوهرنگ)، مرکزی (اردل/کیار) و چهارلنگ (ایذه). تفاوت‌های شاخص در واژه‌هایی مانند «گفتن» (گودن/گدن/واتن/گوهدن)، «سگ» (سی/سگ/کتو) و «آمدن» (اویدن/اودن/ویدن) دیده می‌شود.
+
+\subsection{چگونه می‌توان این تنوع را در قالب یک پایگاه داده استاندارد سازمان داد؟}
+با استفاده از استانداردهای LMF برای مدل‌سازی داده‌های واژگانی، TEI برای رمزگذاری متون، CLDF برای قالب داده‌های بینازبانی، Glottolog برای شناسه زبانی، ISO 639-3 برای کد زبان، و ELAR برای آرشیو صوتی. داده‌ها در قالب JSON سازمان‌دهی و در یک سایت تعاملی منتشر شدند.
+
+\subsection{چه عواملی باعث گسست انتقال بین‌نسلی گویش شده‌اند؟}
+پنج عامل اصلی شناسایی شد: سلطه زبان معیار در نظام آموزشی، شهرنشینی و گسست از بستر سنتی، کاهش منزلت اجتماعی و احساس شرم زبانی، رسانه و فقدان منابع مکتوب، و چرخه معیوب قطع انتقال بین‌نسلی. داده‌ها نشان می‌دهد که گویشوران شهری (مانند SPK-01) گویش را به فرزندان خود منتقل نمی‌کنند، در حالی که گویشوران روستایی (مانند SPK-02 تا SPK-14) تسلط «عالی» دارند.
+
+\subsection{چگونه می‌توان داده‌های زبانی را در سطح بین‌المللی منتشر کرد؟}
+از طریق انتشار تحت مجوز CC-BY-4.0، آماده‌سازی پرونده ICH-02 برای ثبت در فهرست میراث ناملموس یونسکو، ایجاد آرشیو صوتی استاندارد ELAR، و همکاری با نهادهای علمی بین‌المللی مانند دانشگاه کمبریج (پژوهش‌های Taheri-Ardali, Borjian & Anonby).
+
+\section{محدودیت‌های پژوهش}
+
+\begin{itemize}
+    \item \textbf{نمونه محدود:} اگرچه ۲۳ گویشور از تنوع جغرافیایی و اجتماعی خوبی برخوردارند، اما نماینده کل گویشوران بختیاری نیستند. تعمیم‌پذیری یافته‌ها نیازمند گسترش نمونه است.
+    \item \textbf{عدم دسترسی به متن کامل منابع:} متن کامل کتاب «امثال و حکم بختیاری» (۴۳۰۰ مثل) در دسترس نبود و تنها گزیده‌ای از ضرب‌المثل‌های مستند در مقالات دانشگاهی ثبت شد.
+    \item \textbf{آرشیو صوتی ناقص:} اگرچه برخی گویشوران با صوت ضبط شده‌اند، اما آرشیو صوتی استاندارد ELAR هنوز کامل نشده است.
+    \item \textbf{آوانگاری در انتظار بازبینی:} آوانگاری‌ها توسط بازبین IPA نهایی نشده‌اند.
+    \item \textbf{عدم دسترسی به برخی منابع خارجی:} برخی منابع دانشگاهی بین‌المللی در دسترس نبوده‌اند.
+\end{itemize}
+
+\section{توصیه‌ها}
+
+\begin{enumerate}
+    \item \textbf{ثبت در یونسکو:} تکمیل پرونده ICH-02 و ارائه آن به کمیسیون ملی یونسکو در ایران.
+    \item \textbf{آموزش:} گنجاندن گویش بختیاری در برنامه‌های آموزشی مناطق بختیاری‌نشین.
+    \item \textbf{آرشیو صوتی:} ضبط و آرشیو منظم داده‌های صوتی گویشوران با استاندارد ELAR.
+    \item \textbf{رسانه:} ترویج استفاده از گویش در رسانه‌های محلی (صدا و سیما، شبکه‌های اجتماعی).
+    \item \textbf{پژوهش:} حمایت از پژوهش‌های مشابه برای سایر گویش‌های ایرانی (لری، لکی، کهگیلویه‌ای).
+    \item \textbf{همکاری بین‌المللی:} ارتباط با نهادهای علمی جهانی (مانند دانشگاه کمبریج، SOAS، MPI) برای تبادل داده و تجربه.
+\end{enumerate}
+
+\section{چشم‌انداز آینده}
+
+\subsection{گسترش نمونه}
+مستندسازی ۱۰۰+ گویشور از مناطق مختلف برای پوشش کامل‌تر تنوع گویشی.
+
+\subsection{آرشیو صوتی ELAR}
+ضبط، فراداده‌گذاری و آرشیو منظم داده‌های صوتی در آرشیو بین‌المللی ELAR.
+
+\subsection{تحلیل آکوستیک}
+تحلیل آوایی با نرم‌افزار Praat برای مستندسازی دقیق‌تر واکه‌ها و همخوان‌ها.
+
+\subsection{مقایسه با گویش‌های همسایه}
+پژوهش تطبیقی با گویش‌های لری، لکی و کهگیلویه‌ای برای روشن‌تر شدن پیوندهای تاریخی.
+
+\subsection{پرونده یونسکو}
+تکمیل و ارائه پرونده ICH-02 به یونسکو برای ثبت گویش بختیاری در فهرست میراث ناملموس.
+
+\subsection{آموزش و ترویج}
+تولید محتوای آموزشی (کتاب، ویدیو، اپلیکیشن) برای آموزش گویش به نسل جوان.
+
+\begin{notebox}
+\textbf{سخن پایانی:} پروژه «فرهنگ جامع گویش بختیاری» نشان داد که مستندسازی زبانی، تنها یک کار علمی نیست، بلکه یک \textbf{تعهد اخلاقی} به نسل‌های آینده است. هر واژه‌ای که ثبت می‌شود، یک پنجره به تاریخ باز می‌کند و هر واژه‌ای که فراموش می‌شود، یک پنجره به روی گذشته می‌بندد. امید است این پروژه، گامی هرچند کوچک در جهت حفظ این میراث گران‌بها باشد.
+\end{notebox}
+
+\begin{center}
+\textbf{«از میراث گذشتگان تا میراث دیجیتال جهانی.»} \leaf
+\end{center}
+
+\begin{latin}
+\textbf{Final Word:} The Comprehensive Dictionary of the Bakhtiari Dialect has demonstrated that language documentation is not merely a scientific endeavor, but a moral commitment to future generations. Every documented word opens a window to history, and every forgotten word closes one. May this project be a small step toward preserving this precious heritage.
+
+\textit{“From the Heritage of the Past to the Digital Heritage of the World.”}
+\end{latin}
+% =================== پیوست‌ها ===================
+\appendix
+\chapterbilingual{پیوست الف — گزارش بازبینی}{Appendix A — Revision Log}
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2cm} p{2.2cm} X p{3cm}@{}}
+\toprule
+\textbf{شناسه} & \textbf{تاریخ} & \textbf{شرح اصلاح} & \textbf{وضعیت} \\
+\midrule
+\lr{REV-001} & [تاریخ] & تصحیح معنای «دَرَک» و «دِلَک»؛ ثبت «دَسگیر آویدَن» به‌عنوان معادل «درک کردن» & تأییدشده \\
+\lr{REV-002} & [تاریخ] & [افزودن/تصحیح مدخل] & [وضعیت] \\
+\lr{REV-003} & [تاریخ] & [افزودن/تصحیح مدخل] & [وضعیت] \\
+\bottomrule
+\end{tabularx}
+
+\chapterbilingual{پیوست ب — سیاهه بازبینی آوانگاری}{Appendix B — IPA Review Checklist}
+
+\begin{itemize}
+  \item تأیید نهایی نمادهای \lr{IPA} برای مدخل‌های اصلاح‌شده
+  \item یکدست‌سازی محل تکیه (\lr{ˈ}) و طول واکه (\lr{ː})
+  \item بررسی هم‌خوانی با جدول آوانگاری مرجع پروژه
+  \item ثبت تأییدیه بازبین \lr{IPA} در جدول \lr{\texttt{revision}}
+  \item تطبیق با استانداردهای \lr{TEI} و \lr{CLDF}
+\end{itemize}
+
+\chapterbilingual{پیوست ج — هم‌ریخت‌های گمراه‌کننده}{Appendix C — False Friends}
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3cm} >{\raggedright\arraybackslash}p{3.5cm} X@{}}
+\toprule
+\textbf{بختیاری} & \textbf{فارسی مشابه} & \textbf{هشدار} \\
+\midrule
+دَرَک \lr{(darak)} & درک (فهم) & معنای «فهمیدن» ندارد؛ «چوب بلوط» \\
+دِلَک \lr{(delak)} & درک (فهم) & معنای «فهمیدن» ندارد؛ «سپر/پوشاک» \\
+\bottomrule
+\end{tabularx}
+
+\vfill
+\begin{center}\small\color{gray}
+\begin{latin}.”\end{latin}
+\end{center}
+hhbabadi-arch
+bakhtiarian---dialect
+Repository navigation
+Code
+Issues
+Pull requests
+1
+ (1)
+hhbabadi-arch
+bakhtiarian---dialect
+Public
+About
+
+comprehensive dictionary of bakhtiarian - dialect
+
+Resources
+Readme
+
+Cite this repository
+Activity
+Stars
+0 stars
+Watchers
+0 watching
+Forks
+0 forks
+Your main branch isn't protected
+Protect this branch from force pushing or deletion, or require status checks before merging. View documentation.
+hhbabadi-arch
+hhbabadi-arch
+4 minutes ago
+Name	
+Ap/Routes
+last week
+Api
+last week
+Bakhtiari - book.tex:
+2 days ago
+Ci
+last week
+Data
+12 hours ago
+Dics
+5 days ago
+Doc
+5 days ago
+Docs
+last week
+Docs
+yesterday
+Entry
+last week
+Repository files navigation
+README
+«از میراث گذشتگان تا میراث دیجیتال جهانی.»
+
+
+
+7.4%
+Shell
+6%
+METAFONT
+0.7%
+Other
+0.5%
+
+\end{document}
