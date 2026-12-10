@@ -228,6 +228,19 @@ long-term goal is inscription on the UNESCO Intangible Cultural Heritage list
 \section{وجه تسمیه واژه «لر»}
 واژه «لر» در منابع کهن به شکل «لور» ضبط شده و از قرن چهارم هجری به بعد در آثار جغرافی‌نگاران دیده می‌شود. نظریه‌های اصلی عبارتند از: نام مکان (لور)، نیای نام‌گذار (لهراسب)، و ریشه‌شناسی زبانی (دامدار).
 
+\begin{table}[h]
+\centering
+\caption{مقایسه دیدگاه‌های وجه تسمیه کوهرنگ}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3cm} >{\raggedright\arraybackslash}p{4cm} X@{}}
+\toprule
+\textbf{دیدگاه} & \textbf{منبع} & \textbf{خلاصه} \\
+\midrule
+کوهِ رنگ‌ها & مهر، ایسنا، ایکنا & تنوع رنگ کوهستان در فصل بهار \\
+ریشه در «کَرنگ» & لغت‌نامه دهخدا & مخفف نام قدیمی «کرنگ» (بلوک بختیاری) \\
+ترکیب «کوه + رنگ» & تحلیل زبانی & ساختار واژگانی نام \\
+\bottomrule
+\end{tabularx}
+\end{table}
 % ---------------- فصل ۴ ----------------
 \chapterbilingual{ساختار اجتماعی و فرهنگی}{Social and Cultural Structure}
 
