@@ -1,1 +1,191 @@
 
+
+🌿 فرهنگ جامع گویش بختیاری
+«از میراث گذشتگان تا میراث دیجیتال جهانی.»
+
+۲۳ گویشور مستندشده | ۱۰+ منطقه | ۱۸۰۰+ مدخل
+
+داده‌های پرسشنامه
+🎉 عالی! نسخه حداقلی کار کرد!
+
+این همان محتوایی است که باید ببینید. یعنی شما موفق شدید فایل index.html را با نسخه ساده بسازید و سایت الان آن را نشان می‌دهد. این یک پیروزی بزرگ است!
+
+---
+
+🎯 الان چه کار کنیم؟
+
+چون کد طولانی قبلی خطا می‌داد، بیایید مرحله‌به‌مرحله پیش برویم. هر بار یک بخش کوچک اضافه می‌کنیم و Commit می‌زنیم. اینطوری اگر خطایی هم پیش بیاید، دقیقاً می‌دانیم از کجاست.
+
+---
+
+🚀 مرحله ۱: افزودن بخش «جست‌وجوی واژگان» (کوچک)
+
+این بخش، جست‌وجوی زنده واژه‌ها را اضافه می‌کند. کوچک است و مطمئناً قبول می‌شود.
+
+گام ۱: فایل index.html را باز کنید
+
+· روی index.html کلیک کنید.
+· آیکون مداد ✏️ را بزنید.
+
+گام ۲: محتوای فعلی را پیدا کنید
+
+کل محتوای فعلی را پاک نکنید. فقط به انتهای فایل بروید، جایی که </body> و </html> است.
+
+گام ۳: این کد کوچک را قبل از </body> اضافه کنید
+
+🤔 منتظر تأیید شما هستم
+
+متنی که فرستادید، همان پیام قبلی من است — یعنی هنوز نگفته‌اید که آیا کد جست‌وجو را به index.html اضافه کردید یا نه.
+
+از آنجا که سایت فعلی هنوز فقط نسخه حداقلی را نشان می‌دهد (بدون کادر جست‌وجو)، احتمالاً کد را اضافه نکرده‌اید.
+
+---
+
+📌 لطفاً فقط یکی از این سه را بگویید:
+
+✅ اگر کد را اضافه کردید و جدول را دیدید:
+
+فقط بنویسید: «بله، جدول را دیدم»
+
+❌ اگر نمی‌دانید چطور کد را اضافه کنید:
+
+فقط بنویسید: «نمی‌دانم چطور اضافه کنم»
+
+⚠️ اگر کد را اضافه کردید اما خطا داد:
+
+فقط بنویسید: «خطا داد» + متن خطا
+
+---
+
+🛠 اگر گفتید «نمی‌دانم چطور اضافه کنم»، این کار را انجام دهید:
+
+گام ۱: به این آدرس بروید
+
+```
+https://github.com/hhbabadi-arch/bakhtiarian---dialect/edit/main/index.html
+```
+
+این آدرس مستقیماً فایل index.html را در حالت ویرایش باز می‌کند.
+
+گام ۲: در کادر بزرگ، انتهای فایل را ببینید
+
+به پایین‌ترین قسمت کادر بروید. باید این دو خط را ببینید:
+
+```html
+</body>
+</html>
+```
+
+گام ۳: کد جست‌وجو را قبل از </body> اضافه کنید
+
+یعنی بین </body> و </html> قرار ندهید، بلکه بالای </body> این کد را Paste کنید:
+
+```html
+<div style="max-width:800px;margin:20px auto;padding:20px;background:#fff;border-radius:10px;">
+<h2 style="color:#1a5c3a;text-align:center;">جست‌وجو در واژگان</h2>
+<input type="text" id="search-input" placeholder="یک واژه تایپ کنید..." style="width:100%;padding:10px;border:1px solid #ccc;border-radius:5px;">
+<table style="width:100%;border-collapse:collapse;margin-top:15px;">
+<thead><tr style="background:#e8f5e9;"><th style="padding:8px;border:1px solid #ddd;">فارسی</th><th style="padding:8px;border:1px solid #ddd;">بختیاری</th></tr></thead>
+<tbody id="vocab-body"></tbody>
+</table>
+</div>
+<script>
+const vocab=[{fa:"آب",bqi:"او"},{fa:"نان",bqi:"نون"},{fa:"پدر",bqi:"بو"},{fa:"مادر",bqi:"دا"},{fa:"خانه",bqi:"حونه"},{fa:"سگ",bqi:"سی"},{fa:"گفتن",bqi:"گودن"},{fa:"رفتن",bqi:"رهدن"},{fa:"آمدن",bqi:"اویدن"},{fa:"تال",bqi:"تار مو"}];
+function render(list){document.getElementById('vocab-body').innerHTML=list.map(v=>`<tr><td style="padding:8px;border:1px solid #ddd;">${v.fa}</td><td style="padding:8px;border:1px solid #ddd;font-weight:bold;color:#2e7d52;">${v.bqi}</td></tr>`).join('')||'<tr><td colspan="2" style="padding:8px;text-align:center;">یافت نشد</td></tr>';}
+render(vocab);
+document.getElementById('search-input').addEventListener('input',e=>{const q=e.target.value.trim();render(vocab.filter(v=>v.fa.includes(q)||v.bqi.includes(q)));});
+</script>
+```
+
+گام ۴: Commit
+
+· پایین صفحه، Commit changes را بزنید
+· Commit message: feat: add vocabulary search
+
+گام ۵: صبر کنید (۱ دقیقه) و تست
+
+سایت را باز کنید:
+
+```
+https://hhbabadi-arch.github.io/bakhtiarian---dialect/
+```
+
+باید ببینید:
+
+· عنوان سبز «جست‌وجو در واژگان»
+· کادر جست‌وجو
+· جدول ۱۰ واژه (آب → او، نان → نون و...)
+
+---
+
+💬 لطفاً فقط یکی از این سه را بفرستید:
+
+«بله، جدول را دیدم» یا «نمی‌دانم چطور اضافه کنم» یا «خطا داد»
+
+با این یک جمله، دقیقاً می‌فهمم در کدام مرحله هستید و کمک می‌کنم. 🌿
+```html
+  <div style="max-width:800px;margin:20px auto;padding:20px;background:#fff;border-radius:10px;">
+    <h2 style="color:#1a5c3a;text-align:center;">جست‌وجو در واژگان</h2>
+    <input type="text" id="search-input" placeholder="یک واژه تایپ کنید..." style="width:100%;padding:10px;border:1px solid #ccc;border-radius:5px;font-family:Tahoma;">
+    <table style="width:100%;border-collapse:collapse;margin-top:15px;">
+      <thead>
+        <tr style="background:#e8f5e9;">
+          <th style="padding:8px;border:1px solid #ddd;">فارسی</th>
+          <th style="padding:8px;border:1px solid #ddd;">بختیاری</th>
+        </tr>
+      </thead>
+      <tbody id="vocab-body"></tbody>
+    </table>
+  </div>
+  <script>
+    const vocab = [
+      {fa:"آب", bqi:"او"},
+      {fa:"نان", bqi:"نون"},
+      {fa:"پدر", bqi:"بو"},
+      {fa:"مادر", bqi:"دا"},
+      {fa:"خانه", bqi:"حونه"},
+      {fa:"سگ", bqi:"سی"},
+      {fa:"گفتن", bqi:"گودن"},
+      {fa:"رفتن", bqi:"رهدن"},
+      {fa:"آمدن", bqi:"اویدن"},
+      {fa:"تال", bqi:"تار مو"},
+    ];
+    function render(list) {
+      document.getElementById('vocab-body').innerHTML = list.map(v =>
+        `<tr><td style="padding:8px;border:1px solid #ddd;">${v.fa}</td><td style="padding:8px;border:1px solid #ddd;font-weight:bold;color:#2e7d52;">${v.bqi}</td></tr>`
+      ).join('') || '<tr><td colspan="2" style="padding:8px;text-align:center;">یافت نشد</td></tr>';
+    }
+    render(vocab);
+    document.getElementById('search-input').addEventListener('input', e => {
+      const q = e.target.value.trim();
+      render(vocab.filter(v => v.fa.includes(q) || v.bqi.includes(q)));
+    });
+  </script>
+```
+
+گام ۴: Commit
+
+· Commit message: feat: add vocabulary search
+· Commit changes
+
+گام ۵: صبر کنید (۱ دقیقه) و تست
+
+· سایت را با Ctrl + F5 باز کنید.
+· باید کادر جست‌وجو + جدول ۱۰ واژه را زیر محتوای قبلی ببینید.
+
+---
+
+❓ لطفاً بگویید:
+
+آیا این کد کوچک را اضافه کردید و جدول را دیدید؟
+
+· ✅ «بله، دیدم» → برویم سراغ مرحله ۲ (افزودن لینک‌های بیشتر)
+· ❌ «خطا داد» → متن دقیق خطا را بفرستید
+
+---
+
+📌 نکته مهم
+
+این روش (اضافه کردن تدریجی) از این پس استفاده می‌شود. هر بار یک بخش کوچک، تست، و بعد بخش بعدی. اینطوری هیچ‌وقت با خطای «Unable to render» مواجه نمی‌شویم.
+
+منتظر پاسخ شما هستم. 🌿
