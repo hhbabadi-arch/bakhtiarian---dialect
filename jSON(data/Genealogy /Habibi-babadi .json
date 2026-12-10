@@ -1,1 +1,23 @@
 
+{
+  "family": "حبیبی بابادی",
+  "tribe": "بابادی",
+  "branch": "هفت‌لنگ",
+  "lineage_depth": 11,
+  "direct_line": [
+    {"generation": 1, "name": "آور"},
+    {"generation": 2, "name": "عالی‌انور بابادی", "father": "آور"},
+    {"generation": 3, "name": "تقی", "father": "عالی‌انور"},
+    {"generation": 4, "name": "محمد", "father": "تقی"},
+    {"generation": 5, "name": "احمد", "father": "محمد"},
+    {"generation": 6, "name": "حبیب", "father": "احمد"},
+    {"generation": 7, "name": "کربلایی قربان", "father": "حبیب"},
+    {"generation": 8, "name": "نبی‌الله", "father": "کربلایی قربان"},
+    {"generation": 9, "name": "عین‌الله", "father": "نبی‌الله"},
+    {"generation": 10, "name": "مشهدی سیف‌الله", "father": "عین‌الله"},
+    {"generation": 11, "name": "حمیدرضا", "father": "مشهدی سیف‌الله"}
+  ],
+  "siblings_of_founder": ["شکرالله", "ملا", "صمد", "حمد", "علیرضا", "حبیب", "فرهاد"],
+  "source": "حافظه شفاهی خانواده؛ ثبت‌شده توسط حمیدرضا حبیبی بابادی",
+  "note": "این شجره‌نامه تا ۱۱ نسل در حافظه جمعی خانواده حفظ شده است."
+}
