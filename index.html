@@ -43,7 +43,98 @@ https://github.com/hhbabadi-arch/bakhtiarian---dialect/edit/main/index.html
 
 به پایین‌ترین قسمت کادر بروید. باید این دو خط را ببینید:
 
+```html🎉 عالی! ۵۰ واژه اضافه شد
+
+حالا بیایید مرحله ۳: افزودن بخش گویشوران را انجام دهیم.
+
+این بخش، کارت‌های ۲۳ گویشور را در سایت نمایش می‌دهد.
+
+---
+
+🚀 مرحله ۳: افزودن بخش گویشوران
+
+گام ۱: فایل index.html را باز کنید
+
+```
+https://github.com/hhbabadi-arch/bakhtiarian---dialect/edit/main/index.html
+```
+
+گام ۲: به انتهای فایل بروید
+
+قبل از </body>، این کد را اضافه کنید (به عنوان یک بخش جدید، بعد از بخش جست‌وجو):
+
 ```html
+<div style="max-width:900px;margin:20px auto;padding:20px;background:#fff;border-radius:10px;">
+  <h2 style="color:#1a5c3a;text-align:center;">گویشوران مستندشده</h2>
+  <div id="speakers-list" style="display:flex;flex-wrap:wrap;gap:15px;justify-content:center;margin-top:20px;"></div>
+</div>
+<script>
+const speakerFiles = [
+  'data/speakers/SPK-01-Farhad.json', 'data/speakers/SPK-02-Sajjad.json',
+  'data/speakers/SPK-03-Soghra.json', 'data/speakers/SPK-04-Sanaz.json',
+  'data/speakers/SPK-05-Mehdi.json', 'data/speakers/SPK-06-Anonymous.json',
+  'data/speakers/SPK-07-Abbas.json', 'data/speakers/SPK-08-Loghman.json',
+  'data/speakers/SPK-09-Hajtemorad.json', 'data/speakers/SPK-10-Bahman.json',
+  'data/speakers/SPK-11-Fariborz.json', 'data/speakers/SPK-12-Dariush.json',
+  'data/speakers/SPK-13-Manouchehr.json', 'data/speakers/SPK-14-Mohsen.json',
+  'data/speakers/SPK-15-Jamshid.json', 'data/speakers/SPK-16-Manizheh.json',
+  'data/speakers/SPK-17-Ramin.json', 'data/speakers/SPK-18-Iraj.json',
+  'data/speakers/SPK-19-Qorbanali.json', 'data/speakers/SPK-20-Qasem.json',
+  'data/speakers/SPK-21-Nader.json', 'data/speakers/SPK-22-Unknown.json',
+  'data/speakers/SPK-24-Mahnaz-Taheri.json'
+];
+
+async function loadSpeakers() {
+  const container = document.getElementById('speakers-list');
+  let count = 0;
+  for (const file of speakerFiles) {
+    try {
+      const res = await fetch(file);
+      if (!res.ok) continue;
+      const data = await res.json();
+      count++;
+      const card = document.createElement('div');
+      card.style.cssText = "background:#f4f9f6;border:1px solid #c8e6c9;border-radius:8px;padding:15px;width:200px;text-align:right;";
+      card.innerHTML = `
+        <h3 style="margin:0 0 10px;color:#1a5c3a;font-size:1.05rem;">${data.name || 'نامشخص'}</h3>
+        <p style="margin:5px 0;font-size:0.9rem;"><b>کد:</b> ${data.speaker_id || '-'}</p>
+        <p style="margin:5px 0;font-size:0.9rem;"><b>جنسیت:</b> ${data.personal && data.personal.gender === 'male' ? 'مرد' : (data.personal && data.personal.gender === 'female' ? 'زن' : '-')}</p>
+        <p style="margin:5px 0;font-size:0.9rem;"><b>وضعیت:</b> ${data.status === 'complete' ? 'تکمیل‌شده ✅' : 'در حال انجام'}</p>
+      `;
+      container.appendChild(card);
+    } catch (e) { console.warn(file, e); }
+  }
+  if (count === 0) {
+    container.innerHTML = '<p style="text-align:center;color:#999;">داده‌های گویشوران در دسترس نیست.</p>';
+  }
+}
+loadSpeakers();
+</script>
+```
+
+گام ۳: Commit
+
+· Commit message: feat: add speaker cards (23 speakers)
+· Commit changes را بزنید
+
+گام ۴: صبر (۱ دقیقه) و تست
+
+سایت را با Ctrl + F5 باز کنید.
+
+باید ببینید:
+
+· بخش «گویشوران مستندشده»
+· ۲۳ کارت با نام هر گویشور (فرهاد، سجاد، صغری، ...)
+
+---
+
+❓ لطفاً فقط یکی از این دو را بفرستید:
+
+۱. «بله، ۲۳ کارت را دیدم» → برویم سراغ مرحله ۴ (افزودن لینک‌های سلسله‌نسب و نقشه)
+۲. «خطا داد» → متن دقیق خطا را بفرستید
+
+منتظر پاسخ شما هستم. 🌿
+
 </body>
 </html>
 ```
