@@ -83,7 +83,107 @@ const speakerFiles = [
   'data/speakers/SPK-21-Nader.json', 'data/speakers/SPK-22-Unknown.json',
   'data/speakers/SPK-24-Mahnaz-Taheri.json'
 ];
+🎨 افزودن بخش‌های فرهنگی به سایت (مرحله‌به‌مرحله)
 
+بیایید بخش‌های فرهنگی ارزشمند را یکی‌یکی به سایت اضافه کنیم. هر بار یک بخش کوچک، تست، و بعد بخش بعدی.
+
+---
+
+🚀 مرحله ۱: بخش «ساختار ایلی بختیاری»
+
+گام ۱: فایل index.html را باز کنید
+
+```
+https://github.com/hhbabadi-arch/bakhtiarian---dialect/edit/main/index.html
+```
+
+گام ۲: به انتهای فایل بروید
+
+قبل از </body> (بعد از بخش گویشوران که قبلاً اضافه کردیم)، این کد را اضافه کنید:
+
+```html
+<div style="max-width:900px;margin:20px auto;padding:25px;background:#fff;border-radius:10px;">
+  <h2 style="color:#1a5c3a;text-align:center;">🏛️ ساختار ایلی بختیاری</h2>
+  <p style="text-align:center;color:#666;font-size:0.9rem;">از خانوار تا ایل — سلسله‌مراتب اجتماعی</p>
+
+  <div style="text-align:center;margin:20px 0;padding:15px;background:#f0fdf4;border-radius:8px;font-size:1.05rem;">
+    <b>خانوار</b> ← <b>اولاد (کُربَو)</b> ← <b>تَش</b> ← <b>تیره</b> ← <b>طایفه</b> ← <b>باب</b> ← <b>شاخه</b> ← <b>ایل</b>
+  </div>
+
+  <table style="width:100%;border-collapse:collapse;margin-top:15px;">
+    <thead>
+      <tr style="background:#e8f5e9;">
+        <th style="padding:10px;border:1px solid #ddd;text-align:right;">سطح</th>
+        <th style="padding:10px;border:1px solid #ddd;text-align:right;">رهبری سنتی</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td style="padding:8px;border:1px solid #ddd;">خانوار</td><td style="padding:8px;border:1px solid #ddd;">سرپرست خانواده</td></tr>
+      <tr><td style="padding:8px;border:1px solid #ddd;">تیره</td><td style="padding:8px;border:1px solid #ddd;font-weight:bold;color:#2e7d52;">ریش‌سفید</td></tr>
+      <tr><td style="padding:8px;border:1px solid #ddd;">طایفه</td><td style="padding:8px;border:1px solid #ddd;font-weight:bold;color:#2e7d52;">کدخدا</td></tr>
+      <tr><td style="padding:8px;border:1px solid #ddd;">باب</td><td style="padding:8px;border:1px solid #ddd;font-weight:bold;color:#2e7d52;">کلانتر</td></tr>
+      <tr><td style="padding:8px;border:1px solid #ddd;">شاخه / ایل</td><td style="padding:8px;border:1px solid #ddd;font-weight:bold;color:#2e7d52;">ایلخان</td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="color:#2e7d52;margin-top:25px;">🌳 شاخه هفت‌لنگ (بزرگ‌ترین شاخه)</h3>
+  <p><b>چهار باب اصلی:</b></p>
+  <ul style="padding-right:20px;line-height:2;">
+    <li><b>بابادی:</b> طوایف گله، شهنی، گمار، ململی، مدملیل، نوروزی</li>
+    <li><b>بهداروند / بختیاروند:</b> طوایف چنگایی، آل جمالی، مشهدی مرداسی، عالی‌وند، بلیوند، منجزی</li>
+    <li><b>دورکی:</b> طوایف گندلی، موری، زراسوند، الاسوند، باباحمدی، اسپوند</li>
+    <li><b>دیناران:</b> یکی از چهار باب اصلی</li>
+  </ul>
+
+  <h3 style="color:#2e7d52;margin-top:25px;">🌳 شاخه چهارلنگ</h3>
+  <p><b>پنج باب اصلی:</b></p>
+  <ul style="padding-right:20px;line-height:2;">
+    <li><b>محمود صالح:</b> طوایف حیدر داوود (تیره‌ها: خوان، کتکی، اورش، آل داود، ممزایی)</li>
+    <li><b>کیانرسی / کیانارثی</b></li>
+    <li><b>زلکی</b></li>
+    <li><b>ممیوند / میوند:</b> طایفه صالح</li>
+    <li><b>موگویی</b></li>
+  </ul>
+
+  <p style="margin-top:20px;padding:15px;background:#fffbeb;border-radius:8px;border-right:4px solid #f59e0b;">
+    <b>⚠ نکته تاریخی:</b> برخی منابع قدیمی‌تر به‌جای اصطلاح «باب» از «تیره» استفاده می‌کنند. سردار اسعد در «تاریخ بختیاری» چهار تیره هفت‌لنگ را دورکی، بابادی، بختیاروند و دنیارانی، و چهار تیره چهارلنگ را محمود صالح، موکوئی، کیومرثی و ممیوند می‌داند.
+  </p>
+
+  <h3 style="color:#2e7d52;margin-top:20px;">📚 منابع</h3>
+  <ul style="padding-right:20px;font-size:0.9rem;color:#555;">
+    <li>اسناد رسمی بریتانیا (Qatar Digital Library)</li>
+    <li>«تاریخ بختیاری» اثر سردار اسعد</li>
+    <li>مقالات Gene R. Garthwaite</li>
+    <li>Jean-Pierre Digard, «Une épopée tribale en Iran»</li>
+  </ul>
+</div>
+```
+
+گام ۳: Commit
+
+· Commit message: feat: add tribal structure section
+· Commit changes را بزنید
+
+گام ۴: صبر (۱ دقیقه) و تست
+
+سایت را با Ctrl + F5 باز کنید.
+
+باید ببینید:
+
+· بخش «🏛️ ساختار ایلی بختیاری»
+· سلسله‌مراتب ۸ سطحی
+· جدول رهبری سنتی
+· دو شاخه هفت‌لنگ و چهارلنگ
+· منابع
+
+---
+
+💬 لطفاً فقط یکی از این دو را بفرستید:
+
+۱. «بله، بخش ساختار ایلی را دیدم» → برویم سراغ بخش بعدی (وجه تسمیه ایذه و مسجدسلیمان)
+۲. «خطا داد» → متن دقیق خطا را بفرستید
+
+منتظر پاسخ شما هستم. 🌿
 async function loadSpeakers() {
   const container = document.getElementById('speakers-list');
   let count = 0;
