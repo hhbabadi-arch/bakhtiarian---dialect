@@ -51,13 +51,20 @@ https://github.com/hhbabadi-arch/bakhtiarian---dialect/edit/main/index.html
 <input type="text" id="search-input" placeholder="یک واژه تایپ کنید..." style="width:100%;padding:10px;border:1px solid #ccc;border-radius:5px;">
 <table style="width:100%;border-collapse:collapse;margin-top:15px;">
 <thead><tr style="background:#e8f5e9;"><th style="padding:8px;border:1px solid #ddd;">فارسی</th><th style="padding:8px;border:1px solid #ddd;">بختیاری</th></tr></thead>
-<tbody id="vocab-body"></tbody>
-</table>
-</div>
-<script>
-const vocab=[{fa:"آب",bqi:"او"},{fa:"نان",bqi:"نون"},{fa:"پدر",bqi:"بو"},{fa:"مادر",bqi:"دا"},{fa:"خانه",bqi:"حونه"},{fa:"سگ",bqi:"سی"},{fa:"گفتن",bqi:"گودن"},{fa:"رفتن",bqi:"رهدن"},{fa:"آمدن",bqi:"اویدن"},{fa:"تال",bqi:"تار مو"}];
-function render(list){document.getElementById('vocab-body').innerHTML=list.map(v=>`<tr><td style="padding:8px;border:1px solid #ddd;">${v.fa}</td><td style="padding:8px;border:1px solid #ddd;font-weight:bold;color:#2e7d52;">${v.bqi}</td></tr>`).join('')||'<tr><td colspan="2" style="padding:8px;text-align:center;">یافت نشد</td></tr>';}
-render(vocab);
+<tbody i
+const vocab=[
+{fa:"آب",bqi:"او"},{fa:"نان",bqi:"نون"},{fa:"پدر",bqi:"بو"},{fa:"مادر",bqi:"دا"},{fa:"خانه",bqi:"حونه"},
+{fa:"سگ",bqi:"سی"},{fa:"گفتن",bqi:"گودن"},{fa:"رفتن",bqi:"رهدن"},{fa:"آمدن",bqi:"اویدن"},{fa:"تال",bqi:"تار مو"},
+{fa:"دست",bqi:"دس"},{fa:"شب",bqi:"شو"},{fa:"روز",bqi:"روز"},{fa:"باران",bqi:"بارون"},{fa:"درخت",bqi:"دار"},
+{fa:"خوردن",bqi:"خردن"},{fa:"کوه",bqi:"کوه"},{fa:"تشنه",bqi:"تشنه"},{fa:"گرسنه",bqi:"گسنه"},{fa:"نشسته",bqi:"نشسته"},
+{fa:"توت‌فرنگی",bqi:"تیت"},{fa:"گوجه‌فرنگی",bqi:"تماته"},{fa:"صابون",bqi:"صاوین"},{fa:"کفش",bqi:"کوش"},{fa:"سیاه‌چادر",bqi:"بهون"},
+{fa:"دیگ مسی",bqi:"قزقون"},{fa:"قاشق",bqi:"کمچه"},{fa:"چاقو",bqi:"چقو"},{fa:"کلید",bqi:"کلیت"},{fa:"پنجره",bqi:"نیمدری"},
+{fa:"بالش",bqi:"بالشت"},{fa:"لحاف",bqi:"لوحاف"},{fa:"تشک",bqi:"دوشک"},{fa:"شتر",bqi:"شوتور"},{fa:"قاطر",bqi:"قاطر"},
+{fa:"لاک‌پشت",bqi:"کاسه پشت"},{fa:"عقاب",bqi:"اشو"},{fa:"گنجشک",bqi:"بنگشت"},{fa:"بزغاله",bqi:"بیگ"},{fa:"بز نر بالغ",bqi:"دوبر"},
+{fa:"چوب بلوط",bqi:"دَرَک"},{fa:"سپر",bqi:"دِلَک"},{fa:"درک کردن",bqi:"دَسگیر آویدن"},{fa:"مسیر کوچ",bqi:"ایلراه"},{fa:"راه باریک",bqi:"تیتم ره"},
+{fa:"دزپارت (مسیر باستانی)",bqi:"دزپارت"},{fa:"دامن",bqi:"گلین"},{fa:"خانه (کهن)",bqi:"هو"},{fa:"خانه‌تان",bqi:"هوتون"},{fa:"ضعیف و کم‌بنیه",bqi:"تمارزو"},
+{fa:"چپ‌دست",bqi:"چپال"},{fa:"بدخلق",bqi:"بد پوز"},{fa:"بی‌کس و تنها",bqi:"شن بی کس"},{fa:"زبان خوش",bqi:"زون خش"},{fa:"حرف پوچ",bqi:"کَه بی دُون"}
+];
 document.getElementById('search-input').addEventListener('input',e=>{const q=e.target.value.trim();render(vocab.filter(v=>v.fa.includes(q)||v.bqi.includes(q)));});
 </script>
 ```
