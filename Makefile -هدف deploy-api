@@ -1,7 +1,0 @@
-.PHONY: deploy-api api-local
-
-api-local:
-	uvicorn api.main:app --reload --port 8000
-
-deploy-api:
-	@bash scripts/deploy-api.sh
