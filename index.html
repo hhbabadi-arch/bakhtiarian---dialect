@@ -145,8 +145,117 @@
   <h1>🌿 فرهنگ جامع گویش بختیاری</h1>
   <p class="en">Comprehensive Dictionary of the Bakhtiari Dialect</p>
   <p class="tagline">Voice of the Zagros, Heritage of Tomorrow</p>
+  عالی! فقط بلوک شعار چهارزبانه را به هدر و فوتر اضافه می‌کنیم — بدون تغییر کل کد. دو بلوک کوچک، دو جای مشخص.
+
+---
+
+🛠 گام ۱: بلوک شعار در هدر
+
+در index.html، این بخش را پیدا کنید:
+
+```html
+  <p class="tagline">Voice of the Zagros, Heritage of Tomorrow</p>
   <p class="quote">«از میراث گذشتگان تا میراث دیجیتال جهانی.» — حمیدرضا حبیبی بابادی</p>
 </header>
+```
+
+آن را با این جایگزین کنید:
+
+```html
+  <p class="tagline">Voice of the Zagros, Heritage of Tomorrow</p>
+
+  <!-- شعار چهارزبانه در هدر -->
+  <div class="slogan-multi">
+    <p>«از میراث گذشتگان تا میراث دیجیتال جهانی.» — حمیدرضا حبیبی بابادی</p>
+    <p class="ltr">From the Heritage of the Past to the Global Digital Heritage</p>
+    <p class="ltr">Du patrimoine des ancêtres au patrimoine numérique mondial</p>
+    <p>من تراث الأسلاف إلى التراث الرقمي العالمي</p>
+  </div>
+</header>
+```
+
+---
+
+🛠 گام ۲: بلوک شعار در فوتر
+
+در index.html، این بخش را پیدا کنید:
+
+```html
+  <p>پژوهشگر: حمیدرضا حبیبی بابادی</p>
+  <p class="ids">مجوز: CC-BY-4.0 | Glottolog bakh1245 | ISO 639-3 bqi</p>
+</footer>
+```
+
+آن را با این جایگزین کنید:
+
+```html
+  <p>پژوهشگر: حمیدرضا حبیبی بابادی</p>
+
+  <!-- شعار چهارزبانه در فوتر -->
+  <div class="slogan-multi">
+    <p class="ltr">From the Heritage of the Past to the Global Digital Heritage</p>
+    <p class="ltr">Du patrimoine des ancêtres au patrimoine numérique mondial</p>
+    <p>من تراث الأسلاف إلى التراث الرقمي العالمي</p>
+  </div>
+
+  <p class="ids">مجوز: CC-BY-4.0 | Glottolog bakh1245 | ISO 639-3 bqi</p>
+</footer>
+```
+
+---
+
+🛠 گام ۳: CSS شعار (به بخش <style> اضافه کنید)
+
+قبل از </style>، این را اضافه کنید:
+
+```css
+  /* شعار چندزبانه */
+  .slogan-multi{
+    margin-top:14px; padding-top:14px;
+    border-top:1px solid rgba(255,255,255,.25);
+    font-size:.85em; line-height:1.8;
+  }
+  .slogan-multi p{margin:4px 0; opacity:.92;}
+  .slogan-multi .ltr{direction:ltr;}
+```
+
+---
+
+🛠 گام ۴: Commit
+
+· Commit message: feat: add multilingual slogan to header and footer
+· Commit changes
+
+---
+
+✅ بعد از Commit، این را برایم بفرستید
+
+```
+شعار در هدر: [دیدم / ندیدم]
+شعار در فوتر: [دیدم / ندیدم]
+۲۳ کارت گویشور: [سالم / مشکل]
+```
+
+---
+
+📌 نکته
+
+· فارسی و عربی: راست‌چین (پیش‌فرض)
+· انگلیسی و فرانسوی: چپ‌چین (کلاس ltr)
+· CSS: فقط سه خط کوچک — بقیه صفحه دست‌نخورده
+
+---
+
+💬 اگر می‌خواهید کد کامل و یک‌جا باشد
+
+بگویید:
+
+«کل v5.2 را بفرست»
+
+تا کل index.html نهایی (با شعار چهارزبانه + ۲۳ کارت + همه بخش‌ها) را یک‌جا بفرستم.
+
+منتظر انتخاب شما هستم. 🌿
+</header
 
 <main>
 
