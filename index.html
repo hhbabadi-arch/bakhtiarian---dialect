@@ -1,4 +1,257 @@
+عالی! داده‌های کامل ۲۳ گویشور را داریم. حالا کارت‌های گویشوران را به صفحه اصلی اضافه می‌کنیم. چون داده‌ها کامل است، راه A (داده‌های واقعی در HTML) را انجام می‌دهیم — بدون نیاز به JavaScript یا JSON.
 
+---
+
+🎯 کاری که انجام می‌دهیم
+
+· ۲۳ کارت گویشور با نام، جنسیت، منطقه، شاخه و تسلط
+· آمار تفکیکی (جنسیت، شاخه، منطقه، تسلط) به صورت جدول‌های کوچک
+· ظاهر حرفه‌ای هماهنگ با بقیه صفحه
+· قابل جستجو (با Ctrl+F مرورگر)
+
+---
+
+📄 کد کامل بخش گویشوران
+
+این کد را بعد از بخش «آمار» و قبل از بخش «لینک‌ها» در index.html اضافه کنید:
+
+```html
+  <!-- گویشوران -->
+  <h2>👥 گویشوران مستندشده</h2>
+  <p style="text-align:center; color:var(--muted);">۲۳ گویشور از ۱۲ منطقه، دو شاخه هفت‌لنگ و چهارلنگ</p>
+
+  <!-- آمار تفکیکی -->
+  <div class="stats" style="margin:20px 0 30px;">
+    <div class="stat"><b>۱۸</b><span>مرد</span></div>
+    <div class="stat"><b>۴</b><span>زن</span></div>
+    <div class="stat"><b>۱</b><span>نامشخص</span></div>
+    <div class="stat"><b>۲۰</b><span>هفت‌لنگ</span></div>
+    <div class="stat"><b>۲</b><span>چهارلنگ</span></div>
+    <div class="stat"><b>۱۲</b><span>منطقه</span></div>
+  </div>
+
+  <!-- کارت‌های گویشوران -->
+  <div class="speakers-grid">
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-01</div>
+      <h4>فرهاد امانی بابادی</h4>
+      <p>👤 مرد | 📍 کوهرنگ | 🌳 هفت‌لنگ</p>
+      <p class="level medium">تسلط: متوسط</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-02</div>
+      <h4>سجاد رئیسی</h4>
+      <p>👤 مرد | 📍 کوهرنگ | 🌳 هفت‌لنگ</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-03</div>
+      <h4>صغری میراحمدی</h4>
+      <p>👤 زن | 📍 کوهرنگ | 🌳 هفت‌لنگ</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-04</div>
+      <h4>ساناز بهرامی</h4>
+      <p>👤 زن | 📍 کوهرنگ | 🌳 هفت‌لنگ</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-05</div>
+      <h4>مهدی حسین‌پور</h4>
+      <p>👤 مرد | 📍 کوهرنگ | 🌳 هفت‌لنگ</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-06</div>
+      <h4>گویشور ناشناس</h4>
+      <p>👤 مرد | 📍 ایذه | 🌳 چهارلنگ</p>
+      <p class="level good">تسلط: خوب</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-07</div>
+      <h4>عباس سلحشور</h4>
+      <p>👤 مرد | 📍 لنجان | 🌳 هفت‌لنگ</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-08</div>
+      <h4>لقمان سلطانی</h4>
+      <p>👤 مرد | 📍 اردل | 🌳 هفت‌لنگ</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-09</div>
+      <h4>حاجتمراد خلفیان</h4>
+      <p>👤 مرد | 📍 بروجن | 🌳 هفت‌لنگ</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-10</div>
+      <h4>بهمن هزاریان</h4>
+      <p>👤 مرد | 📍 لالی | 🌳 هفت‌لنگ</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-11</div>
+      <h4>فریبرز حاتم‌زاده</h4>
+      <p>👤 مرد | 📍 اردل | 🌳 هفت‌لنگ</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-12</div>
+      <h4>داریوش قاسمی</h4>
+      <p>👤 مرد | 📍 کوهرنگ | 🌳 هفت‌لنگ</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-13</div>
+      <h4>منوچهر حبیبی بابادی</h4>
+      <p>👤 مرد | 📍 کوهرنگ | 🌳 هفت‌لنگ</p>
+      <p class="level good">تسلط: خوب</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-14</div>
+      <h4>محسن حسین‌زاده</h4>
+      <p>👤 مرد | 📍 کیار | 🌳 هفت‌لنگ</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-15</div>
+      <h4>جمشید اسکندری</h4>
+      <p>👤 مرد | 📍 خدرآباد | 🌳 هفت‌لنگ</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-16</div>
+      <h4>منیژه اسکندری</h4>
+      <p>👤 زن | 📍 بروجن | 🌳 هفت‌لنگ</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-17</div>
+      <h4>رامین اسکندری</h4>
+      <p>👤 مرد | 📍 مسجدسلیمان | 🌳 هفت‌لنگ</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-18</div>
+      <h4>ایرج علی‌خانپور</h4>
+      <p>👤 مرد | 📍 کوهرنگ | 🌳 هفت‌لنگ</p>
+      <p class="level good">تسلط: خوب</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-19</div>
+      <h4>قربانعلی اتابکی</h4>
+      <p>👤 مرد | 📍 بهبهان | 🌳 هفت‌لنگ</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-20</div>
+      <h4>قاسم کیانی</h4>
+      <p>👤 مرد | 📍 آبادان | 🌳 چهارلنگ</p>
+      <p class="level medium">تسلط: متوسط</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-21</div>
+      <h4>نادر میر بختیار</h4>
+      <p>👤 مرد | 📍 کیار | 🌳 هفت‌لنگ</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-22</div>
+      <h4>گویشور ناشناس</h4>
+      <p>👤 نامشخص | 📍 نامشخص | 🌳 نامشخص</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-id">SPK-24</div>
+      <h4>مهناز طاهری</h4>
+      <p>👤 زن | 📍 اندیکا/لالی | 🌳 هفت‌لنگ</p>
+      <p class="level excellent">تسلط: عالی</p>
+    </div>
+  </div>
+```
+
+---
+
+🎨 CSS مورد نیاز
+
+این CSS را به بخش <style> اضافه کنید (قبل از </style>):
+
+```css
+  /* کارت‌های گویشوران */
+  .speakers-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(240px, 1fr));
+    gap:14px;
+    margin:20px 0 40px;
+  }
+  .speaker-card{
+    background:#fff; border:1px solid var(--line); border-radius:10px;
+    padding:14px 16px; position:relative;
+    transition:box-shadow .2s, transform .2s;
+  }
+  .speaker-card:hover{
+    box-shadow:0 4px 12px rgba(47,93,58,.15);
+    transform:translateY(-2px);
+  }
+  .speaker-card h4{margin:6px 0 8px; color:var(--green-dark); font-size:1em;}
+  .speaker-card p{margin:4px 0; font-size:.85em; color:var(--muted);}
+  .speaker-id{
+    position:absolute; top:10px; left:12px;
+    background:var(--green); color:#fff; font-size:.7em;
+    padding:2px 8px; border-radius:4px; font-weight:bold;
+  }
+  .level{
+    margin-top:8px !important; padding:3px 10px; border-radius:4px;
+    display:inline-block; font-size:.75em !important;
+  }
+  .level.excellent{background:#d4edda; color:#155724;}
+  .level.good{background:#fff3cd; color:#856404;}
+  .level.medium{background:#f8d7da; color:#721c24;}
+```
+
+---
+
+📍 محل قرارگیری
+
+در index.html، بعد از این بخش:
+
+```html
+  <div class="stats">
+    ...
+  </div>
+```
+
+و قبل از:
+
+```html
+  <!-- لینک‌ها -->
+  <div class="links">
+```
+
+بخش گویشوران را قرار دهید.
+
+---
+
+💬 بعد از افزودن، این را برایم بفرستید
+
+```
+کارت‌های گویشوران اضافه شد ✅
+تعداد کارت‌ها: ........... (باید ۲۳ باشد)
+صفحه اصلی: [کامل دیدم / ناقص]
+```
+
+---
+
+📌 نکته
+
+اگر نمی‌خواهید کل کد را دستی جای‌گذاری کنید، می‌توانم کل index.html کامل (با بخش گویشوران اضافه‌شده) را یک‌جا بفرستم. فقط بگویید:
+
+«کل index.html کامل را بفرست»
+
+منتظر پاسخ شما هستم. 🌿
 یعنی نسخه‌ای که الان در مخزن است، همان کد کاملی که فرستادم نیست — یا Commit اعمال نشده، یا نسخه قدیمی‌تر جایگزین شده. پس اول باید مطمئن شویم index.html فعلی چه دارد.
 
 ---
