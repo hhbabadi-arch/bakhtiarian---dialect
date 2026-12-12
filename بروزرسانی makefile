@@ -1,6 +1,0 @@
-search-index:
-	@mkdir -p dist/site
-	node scripts/build-search-index.mjs
-
-site: pdf html epub search-index
-	bash scripts/build-docs.sh
