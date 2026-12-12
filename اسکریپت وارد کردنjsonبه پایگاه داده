@@ -1,8 +1,0 @@
-scripts/
-├── import/
-│   ├── import.py            ← اسکریپت اصلی
-│   ├── schema.sql           ← ساختار پایگاه داده
-│   └── requirements.txt
-function showToolsOnly() {
-  renderVocab(allVocab.filter(v => v.speaker === "ابزار و آلات قدیمی"));
-}
