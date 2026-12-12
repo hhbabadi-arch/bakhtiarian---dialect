@@ -1,5 +1,0 @@
-const SHELL = [
-  // ...
-  "/REPO/search-index.json",
-  "/REPO/js/local-search.js",
-];
