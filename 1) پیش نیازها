@@ -1,3 +1,0 @@
-# در Dockerfile یا محیط محلی
-apt-get install -y poppler-utils python3-pip
-pip install lxml
