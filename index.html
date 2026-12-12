@@ -1,1 +1,314 @@
 
+یعنی نسخه‌ای که الان در مخزن است، همان کد کاملی که فرستادم نیست — یا Commit اعمال نشده، یا نسخه قدیمی‌تر جایگزین شده. پس اول باید مطمئن شویم index.html فعلی چه دارد.
+
+---
+
+🔍 گام ۱: بررسی index.html فعلی
+
+از گوشی این آدرس را باز کنید:
+
+https://github.com/hhbabadi-arch/bakhtiarian---dialect/blob/main/index.html
+
+(اگر 404 داد، master را امتحان کنید)
+
+سپس با Ctrl+F (یا جستجوی مرورگر) این کلمه را جستجو کنید:
+
+href
+
+و همچنین:
+
+پرسش
+
+---
+
+✍️ این را برایم بفرستید
+
+```
+۱. کلمه href در فایل پیدا شد؟ بله / خیر
+۲. کلمه پرسش پیدا شد؟ بله / خیر
+۳. اگر href پیدا شد، خط(های) حاوی href را کپی کنید: ...........
+۴. حدوداً چند خط کد دارد؟ (تعداد تقریبی): ...........
+```
+
+---
+
+💡 احتمال زیاد
+
+اگر div و href پیدا نشد، یعنی فایل index.html فعلی کد HTML کامل نیست — شاید فقط یک فایل خالی، یا نسخه قدیمی، یا حتی کد CSS باشد. در این صورت راه‌حل ساده است: دوباره کل کد کامل را جای‌گذاری کنیم.
+
+---
+
+🛠 راه‌حل سریع (اگر می‌خواهید همین الان تمام شود)
+
+۱. فایل index.html را باز کنید (حالت Edit)
+
+۲. Ctrl+A → Delete (کل محتوا پاک شود)
+
+۳. کد کامل زیر را کپی-پیست کنید:
+
+```html
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فرهنگ جامع گویش بختیاری | Comprehensive Dictionary of the Bakhtiari Dialect</title>
+<meta name="description" content="مستندسازی جامع، علمی و دیجیتال گویش بختیاری — ۱۸۰۰+ مدخل، ۲۳ گویشور، ۳۳ فصل، در مسیر ثبت در میراث ناملموس یونسکو.">
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+  }
+  *{box-sizing:border-box;}
+  body{
+    font-family: Tahoma, "Segoe UI", "Iranian Sans", sans-serif;
+    line-height:1.9; margin:0; padding:0;
+    background:var(--sand); color:var(--ink);
+  }
+  header{
+    background:linear-gradient(135deg, var(--green-dark), var(--green));
+    color:#fff; padding:48px 20px 36px; text-align:center;
+  }
+  header h1{margin:0 0 8px; font-size:1.9em;}
+  header .en{font-style:italic; opacity:.9; margin:0 0 6px;}
+  header .tagline{opacity:.95; margin:0 0 14px; font-size:.95em;}
+  header .quote{font-size:.95em; opacity:.9; margin:0;}
+  main{max-width:900px; margin:0 auto; padding:24px 20px 60px;}
+
+  .stats{
+    display:flex; flex-wrap:wrap; gap:14px; justify-content:center;
+    margin:28px 0;
+  }
+  .stat{
+    background:var(--green-light); border:1px solid var(--line);
+    border-radius:10px; padding:14px 22px; text-align:center; min-width:120px;
+  }
+  .stat b{display:block; font-size:1.6em; color:var(--green-dark); line-height:1.2;}
+  .stat span{font-size:.9em; color:var(--muted);}
+
+  .links{
+    display:flex; flex-wrap:wrap; gap:10px; justify-content:center;
+    margin:24px 0 40px;
+  }
+  .links a{
+    display:inline-block; padding:10px 18px; background:var(--green);
+    color:#fff; border-radius:8px; text-decoration:none; font-size:.95em;
+    transition:background .2s;
+  }
+  .links a:hover{background:var(--green-dark);}
+
+  h2{
+    color:var(--green-dark); border-bottom:2px solid var(--green);
+    padding-bottom:6px; margin-top:42px; font-size:1.35em;
+  }
+  h3{color:var(--green); margin-top:24px; font-size:1.1em;}
+  p{margin:10px 0;}
+
+  .card{
+    background:#fff; border:1px solid var(--line); border-radius:10px;
+    padding:16px 20px; margin:14px 0;
+  }
+  .card h3{margin-top:0;}
+  .quote-box{
+    background:#f3efe4; border-right:4px solid var(--green);
+    padding:12px 16px; margin:12px 0; border-radius:0 8px 8px 0;
+    font-style:italic;
+  }
+  .chain{
+    background:#f3efe4; border:1px dashed var(--green);
+    border-radius:8px; padding:12px 16px; text-align:center;
+    font-weight:bold; color:var(--green-dark); margin:12px 0;
+  }
+  ul{margin:8px 0 8px 0; padding-right:22px;}
+  li{margin:6px 0;}
+
+  .proverb{
+    background:#fff; border-right:4px solid #b8860b; border-radius:0 8px 8px 0;
+    padding:10px 16px; margin:10px 0;
+  }
+  .proverb b{color:#8a6508;}
+
+  footer{
+    background:var(--green-dark); color:#e8f0e4; text-align:center;
+    padding:30px 20px; margin-top:40px; font-size:.9em; line-height:1.9;
+  }
+  footer .quote{font-style:italic; opacity:.9; margin:0 0 8px;}
+  footer .ids{opacity:.85; font-size:.85em; margin-top:6px;}
+
+  @media(max-width:600px){
+    header h1{font-size:1.5em;}
+    .stat{min-width:100px; padding:12px 16px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🌿 فرهنگ جامع گویش بختیاری</h1>
+  <p class="en">Comprehensive Dictionary of the Bakhtiari Dialect</p>
+  <p class="tagline">Voice of the Zagros, Heritage of Tomorrow</p>
+  <p class="quote">«از میراث گذشتگان تا میراث دیجیتال جهانی.» — حمیدرضا حبیبی بابادی</p>
+</header>
+
+<main>
+
+  <!-- آمار -->
+  <div class="stats">
+    <div class="stat"><b>۱۸۰۰+</b><span>مدخل واژگانی</span></div>
+    <div class="stat"><b>۲۳ / ۲۳</b><span>گویشور مستندشده</span></div>
+    <div class="stat"><b>۱۰+</b><span>منطقه</span></div>
+    <div class="stat"><b>۳۳</b><span>فعل صرف‌شده</span></div>
+  </div>
+
+  <!-- لینک‌ها -->
+  <div class="links">
+    <a href="Data/questionnaire.csv" title="داده‌های پرسشنامه">📊 داده‌های پرسشنامه</a>
+    <a href="Genealogy.html">🌳 سلسله‌نسب</a>
+    <a href="Map.html">🗺️ نقشه ایزوگلوس</a>
+  </div>
+
+  <!-- ساختار ایلی -->
+  <h2>🏛️ ساختار ایلی بختیاری</h2>
+  <div class="chain">خانوار ← اولاد (کُربَو) ← تَش ← تیره ← طایفه ← باب ← شاخه ← ایل</div>
+
+  <h3>🌳 شاخه هفت‌لنگ</h3>
+  <div class="card">
+    <p><b>بابادی:</b> گله، شهنی، گمار، ململی، مدملیل، نوروزی</p>
+    <p><b>بهداروند/بختیاروند:</b> چنگایی، آل جمالی، مشهدی مرداسی، عالی‌وند، بلیوند، منجزی</p>
+    <p><b>دورکی:</b> گندلی، موری، زراسوند، الاسوند، باباحمدی، اسپوند</p>
+    <p><b>دیناران</b></p>
+  </div>
+
+  <h3>🌳 شاخه چهارلنگ</h3>
+  <div class="card">
+    <p><b>محمود صالح:</b> حیدر داوود (خوان، کتکی، اورش، آل داود، ممزایی)</p>
+    <p><b>کیانرسی</b> | <b>زلکی</b> | <b>ممیوند (صالح)</b> | <b>موگویی</b></p>
+  </div>
+
+  <!-- وجه تسمیه -->
+  <h2>🏛️ وجه تسمیه ایذه و مسجدسلیمان</h2>
+
+  <div class="card">
+    <h3>🌆 ایذه</h3>
+    <ul>
+      <li>ریشه ایرانی باستان: <b>yaz/iz</b> به معنای «نیایش» و «ستایش».</li>
+      <li>ریشه اوستایی: «ایذَه» (iża) و سنسکریت «iha» به معنای «این جا».</li>
+      <li>نام‌های تاریخی: آنزان/آیاپیر (عیلامی) → ایذَج (اعراب) → مال امیر (اتابکان) → ایذه (از ۱۳۴۱ شمسی).</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>🕌 مسجدسلیمان</h3>
+    <ul>
+      <li>باور عامیانه: آثار یک پرستشگاه یا آتشکده باستانی که مردم بومی «مسجدسلیمان» می‌نامیدند.</li>
+      <li>حدودالعالم: «مزگت سلیمان».</li>
+      <li>تغییر نام رسمی: از «نفتون» به «مسجدسلیمان» در ۱۳۰۳ شمسی.</li>
+    </ul>
+  </div>
+
+  <!-- عوامل زوال -->
+  <h2>📉 عوامل زوال گویش</h2>
+  <div class="card">
+    <ol>
+      <li>سلطه زبان معیار در آموزش.</li>
+      <li>شهرنشینی و گسست از بستر سنتی.</li>
+      <li>شرم زبانی و کاهش منزلت.</li>
+      <li>رسانه و فقدان منابع مکتوب.</li>
+      <li>قطع انتقال بین‌نسلی.</li>
+    </ol>
+  </div>
+
+  <!-- فلسفه کوچ -->
+  <h2>🏔️ فلسفه و جهان‌بینی کوچ</h2>
+
+  <div class="card">
+    <h3>📜 تیگ نوشت (تقدیرگرایی)</h3>
+    <div class="quote-box">«تیگ نوشت بختیاریون در دوران قدیم اونو بیشتر در جایگه سخت و که‌نشین و در طبیعت بی‌رحم بیدن... جلو هر تیگ نوشت نیواستادن. سختی نترست، جلوسون واسته.»</div>
+  </div>
+
+  <div class="card">
+    <h3>🏕️ فلسفه بهون (سیاه‌چادر)</h3>
+    <div class="quote-box">«همه‌چیز داشتن هیچی نداشتن یه بهون ز پشم بز مر چنده جاه ا که ره که همه تپه تیلون منس جاه اگرن او بهون وا خوس هر جا که دلیسون اخه آبرن»</div>
+  </div>
+
+  <div class="card">
+    <h3>🐎 حماسه کوچ</h3>
+    <div class="quote-box">«وا او بهون پشم بز دار پندار خوسون ازنن و بار خر و قاطر... زدرنده گروسن، ز چرنده بار اکشن و چه ره زیادینه.»</div>
+  </div>
+
+  <div class="card">
+    <h3>🤝 صفا و صمیمیت کوچ</h3>
+    <div class="quote-box">«چنده خووه مال‌کنونه بختیاری که هرچه داری ابری، هرچه نداری اهیلی... به رسم و رسوم بختیاریون که گیوگری و غمخوارینه همه جا بجا ایارن.»</div>
+  </div>
+
+  <!-- ضرب‌المثل‌ها -->
+  <h2>📜 ضرب‌المثل‌ها و بیت‌ها</h2>
+
+  <h3>🗣️ ضرب‌المثل‌ها</h3>
+  <div class="proverb"><b>«گله بی شون، گُرگی اِیبُو»</b> — گله بدون چوپان گرگی می‌شود.</div>
+  <div class="proverb"><b>«گوسينده دست گُرگ نیدن»</b> — گوسفند را دست گرگ نمی‌دهند.</div>
+  <div class="proverb"><b>«کار خُ کرد، چاره نکرد»</b> — کار خود کرده را چاره نیست.</div>
+  <div class="proverb"><b>«سی پیر گله ای می بوه»</b> — سگ پیر سگ گله نمی‌شود.</div>
+  <div class="proverb"><b>«شن بی کس، ارزن بی هالو»</b> — بی‌کس و تنها در انبوه جمعیت.</div>
+  <div class="proverb"><b>«کَه بی دُون»</b> — کاه بدون دانه (حرف پوچ).</div>
+
+  <h3>🎵 بیت‌ها</h3>
+  <div class="card">
+    <p>«چه خووه مال بار کنه به دشت شیمبار / دس گل من دسم بو چی پار و پریار»</p>
+    <p style="color:var(--muted); font-size:.9em;">حسرت بازگشت. (حسینی، ۱۳۷۶)</p>
+  </div>
+  <div class="card">
+    <p>«دُدرَ گُلَ سَى كُشتم پِلان بریدن / گویلُم زداغ مَو كَمَر بُریدن»</p>
+    <p style="color:var(--muted); font-size:.9em;">سوگ علیمردان خان. (پوره، ۱۳۸۱)</p>
+  </div>
+  <div class="card">
+    <p>«تال یعنی یک عدد مو / به تال میت بدم سی یادگاری...»</p>
+    <p style="color:var(--muted); font-size:.9em;">بیت «تال». (SPK-01)</p>
+  </div>
+
+</main>
+
+<footer>
+  <p class="quote">«از میراث گذشتگان تا میراث دیجیتال جهانی.»</p>
+  <p>🌿 فرهنگ جامع گویش بختیاری</p>
+  <p>پژوهشگر: حمیدرضا حبیبی بابادی</p>
+  <p class="ids">مجوز: CC-BY-4.0 | Glottolog bakh1245 | ISO 639-3 bqi</p>
+</footer>
+
+</body>
+</html>
+```
+
+۴. Commit کنید
+
+· Commit message: feat: full reapply v5.0 with corrected link cases
+· Commit changes
+
+۵. صبر ۲ دقیقه → تست
+
+سایت را با Ctrl + Shift + R باز کنید (یا در حالت ناشناس).
+
+---
+
+✅ بعد از Commit، سه چیز را تست کنید
+
+```
+۱. https://hhbabadi-arch.github.io/bakhtiarian---dialect/
+۲. https://hhbabadi-arch.github.io/bakhtiarian---dialect/Genealogy.html
+۳. https://hhbabadi-arch.github.io/bakhtiarian---dialect/Map.html
+۴. https://hhbabadi-arch.github.io/bakhtiarian---dialect/Data/questionnaire.csv
+```
+
+---
+
+💬 این را برایم بفرستید
+
+```
+کد کامل اعمال شد ✅
+صفحه اصلی: [کامل دیدم / ناقص / خالی]
+Genealogy.html: [باز شد / 404 / خالی]
+Map.html: [باز شد / 404 / خالی]
+Data/questionnaire.csv: [دانلود شد / 404]
+```
+
+این آخرین مرحله رفع باگ لینک‌هاست. بعد از این، سایت شما کامل است و می‌رویم سراغ PDF یا API. 🌿
