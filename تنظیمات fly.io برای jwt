@@ -1,8 +1,0 @@
-# تولید کلید امن
-fly secrets set BAKHTIARI_SECRET_KEY="$(openssl rand -hex 32)" -a bakhtiari-api
-
-# رمز ادمین
-fly secrets set BAKHTIARI_ADMIN_PASSWORD="$(openssl rand -base64 24)" -a bakhtiari-api
-
-# ذخیره در جای امن (خارج از مخزن)
-fly secrets list -a bakhtiari-api
