@@ -1,1 +1,0 @@
-python3 scripts/build-fxl-epub.py dist/bakhtiari-pocket.pdf dist/bakhtiari-fxl.epub
