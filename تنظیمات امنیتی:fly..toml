@@ -1,6 +1,0 @@
-[http_service]
-  # محدودیت نرخ
-  [http_service.concurrency]
-    type = "requests"
-    soft_limit = 200
-    hard_limit = 250
