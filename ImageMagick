@@ -1,4 +1,0 @@
-
-convert -size 1600x2400 xc:'#14532d' \
-  -gravity center -pointsize 80 -fill white \
-  -annotate +0+0 'فرهنگ جامع\nگویش بختیاری' src/cover.jpg
