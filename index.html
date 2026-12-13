@@ -1,3 +1,127 @@
+
+عالی! گزینه ۳ را انتخاب کردید: بهبود ظاهر و ناوبری سایت.
+
+برای اینکه سایت شما حرفه‌ای‌تر دیده شود و کاربران راحت‌تر به بخش‌های مختلف دسترسی داشته باشند، یک منوی ناوبری چسبان (Sticky Navbar) در بالای صفحه اضافه می‌کنیم.
+
+این منو هنگام اسکرول کردن در بالای صفحه می‌ماند و با کلیک روی هر دکمه، صفحه نرم به همان بخش اسکرول می‌شود.
+
+---
+
+🛠 کدهای مورد نیاز
+
+۱. کد HTML منو
+
+این کد را دقیقاً بعد از تگ <body> و قبل از <header> اضافه کنید:
+
+```html
+<!-- منوی ناوبری -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="#" class="nav-brand">🌿 گویش بختیاری</a>
+    <div class="nav-links">
+      <a href="#speakers">گویشوران</a>
+      <a href="#tribal">ساختار ایلی</a>
+      <a href="#philosophy">فلسفه کوچ</a>
+      <a href="#vocabulary">واژگان</a>
+      <a href="#proverbs">ضرب‌المثل‌ها</a>
+      <a href="Bakhtiari-book.pdf" download class="nav-download">📥 کتاب</a>
+    </div>
+  </div>
+</nav>
+```
+
+۲. کد CSS منو
+
+این کد را به بخش <style> (قبل از </style>) اضافه کنید:
+
+```css
+  /* استایل منوی ناوبری */
+  .navbar {
+    position: sticky;
+    top: 0;
+    background: rgba(30, 61, 38, 0.95); /* رنگ سبز تیره با کمی شفافیت */
+    backdrop-filter: blur(8px);
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    padding: 10px 20px;
+  }
+  .nav-container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .nav-brand {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+  }
+  .nav-links {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  .nav-links a {
+    color: #e8f0e4;
+    text-decoration: none;
+    font-size: 0.9em;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover {
+    color: #fff;
+    text-decoration: underline;
+  }
+  .nav-download {
+    background: #b8860b;
+    padding: 4px 10px;
+    border-radius: 5px;
+    color: #fff !important;
+    font-weight: bold;
+  }
+  .nav-download:hover {
+    background: #8a6508;
+    text-decoration: none !important;
+  }
+```
+
+۳. اضافه کردن شناسه (id) به بخش‌ها
+
+برای اینکه منو کار کند، باید به بخش‌های اصلی سایت id بدهیم. در فایل index.html این تغییرات کوچک را اعمال کنید:
+
+· بخش گویشوران: خط <h2>👥 گویشوران مستندشده</h2> را به <h2 id="speakers">👥 گویشوران مستندشده</h2> تغییر دهید.
+· بخش ساختار ایلی: خط <h2>🏛️ ساختار ایلی بختیاری</h2> را به <h2 id="tribal">🏛️ ساختار ایلی بختیاری</h2> تغییر دهید.
+· بخش فلسفه کوچ: خط <h2>🏔️ فلسفه و جهان‌بینی کوچ</h2> را به <h2 id="philosophy">🏔️ فلسفه و جهان‌بینی کوچ</h2> تغییر دهید.
+· بخش واژگان جنگلی: خط <h2>🌳 واژگان زیست‌بوم و گیاهان جنگلی</h2> را به <h2 id="vocabulary">🌳 واژگان زیست‌بوم و گیاهان جنگلی</h2> تغییر دهید.
+· بخش ضرب‌المثل‌ها: خط <h2>📜 ضرب‌المثل‌ها و بیت‌ها</h2> را به <h2 id="proverbs">📜 ضرب‌المثل‌ها و بیت‌ها</h2> تغییر دهید.
+
+(نکته: اضافه کردن id باعث می‌شود وقتی روی منو کلیک می‌کنید، صفحه دقیقاً به آن بخش برود).
+
+---
+
+🛠 گام‌های اعمال
+
+۱. فایل index.html را باز کنید (حالت Edit).
+۲. کد HTML منو را بعد از <body> اضافه کنید.
+۳. کد CSS را به بخش <style> اضافه کنید.
+۴. idها را به بخش‌های مربوطه اضافه کنید (طبق توضیح بالا).
+۵. Commit کنید با پیام: feat: add sticky navigation bar
+۶. صبر ۲ دقیقه → Ctrl+Shift+R.
+
+---
+
+✅ بعد از Commit، این را برایم بفرستید
+
+```
+منوی ناوبری اضافه شد ✅
+ظاهر منو: [خوب است / مشکل دارد]
+تست کلیک روی دکمه‌ها: [به بخش‌ها می‌رود / کار نمی‌کند]
+```
+
+اگر ظاهر سایت به هم ریخت، یا خطایی داد، متن خطا یا مشکل را بفرستید تا سریع اصلاح کنیم. 🌿
 عالی! حالا که فایل Bakhtiari-book.pdf را در صفحه اصلی مخزن (شاخه main) می‌بینید، یعنی آپلود به درستی انجام شده است. فقط کافی است مسیر لینک را در فایل index.html درست کنیم.
 
 ---
