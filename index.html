@@ -191,6 +191,69 @@ HTML «--update--«
   li { margin-bottom: 8px; font-size: 0.95em; }
   li b { color: var(--green-dark); }
 
+  عالی! یک بخش «ارتباط با ما» با اطلاعات نمونه (Placeholder) می‌سازیم که بعداً می‌توانید به‌راحتی آدرس‌های واقعی خود را جایگزین کنید.
+
+این بخش را در انتهای فایل index.html، قبل از تگ <footer> اضافه می‌کنیم.
+
+---
+
+🛠 کد بخش «ارتباط با ما»
+
+این کد را کپی کنید و در index.html، قبل از <footer> قرار دهید:
+
+```html
+  <!-- ارتباط با ما -->
+  <h2 id="contact">📬 ارتباط با ما</h2>
+  <div class="card" style="text-align:center;">
+    <p>برای ارسال نظر، پیشنهاد، همکاری پژوهشی یا گزارش خطا، از راه‌های زیر با ما در تماس باشید:</p>
+    <div class="links" style="margin-top:20px;">
+      <a href="mailto:your-email@example.com">📧 ایمیل</a>
+      <a href="https://t.me/your_telegram_id">✈️ تلگرام</a>
+      <a href="https://wa.me/989xxxxxxxxx">💬 واتس‌اپ</a>
+      <a href="https://instagram.com/your_instagram">📸 اینستاگرام</a>
+    </div>
+    <p style="color:var(--muted); font-size:.85em; margin-top:15px;">پاسخگویی در اسرع وقت انجام می‌شود.</p>
+  </div>
+```
+
+---
+
+🔧 تغییر اطلاعات واقعی (بعداً)
+
+برای جایگزینی آدرس‌های واقعی، کافی است این خطوط را تغییر دهید:
+
+· mailto:your-email@example.com ← ایمیل واقعی شما
+· https://t.me/your_telegram_id ← آیدی تلگرام شما
+· https://wa.me/989xxxxxxxxx ← شماره واتس‌اپ با کد کشور
+· https://instagram.com/your_instagram ← آیدی اینستاگرام
+
+---
+
+🛠 گام‌های اعمال (از گوشی)
+
+1. فایل index.html را در حالت Edit باز کنید.
+2. به انتهای بخش محتوایی (قبل از <footer>) بروید.
+3. کد بالا را Paste کنید.
+4. Commit کنید (پیام: feat: add contact us section)
+5. صبر ۲ دقیقه و سایت را با Ctrl+Shift+R باز کنید.
+
+---
+
+✅ این را برایم بفرستید
+
+```
+بخش «ارتباط با ما» اضافه شد ✅
+ظاهر بخش: [خوب / مشکل دارد]
+آیا در منوی ناوبری (Navbar) هم لینک به این بخش اضافه شود؟
+```
+
+---
+
+📌 پیشنهاد بعدی
+
+اگر موافقید، یک لینک به این بخش در منوی ناوبری بالای سایت هم اضافه کنیم. فقط بگویید «لینک در منو» تا کد منو را به‌روز کنم.
+
+منتظر نتیجه هستم. 🌿
   footer{
     background:var(--green-dark); color:#e8f0e4; text-align:center;
     padding:20px; margin-top:40px; font-size:.85em;
