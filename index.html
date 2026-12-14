@@ -10,9 +10,126 @@
 
 این کد را در index.html، قبل از بخش «ارتباط با ما» اضافه کنید:
 
+  <h2 بسیار خوب! برای اینکه کارت‌های «کتابخانه دیجیتال» درست و زیبا نمایش داده شوند، کد CSS زیر را به بخش <style> فایل index.html (قبل از </style>) اضافه کنید.
+
+این کد باعث می‌شود کارت‌ها در یک شبکه منظم قرار بگیرند و با بقیه ظاهر سایت هماهنگ باشند.
+
+---
+
+🛠 کد CSS برای بخش کتابخانه دیجیتال
+
+```css
+  /* استایل کارت‌های کتابخانه دیجیتال */
+  .library-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 14px;
+    margin: 20px 0 40px;
+  }
+  .library-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 16px 12px;
+    text-decoration: none;
+    color: var(--ink);
+    text-align: center;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+  }
+  .library-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(47, 93, 58, 0.15);
+    border-color: var(--green);
+  }
+  .library-card h4 {
+    margin: 0 0 6px;
+    color: var(--green-dark);
+    font-size: 0.95em;
+  }
+  .library-card p {
+    margin: 0;
+    font-size: 0.8em;
+    color: var(--muted);
+  }
+  .library-card .icon {
+    font-size: 1.6em;
+    display: block;
+    margin-bottom: 6px;
+  }
+```
+
+---
+
+🛠 کد HTML اصلاح‌شده (جایگزین بخش قبلی)
+
+همچنین کد HTML بخش کتابخانه را با این نسخه جایگزین کنید (تا از کلاس‌های جدید استفاده کند):
+
 ```html
   <!-- کتابخانه دیجیتال -->
   <h2 id="library">📚 کتابخانه دیجیتال</h2>
+  <p style="text-align:center; color:var(--muted);">دسترسی سریع به تمام بخش‌های تخصصی پروژه</p>
+
+  <div class="library-grid">
+    <a href="vocab-5lang.html" class="library-card">
+      <span class="icon">📖</span>
+      <h4>واژگان پنج‌زبانه</h4>
+      <p>۱۵۰ واژه در ۵ زبان</p>
+    </a>
+    <a href="proverbs.html" class="library-card">
+      <span class="icon">📜</span>
+      <h4>ضرب‌المثل‌ها</h4>
+      <p>امثال و حکم بختیاری</p>
+    </a>
+    <a href="khosravi.html" class="library-card">
+      <span class="icon">📖</span>
+      <h4>فرهنگ خسروی</h4>
+      <p>واژگان متنوع</p>
+    </a>
+    <a href="traditional-medicine.html" class="library-card">
+      <span class="icon">🌿</span>
+      <h4>طب سنتی</h4>
+      <p>گیاهان دارویی</p>
+    </a>
+    <a href="poetry.html" class="library-card">
+      <span class="icon">🎵</span>
+      <h4>شعر و بیت</h4>
+      <p>ادبیات شفاهی</p>
+    </a>
+    <a href="agriculture.html" class="library-card">
+      <span class="icon">🌾</span>
+      <h4>کشاورزی و درو</h4>
+      <p>واژگان کشاورزی</p>
+    </a>
+    <a href="clothing.html" class="library-card">
+      <span class="icon">👘</span>
+      <h4>پوشش سنتی</h4>
+      <p>لباس ایل بختیاری</p>
+    </a>
+  </div>
+```
+
+---
+
+🛠 گام‌های اعمال
+
+1. فایل index.html را باز کنید (حالت Edit).
+2. کد CSS را به بخش <style> (قبل از </style>) اضافه کنید.
+3. بخش HTML «کتابخانه دیجیتال» را با نسخه جدید جایگزین کنید.
+4. Commit کنید (پیام: fix: library grid css)
+5. صبر ۲ دقیقه و سایت را با Ctrl+Shift+R باز کنید.
+
+---
+
+✅ این را برایم بفرستید
+
+```
+CSS اضافه شد ✅
+ظاهر کتابخانه: [شبکه‌ای و مرتب / مشکل دارد]
+تعداد کارت‌ها: [۷ / کمتر]
+```
+
+اگر ظاهر درست شد، سایت شما حالا یک صفحه اصلی بسیار حرفه‌ای با دسترسی سریع به تمام بخش‌ها دارد. 🌿
   <p style="text-align:center; color:var(--muted);">دسترسی سریع به تمام بخش‌های تخصصی پروژه</p>
 
   <div class="speakers-grid" style="grid-template-columns:repeat(auto-fill, minmax(200px, 1fr));">
