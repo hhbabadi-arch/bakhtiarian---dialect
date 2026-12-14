@@ -133,7 +133,187 @@ HTML «--update--«
 ---
 
 📄 صفحه سوم: فرهنگ خسروی (قائد بختیاری)
+  
+عالی! 🎉 پس صفحه «فرهنگ خسروی» هم با موفقیت در سایت قرار گرفت.
 
+حالا برویم سراغ دسته چهارم: طب سنتی و درمان محلی. این بخش بسیار ارزشمند است چون دانش بومی و گیاه‌شناسی بختیاری را مستند می‌کند.
+
+---
+
+📄 صفحه چهارم: طب سنتی و درمان محلی
+
+این کد را کپی کنید و در مخزن (شاخه main، در ریشه) با نام traditional-medicine.html ذخیره کنید.
+
+```html
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>طب سنتی و درمان محلی | فرهنگ جامع گویش بختیاری</title>
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+  }
+  *{box-sizing:border-box;}
+  body{
+    font-family: Tahoma, "Segoe UI", "Iranian Sans", sans-serif;
+    line-height:1.9; margin:0; padding:0;
+    background:var(--sand); color:var(--ink);
+  }
+  header{
+    background:linear-gradient(135deg, var(--green-dark), var(--green));
+    color:#fff; padding:36px 20px; text-align:center;
+  }
+  header h1{margin:0 0 8px; font-size:1.6em;}
+  header p{margin:0; opacity:.9; font-size:.95em;}
+  main{max-width:900px; margin:0 auto; padding:24px 20px 60px;}
+
+  .back-btn{
+    display:inline-block; background:var(--green); color:#fff;
+    padding:10px 20px; border-radius:8px; text-decoration:none;
+    font-weight:bold; margin-bottom:20px;
+  }
+  .back-btn:hover{background:var(--green-dark);}
+
+  .card {
+    background: #fff; border: 1px solid var(--line); border-radius: 10px;
+    padding: 20px; margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+  }
+  .card h2 {
+    color: var(--green-dark); border-bottom: 2px solid var(--green-light);
+    padding-bottom: 8px; margin-top: 0; font-size: 1.2em;
+  }
+  
+  ul { padding-right: 20px; margin: 10px 0; }
+  li { margin-bottom: 8px; font-size: 0.95em; }
+  li b { color: var(--green-dark); }
+
+  footer{
+    background:var(--green-dark); color:#e8f0e4; text-align:center;
+    padding:20px; margin-top:40px; font-size:.85em;
+  }
+  footer a{color:#b5d6b9; text-decoration:none;}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🌿 طب سنتی و درمان محلی بختیاری</h1>
+  <p>دانش بومی گیاهان دارویی و روش‌های درمان سنتی</p>
+</header>
+
+<main>
+
+  <a href="index.html" class="back-btn">⬅ بازگشت به صفحه اصلی</a>
+
+  <div class="card">
+    <h2>🩺 درمانگران و مفاهیم درمانی</h2>
+    <ul>
+      <li><b>بیتال</b> — شکسته‌بند / درمانگر سنتی</li>
+      <li><b>اوسون</b> — افسون و ورد درمانی</li>
+      <li><b>ترجمن</b> — درمانگر حالات وحشت و جنون</li>
+      <li><b>حق‌العالج</b> — دستمزد درمانگر سنتی در صورت بهبودی</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🌱 گیاهان دارویی و کاربردهای آن‌ها</h2>
+    <ul>
+      <li><b>چِز</b> — گیاه خوشبو برای سرماخوردگی و گلودرد</li>
+      <li><b>کلخنگ / کلخونگ</b> — گیاه برای سرماخوردگی و دل‌درد</li>
+      <li><b>کلگ بلوط</b> — آرد بلوط برای اسهال و معده‌درد</li>
+      <li><b>پونه</b> — برای دل‌درد و نفخ</li>
+      <li><b>رازونه</b> — گیاه برای دل‌درد نوزادان</li>
+      <li><b>چلچله‌ورد</b> — سرمه گیاهی برای زخم و درد چشم</li>
+      <li><b>دوری بنگشتم</b> — دارو برای کشیدن چرک و عفونت دندان</li>
+      <li><b>گل برنجاس</b> — گیاه برای دل‌درد و نفخ کودکان</li>
+      <li><b>گنجیه</b> — سرمه گیاهی برای درد چشم</li>
+      <li><b>آوندول</b> — گیاه برای سرماخوردگی (خوراکی و بخور)</li>
+      <li><b>اوریشم / اورشم</b> — آویشن برای سرماخوردگی</li>
+      <li><b>گل اولیله</b> — گیاه برای سینه‌درد نوزادان</li>
+      <li><b>گل محمدی</b> — کاربرد درمانی دارد</li>
+      <li><b>کاردک</b> — گیاه برای رفع باد شکم</li>
+      <li><b>پر مورد</b> — گیاه برای سرماخوردگی و سیاه‌سرفه</li>
+      <li><b>گل بنفشه</b> — برای سرماخوردگی و سینه‌درد</li>
+      <li><b>گل بابونک</b> — بابونه برای سینه‌درد و باد بینی</li>
+      <li><b>برگ بید</b> — همراه دوغ برای درمان زردی</li>
+      <li><b>مورد</b> — برای سرماخوردگی</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🌾 گیاهان کوهی و خوراکی</h2>
+    <ul>
+      <li><b>درمون</b> — گیاه برای مشکلات گوارشی</li>
+      <li><b>بسهر</b> — گیاه سردسیری برای سرماخوردگی</li>
+      <li><b>کاردین</b> — گیاه ترش‌مزه شبیه تره</li>
+      <li><b>گوزرو</b> — گل گاوزبان</li>
+      <li><b>گیس مار</b> — گیاه شبیه موسیر (با ماست خورده می‌شود)</li>
+      <li><b>چویل</b> — گیاه خوشبو (گرمسیری و سردسیری)</li>
+      <li><b>لپو</b> — گیاه سردسیری برای آش دوغ</li>
+      <li><b>مچه</b> — گیاه شبیه نعناع</li>
+      <li><b>شنگ</b> — گیاه صمغ‌دار و خوراکی</li>
+      <li><b>سیله</b> — خوشه نارس گندم برشته</li>
+      <li><b>سیسته</b> — زالزالک</li>
+      <li><b>گیله</b> — گون</li>
+      <li><b>ملنگو</b> — گیاه دارویی برای معده، قلب و استرس</li>
+      <li><b>زدی</b> — صمغ گون / کتیرا</li>
+      <li><b>بریزگه</b> — صمغ درخت بنه (پسته وحشی)</li>
+      <li><b>خُلفَه</b> — گیاه دارویی</li>
+      <li><b>چَنگ قِلاق</b> — گیاه صحرایی خوراکی</li>
+      <li><b>کلوس</b> — کرفس کوهی (ضدالتهاب و ضد روماتیسم)</li>
+      <li><b>مرزه بختیاری</b> — ضد درد و ضدعفونی‌کننده</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🧪 صمغ‌ها، مرهم‌ها و درمان‌های خاص</h2>
+    <ul>
+      <li><b>مازو / جفت</b> — جفت بلوط برای زخم معده</li>
+      <li><b>زِفت</b> — صمغ صنوبر (مرهم و درمان درد)</li>
+      <li><b>بریزبند</b> — صمغ بنه برای سینه‌درد (روی سینه بسته می‌شود)</li>
+      <li><b>روئاس</b> — مرهم روی موضع شکسته (با تخم‌مرغ و روغن دامی)</li>
+      <li><b>اسفند</b> — برای ضدعفونی منازل (دود کردن)</li>
+      <li><b>گیلک</b> — گیاه سمی شبیه لپو (دانش بومی تشخیص)</li>
+    </ul>
+  </div>
+
+</main>
+
+<footer>
+  <p>🌿 فرهنگ جامع گویش بختیاری — <a href="index.html">بازگشت به صفحه اصلی</a></p>
+  <p>پژوهشگر: حمیدرضا حبیبی بابادی | CC-BY-4.0</p>
+</footer>
+
+</body>
+</html>
+```
+
+---
+
+🛠 گام‌های اعمال (از گوشی)
+
+1. به صفحه اصلی مخزن خود بروید: https://github.com/hhbabadi-arch/bakhtiarian---dialect
+2. مطمئن شوید شاخه main انتخاب شده است.
+3. روی Add file و سپس Create new file کلیک کنید.
+4. در کادر نام فایل، دقیقاً بنویسید: traditional-medicine.html
+5. کد بالا را در کادر بزرگ Paste کنید.
+6. روی Commit new file کلیک کنید.
+7. حالا فایل index.html را باز کنید و یک لینک به این صفحه جدید در بخش لینک‌ها (زیر لینک فرهنگ خسروی) اضافه کنید:
+   ```html
+   <a href="traditional-medicine.html">🌿 طب سنتی</a>
+   ```
+8. Commit کنید و ۲ دقیقه صبر کنید.
+
+---
+
+✅ این را برایم بفرستید:
+آیا صفحه traditional-medicine.html با موفقیت ساخته شد و در سایت باز می‌شود؟
+
+اگر این صفحه هم آماده شد، سراغ آخرین دسته (شعر و بیت) می‌رویم. 🌿
 این کد را کپی کنید و در مخزن (شاخه main، در ریشه) با نام khosravi.html ذخیره کنید.
 
 ```html
