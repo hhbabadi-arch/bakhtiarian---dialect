@@ -1,3 +1,78 @@
+«بروزرسانی پروژه» را دریافت کردم. با توجه به اینکه تا الان چندین صفحه تخصصی ساخته‌اید، پیشنهاد می‌کنم یک صفحه اصلی (Landing Page) برای دسترسی به همه این بخش‌ها بسازیم یا منوی ناوبری را به‌روز کنیم تا همه این صفحات در یک نگاه قابل دسترسی باشند.
+
+---
+
+🎯 پیشنهاد: ساخت یک «صفحه فهرست» (Index of Sections)
+
+به جای اینکه همه لینک‌ها در پایین صفحه اصلی پخش باشند، یک بخش منظم با عنوان «کتابخانه دیجیتال» در index.html اضافه کنیم که همه صفحات تخصصی را در یک نگاه نشان دهد.
+
+🛠 کد بخش «کتابخانه دیجیتال»
+
+این کد را در index.html، قبل از بخش «ارتباط با ما» اضافه کنید:
+
+```html
+  <!-- کتابخانه دیجیتال -->
+  <h2 id="library">📚 کتابخانه دیجیتال</h2>
+  <p style="text-align:center; color:var(--muted);">دسترسی سریع به تمام بخش‌های تخصصی پروژه</p>
+
+  <div class="speakers-grid" style="grid-template-columns:repeat(auto-fill, minmax(200px, 1fr));">
+    <a href="vocab-5lang.html" class="speaker-card" style="text-decoration:none; color:inherit;">
+      <h4>📖 واژگان پنج‌زبانه</h4>
+      <p>۱۵۰ واژه در ۵ زبان</p>
+    </a>
+    <a href="proverbs.html" class="speaker-card" style="text-decoration:none; color:inherit;">
+      <h4>📜 ضرب‌المثل‌ها</h4>
+      <p>امثال و حکم بختیاری</p>
+    </a>
+    <a href="khosravi.html" class="speaker-card" style="text-decoration:none; color:inherit;">
+      <h4>📖 فرهنگ خسروی</h4>
+      <p>واژگان متنوع</p>
+    </a>
+    <a href="traditional-medicine.html" class="speaker-card" style="text-decoration:none; color:inherit;">
+      <h4>🌿 طب سنتی</h4>
+      <p>گیاهان دارویی</p>
+    </a>
+    <a href="poetry.html" class="speaker-card" style="text-decoration:none; color:inherit;">
+      <h4>🎵 شعر و بیت</h4>
+      <p>ادبیات شفاهی</p>
+    </a>
+    <a href="agriculture.html" class="speaker-card" style="text-decoration:none; color:inherit;">
+      <h4>🌾 کشاورزی و درو</h4>
+      <p>واژگان کشاورزی</p>
+    </a>
+    <a href="clothing.html" class="speaker-card" style="text-decoration:none; color:inherit;">
+      <h4>👘 پوشش سنتی</h4>
+      <p>لباس ایل بختیاری</p>
+    </a>
+  </div>
+```
+
+---
+
+🛠 گام‌های اعمال
+
+1. فایل index.html را باز کنید (حالت Edit).
+2. به بخش «ارتباط با ما» بروید و کد بالا را قبل از آن Paste کنید.
+3. Commit کنید (پیام: feat: add digital library section)
+4. صبر ۲ دقیقه و سایت را با Ctrl+Shift+R باز کنید.
+
+---
+
+✅ این را برایم بفرستید
+
+```
+بخش «کتابخانه دیجیتال» اضافه شد ✅
+تعداد کارت‌ها: [۷ دیدم / کمتر]
+ظاهر: [خوب / مشکل دارد]
+```
+
+---
+
+📌 اگر مشکل ظاهری داشت
+
+اگر کارت‌ها به درستی نمایش داده نشدند (مثلاً لینک‌ها زیر هم افتادند)، بگویید تا CSS را اصلاح کنیم.
+
+بعد از این، می‌توانیم سراغ ساخت API یا پرونده یونسکو برویم. 🌿
 https://github.com/hhbabadi-arch/bakhtiarian 
 ---dialect/blob/index.html 
 HTML «--update--«
