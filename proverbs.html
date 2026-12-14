@@ -1,1 +1,246 @@
 
+عالی! 🎉 پس صفحه «واژگان پنج‌زبانه» با موفقیت ساخته شد و حالا در سایت شما در دسترس است.
+
+حالا برویم سراغ دسته دوم: ضرب‌المثل‌های قنبری عدیوی.
+
+من کد این صفحه را با همان طراحی زیبا و تمیز (مشابه صفحه واژگان) آماده کرده‌ام. این صفحه شامل ضرب‌المثل‌هایی است که در داده‌های شما وجود داشت.
+
+---
+
+📄 صفحه دوم: ضرب‌المثل‌های بختیاری
+
+این کد را کپی کنید و در مخزن (شاخه main، در ریشه) با نام proverbs.html ذخیره کنید.
+
+```html
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ضرب‌المثل‌های بختیاری | فرهنگ جامع گویش بختیاری</title>
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+  }
+  *{box-sizing:border-box;}
+  body{
+    font-family: Tahoma, "Segoe UI", "Iranian Sans", sans-serif;
+    line-height:1.9; margin:0; padding:0;
+    background:var(--sand); color:var(--ink);
+  }
+  header{
+    background:linear-gradient(135deg, var(--green-dark), var(--green));
+    color:#fff; padding:36px 20px; text-align:center;
+  }
+  header h1{margin:0 0 8px; font-size:1.6em;}
+  header p{margin:0; opacity:.9; font-size:.95em;}
+  main{max-width:900px; margin:0 auto; padding:24px 20px 60px;}
+
+  .back-btn{
+    display:inline-block; background:var(--green); color:#fff;
+    padding:10px 20px; border-radius:8px; text-decoration:none;
+    font-weight:bold; margin-bottom:20px;
+  }
+  .back-btn:hover{background:var(--green-dark);}
+
+  .proverb-card {
+    background: #fff; border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px 20px; margin-bottom: 14px;
+    border-right: 4px solid #b8860b;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+  }
+  .proverb-text {
+    font-weight: bold; color: var(--green-dark); font-size: 1.1em;
+    margin-bottom: 8px;
+  }
+  .proverb-meaning {
+    color: var(--muted); font-size: 0.95em;
+  }
+
+  footer{
+    background:var(--green-dark); color:#e8f0e4; text-align:center;
+    padding:20px; margin-top:40px; font-size:.85em;
+  }
+  footer a{color:#b5d6b9; text-decoration:none;}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>📜 ضرب‌المثل‌های بختیاری</h1>
+  <p>برگرفته از کتاب «امثال و حکم بختیاری» اثر عباس قنبری عدیوی (۱۳۸۱)</p>
+</header>
+
+<main>
+
+  <a href="index.html" class="back-btn">⬅ بازگشت به صفحه اصلی</a>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«یک شریکی واقّل نیا»</div>
+    <div class="proverb-meaning">یک شریکی جوش نمی‌آید.</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«ار شریک خو بی‌خدا سی خُس راستُ اکرد»</div>
+    <div class="proverb-meaning">اگر شریک خوب بود خدا برای خودش درست می‌کرد.</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«بچه آشخو، سی دل داس اخو»</div>
+    <div class="proverb-meaning">بچه آش می‌خواهد برای مادرش (بهانه‌تراشی).</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«گله بی شون، گُرگی اِیبُو»</div>
+    <div class="proverb-meaning">گله بدون چوپان گرگی می‌شود.</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«گوسينده دست گُرگ نیدن»</div>
+    <div class="proverb-meaning">گوسفند را دست گرگ نمی‌دهند.</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«کار خُ کرد، چاره نکرد»</div>
+    <div class="proverb-meaning">کار خود کرده را چاره نیست.</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«جُورِ میش به پَشمِ خُسِ اِخُوسه»</div>
+    <div class="proverb-meaning">مانند میش روی پشم خود می‌خوابد (استقلال).</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«خُم شا وُ گُرُم وزیر»</div>
+    <div class="proverb-meaning">خودم شاه و گرزم وزیر (تکیه بر خود).</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«دست به ژوئیت بگر، مِنتَ آرَمَنیه مِکِش»</div>
+    <div class="proverb-meaning">دست به زانوی خود بگیر، منت ارمنی را نکش.</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«دیر بیو، درست بیو»</div>
+    <div class="proverb-meaning">دیر بیا، درست بیا.</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«هیچ بدی بی علت نیست و هیچ خوبی هم بی حکمت نیست»</div>
+    <div class="proverb-meaning">هیچ بدی بی علت نیست و هیچ خوبی هم بی حکمت نیست.</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«عیسا به دینس، موسا به دینس»</div>
+    <div class="proverb-meaning">عیسی به دین خود، موسی به دین خود.</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«چو نرمه، کرم اخوره»</div>
+    <div class="proverb-meaning">چوب نرم را کرم می‌خورد (نرمش بی‌جا).</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«هر بردى که نرم بوه، کرم اخورس»</div>
+    <div class="proverb-meaning">هر سنگی که نرم باشد کرم می‌خورد.</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«گوشت و نخُون زیک سُوا نی بون»</div>
+    <div class="proverb-meaning">گوشت و ناخن از یکدیگر جدا نمی‌شوند (خویشاوندی).</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«دیوال مُشگ داره، مُشگ هم گوش»</div>
+    <div class="proverb-meaning">دیوار موش دارد، موش هم گوش دارد.</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«تُرْتِه مُشگون تا سر تَلِدون»</div>
+    <div class="proverb-meaning">دویدن موش‌ها تا سر خاک‌روبه‌ها.</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«آهن را باید داغ به داغ کوفت»</div>
+    <div class="proverb-meaning">آهن را باید داغ به داغ کوفت (غنیمت شمردن فرصت).</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«با زبان خوش جان بگیر»</div>
+    <div class="proverb-meaning">با زبان خوش جان بگیر (مضمون گپ نغز).</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«بنگشتون به هوا رهدن او نُردبون وُرداشت گُل: گندمانه نُخُورن»</div>
+    <div class="proverb-meaning">مربوط به کبک (بنگشتون به هوا رهدن).</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«کفا به ثهی گُد: کوگ کُزله بیست تا»</div>
+    <div class="proverb-meaning">کلاغ به تیهو گفت: کبک کوچولو بیست تا (حسادت).</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«منی ثهی نه زدیده!»</div>
+    <div class="proverb-meaning">گویی تیهو را شکار کرده‌ای (ادعای بزرگ).</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«مر مو لی‌لقم که به شپاله بوفتم»</div>
+    <div class="proverb-meaning">مگر من لک‌لکم که به کف دست بزنم و بیفتم (ضعف).</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«اگوی سر هدهد خرده است»</div>
+    <div class="proverb-meaning">گویی سر هدهد را خورده است (پرحرفی).</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«علف بُهار نیُدم»</div>
+    <div class="proverb-meaning">من علف بهار نیستم (عمرم گذشته).</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«مال زووالی نوک فروشه»</div>
+    <div class="proverb-meaning">مال روبرویی نمک می‌فروشد (برای دوری چشم زخم).</div>
+  </div>
+
+  <div class="proverb-card">
+    <div class="proverb-text">«اگوی ز عهد دارسیه»</div>
+    <div class="proverb-meaning">گویی از عهد دارسی است (اشاره به قرارداد نفت).</div>
+  </div>
+
+</main>
+
+<footer>
+  <p>🌿 فرهنگ جامع گویش بختیاری — <a href="index.html">بازگشت به صفحه اصلی</a></p>
+  <p>پژوهشگر: حمیدرضا حبیبی بابادی | CC-BY-4.0</p>
+</footer>
+
+</body>
+</html>
+```
+
+---
+
+🛠 گام‌های اعمال (از گوشی)
+
+1. به صفحه اصلی مخزن خود بروید: https://github.com/hhbabadi-arch/bakhtiarian---dialect
+2. مطمئن شوید شاخه main انتخاب شده است.
+3. روی Add file و سپس Create new file کلیک کنید.
+4. در کادر نام فایل، دقیقاً بنویسید: proverbs.html
+5. کد بالا را در کادر بزرگ Paste کنید.
+6. روی Commit new file کلیک کنید.
+7. حالا فایل index.html را باز کنید و یک لینک به این صفحه جدید در بخش لینک‌ها (زیر لینک واژگان پنج‌زبانه) اضافه کنید:
+   ```html
+   <a href="proverbs.html">📜 ضرب‌المثل‌ها</a>
+   ```
+8. Commit کنید و ۲ دقیقه صبر کنید.
+
+---
+
+✅ این را برایم بفرستید:
+آیا صفحه proverbs.html با موفقیت ساخته شد و در سایت باز می‌شود؟
+
+اگر این صفحه هم آماده شد، سراغ دسته سوم (فرهنگ خسروی) می‌رویم. 🌿
