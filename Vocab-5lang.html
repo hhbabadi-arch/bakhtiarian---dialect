@@ -1,1 +1,285 @@
 
+
+
+عالی! یعنی می‌خواهید هر ۵ دسته را به صورت صفحات اختصاصی بسازیم. این کار سایت شما را به یک دانشنامه واقعی تبدیل می‌کند.
+
+از آنجایی که ساختن ۵ فایل با حجم زیاد در یک پیام ممکن است خیلی طولانی شود، بیایید به ترتیب پیش برویم. من دسته اول (واژگان ۱۵۰ کلمه‌ای پنج‌زبانه) را به یک صفحه اختصاصی تبدیل می‌کنم. شما آن را در گیت‌هاب می‌سازید و لینکش را در منو قرار می‌دهیم. سپس سراغ بقیه می‌رویم.
+
+---
+
+📄 صفحه اول: واژگان پنج‌زبانه (دسته ۱)
+
+این کد را کپی کنید و در مخزن (شاخه main، در ریشه) با نام vocab-5lang.html ذخیره کنید.
+
+```html
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>واژگان پنج‌زبانه بختیاری | فرهنگ جامع گویش بختیاری</title>
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+  }
+  *{box-sizing:border-box;}
+  body{
+    font-family: Tahoma, "Segoe UI", "Iranian Sans", sans-serif;
+    line-height:1.9; margin:0; padding:0;
+    background:var(--sand); color:var(--ink);
+  }
+  header{
+    background:linear-gradient(135deg, var(--green-dark), var(--green));
+    color:#fff; padding:36px 20px; text-align:center;
+  }
+  header h1{margin:0 0 8px; font-size:1.6em;}
+  header p{margin:0; opacity:.9; font-size:.95em;}
+  main{max-width:1000px; margin:0 auto; padding:24px 20px 60px;}
+
+  .back-btn{
+    display:inline-block; background:var(--green); color:#fff;
+    padding:10px 20px; border-radius:8px; text-decoration:none;
+    font-weight:bold; margin-bottom:20px;
+  }
+  .back-btn:hover{background:var(--green-dark);}
+
+  .table-container {
+    background: #fff; border: 1px solid var(--line); border-radius: 10px;
+    overflow-x: auto; margin-top: 20px;
+  }
+  table {
+    width: 100%; border-collapse: collapse; text-align: right;
+  }
+  th, td {
+    padding: 12px 15px; border-bottom: 1px solid var(--line);
+  }
+  th {
+    background-color: var(--green-light); color: var(--green-dark);
+    font-weight: bold; position: sticky; top: 0;
+  }
+  tr:hover { background-color: #f9f9f9; }
+  
+  .lang-en { direction: ltr; text-align: left; font-size: 0.9em; color: var(--muted); }
+  .lang-ar { direction: rtl; text-align: right; font-size: 0.9em; color: var(--muted); }
+  .lang-fr { direction: ltr; text-align: left; font-size: 0.9em; color: var(--muted); }
+  .lang-de { direction: ltr; text-align: left; font-size: 0.9em; color: var(--muted); }
+
+  footer{
+    background:var(--green-dark); color:#e8f0e4; text-align:center;
+    padding:20px; margin-top:40px; font-size:.85em;
+  }
+  footer a{color:#b5d6b9; text-decoration:none;}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>📖 واژگان پنج‌زبانه بختیاری</h1>
+  <p>۱۵۰ واژه پرکاربرد در پنج زبان (بختیاری، فارسی، انگلیسی، عربی، فرانسوی، آلمانی)</p>
+</header>
+
+<main>
+
+  <a href="index.html" class="back-btn">⬅ بازگشت به صفحه اصلی</a>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>بختیاری</th>
+          <th>فارسی</th>
+          <th>English</th>
+          <th>العربیة</th>
+          <th>Français</th>
+          <th>Deutsch</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>او</td><td>آب</td><td class="lang-en">Water</td><td class="lang-ar">ماء</td><td class="lang-fr">Eau</td><td class="lang-de">Wasser</td></tr>
+        <tr><td>نو / نون</td><td>نان</td><td class="lang-en">Bread</td><td class="lang-ar">خبز</td><td class="lang-fr">Pain</td><td class="lang-de">Brot</td></tr>
+        <tr><td>دا</td><td>مادر</td><td class="lang-en">Mother</td><td class="lang-ar">أم</td><td class="lang-fr">Mère</td><td class="lang-de">Mutter</td></tr>
+        <tr><td>بو / بوو</td><td>پدر</td><td class="lang-en">Father</td><td class="lang-ar">أب</td><td class="lang-fr">Père</td><td class="lang-de">Vater</td></tr>
+        <tr><td>حونه / حوه</td><td>خانه</td><td class="lang-en">House</td><td class="lang-ar">منزل</td><td class="lang-fr">Maison</td><td class="lang-de">Haus</td></tr>
+        <tr><td>دس</td><td>دست</td><td class="lang-en">Hand</td><td class="lang-ar">يد</td><td class="lang-fr">Main</td><td class="lang-de">Hand</td></tr>
+        <tr><td>شو</td><td>شب</td><td class="lang-en">Night</td><td class="lang-ar">ليل</td><td class="lang-fr">Nuit</td><td class="lang-de">Nacht</td></tr>
+        <tr><td>روز</td><td>روز</td><td class="lang-en">Day</td><td class="lang-ar">نهار</td><td class="lang-fr">Jour</td><td class="lang-de">Tag</td></tr>
+        <tr><td>بارو / بارون</td><td>باران</td><td class="lang-en">Rain</td><td class="lang-ar">مطر</td><td class="lang-fr">Pluie</td><td class="lang-de">Regen</td></tr>
+        <tr><td>دار / درخت</td><td>درخت</td><td class="lang-en">Tree</td><td class="lang-ar">شجرة</td><td class="lang-fr">Arbre</td><td class="lang-de">Baum</td></tr>
+        <tr><td>سی / سگ</td><td>سگ</td><td class="lang-en">Dog</td><td class="lang-ar">كلب</td><td class="lang-fr">Chien</td><td class="lang-de">Hund</td></tr>
+        <tr><td>خردن</td><td>خوردن</td><td class="lang-en">To eat</td><td class="lang-ar">يأكل</td><td class="lang-fr">Manger</td><td class="lang-de">Essen</td></tr>
+        <tr><td>رهدن / ردن</td><td>رفتن</td><td class="lang-en">To go</td><td class="lang-ar">يذهب</td><td class="lang-fr">Aller</td><td class="lang-de">Gehen</td></tr>
+        <tr><td>اویدن / اودن</td><td>آمدن</td><td class="lang-en">To come</td><td class="lang-ar">يأتي</td><td class="lang-fr">Venir</td><td class="lang-de">Kommen</td></tr>
+        <tr><td>گدن / گودن</td><td>گفتن</td><td class="lang-en">To say</td><td class="lang-ar">يقول</td><td class="lang-fr">Dire</td><td class="lang-de">Sagen</td></tr>
+        <tr><td>تشنه / تسنه</td><td>تشنه</td><td class="lang-en">Thirsty</td><td class="lang-ar">عطشان</td><td class="lang-fr">Assoiffé</td><td class="lang-de">Durstig</td></tr>
+        <tr><td>گسنه</td><td>گرسنه</td><td class="lang-en">Hungry</td><td class="lang-ar">جائع</td><td class="lang-fr">Affamé</td><td class="lang-de">Hungrig</td></tr>
+        <tr><td>نشسته</td><td>نشسته</td><td class="lang-en">Sitting</td><td class="lang-ar">جالس</td><td class="lang-fr">Assis</td><td class="lang-de">Sitzend</td></tr>
+        <tr><td>خجل وویدن</td><td>خجالت کشیدن</td><td class="lang-en">To be ashamed</td><td class="lang-ar">يخجل</td><td class="lang-fr">Avoir honte</td><td class="lang-de">Sich schämen</td></tr>
+        <tr><td>غصه خردن</td><td>غم خوردن</td><td class="lang-en">To grieve</td><td class="lang-ar">يحزن</td><td class="lang-fr">S'affliger</td><td class="lang-de">Trauern</td></tr>
+        <tr><td>گریوسن / پکستن</td><td>گریه کردن</td><td class="lang-en">To cry</td><td class="lang-ar">يبكي</td><td class="lang-fr">Pleurer</td><td class="lang-de">Weinen</td></tr>
+        <tr><td>سرخردن</td><td>لیز خوردن</td><td class="lang-en">To slip</td><td class="lang-ar">ينزلق</td><td class="lang-fr">Glisser</td><td class="lang-de">Ausrutschen</td></tr>
+        <tr><td>ریچستم</td><td>از سرما لرزیدم</td><td class="lang-en">I shivered from cold</td><td class="lang-ar">ارتجفت من البرد</td><td class="lang-fr">J'ai frissonné de froid</td><td class="lang-de">Ich zitterte vor Kälte</td></tr>
+        <tr><td>تیت</td><td>توت‌فرنگی</td><td class="lang-en">Strawberry</td><td class="lang-ar">فراولة</td><td class="lang-fr">Fraise</td><td class="lang-de">Erdbeere</td></tr>
+        <tr><td>کوسه</td><td>کوسه (بی‌ریش)</td><td class="lang-en">Beardless</td><td class="lang-ar">أمرد</td><td class="lang-fr">Imberbe</td><td class="lang-de">Bartlos</td></tr>
+        <tr><td>صاوین</td><td>صابون</td><td class="lang-en">Soap</td><td class="lang-ar">صابون</td><td class="lang-fr">Savon</td><td class="lang-de">Seife</td></tr>
+        <tr><td>تماته</td><td>گوجه‌فرنگی</td><td class="lang-en">Tomato</td><td class="lang-ar">طماطم</td><td class="lang-fr">Tomate</td><td class="lang-de">Tomate</td></tr>
+        <tr><td>یخدو</td><td>یخچال</td><td class="lang-en">Refrigerator</td><td class="lang-ar">ثلاجة</td><td class="lang-fr">Réfrigérateur</td><td class="lang-de">Kühlschrank</td></tr>
+        <tr><td>کوش / پوزار</td><td>کفش</td><td class="lang-en">Shoe</td><td class="lang-ar">حذاء</td><td class="lang-fr">Chaussure</td><td class="lang-de">Schuh</td></tr>
+        <tr><td>بهون / لت</td><td>سیاه‌چادر</td><td class="lang-en">Black tent</td><td class="lang-ar">خيمة سوداء</td><td class="lang-fr">Tente noire</td><td class="lang-de">Schwarzes Zelt</td></tr>
+        <tr><td>قزقون / دیگ مسی</td><td>دیگ مسی</td><td class="lang-en">Copper pot</td><td class="lang-ar">قدر نحاسي</td><td class="lang-fr">Marmite en cuivre</td><td class="lang-de">Kupfertopf</td></tr>
+        <tr><td>کمچه / قاشوق</td><td>قاشق</td><td class="lang-en">Spoon</td><td class="lang-ar">ملعقة</td><td class="lang-fr">Cuillère</td><td class="lang-de">Löffel</td></tr>
+        <tr><td>چقو / چقون</td><td>چاقو</td><td class="lang-en">Knife</td><td class="lang-ar">سكين</td><td class="lang-fr">Couteau</td><td class="lang-de">Messer</td></tr>
+        <tr><td>کلیت</td><td>کلید</td><td class="lang-en">Key</td><td class="lang-ar">مفتاح</td><td class="lang-fr">Clé</td><td class="lang-de">Schlüssel</td></tr>
+        <tr><td>نیمدری</td><td>پنجره</td><td class="lang-en">Window</td><td class="lang-ar">نافذة</td><td class="lang-fr">Fenêtre</td><td class="lang-de">Fenster</td></tr>
+        <tr><td>بالشت</td><td>بالش</td><td class="lang-en">Pillow</td><td class="lang-ar">وسادة</td><td class="lang-fr">Oreiller</td><td class="lang-de">Kissen</td></tr>
+        <tr><td>لحاف / لوحاف</td><td>لحاف</td><td class="lang-en">Blanket</td><td class="lang-ar">لحاف</td><td class="lang-fr">Couverture</td><td class="lang-de">Decke</td></tr>
+        <tr><td>دوشک</td><td>تشک</td><td class="lang-en">Mattress</td><td class="lang-ar">فراش</td><td class="lang-fr">Matelas</td><td class="lang-de">Matratze</td></tr>
+        <tr><td>شوتور / اشتر</td><td>شتر</td><td class="lang-en">Camel</td><td class="lang-ar">جمل</td><td class="lang-fr">Chameau</td><td class="lang-de">Kamel</td></tr>
+        <tr><td>قاطر</td><td>قاطر</td><td class="lang-en">Mule</td><td class="lang-ar">بغل</td><td class="lang-fr">Mulet</td><td class="lang-de">Maultier</td></tr>
+        <tr><td>بق / تیله بق</td><td>بچه‌قورباغه</td><td class="lang-en">Tadpole</td><td class="lang-ar">شرغوف</td><td class="lang-fr">Têtard</td><td class="lang-de">Kaulquappe</td></tr>
+        <tr><td>کاسه پشت</td><td>لاک‌پشت</td><td class="lang-en">Turtle</td><td class="lang-ar">سلحفاة</td><td class="lang-fr">Tortue</td><td class="lang-de">Schildkröte</td></tr>
+        <tr><td>مارملک</td><td>مارمولک</td><td class="lang-en">Lizard</td><td class="lang-ar">سحلية</td><td class="lang-fr">Lézard</td><td class="lang-de">Eidechse</td></tr>
+        <tr><td>اشو / هاشو</td><td>عقاب</td><td class="lang-en">Eagle</td><td class="lang-ar">نسر</td><td class="lang-fr">Aigle</td><td class="lang-de">Adler</td></tr>
+        <tr><td>بنگشت</td><td>گنجشک</td><td class="lang-en">Sparrow</td><td class="lang-ar">عصفور</td><td class="lang-fr">Moineau</td><td class="lang-de">Spatz</td></tr>
+        <tr><td>گزر</td><td>هویج وحشی</td><td class="lang-en">Wild carrot</td><td class="lang-ar">جزر بري</td><td class="lang-fr">Carotte sauvage</td><td class="lang-de">Wilde Karotte</td></tr>
+        <tr><td>لوه</td><td>گیاه شبیه تره</td><td class="lang-en">Leek-like plant</td><td class="lang-ar">نبات يشبه الكراث</td><td class="lang-fr">Plante semblable au poireau</td><td class="lang-de">Lauchähnliche Pflanze</td></tr>
+        <tr><td>نرهیل / جاهل</td><td>قوی‌هیکل</td><td class="lang-en">Strong</td><td class="lang-ar">قوي البنية</td><td class="lang-fr">Fort</td><td class="lang-de">Kräftig</td></tr>
+        <tr><td>ورزا</td><td>گاو نر زورمند</td><td class="lang-en">Strong bull</td><td class="lang-ar">ثور قوي</td><td class="lang-fr">Taureau fort</td><td class="lang-de">Starker Bulle</td></tr>
+        <tr><td>اشکمو / لونگ</td><td>شکمو</td><td class="lang-en">Glutton</td><td class="lang-ar">شره</td><td class="lang-fr">Gourmand</td><td class="lang-de">Vielfraß</td></tr>
+        <tr><td>لولو کردن</td><td>لب‌ها را به حالت زاری درآوردن</td><td class="lang-en">To pout</td><td class="lang-ar">عبس</td><td class="lang-fr">Faire la moue</td><td class="lang-de">Schmollen</td></tr>
+        <tr><td>تماس درگشت</td><td>چشم‌هایش چرخید</td><td class="lang-en">His eyes rolled</td><td class="lang-ar">دارت عيناه</td><td class="lang-fr">Ses yeux ont roulé</td><td class="lang-de">Seine Augen rollten</td></tr>
+        <tr><td>دلم سیس اسوسه</td><td>دلم برایش سوخت</td><td class="lang-en">My heart ached for him</td><td class="lang-ar">حزن قلبي عليه</td><td class="lang-fr">Mon cœur a saigné pour lui</td><td class="lang-de">Mein Herz blutete für ihn</td></tr>
+        <tr><td>خوس و خورزمارس</td><td>خودش و خاله‌زاده‌اش</td><td class="lang-en">Himself and his cousin</td><td class="lang-ar">هو وابن خالته</td><td class="lang-fr">Lui et son cousin</td><td class="lang-de">Er und sein Cousin</td></tr>
+        <tr><td>کمسیده / چرچیل</td><td>آدم حیله‌گر</td><td class="lang-en">Cunning person</td><td class="lang-ar">شخص ماكر</td><td class="lang-fr">Personne rusée</td><td class="lang-de">Gerissene Person</td></tr>
+        <tr><td>چپال</td><td>چپ‌دست</td><td class="lang-en">Left-handed</td><td class="lang-ar">أعسر</td><td class="lang-fr">Gaucher</td><td class="lang-de">Linkshänder</td></tr>
+        <tr><td>ایلراه</td><td>مسیر کوچ ایل</td><td class="lang-en">Tribal migration route</td><td class="lang-ar">طريق ترحال القبيلة</td><td class="lang-fr">Route de migration tribale</td><td class="lang-de">Stammeswanderroute</td></tr>
+        <tr><td>تیتم ره</td><td>راه باریک و سخت</td><td class="lang-en">Narrow difficult path</td><td class="lang-ar">طريق ضيق وصعب</td><td class="lang-fr">Sentier étroit et difficile</td><td class="lang-de">Enger, schwieriger Weg</td></tr>
+        <tr><td>دزپارت</td><td>دزپارت (مسیر باستانی)</td><td class="lang-en">Dezpart (ancient route)</td><td class="lang-ar">دزبارت (طريق قديم)</td><td class="lang-fr">Dezpart (route ancienne)</td><td class="lang-de">Dezpart (alte Route)</td></tr>
+        <tr><td>چپش</td><td>بز نر یک‌ساله</td><td class="lang-en">Yearling male goat</td><td class="lang-ar">ذكر الماعز بعمر سنة</td><td class="lang-fr">Bouc d'un an</td><td class="lang-de">Einjährige Ziege</td></tr>
+        <tr><td>کاوه</td><td>بره یک‌ساله</td><td class="lang-en">Yearling sheep</td><td class="lang-ar">حمل بعمر سنة</td><td class="lang-fr">Agneau d'un an</td><td class="lang-de">Einjähriges Lamm</td></tr>
+        <tr><td>شیشک</td><td>گوسفند ۶ ماهه تا ۱ ساله</td><td class="lang-en">6-month to 1-year sheep</td><td class="lang-ar">خروف بعمر ٦ أشهر إلى سنة</td><td class="lang-fr">Mouton de 6 mois à 1 an</td><td class="lang-de">6 Monate bis 1 Jahr altes Schaf</td></tr>
+        <tr><td>دوبر</td><td>بز نر بالغ</td><td class="lang-en">Mature male goat</td><td class="lang-ar">ذكر الماعز البالغ</td><td class="lang-fr">Bouc adulte</td><td class="lang-de">Ausgewachsener Ziegenbock</td></tr>
+        <tr><td>بیگ</td><td>بزغاله</td><td class="lang-en">Kid</td><td class="lang-ar">جدي</td><td class="lang-fr">Chevreau</td><td class="lang-de">Ziegenjunges</td></tr>
+        <tr><td>کلار</td><td>بزغاله ماده</td><td class="lang-en">Female kid</td><td class="lang-ar">عنزة أنثى صغيرة</td><td class="lang-fr">Chevrette</td><td class="lang-de">Weibliche Ziege</td></tr>
+        <tr><td>دَرَک</td><td>چوب بلوط</td><td class="lang-en">Oak wood</td><td class="lang-ar">خشب البلوط</td><td class="lang-fr">Bois de chêne</td><td class="lang-de">Eichenholz</td></tr>
+        <tr><td>بی‌دَرَک</td><td>نپخته / کم‌تجربه</td><td class="lang-en">Inexperienced</td><td class="lang-ar">غير ناضج</td><td class="lang-fr">Inexpérimenté</td><td class="lang-de">Unerfahren</td></tr>
+        <tr><td>دِلَک</td><td>سپر / تکیه‌گاه</td><td class="lang-en">Shield / Support</td><td class="lang-ar">درع / سند</td><td class="lang-fr">Bouclier / Soutien</td><td class="lang-de">Schild / Stütze</td></tr>
+        <tr><td>دَسگیر آویدن</td><td>درک کردن</td><td class="lang-en">To understand</td><td class="lang-ar">يفهم</td><td class="lang-fr">Comprendre</td><td class="lang-de">Verstehen</td></tr>
+        <tr><td>تال</td><td>تار مو</td><td class="lang-en">Strand of hair</td><td class="lang-ar">خصلة شعر</td><td class="lang-fr">Mèche de cheveux</td><td class="lang-de">Haarsträhne</td></tr>
+        <tr><td>مو</td><td>مو</td><td class="lang-en">Hair</td><td class="lang-ar">شعر</td><td class="lang-fr">Cheveux</td><td class="lang-de">Haar</td></tr>
+        <tr><td>یادگاری</td><td>یادگاری</td><td class="lang-en">Keepsake</td><td class="lang-ar">تذكار</td><td class="lang-fr">Souvenir</td><td class="lang-de">Andenken</td></tr>
+        <tr><td>سی</td><td>برای</td><td class="lang-en">For</td><td class="lang-ar">لـ / من أجل</td><td class="lang-fr">Pour</td><td class="lang-de">Für</td></tr>
+        <tr><td>تنگه</td><td>تنگه</td><td class="lang-en">Gorge</td><td class="lang-ar">مضيق</td><td class="lang-fr">Gorge</td><td class="lang-de">Schlucht</td></tr>
+        <tr><td>دَنگ</td><td>سازه سنگی</td><td class="lang-en">Stone structure</td><td class="lang-ar">بناء حجري</td><td class="lang-fr">Structure en pierre</td><td class="lang-de">Steinstruktur</td></tr>
+        <tr><td>چَم</td><td>رودخانه فصلی</td><td class="lang-en">Seasonal river</td><td class="lang-ar">نهر موسمي</td><td class="lang-fr">Rivière saisonnière</td><td class="lang-de">Saisonaler Fluss</td></tr>
+        <tr><td>سوخته</td><td>خشک‌شده</td><td class="lang-en">Dried up</td><td class="lang-ar">جاف</td><td class="lang-fr">Asséché</td><td class="lang-de">Ausgetrocknet</td></tr>
+        <tr><td>قربان</td><td>قربان (نام محوطه)</td><td class="lang-en">Qorban (toponym)</td><td class="lang-ar">قربان (اسم موقع)</td><td class="lang-fr">Qorban (toponyme)</td><td class="lang-de">Qorban (Ortsname)</td></tr>
+        <tr><td>کوه</td><td>کوه</td><td class="lang-en">Mountain</td><td class="lang-ar">جبل</td><td class="lang-fr">Montagne</td><td class="lang-de">Berg</td></tr>
+        <tr><td>لیر</td><td>خانه (کهن)</td><td class="lang-en">House (archaic)</td><td class="lang-ar">منزل (قديم)</td><td class="lang-fr">Maison (archaïque)</td><td class="lang-de">Haus (archaisch)</td></tr>
+        <tr><td>رد</td><td>برو (امر)</td><td class="lang-en">Go (imperative)</td><td class="lang-ar">اذهب</td><td class="lang-fr">Va</td><td class="lang-de">Geh</td></tr>
+        <tr><td>بخور</td><td>بخور (امر)</td><td class="lang-en">Eat (imperative)</td><td class="lang-ar">كل</td><td class="lang-fr">Mange</td><td class="lang-de">Iss</td></tr>
+        <tr><td>اویدن به لم</td><td>پایین آمدن</td><td class="lang-en">To descend</td><td class="lang-ar">ينزل</td><td class="lang-fr">Descendre</td><td class="lang-de">Herabsteigen</td></tr>
+        <tr><td>دل‌نوشته</td><td>دل‌نوشته</td><td class="lang-en">Note / Memoir</td><td class="lang-ar">مذكرة</td><td class="lang-fr">Note / Mémoire</td><td class="lang-de">Notiz / Memoiren</td></tr>
+        <tr><td>سروشی</td><td>شورش کردن</td><td class="lang-en">To rebel</td><td class="lang-ar">يتمرد</td><td class="lang-fr">Se révolter</td><td class="lang-de">Rebellieren</td></tr>
+        <tr><td>التماس کردن</td><td>تمنا کردن</td><td class="lang-en">To beg</td><td class="lang-ar">يتوسل</td><td class="lang-fr">Supplier</td><td class="lang-de">Betteln</td></tr>
+        <tr><td>زیر حرفس زیدن</td><td>زیر قول زدن</td><td class="lang-en">To break a promise</td><td class="lang-ar">ينقض الوعد</td><td class="lang-fr">Rompre une promesse</td><td class="lang-de">Ein Versprechen brechen</td></tr>
+        <tr><td>ناشرگ</td><td>نمک به حرام</td><td class="lang-en">Ungrateful</td><td class="lang-ar">ناكر الجميل</td><td class="lang-fr">Ingrat</td><td class="lang-de">Undankbar</td></tr>
+        <tr><td>واگروستن</td><td>گریه با تحریک</td><td class="lang-en">To cry (provoked)</td><td class="lang-ar">يبكي (بتحريض)</td><td class="lang-fr">Pleurer (provoqué)</td><td class="lang-de">Weinen (provoziert)</td></tr>
+        <tr><td>سر خردن</td><td>لیز خوردن</td><td class="lang-en">To slip</td><td class="lang-ar">ينزلق</td><td class="lang-fr">Glisser</td><td class="lang-de">Ausrutschen</td></tr>
+        <tr><td>یخچال</td><td>یخچال</td><td class="lang-en">Refrigerator</td><td class="lang-ar">ثلاجة</td><td class="lang-fr">Réfrigérateur</td><td class="lang-de">Kühlschrank</td></tr>
+        <tr><td>هویج</td><td>هویج وحشی</td><td class="lang-en">Wild carrot</td><td class="lang-ar">جزر بري</td><td class="lang-fr">Carotte sauvage</td><td class="lang-de">Wilde Karotte</td></tr>
+        <tr><td>تره کوهی</td><td>علف خوراکی</td><td class="lang-en">Edible wild herb</td><td class="lang-ar">عشب بري صالح للأكل</td><td class="lang-fr">Herbe comestible</td><td class="lang-de">Essbares Wildkraut</td></tr>
+        <tr><td>کردین</td><td>گیاه شبیه تره</td><td class="lang-en">Leek-like plant</td><td class="lang-ar">نبات يشبه الكراث</td><td class="lang-fr">Plante semblable au poireau</td><td class="lang-de">Lauchähnliche Pflanze</td></tr>
+        <tr><td>ملقور</td><td>گاو زورمند</td><td class="lang-en">Strong bull</td><td class="lang-ar">ثور قوي</td><td class="lang-fr">Taureau fort</td><td class="lang-de">Starker Bulle</td></tr>
+        <tr><td>او به گده</td><td>شکمو</td><td class="lang-en">Glutton</td><td class="lang-ar">شره</td><td class="lang-fr">Gourmand</td><td class="lang-de">Vielfraß</td></tr>
+        <tr><td>لولو کردن</td><td>لب‌ها را به حالت زاری درآوردن</td><td class="lang-en">To pout</td><td class="lang-ar">عبس</td><td class="lang-fr">Faire la moue</td><td class="lang-de">Schmollen</td></tr>
+        <tr><td>از بس ترسی بی تیاش چپ ووین</td><td>از شدت ترس چشم‌هایش چپ شد</td><td class="lang-en">His eyes crossed from fear</td><td class="lang-ar">حولت عيناه من الخوف</td><td class="lang-fr">Ses yeux se sont croisés de peur</td><td class="lang-de">Seine Augen kreuzten sich vor Angst</td></tr>
+        <tr><td>در دادن تیاس</td><td>چرخیدن چشم‌هایش</td><td class="lang-en">His eyes rolled</td><td class="lang-ar">دارت عيناه</td><td class="lang-fr">Ses yeux ont roulé</td><td class="lang-de">Seine Augen rollten</td></tr>
+        <tr><td>تش اگرم سیس</td><td>دلم برایش سوخت</td><td class="lang-en">My heart ached for him</td><td class="lang-ar">حزن قلبي عليه</td><td class="lang-fr">Mon cœur a saigné pour lui</td><td class="lang-de">Mein Herz blutete für ihn</td></tr>
+        <tr><td>خوس و کر بتیس</td><td>خودش و برادر شوهرش</td><td class="lang-en">Herself and her brother-in-law</td><td class="lang-ar">هي وأخو زوجها</td><td class="lang-fr">Elle et son beau-frère</td><td class="lang-de">Sie und ihr Schwager</td></tr>
+        <tr><td>کمسیده</td><td>آدم حیله‌گر</td><td class="lang-en">Cunning</td><td class="lang-ar">Rusé</td><td class="lang-fr">Gerissen</td><td class="lang-de">Gerissen</td></tr>
+        <tr><td>ای چویل تو بو مده مو زبو تو سیرم</td><td>ای چویل تو بو مده مو زبو تو سیرم</td><td class="lang-en">O Chavil plant, you were there, I smelled your scent</td><td class="lang-ar">يا نبت الشویل، كنت هناك، شممت رائحتك</td><td class="lang-fr">Ô plante Chavil, tu étais là, j'ai senti ton parfum</td><td class="lang-de">Oh Chavil-Pflanze, du warst da, ich roch deinen Duft</td></tr>
+        <tr><td>زم حریر اباره</td><td>زم حریر اباره</td><td class="lang-en">The cold comes like silk</td><td class="lang-ar">يأتي البرد مثل الحرير</td><td class="lang-fr">Le froid vient comme la soie</td><td class="lang-de">Die Kälte kommt wie Seide</td></tr>
+        <tr><td>دیگ به دیگ اگو ریت سیاه</td><td>دیگ به دیگ اگو ریت سیاه</td><td class="lang-en">The pot calls the kettle black</td><td class="lang-ar">القدر تقول للقدر وجهك أسود</td><td class="lang-fr">La poêle se moque du chaudron</td><td class="lang-de">Der Topf nennt den Kessel schwarz</td></tr>
+        <tr><td>چنه چنه فرتنکه زنم سرس نی ترکه</td><td>چنه چنه فرتنکه زنم سرس نی ترکه</td><td class="lang-en">What has a thin stem and a cracked top?</td><td class="lang-ar">ما هو رفيع الساق ومتشقق الرأس؟</td><td class="lang-fr">Qu'est-ce qui a une tige mince et un sommet fendu ?</td><td class="lang-de">Was hat einen dünnen Stängel und eine gerissene Spitze?</td></tr>
+        <tr><td>یه چنگه صداس پره یه تنگه</td><td>یه چنگه صداس پره یه تنگه</td><td class="lang-en">A handful full of sound in a narrow space</td><td class="lang-ar">حفنة مليئة بالصوت في مكان ضيق</td><td class="lang-fr">Une poignée pleine de sons dans un espace étroit</td><td class="lang-de">Eine Handvoll voller Klang in einem engen Raum</td></tr>
+        <tr><td>شولوا شیر</td><td>شولوا شیر</td><td class="lang-en">Milky rice pudding</td><td class="lang-ar">أرز بالحليب</td><td class="lang-fr">Riz au lait</td><td class="lang-de">Milchreis</td></tr>
+        <tr><td>شولوا دو</td><td>شولوا دو</td><td class="lang-en">Buttermilk rice pudding</td><td class="lang-ar">أرز باللبن</td><td class="lang-fr">Riz au babeurre</td><td class="lang-de">Buttermilch-Reis</td></tr>
+        <tr><td>توچری</td><td>توچری</td><td class="lang-en">Tuchri (local bread)</td><td class="lang-ar">خبز محلي</td><td class="lang-fr">Pain local</td><td class="lang-de">Lokales Brot</td></tr>
+        <tr><td>او ترشی</td><td>او ترشی</td><td class="lang-en">Sour meat stew</td><td class="lang-ar">يخنة حامضة</td><td class="lang-fr">Ragoût aigre</td><td class="lang-de">Sauerer Eintopf</td></tr>
+        <tr><td>توله سر کرده</td><td>توله سر کرده</td><td class="lang-en">A local dish</td><td class="lang-ar">طبق محلي</td><td class="lang-fr">Un plat local</td><td class="lang-de">Ein lokales Gericht</td></tr>
+        <tr><td>دمپخت شنگ</td><td>دمپخت شنگ</td><td class="lang-en">A local dish with wild greens</td><td class="lang-ar">طبق محلي بالخضروات البرية</td><td class="lang-fr">Un plat local avec des légumes sauvages</td><td class="lang-de">Ein lokales Gericht mit Wildgemüse</td></tr>
+        <tr><td>دمپخت مچه</td><td>دمپخت مچه</td><td class="lang-en">A local dish with wild greens</td><td class="lang-ar">طبق محلي بالخضروات البرية</td><td class="lang-fr">Un plat local avec des légumes sauvages</td><td class="lang-de">Ein lokales Gericht mit Wildgemüse</td></tr>
+        <tr><td>شولوا</td><td>شولوا</td><td class="lang-en">Rice pudding</td><td class="lang-ar">أرز بالحليب</td><td class="lang-fr">Riz au lait</td><td class="lang-de">Milchreis</td></tr>
+        <tr><td>او گندی</td><td>او گندی</td><td class="lang-en">A local dish</td><td class="lang-ar">طبق محلي</td><td class="lang-fr">Un plat local</td><td class="lang-de">Ein lokales Gericht</td></tr>
+        <tr><td>دو وا</td><td>دو وا</td><td class="lang-en">Buttermilk</td><td class="lang-ar">لبن</td><td class="lang-fr">Babeurre</td><td class="lang-de">Buttermilch</td></tr>
+        <tr><td>برشتوک</td><td>برشتوک</td><td class="lang-en">A local bread</td><td class="lang-ar">خبز محلي</td><td class="lang-fr">Pain local</td><td class="lang-de">Lokales Brot</td></tr>
+        <tr><td>کواو</td><td>کواو</td><td class="lang-en">Kebab</td><td class="lang-ar">كباب</td><td class="lang-fr">Kebab</td><td class="lang-de">Kebab</td></tr>
+        <tr><td>کله جوش</td><td>کله جوش</td><td class="lang-en">Kaleh Joosh</td><td class="lang-ar">كله جوش</td><td class="lang-fr">Kaleh Joosh</td><td class="lang-de">Kaleh Joosh</td></tr>
+        <tr><td>سهر کردن</td><td>سهر کردن</td><td class="lang-en">To prepare food</td><td class="lang-ar">يعد الطعام</td><td class="lang-fr">Préparer la nourriture</td><td class="lang-de">Essen zubereiten</td></tr>
+        <tr><td>بنیر او ترشی</td><td>بنیر او ترشی</td><td class="lang-en">With bread and sourness</td><td class="lang-ar">مع الخبز والمخلل</td><td class="lang-fr">Avec du pain et des condiments</td><td class="lang-de">Mit Brot und Saurem</td></tr>
+        <tr><td>لوپه</td><td>لوپه</td><td class="lang-en">A local herb</td><td class="lang-ar">عشب محلي</td><td class="lang-fr">Une herbe locale</td><td class="lang-de">Ein lokales Kraut</td></tr>
+        <tr><td>گبنه</td><td>گبنه</td><td class="lang-en">A local dish</td><td class="lang-ar">طبق محلي</td><td class="lang-fr">Un plat local</td><td class="lang-de">Ein lokales Gericht</td></tr>
+        <tr><td>برخر</td><td>برخر</td><td class="lang-en">A local dish</td><td class="lang-ar">طبق محلي</td><td class="lang-fr">Un plat local</td><td class="lang-de">Ein lokales Gericht</td></tr>
+        <tr><td>هفتن گل</td><td>هفتن گل</td><td class="lang-en">A local dish</td><td class="lang-ar">طبق محلي</td><td class="lang-fr">Un plat local</td><td class="lang-de">Ein lokales Gericht</td></tr>
+        <tr><td>اش مصطفی</td><td>اش مصطفی</td><td class="lang-en">A local stew</td><td class="lang-ar">حساء محلي</td><td class="lang-fr">Un ragoût local</td><td class="lang-de">Ein lokaler Eintopf</td></tr>
+        <tr><td>او سیو</td><td>او سیو</td><td class="lang-en">Apple juice</td><td class="lang-ar">عصير التفاح</td><td class="lang-fr">Jus de pomme</td><td class="lang-de">Apfelsaft</td></tr>
+        <tr><td>او قارچ</td><td>او قارچ</td><td class="lang-en">Mushroom stew</td><td class="lang-ar">يخنة الفطر</td><td class="lang-fr">Ragoût de champignons</td><td class="lang-de">Pilzeintopf</td></tr>
+        <tr><td>کواو بره</td><td>کواو بره</td><td class="lang-en">Lamb kebab</td><td class="lang-ar">كباب لحم الضأن</td><td class="lang-fr">Kebab d'agneau</td><td class="lang-de">Lamm-Kebab</td></tr>
+        <tr><td>کواو پی به جیر</td><td>کواو پی به جیر</td><td class="lang-en">Kebab of fat and liver</td><td class="lang-ar">كباب الشحم والكبد</td><td class="lang-fr">Kebab de gras et de foie</td><td class="lang-de">Kebab aus Fett und Leber</td></tr>
+        <tr><td>اش دو</td><td>اش دو</td><td class="lang-en">Buttermilk stew</td><td class="lang-ar">حساء اللبن</td><td class="lang-fr">Ragoût au babeurre</td><td class="lang-de">Buttermilch-Eintopf</td></tr>
+        <tr><td>اش کشک</td><td>اش کشک</td><td class="lang-en">Kashk stew</td><td class="lang-ar">حساء الكشك</td><td class="lang-fr">Ragoût au Kashk</td><td class="lang-de">Kashk-Eintopf</td></tr>
+        <tr><td>کلا جوش</td><td>کلا جوش</td><td class="lang-en">Kaleh Joosh</td><td class="lang-ar">كله جوش</td><td class="lang-fr">Kaleh Joosh</td><td class="lang-de">Kaleh Joosh</td></tr>
+        <tr><td>دونگوکاردیم</td><td>دونگوکاردیم</td><td class="lang-en">A local dish</td><td class="lang-ar">طبق محلي</td><td class="lang-fr">Un plat local</td><td class="lang-de">Ein lokales Gericht</td></tr>
+        <tr><td>شولوا</td><td>شولوا</td><td class="lang-en">Rice pudding</td><td class="lang-ar">أرز بالحليب</td><td class="lang-fr">Riz au lait</td><td class="lang-de">Milchreis</td></tr>
+        <tr><td>او تفتاله</td><td>او تفتاله</td><td class="lang-en">Sour plum stew</td><td class="lang-ar">يخنة الخوخ الحامض</td><td class="lang-fr">Ragoût de prunes acides</td><td class="lang-de">Sauerampfer-Eintopf</td></tr>
+        <tr><td>او تماته</td><td>او تماته</td><td class="lang-en">Tomato stew</td><td class="lang-ar">يخنة الطماطم</td><td class="lang-fr">Ragoût de tomates</td><td class="lang-de">Tomateneintopf</td></tr>
+        <tr><td>کردین</td><td>کردین</td><td class="lang-en">A local herb</td><td class="lang-ar">عشب محلي</td><td class="lang-fr">Une herbe locale</td><td class="lang-de">Ein lokales Kraut</td></tr>
+        <tr><td>کلوس</td><td>کلوس</td><td class="lang-en">A local herb</td><td class="lang-ar">عشب محلي</td><td class="lang-fr">Une herbe locale</td><td class="lang-de">Ein lokales Kraut</td></tr>
+        <tr><td>ریواس</td><td>ریواس</td><td class="lang-en">Rhubarb</td><td class="lang-ar">راوند</td><td class="lang-fr">Rhubarbe</td><td class="lang-de">Rhabarber</td></tr>
+        <tr><td>تره کوهی</td><td>تره کوهی</td><td class="lang-en">Wild leek</td><td class="lang-ar">كراث بري</td><td class="lang-fr">Poireau sauvage</td><td class="lang-de">Wilder Lauch</td></tr>
+        <tr><td>بسر</td><td>بسر</td><td class="lang-en">A local herb</td><td class="lang-ar">عشب محلي</td><td class="lang-fr">Une herbe locale</td><td class="lang-de">Ein lokales Kraut</td></tr>
+        <tr><td>اندول</td><td>اندول</td><td class="lang-en">A local herb</td><td class="lang-ar">عشب محلي</td><td class="lang-fr">Une herbe locale</td><td class="lang-de">Ein lokales Kraut</td></tr>
+        <tr><td>آندسته</td><td>آندسته</td><td class="lang-en">A local herb</td><td class="lang-ar">عشب محلي</td><td class="lang-fr">Une herbe locale</td><td class="lang-de">Ein lokales Kraut</td></tr>
+        <tr><td>سوزی</td><td>سوزی</td><td class="lang-en">A local herb</td><td class="lang-ar">عشب محلي</td><td class="lang-fr">Une herbe locale</td><td class="lang-de">Ein lokales Kraut</td></tr>
+        <tr><td>اندش</td><td>اندش</td><td class="lang-en">A local herb</td><td class="lang-ar">عشب محلي</td><td class="lang-fr">Une herbe locale</td><td class="lang-de">Ein lokales Kraut</td></tr>
+        <tr><td>اشکمو</td><td>اشکمو</td><td class="lang-en">Glutton</td><td class="lang-ar">شره</td><td class="lang-fr">Gourmand</td><td class="lang-de">Vielfraß</td></tr>
+        <tr><td>لالایی</td><td>لالایی</td><td class="lang-en">Lullaby</td><td class="lang-ar">تهويدة</td><td class="lang-fr">Berceuse</td><td class="lang-de">Wiegenlied</td></tr>
+        <tr><td>چیستان</td><td>چیستان</td><td class="lang-en">Riddle</td><td class="lang-ar">أحجية</td><td class="lang-fr">Devinette</td><td class="lang-de">Rätsel</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</main>
+
+<footer>
+  <p>🌿 فرهنگ جامع گویش بختیاری — <a href="index.html">بازگشت به صفحه اصلی</a></p>
+  <p>پژوهشگر: حمیدرضا حبیبی بابادی | CC-BY-4.0</p>
+</footer>
+
+</body>
+</html>
+```
+
+---
+
+🛠 گام‌های اعمال (از گوشی)
+
+1. به صفحه اصلی مخزن خود بروید: https://github.com/hhbabadi-arch/bakhtiarian---dialect
+2. مطمئن شوید شاخه main انتخاب شده است.
+3. روی Add file و سپس Create new file کلیک کنید.
+4. در کادر نام فایل، دقیقاً بنویسید: vocab-5lang.html
+5. کد بالا را در کادر بزرگ Paste کنید.
+6. روی Commit new file کلیک کنید.
+7. حالا فایل index.html را باز کنید و یک لینک به این صفحه جدید در بخش لینک‌ها (زیر دکمه دانلود کتاب) اضافه کنید:
+   ```html
+   <a href="vocab-5lang.html">📖 واژگان پنج‌زبانه</a>
+   ```
+8. Commit کنید و ۲ دقیقه صبر کنید.
+
+---
+
+✅ این را برایم بفرستید:
+آیا صفحه vocab-5lang.html با موفقیت ساخته شد و در سایت (با کلیک روی لینک جدید) باز می‌شود؟
+
+اگر این صفحه با موفقیت ساخته شد، بلافاصله سراغ دسته دوم (ضرب‌المثل‌ها) می‌رویم. 🌿
