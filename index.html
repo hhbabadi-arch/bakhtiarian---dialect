@@ -42,7 +42,138 @@
   </div>
 </nav>
 ```
+«بروزرسانی پروژه» را دریافت کردم. با توجه به اینکه تا الان صفحات تخصصی زیادی ساخته‌اید، بیایید یک بروزرسانی ساختاری جامع انجام دهیم تا همه‌چیز یکپارچه و منظم شود.
 
+---
+
+🎯 بروزرسانی جامع: صفحه اصلی + منو + کتابخانه
+
+۱. به‌روزرسانی منوی ناوبری (Navbar)
+
+منوی بالا را به‌روز می‌کنیم تا به همه بخش‌های اصلی دسترسی داشته باشد:
+
+```html
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="#" class="nav-brand">🌿 گویش بختیاری</a>
+    <div class="nav-links">
+      <a href="#speakers">گویشوران</a>
+      <a href="#tribal">ساختار ایلی</a>
+      <a href="#philosophy">فلسفه کوچ</a>
+      <a href="#vocabulary">واژگان جنگلی</a>
+      <a href="#library">📚 کتابخانه</a>
+      <a href="#contact">📬 تماس</a>
+      <a href="Bakhtiari-book.pdf" download class="nav-download">📥 کتاب</a>
+    </div>
+  </div>
+</nav>
+```
+
+۲. به‌روزرسانی بخش «کتابخانه دیجیتال»
+
+کارت‌های کتابخانه را با همه صفحات جدید کامل می‌کنیم:
+
+```html
+  <!-- کتابخانه دیجیتال -->
+  <h2 id="library">📚 کتابخانه دیجیتال</h2>
+  <p style="text-align:center; color:var(--muted);">دسترسی سریع به تمام بخش‌های تخصصی پروژه</p>
+
+  <div class="library-grid">
+    <a href="vocab-5lang.html" class="library-card">
+      <span class="icon">📖</span>
+      <h4>واژگان پنج‌زبانه</h4>
+      <p>۱۵۰ واژه در ۵ زبان</p>
+    </a>
+    <a href="proverbs.html" class="library-card">
+      <span class="icon">📜</span>
+      <h4>ضرب‌المثل‌ها</h4>
+      <p>امثال و حکم بختیاری</p>
+    </a>
+    <a href="khosravi.html" class="library-card">
+      <span class="icon">📖</span>
+      <h4>فرهنگ خسروی</h4>
+      <p>واژگان متنوع</p>
+    </a>
+    <a href="traditional-medicine.html" class="library-card">
+      <span class="icon">🌿</span>
+      <h4>طب سنتی</h4>
+      <p>گیاهان دارویی</p>
+    </a>
+    <a href="poetry.html" class="library-card">
+      <span class="icon">🎵</span>
+      <h4>شعر و بیت</h4>
+      <p>ادبیات شفاهی</p>
+    </a>
+    <a href="agriculture.html" class="library-card">
+      <span class="icon">🌾</span>
+      <h4>کشاورزی و درو</h4>
+      <p>واژگان کشاورزی</p>
+    </a>
+    <a href="clothing.html" class="library-card">
+      <span class="icon">👘</span>
+      <h4>پوشش سنتی</h4>
+      <p>لباس ایل بختیاری</p>
+    </a>
+    <a href="ceremonies.html" class="library-card">
+      <span class="icon">💐</span>
+      <h4>همیاری و تشریفات</h4>
+      <p>مراسم عزا و شادی</p>
+    </a>
+    <a href="language-shame.html" class="library-card">
+      <span class="icon">🧠</span>
+      <h4>شرم زبانی</h4>
+      <p>تحلیل جامعه‌شناختی</p>
+    </a>
+    <a href="genealogy.html" class="library-card">
+      <span class="icon">🌳</span>
+      <h4>شجره‌نامه</h4>
+      <p>اولادان کربلایی قربان</p>
+    </a>
+    <a href="map.html" class="library-card">
+      <span class="icon">🗺️</span>
+      <h4>نقشه ایزوگلوس</h4>
+      <p>مرزهای گویشی</p>
+    </a>
+  </div>
+```
+
+---
+
+🛠 گام‌های اعمال
+
+1. فایل index.html را باز کنید (حالت Edit).
+2. بلوک <nav class="navbar"> را با کد جدید جایگزین کنید.
+3. بخش «کتابخانه دیجیتال» را با کد جدید جایگزین کنید.
+4. Commit کنید (پیام: feat: comprehensive project update - all pages linked)
+5. صبر ۲ دقیقه و سایت را با Ctrl+Shift+R باز کنید.
+
+---
+
+✅ این را برایم بفرستید
+
+```
+منو به‌روز شد ✅
+کتابخانه با ۱۱ کارت: [دیدم / کمتر]
+تست کلیک روی چند کارت: [باز شد / 404]
+```
+
+---
+
+📌 وضعیت فعلی سایت شما
+
+بخش تعداد
+کارت گویشور ۲۳
+صفحه تخصصی ۹
+صفحه مرتبط (شجره‌نامه، نقشه) ۲
+کتاب PDF ۱
+
+سایت شما حالا یک دانشنامه دیجیتال کامل برای گویش بختیاری است. بعد از این بروزرسانی، می‌توانیم سراغ:
+
+· تکمیل API (اتصال داده‌ها)
+· پرونده یونسکو (ICH-02)
+· جستجوی واژگان (Search Box)
+
+منتظر نتیجه هستم. 🌿
 ۲. به‌روزرسانی بخش «کتابخانه دیجیتال»
 
 کارت‌های کتابخانه را با همه صفحات جدید کامل می‌کنیم:
