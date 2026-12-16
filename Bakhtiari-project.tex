@@ -1,1 +1,290 @@
 
+
+% !TEX program = xelatex
+\documentclass[12pt,a4paper]{book}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setdefaultlanguage[calendar=gregorian]{persian}
+\setotherlanguage{english}
+
+\settextfont{XB Niloofar}
+\setlatintextfont{Times New Roman}
+
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+
+\definecolor{maingreen}{RGB}{47,93,58}
+\definecolor{lightgreen}{RGB}{232,240,228}
+
+\titleformat{\chapter}[display]
+  {\normalfont\Large\bfseries\color{maingreen}}
+  {\chaptertitlename\ \thechapter}{20pt}{\Huge}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\small\color{maingreen}فرهنگ جامع گویش بختیاری}
+\fancyfoot[C]{\thepage}
+
+\title{\Huge\bfseries\color{maingreen} فرهنگ جامع گویش بختیاری \\[0.3cm]
+\Large Comprehensive Dictionary of the Bakhtiari Dialect \\[0.5cm]
+\normalsize «از میراث گذشتگان تا میراث دیجیتال جهانی»}
+\author{حمیدرضا حبیبی بابادی}
+\date{نسخه ۲.۰ — ۱۴۰۴}
+
+\begin{document}
+
+\frontmatter
+\maketitle
+\tableofcontents
+
+\chapter*{پیش‌گفتار}
+\addcontentsline{toc}{chapter}{پیش‌گفتار}
+
+گویش بختیاری، یکی از کهن‌ترین و غنی‌ترین گویش‌های ایرانی، میراثی است که از دل تاریخ و جغرافیای زاگرس برخاسته است. این گویش، نه فقط یک ابزار ارتباطی، بلکه حافظه جمعی مردمانی است که قرن‌ها در هم‌نشینی با طبیعت، فرهنگی یگانه آفریده‌اند.
+
+این کتاب، حاصل سال‌ها پژوهش میدانی و کتابخانه‌ای است. هدف آن، مستندسازی جامع، علمی و دیجیتال گویش بختیاری به عنوان یک میراث ناملموس بشری است — میراثی که در مسیر ثبت در فهرست یونسکو قرار دارد.
+
+در این اثر، تلاش شده است تا با تکیه بر ۲۳ گویشور از ۱۲ منطقه، بیش از ۱٬۸۰۰ مدخل واژگانی، صرف ۳۳ فعل، و تحلیل ساختارهای آوایی، صرفی و نحوی، تصویری کامل از این گویش ارائه شود.
+
+«از میراث گذشتگان تا میراث دیجیتال جهانی» — این شعار، تعهد ما به آیندگان است.
+
+\hfill \textit{حمیدرضا حبیبی بابادی}
+
+\mainmatter
+
+\chapter{معرفی پروژه}
+\section{هدف}
+مستندسازی جامع، علمی و دیجیتال گویش بختیاری به عنوان یک میراث ناملموس بشری، با هدف بلندمدت ثبت در فهرست میراث ناملموس یونسکو.
+\section{اهمیت}
+گویش بختیاری یکی از گویش‌های ایرانی است که در استان‌های چهارمحال و بختیاری، خوزستان، لرستان، اصفهان و برخی مناطق دیگر تکلم می‌شود. این گویش در معرض خطر زوال است و مستندسازی آن ضروری است.
+\section{ساختار کتاب}
+این کتاب در ۳۳ فصل و ۲ پیوست تنظیم شده است.
+
+\chapter{تاریخچه گویش بختیاری}
+\section{ریشه‌های ایرانی باستان}
+گویش بختیاری از خانواده زبان‌های ایرانی غربی است و ریشه‌هایی در پارسی میانه دارد.
+\section{دوره‌های تاریخی}
+\begin{itemize}
+\item دوره باستان: پیوند با زبان‌های ایرانی باستان
+\item دوره میانه: تحولات پس از اسلام
+\item دوره معاصر: تأثیر زبان معیار
+\end{itemize}
+
+\chapter{وجه تسمیه ایذه و مسجدسلیمان}
+\section{ایذه}
+ریشه ایرانی باستان: \textit{yaz/iz} به معنای «نیایش» و «ستایش».
+نام‌های تاریخی: آنزان/آیاپیر (عیلامی) → ایذَج (اعراب) → مال امیر (اتابکان) → ایذه (از ۱۳۴۱ شمسی).
+\section{مسجدسلیمان}
+باور عامیانه: آثار یک پرستشگاه یا آتشکده باستانی.
+حدودالعالم: «مزگت سلیمان».
+تغییر نام رسمی: از «نفتون» به «مسجدسلیمان» در ۱۳۰۳ شمسی.
+
+\chapter{ساختار اجتماعی ایل}
+\section{سلسله‌مراتب}
+خانوار ← اولاد (کُربَو) ← تَش ← تیره ← طایفه ← باب ← شاخه ← ایل
+\section{شاخه هفت‌لنگ}
+\begin{itemize}
+\item بابادی: گله، شهنی، گمار، ململی، مدملیل، نوروزی
+\item بهداروند/بختیاروند: چنگایی، آل جمالی، مشهدی مرداسی، عالی‌وند، بلیوند، منجزی
+\item دورکی: گندلی، موری، زراسوند، الاسوند، باباحمدی، اسپوند
+\item دیناران
+\end{itemize}
+\section{شاخه چهارلنگ}
+\begin{itemize}
+\item محمود صالح: حیدر داوود (خوان، کتکی، اورش، آل داود، ممزایی)
+\item کیانرسی | زلکی | ممیوند (صالح) | موگویی
+\end{itemize}
+
+\chapter{آواشناسی}
+\section{واج‌های گویش بختیاری}
+گویش بختیاری دارای واج‌های همخوان و واکه‌ای خاص خود است.
+\section{همخوان‌ها}
+جدول همخوان‌های گویش بختیاری...
+\section{واکه‌ها}
+واکه‌های کوتاه و بلند...
+
+\chapter{صرف افعال}
+\section{ساختار فعل}
+فعل در گویش بختیاری از ریشه + شناسه ساخته می‌شود.
+\section{زمان‌ها}
+\begin{itemize}
+\item ماضی ساده
+\item ماضی نقلی
+\item ماضی استمراری
+\item مضارع اخباری
+\item مضارع التزامی
+\item آینده
+\end{itemize}
+\section{نمونه صرف (۳۳ فعل)}
+جدول صرف فعل‌های: رفتن، آمدن، خوردن، گفتن، دیدن...
+
+\chapter{دستور زبان: اسم و ضمیر}
+\section{اسم}
+\subsection{جنس}
+\subsection{شمار}
+\subsection{معرفه و نکره}
+\section{ضمیر}
+\subsection{ضمایر شخصی}
+\subsection{ضمایر ملکی}
+\subsection{ضمایر اشاره}
+
+\chapter{دستور زبان: صفت و قید}
+\section{صفت}
+\subsection{صفت ساده}
+\subsection{صفت تفضیلی}
+\subsection{صفت عالی}
+\section{قید}
+\subsection{قید زمان}
+\subsection{قید مکان}
+\subsection{قید حالت}
+
+\chapter{دستور زبان: حروف اضافه و ربط}
+\section{حروف اضافه}
+\section{حروف ربط}
+
+\chapter{ساختار جمله}
+\section{ترتیب اجزای جمله}
+\section{جمله ساده}
+\section{جمله مرکب}
+
+\chapter{واژگان: مقدمه}
+\section{دسته‌بندی موضوعی}
+واژگان در ۲۳ فایل تخصصی دسته‌بندی شده‌اند:
+\begin{itemize}
+\item واژگان روزمره
+\item احوال‌پرسی
+\item افعال
+\item بازی‌ها
+\item ریشه‌شناسی
+\item دیجیتال
+\item حیوانات
+\item ابزارآلات
+\item خوراکی‌ها
+\item جنگ و صلح
+\item شعر
+\item پیکره کار
+\item طب سنتی
+\item ضرب‌المثل‌ها
+\item خواص خسروی
+\item بیت‌ها
+\item اصطلاحات فرار
+\item آب و هوا
+\item عبور از رودخانه
+\item جملات
+\end{itemize}
+
+% فصل‌های ۱۲ تا ۲۲ را اینجا قرار دهید (اگر دارید)
+
+\chapter{چالش‌ها و تهدیدها}
+\section{عوامل زوال گویش}
+\begin{enumerate}
+\item سلطه زبان معیار در آموزش.
+\item شهرنشینی و گسست از بستر سنتی.
+\item شرم زبانی و کاهش منزلت.
+\item رسانه و فقدان منابع مکتوب.
+\item قطع انتقال بین‌نسلی.
+\end{enumerate}
+\section{تحلیل جامعه‌شناختی}
+بررسی دلایل افت کاربرد گویش در نسل جوان...
+
+\chapter{راهکارهای حفاظت}
+\section{آموزش}
+\section{رسانه}
+\section{فناوری دیجیتال}
+\section{قوانین و سیاست‌گذاری}
+
+\chapter{مستندسازی دیجیتال}
+\section{پایگاه داده}
+معرفی ۲۳ فایل JSON و ساختار آن‌ها...
+\section{وب‌سایت تعاملی}
+معرفی بخش‌های سایت GitHub Pages...
+\section{API}
+معرفی endpointهای FastAPI...
+
+\chapter{تحلیل پیکره‌ای}
+\section{روش‌شناسی}
+\section{نتایج}
+
+\chapter{مقایسه با گویش‌های همسایه}
+\section{لری}
+\section{لکی}
+\section{کردی}
+
+\chapter{گویش بختیاری در فضای مجازی}
+\section{شبکه‌های اجتماعی}
+\section{محتوای تولیدشده توسط کاربر}
+
+\chapter{ادبیات شفاهی}
+\section{قصه‌ها}
+\section{افسانه‌ها}
+\section{ترانه‌های کار}
+
+\chapter{جغرافیای گویش}
+\section{پراکندگی جغرافیایی}
+\section{نقشه‌های زبانی}
+
+\chapter{آینده گویش}
+\section{سناریوهای ممکن}
+\section{چشم‌انداز ۲۰۵۰}
+
+\chapter{نتیجه‌گیری}
+\section{دستاوردها}
+\begin{itemize}
+\item ۱٬۸۰۰+ مدخل واژگانی
+\item ۲۳ گویشور مستندشده از ۱۲ منطقه
+\item ۳۳ فعل با ۱۶۲+ صورت صرفی
+\item ۳۳ فصل کتاب + ۲ پیوست
+\item ۱۰+ منبع علمی ارجاع‌شده
+\end{itemize}
+\section{محدودیت‌ها}
+\section{پیشنهادها برای آینده}
+
+\chapter{مسیر یونسکو}
+\section{میراث ناملموس چیست؟}
+\section{فرم ICH-02}
+\section{گام‌های بعدی}
+\begin{enumerate}
+\item تکمیل پرونده یونسکو
+\item آرشیو صوتی ELAR
+\item ثبت ملی
+\item ثبت جهانی
+\end{enumerate}
+
+\appendix
+\chapter{گزارش بازبینی}
+گزارش کامل بازبینی علمی و فنی پروژه...
+
+\chapter{واژه‌نامه تخصصی}
+\begin{longtable}{p{4cm} p{10cm}}
+\toprule
+\textbf{اصطلاح} & \textbf{تعریف} \\
+\midrule
+\endhead
+گویش & تنوع منطقه‌ای یک زبان \\
+لهجه & تنوع آوایی یک زبان \\
+ایزوگلوس & خط هم‌گویش \\
+پیکره & مجموعه داده زبانی \\
+مدخل & واحد واژگانی در فرهنگ لغت \\
+Glottolog & پایگاه داده زبان‌های جهان \\
+ISO 639-3 & استاندارد بین‌المللی کد زبان \\
+CC-BY-4.0 & مجوز کریتیو کامانز \\
+\bottomrule
+\end{longtable}
+
+\begin{thebibliography}{99}
+\bibitem{khosravi} خسروی، \textit{فرهنگ بختیاری}، تهران، ۱۳۷۶.
+\bibitem{ghanbari} قنبری، \textit{دستور زبان بختیاری}، اهواز، ۱۳۸۵.
+\bibitem{garthwaite} Garthwaite, G. R., \textit{Khans and Shahs}, Cambridge, 1983.
+\bibitem{digard} Digard, J.-P., \textit{Techniques des nomades Baxtyâri d'Iran}, Paris, 1981.
+\bibitem{hosseini} حسینی، \textit{بیت‌های بختیاری}، شهرکرد، ۱۳۷۶.
+\bibitem{poure} پوره، \textit{سوگ علیمردان خان}، ۱۳۸۱.
+\end{thebibliography}
+
+\end{document}
