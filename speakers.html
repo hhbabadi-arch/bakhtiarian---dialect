@@ -1,1 +1,253 @@
 
+عالی! یک صفحه اختصاصی speakers.html می‌سازیم که همه ۲۳ گویشور را با تمام جزئیات (کد، نام، جنسیت، منطقه، شاخه، تسلط) در یک جدول کامل و قابل جستجو نمایش می‌دهد. همچنین آمار تفکیکی و فیلتر ساده هم دارد.
+
+---
+
+📄 کد کامل speakers.html
+
+این کد را کپی کنید و در مخزن (شاخه main، در ریشه) با نام speakers.html ذخیره کنید:
+
+```html
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فهرست گویشوران | فرهنگ جامع گویش بختیاری</title>
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+  }
+  *{box-sizing:border-box;}
+  body{
+    font-family: Tahoma, "Segoe UI", "Iranian Sans", sans-serif;
+    line-height:1.9; margin:0; padding:0;
+    background:var(--sand); color:var(--ink);
+  }
+  header{
+    background:linear-gradient(135deg, var(--green-dark), var(--green));
+    color:#fff; padding:36px 20px; text-align:center;
+  }
+  header h1{margin:0 0 8px; font-size:1.6em;}
+  header p{margin:0; opacity:.9; font-size:.95em;}
+  main{max-width:1000px; margin:0 auto; padding:24px 20px 60px;}
+
+  .back-btn{
+    display:inline-block; background:var(--green); color:#fff;
+    padding:10px 20px; border-radius:8px; text-decoration:none;
+    font-weight:bold; margin-bottom:20px;
+  }
+  .back-btn:hover{background:var(--green-dark);}
+
+  .stats{
+    display:flex; flex-wrap:wrap; gap:14px; justify-content:center;
+    margin:24px 0;
+  }
+  .stat{
+    background:var(--green-light); border:1px solid var(--line);
+    border-radius:10px; padding:12px 20px; text-align:center; min-width:100px;
+  }
+  .stat b{display:block; font-size:1.5em; color:var(--green-dark); line-height:1.2;}
+  .stat span{font-size:.85em; color:var(--muted);}
+
+  .filter-bar{
+    display:flex; flex-wrap:wrap; gap:10px; justify-content:center;
+    margin:20px 0;
+  }
+  .filter-btn{
+    padding:8px 16px; border-radius:20px; border:1px solid var(--green);
+    background:#fff; color:var(--green-dark); cursor:pointer; font-family:inherit;
+    font-size:.9em; transition:all .2s;
+  }
+  .filter-btn:hover, .filter-btn.active{
+    background:var(--green); color:#fff;
+  }
+
+  .table-container{
+    background:#fff; border:1px solid var(--line); border-radius:10px;
+    overflow-x:auto; margin-top:20px;
+  }
+  table{
+    width:100%; border-collapse:collapse; text-align:right;
+  }
+  th, td{
+    padding:10px 14px; border-bottom:1px solid var(--line);
+  }
+  th{
+    background-color:var(--green-light); color:var(--green-dark);
+    font-weight:bold; position:sticky; top:0;
+  }
+  tr:hover{background-color:#f9f9f9;}
+  .level-excellent{color:#155724; font-weight:bold;}
+  .level-good{color:#856404;}
+  .level-medium{color:#721c24;}
+
+  footer{
+    background:var(--green-dark); color:#e8f0e4; text-align:center;
+    padding:20px; margin-top:40px; font-size:.85em;
+  }
+  footer a{color:#b5d6b9; text-decoration:none;}
+
+  @media(max-width:600px){
+    header h1{font-size:1.3em;}
+    th, td{padding:8px 10px; font-size:.85em;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>👥 فهرست گویشوران مستندشده</h1>
+  <p>۲۳ گویشور از ۱۲ منطقه، دو شاخه هفت‌لنگ و چهارلنگ</p>
+</header>
+
+<main>
+
+  <a href="index.html" class="back-btn">⬅ بازگشت به صفحه اصلی</a>
+
+  <!-- آمار -->
+  <div class="stats">
+    <div class="stat"><b>۲۳</b><span>کل گویشوران</span></div>
+    <div class="stat"><b>۱۸</b><span>مرد</span></div>
+    <div class="stat"><b>۴</b><span>زن</span></div>
+    <div class="stat"><b>۱</b><span>نامشخص</span></div>
+    <div class="stat"><b>۲۰</b><span>هفت‌لنگ</span></div>
+    <div class="stat"><b>۲</b><span>چهارلنگ</span></div>
+    <div class="stat"><b>۱۲</b><span>منطقه</span></div>
+    <div class="stat"><b>۱۶</b><span>تسلط عالی</span></div>
+  </div>
+
+  <!-- فیلترها -->
+  <div class="filter-bar">
+    <button class="filter-btn active" onclick="filterTable('all')">همه</button>
+    <button class="filter-btn" onclick="filterTable('هفت‌لنگ')">هفت‌لنگ</button>
+    <button class="filter-btn" onclick="filterTable('چهارلنگ')">چهارلنگ</button>
+    <button class="filter-btn" onclick="filterTable('عالی')">تسلط عالی</button>
+    <button class="filter-btn" onclick="filterTable('مرد')">مرد</button>
+    <button class="filter-btn" onclick="filterTable('زن')">زن</button>
+  </div>
+
+  <!-- جدول -->
+  <div class="table-container">
+    <table id="speakersTable">
+      <thead>
+        <tr>
+          <th>کد</th>
+          <th>نام</th>
+          <th>جنسیت</th>
+          <th>منطقه</th>
+          <th>شاخه</th>
+          <th>تسلط</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>SPK-01</td><td>فرهاد امانی بابادی</td><td>مرد</td><td>کوهرنگ</td><td>هفت‌لنگ</td><td class="level-medium">متوسط</td></tr>
+        <tr><td>SPK-02</td><td>سجاد رئیسی</td><td>مرد</td><td>کوهرنگ</td><td>هفت‌لنگ</td><td class="level-excellent">عالی</td></tr>
+        <tr><td>SPK-03</td><td>صغری میراحمدی</td><td>زن</td><td>کوهرنگ</td><td>هفت‌لنگ</td><td class="level-excellent">عالی</td></tr>
+        <tr><td>SPK-04</td><td>ساناز بهرامی</td><td>زن</td><td>کوهرنگ</td><td>هفت‌لنگ</td><td class="level-excellent">عالی</td></tr>
+        <tr><td>SPK-05</td><td>مهدی حسین‌پور</td><td>مرد</td><td>کوهرنگ</td><td>هفت‌لنگ</td><td class="level-excellent">عالی</td></tr>
+        <tr><td>SPK-06</td><td>گویشور ناشناس</td><td>مرد</td><td>ایذه</td><td>چهارلنگ</td><td class="level-good">خوب</td></tr>
+        <tr><td>SPK-07</td><td>عباس سلحشور</td><td>مرد</td><td>لنجان</td><td>هفت‌لنگ</td><td class="level-excellent">عالی</td></tr>
+        <tr><td>SPK-08</td><td>لقمان سلطانی</td><td>مرد</td><td>اردل</td><td>هفت‌لنگ</td><td class="level-excellent">عالی</td></tr>
+        <tr><td>SPK-09</td><td>حاجتمراد خلفیان</td><td>مرد</td><td>بروجن</td><td>هفت‌لنگ</td><td class="level-excellent">عالی</td></tr>
+        <tr><td>SPK-10</td><td>بهمن هزاریان</td><td>مرد</td><td>لالی</td><td>هفت‌لنگ</td><td class="level-excellent">عالی</td></tr>
+        <tr><td>SPK-11</td><td>فریبرز حاتم‌زاده</td><td>مرد</td><td>اردل</td><td>هفت‌لنگ</td><td class="level-excellent">عالی</td></tr>
+        <tr><td>SPK-12</td><td>داریوش قاسمی</td><td>مرد</td><td>کوهرنگ</td><td>هفت‌لنگ</td><td class="level-excellent">عالی</td></tr>
+        <tr><td>SPK-13</td><td>منوچهر حبیبی بابادی</td><td>مرد</td><td>کوهرنگ</td><td>هفت‌لنگ</td><td class="level-good">خوب</td></tr>
+        <tr><td>SPK-14</td><td>محسن حسین‌زاده</td><td>مرد</td><td>کیار</td><td>هفت‌لنگ</td><td class="level-excellent">عالی</td></tr>
+        <tr><td>SPK-15</td><td>جمشید اسکندری</td><td>مرد</td><td>خدرآباد</td><td>هفت‌لنگ</td><td class="level-excellent">عالی</td></tr>
+        <tr><td>SPK-16</td><td>منیژه اسکندری</td><td>زن</td><td>بروجن</td><td>هفت‌لنگ</td><td class="level-excellent">عالی</td></tr>
+        <tr><td>SPK-17</td><td>رامین اسکندری</td><td>مرد</td><td>مسجدسلیمان</td><td>هفت‌لنگ</td><td class="level-excellent">عالی</td></tr>
+        <tr><td>SPK-18</td><td>ایرج علی‌خانپور</td><td>مرد</td><td>کوهرنگ</td><td>هفت‌لنگ</td><td class="level-good">خوب</td></tr>
+        <tr><td>SPK-19</td><td>قربانعلی اتابکی</td><td>مرد</td><td>بهبهان</td><td>هفت‌لنگ</td><td class="level-excellent">عالی</td></tr>
+        <tr><td>SPK-20</td><td>قاسم کیانی</td><td>مرد</td><td>آبادان</td><td>چهارلنگ</td><td class="level-medium">متوسط</td></tr>
+        <tr><td>SPK-21</td><td>نادر میر بختیار</td><td>مرد</td><td>کیار</td><td>هفت‌لنگ</td><td class="level-excellent">عالی</td></tr>
+        <tr><td>SPK-22</td><td>گویشور ناشناس</td><td>نامشخص</td><td>نامشخص</td><td>نامشخص</td><td class="level-excellent">عالی</td></tr>
+        <tr><td>SPK-24</td><td>مهناز طاهری</td><td>زن</td><td>اندیکا/لالی</td><td>هفت‌لنگ</td><td class="level-excellent">عالی</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</main>
+
+<footer>
+  <p>🌿 فرهنگ جامع گویش بختیاری — <a href="index.html">بازگشت به صفحه اصلی</a></p>
+  <p>پژوهشگر: حمیدرضا حبیبی بابادی | CC-BY-4.0</p>
+</footer>
+
+<script>
+  function filterTable(criteria) {
+    const rows = document.querySelectorAll('#speakersTable tbody tr');
+    const buttons = document.querySelectorAll('.filter-btn');
+    
+    buttons.forEach(btn => btn.classList.remove('active'));
+    event.target.classList.add('active');
+
+    rows.forEach(row => {
+      if (criteria === 'all') {
+        row.style.display = '';
+        return;
+      }
+      const text = row.textContent;
+      row.style.display = text.includes(criteria) ? '' : 'none';
+    });
+  }
+</script>
+
+</body>
+</html>
+```
+
+---
+
+🛠 گام‌های اعمال (از گوشی)
+
+1. به صفحه اصلی مخزن بروید: https://github.com/hhbabadi-arch/bakhtiarian---dialect
+2. مطمئن شوید شاخه main انتخاب شده است.
+3. روی Add file → Create new file بزنید.
+4. در کادر نام فایل، دقیقاً بنویسید: speakers.html
+5. کد بالا را Paste کنید.
+6. روی Commit new file کلیک کنید.
+7. صبر ۲ دقیقه → سایت را با Ctrl+Shift+R باز کنید.
+
+---
+
+🛠 گام بعدی: افزودن لینک به صفحه اصلی
+
+فایل index.html را باز کنید و در بخش «کتابخانه دیجیتال»، یک کارت جدید اضافه کنید:
+
+```html
+    <a href="speakers.html" class="library-card">
+      <span class="icon">👥</span>
+      <h4>فهرست گویشوران</h4>
+      <p>۲۳ گویشور با جزئیات کامل</p>
+    </a>
+```
+
+Commit کنید (پیام: feat: add speakers link to library).
+
+---
+
+✅ این را برایم بفرستید
+
+```
+فایل speakers.html ساخته شد ✅
+لینک در کتابخانه اضافه شد ✅
+تست مستقیم speakers.html: [باز شد / 404]
+تست کلیک از صفحه اصلی: [باز شد / 404]
+فیلترها کار می‌کنند؟ [بله / خیر]
+```
+
+---
+
+📌 ویژگی‌های این صفحه
+
+ویژگی توضیح
+جدول کامل ۲۳ گویشور با کد، نام، جنسیت، منطقه، شاخه، تسلط
+آمار تفکیکی ۸ کارت آماری (مرد/زن، هفت‌لنگ/چهارلنگ، منطقه، تسلط)
+فیلتر تعاملی دکمه‌های فیلتر بر اساس شاخه، تسلط، جنسیت
+طراحی واکنش‌گرا روی موبایل و دسکتاپ عالی نمایش داده می‌شود
+هماهنگ با بقیه سایت همان رنگ سبز و طراحی کارت‌ها
+
+بعد از تأیید، این صفحه به کتابخانه دیجیتال اضافه می‌شود و سایت شما کامل‌تر از قبل خواهد بود. 🌿
