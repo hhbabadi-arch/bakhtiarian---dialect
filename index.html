@@ -110,10 +110,169 @@
 کارت speakers.html را به کتابخانه اضافه می‌کنیم:
 
 ```html
+  
+«بروزرسانی پروژه» را دریافت کردم. با توجه به اینکه در مرحله آخر (افزودن لینک speakers.html به کتابخانه دیجیتال) هستیم، بیایید یک بروزرسانی نهایی جامع انجام دهیم تا همه چیز یکپارچه شود.
+
+---
+
+🎯 بروزرسانی نهایی: منو + کتابخانه + جستجو (نسخه ۸.۰)
+
+۱. به‌روزرسانی منوی ناوبری (Navbar)
+
+منوی بالا را کامل می‌کنیم تا به همه بخش‌های جدید دسترسی داشته باشد:
+
+```html
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="#" class="nav-brand">🌿 گویش بختیاری</a>
+    <div class="nav-links">
+      <a href="#speakers">گویشوران</a>
+      <a href="#search">🔍 جستجو</a>
+      <a href="#library">📚 کتابخانه</a>
+      <a href="#tribal">ساختار ایلی</a>
+      <a href="#philosophy">فلسفه کوچ</a>
+      <a href="#vocabulary">واژگان جنگلی</a>
+      <a href="#contact">📬 تماس</a>
+      <a href="Bakhtiari-book.pdf" download class="nav-download">📥 کتاب</a>
+    </div>
+  </div>
+</nav>
+```
+
+تغییرات: لینک «🔍 جستجو» و «📚 کتابخانه» اضافه شد.
+
+---
+
+۲. به‌روزرسانی بخش «کتابخانه دیجیتال» (۱۲ کارت)
+
+کارت speakers.html را به کتابخانه اضافه می‌کنیم:
+
+```html
   <!-- کتابخانه دیجیتال -->
   <h2 id="library">📚 کتابخانه دیجیتال</h2>
   <p style="text-align:center; color:var(--muted);">دسترسی سریع به تمام بخش‌های تخصصی پروژه</p>
 
+  <div class="library-grid">
+    <a href="speakers.html" class="library-card">
+      <span class="icon">👥</span>
+      <h4>فهرست گویشوران</h4>
+      <p>۲۳ گویشور با جزئیات کامل</p>
+    </a>
+    <a href="vocab-5lang.html" class="library-card">
+      <span class="icon">📖</span>
+      <h4>واژگان پنج‌زبانه</h4>
+      <p>۱۵۰ واژه در ۵ زبان</p>
+    </a>
+    <a href="proverbs.html" class="library-card">
+      <span class="icon">📜</span>
+      <h4>ضرب‌المثل‌ها</h4>
+      <p>امثال و حکم بختیاری</p>
+    </a>
+    <a href="khosravi.html" class="library-card">
+      <span class="icon">📖</span>
+      <h4>فرهنگ خسروی</h4>
+      <p>واژگان متنوع</p>
+    </a>
+    <a href="traditional-medecine.html" class="library-card">
+      <span class="icon">🌿</span>
+      <h4>طب سنتی</h4>
+      <p>گیاهان دارویی</p>
+    </a>
+    <a href="poetry.html" class="library-card">
+      <span class="icon">🎵</span>
+      <h4>شعر و بیت</h4>
+      <p>ادبیات شفاهی</p>
+    </a>
+    <a href="agriculture.html" class="library-card">
+      <span class="icon">🌾</span>
+      <h4>کشاورزی و درو</h4>
+      <p>واژگان کشاورزی</p>
+    </a>
+    <a href="clothing.html" class="library-card">
+      <span class="icon">👘</span>
+      <h4>پوشش سنتی</h4>
+      <p>لباس ایل بختیاری</p>
+    </a>
+    <a href="ceremonies.html" class="library-card">
+      <span class="icon">💐</span>
+      <h4>همیاری و تشریفات</h4>
+      <p>مراسم عزا و شادی</p>
+    </a>
+    <a href="language-shame.html" class="library-card">
+      <span class="icon">🧠</span>
+      <h4>شرم زبانی</h4>
+      <p>تحلیل جامعه‌شناختی</p>
+    </a>
+    <a href="genealogy.html" class="library-card">
+      <span class="icon">🌳</span>
+      <h4>شجره‌نامه</h4>
+      <p>اولادان کربلایی قربان</p>
+    </a>
+    <a href="map.html" class="library-card">
+      <span class="icon">🗺️</span>
+      <h4>نقشه ایزوگلوس</h4>
+      <p>مرزهای گویشی</p>
+    </a>
+  </div>
+```
+
+تغییر: کارت speakers.html به ابتدای لیست اضافه شد.
+
+---
+
+۳. به‌روزرسانی فوتر (با لینک API)
+
+در بخش فوتر، این خط را اضافه کنید:
+
+```html
+  <p class="ids">مجوز: CC-BY-4.0 | Glottolog bakh1245 | ISO 639-3 bqi</p>
+  <p class="ids" style="margin-top:8px;">
+    <a href="api.py" style="color:#b5d6b9;">🔌 API پروژه</a> | 
+    <a href="https://hhbabadi-arch.github.io/bakhtiarian---dialect/" style="color:#b5d6b9;">🌐 وب‌سایت</a>
+  </p>
+```
+
+---
+
+🛠 گام‌های اعمال
+
+1. فایل index.html را باز کنید (حالت Edit).
+2. بلوک <nav class="navbar"> را با کد جدید جایگزین کنید.
+3. بخش «کتابخانه دیجیتال» را با کد جدید جایگزین کنید.
+4. در فوتر، خط لینک API را اضافه کنید (اگر قبلاً نبود).
+5. Commit کنید (پیام: feat: comprehensive project update v8.0)
+6. صبر ۲ دقیقه و سایت را با Ctrl+Shift+R باز کنید.
+
+---
+
+✅ این را برایم بفرستید
+
+```
+بروزرسانی جامع اعمال شد ✅
+منو با ۸ لینک: [دیدم / کمتر]
+کتابخانه با ۱۲ کارت: [دیدم / کمتر]
+کارت «فهرست گویشوران»: [دیدم / ندیدم]
+تست کلیک روی «فهرست گویشوران»: [باز شد / 404]
+```
+
+---
+
+📌 وضعیت نهایی سایت شما
+
+بخش تعداد
+کارت گویشور (در صفحه اصلی) ۲۳
+صفحه تخصصی (کتابخانه) ۱۲
+صفحه مرتبط ۲
+کتاب PDF ۱
+جستجوی واژگان ✅
+API (کد) ✅
+
+سایت شما حالا یک دانشنامه دیجیتال کامل برای گویش بختیاری است. بعد از این بروزرسانی، می‌توانیم سراغ:
+
+· تکمیل پرونده یونسکو (ICH-02)
+· بهبود جستجو (افزودن همه ۱۵۰ واژه)
+
+منتظر نتیجه هستم. 🌿
   <div class="library-grid">
     <a href="speakers.html" class="library-card">
       <span class="icon">👥</span>
