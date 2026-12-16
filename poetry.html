@@ -1,1 +1,199 @@
 
+مشکل حل شد! چون محتوای poetry.html را ندارید، من محتوای کامل آن را از نو می‌سازم (بر اساس داده‌هایی که قبلاً فرستادید) و برایتان می‌فرستم. شما فقط کافی است این فایل را در مخزن بسازید.
+
+---
+
+📄 محتوای کامل poetry.html
+
+این کد را کپی کنید و در مخزن (شاخه main، در ریشه) با نام poetry.html ذخیره کنید:
+
+```html
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شعر و بیت بختیاری | فرهنگ جامع گویش بختیاری</title>
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+  }
+  *{box-sizing:border-box;}
+  body{
+    font-family: Tahoma, "Segoe UI", "Iranian Sans", sans-serif;
+    line-height:1.9; margin:0; padding:0;
+    background:var(--sand); color:var(--ink);
+  }
+  header{
+    background:linear-gradient(135deg, var(--green-dark), var(--green));
+    color:#fff; padding:36px 20px; text-align:center;
+  }
+  header h1{margin:0 0 8px; font-size:1.6em;}
+  header p{margin:0; opacity:.9; font-size:.95em;}
+  main{max-width:900px; margin:0 auto; padding:24px 20px 60px;}
+
+  .back-btn{
+    display:inline-block; background:var(--green); color:#fff;
+    padding:10px 20px; border-radius:8px; text-decoration:none;
+    font-weight:bold; margin-bottom:20px;
+  }
+  .back-btn:hover{background:var(--green-dark);}
+
+  .card {
+    background: #fff; border: 1px solid var(--line); border-radius: 10px;
+    padding: 20px; margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+  }
+  .card h2 {
+    color: var(--green-dark); border-bottom: 2px solid var(--green-light);
+    padding-bottom: 8px; margin-top: 0; font-size: 1.2em;
+  }
+  
+  .quote-box {
+    background-color: #f3efe4; border-right: 4px solid var(--green);
+    padding: 12px 16px; margin: 15px 0; border-radius: 0 8px 8px 0;
+    font-style: italic;
+  }
+  
+  ul { padding-right: 20px; margin: 10px 0; }
+  li { margin-bottom: 8px; font-size: 0.95em; }
+  li b { color: var(--green-dark); }
+
+  footer{
+    background:var(--green-dark); color:#e8f0e4; text-align:center;
+    padding:20px; margin-top:40px; font-size:.85em;
+  }
+  footer a{color:#b5d6b9; text-decoration:none;}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🎵 شعر و بیت بختیاری</h1>
+  <p>قالب‌ها، سوگ‌سروده‌ها، سازها و آرایه‌های ادبی در ادبیات شفاهی بختیاری</p>
+</header>
+
+<main>
+
+  <a href="index.html" class="back-btn">⬅ بازگشت به صفحه اصلی</a>
+
+  <div class="card">
+    <h2>📜 قالب‌ها و انواع شعر</h2>
+    <ul>
+      <li><b>بیت</b> — شعر (عام و شاد)</li>
+      <li><b>دوبیتی</b> — قالب اصلی شعر عامه</li>
+      <li><b>چهارپاره</b> — قالب شعری چهار مصراعی</li>
+      <li><b>مصراع</b> — نیمی از بیت</li>
+      <li><b>قافیه</b> — هم‌آوایی پایان مصراع‌ها</li>
+      <li><b>وزن هجایی</b> — وزن مبتنی بر شمارش هجا</li>
+      <li><b>وزن عروضی</b> — وزن کمی (بر پایه کشش هجا)</li>
+      <li><b>کش‌دار کردن</b> — کشیدن واکه‌ها برای جبران وزن</li>
+      <li><b>بیت بستن</b> — شعر گفتن و سرودن</li>
+      <li><b>بیت‌خوانی</b> — شعرخوانی در مجالس</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🖤 سوگ‌سروده‌ها (آیین‌های عزاداری)</h2>
+    <p>در فرهنگ بختیاری، سوگ‌سروده‌ها جایگاه ویژه‌ای دارند و با نام‌های مختلفی شناخته می‌شوند:</p>
+    <ul>
+      <li><b>گاگریو / گوگرویو</b> — سوگ‌سروده</li>
+      <li><b>سرو / سُرو</b> — نام دیگر سوگ‌سروده</li>
+      <li><b>دنال / دندال / ذَمِدال</b> — از نام‌های دیگر سوگ‌سروده</li>
+      <li><b>چی‌وونه</b> — نام محلی سوگ‌سروده</li>
+      <li><b>چک‌چوونه</b> — نام محلی دیگر</li>
+      <li><b>دنگدال</b> — نام دیگر سوگ‌سروده</li>
+      <li><b>مویه / موره</b> — نوحه و آواز زنانه در سوگ</li>
+      <li><b>هیجار</b> — بانگ فراخوان و فریاد کمک‌خواهی</li>
+    </ul>
+    <div class="quote-box">
+      «ویژگی سبکی سوگ‌سروده‌ها: روایی-توصیفی»
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🎶 ترانه‌ها و نغمه‌ها</h2>
+    <ul>
+      <li><b>بلال</b> — ترانه عاشقانه محبوب</li>
+      <li><b>لالایی / لاالیی</b> — ترانه کودکانه و خواب‌آور</li>
+      <li><b>دوالالی</b> — ترانه عروسی</li>
+      <li><b>شوخین</b> — اشعار حماسی</li>
+      <li><b>دَنگ</b> — منظومه‌های حماسی</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🎺 موسیقی و نوازندگان</h2>
+    <ul>
+      <li><b>توشمال / تشمال</b> — گروه نوازندگان و خوانندگان حرفه‌ای</li>
+      <li><b>میرشکال / میشکال</b> — نوازنده سازهای بادی (سرنا و کرنا)</li>
+      <li><b>دُهلی / دهلکوب</b> — نوازنده دهل</li>
+      <li><b>دَنگچی</b> — خواننده دوره‌گرد داستان‌سرا</li>
+      <li><b>چکیده‌کار</b> — نوازندگان موروثی</li>
+      <li><b>مهتر</b> — معادل توشمال در برخی مناطق</li>
+      <li><b>سازنده / سازینه</b> — نام محلی دیگر برای نوازندگان ایلی</li>
+      <li><b>چپی</b> — آهنگ عزاداری توشمال‌ها</li>
+      <li><b>مقام</b> — دستگاه و نغمه موسیقیایی</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🖋️ آرایه‌های ادبی و مضامین</h2>
+    <ul>
+      <li><b>تشبیه</b> — از پرکاربردترین آرایه‌ها با رنگ محلی</li>
+      <li><b>استعاره</b> — از آرایه‌های پربسامد در سروده‌های حماسی</li>
+      <li><b>کنایه</b> — از شگردهای بلاغی رایج</li>
+      <li><b>اغراق</b> — از آرایه‌های پرکاربرد در سروده‌های حماسی</li>
+      <li><b>تکرار</b> — شگرد هنرمندانه تکرار واژه</li>
+      <li><b>وصف معشوق</b> — مضمون اصلی ترانه‌های عاشقانه</li>
+      <li><b>هجران</b> — درد دوری از معشوق</li>
+      <li><b>حماسه</b> — مضامین دلاوری و شجاعت</li>
+      <li><b>سوگ</b> — مضمون مرگ و فقدان</li>
+      <li><b>نوستالژی ایل</b> — حسرت یادکرد ایام خوش ایلی</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🌿 نمادهای طبیعت در شعر بختیاری</h2>
+    <ul>
+      <li><b>بلوط</b> — درخت نمادین زاگرس</li>
+      <li><b>چَویل</b> — گیاه کوهی نماد طبیعت بومی</li>
+      <li><b>کلوس</b> — گیاه کوهی خوراکی</li>
+      <li><b>کبک (کوگ)</b> — پرنده نماد آواز و طبیعت کوهستان</li>
+    </ul>
+  </div>
+
+</main>
+
+<footer>
+  <p>🌿 فرهنگ جامع گویش بختیاری — <a href="index.html">بازگشت به صفحه اصلی</a></p>
+  <p>پژوهشگر: حمیدرضا حمیدی بابادی | CC-BY-4.0</p>
+</footer>
+
+</body>
+</html>
+```
+
+---
+
+🛠 گام‌های اعمال (از گوشی)
+
+1. به صفحه اصلی مخزن بروید: https://github.com/hhbabadi-arch/bakhtiarian---dialect
+2. مطمئن شوید شاخه main انتخاب شده است.
+3. روی Add file → Create new file بزنید.
+4. در کادر نام فایل، دقیقاً بنویسید: poetry.html
+5. کد بالا را Paste کنید.
+6. روی Commit new file کلیک کنید.
+7. صبر ۲ دقیقه → سایت را با Ctrl+Shift+R باز کنید.
+
+---
+
+✅ این را برایم بفرستید
+
+```
+فایل poetry.html ساخته شد ✅
+تست مستقیم poetry.html: [باز شد / 404]
+```
+
+بعد از این، اگر traditional-medecine.html هم مشکل داشت، همان را هم بازسازی می‌کنیم. 🌿
