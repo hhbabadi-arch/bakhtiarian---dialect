@@ -573,7 +573,145 @@
     <p>من تراث الأسلاف إلى التراث الرقمي العالمي</p>
   </div>
 </header>
+پس منو و کتابخانه درست کار می‌کنند، اما جستجو کار نمی‌کند. بیایید مشکل را دقیق پیدا کنیم.
 
+---
+
+🔍 دلایل احتمالی
+
+۱. بخش جستجو در index.html وجود ندارد
+
+اگر کد جستجو (شامل <input id="searchInput"> و <script>) را در index.html قرار نداده‌اید، جستجو کار نمی‌کند.
+
+۲. کد جستجو در جای اشتباه قرار گرفته
+
+کد باید در بخش <main> و قبل از </main> باشد.
+
+۳. تابع searchWords() تعریف نشده
+
+اگر <script> را کپی نکرده‌اید، تابع وجود ندارد.
+
+---
+
+🛠 گام ۱: بررسی وجود کد جستجو
+
+فایل index.html را باز کنید و با Ctrl+F این عبارت را جستجو کنید:
+
+searchInput
+
+· اگر پیدا شد → کد وجود دارد. برو به گام ۲.
+· اگر پیدا نشد → کد جستجو را اضافه نکرده‌اید. برو به گام ۳.
+
+---
+
+🛠 گام ۲: اگر کد وجود دارد اما کار نمی‌کند
+
+بررسی کنید که آیا این دو بخش هر دو وجود دارند:
+
+بخش HTML:
+
+```html
+<input type="text" id="searchInput" onkeyup="searchWords()" placeholder="...">
+<div id="searchResults"></div>
+```
+
+بخش JavaScript:
+
+```html
+<script>
+  function searchWords() {
+    ...
+  }
+</script>
+```
+
+هر دو باید باشند. اگر فقط یکی هست، جستجو کار نمی‌کند.
+
+---
+
+🛠 گام ۳: افزودن کد جستجو (اگر وجود ندارد)
+
+این کد را در index.html، قبل از </main> اضافه کنید:
+
+```html
+  <!-- جستجوی واژگان -->
+  <h2 id="search">🔍 جستجوی سریع واژگان</h2>
+  <div class="card" style="text-align:center;">
+    <p style="color:var(--muted); font-size:.9em; margin-bottom:10px;">کلمه‌ای به فارسی یا بختیاری تایپ کنید:</p>
+    <input type="text" id="searchInput" onkeyup="searchWords()" placeholder="مثلاً: آب، مادر، چوقا، بلوط..." 
+           style="width:100%; max-width:400px; padding:12px 16px; border:1px solid var(--line); border-radius:8px; font-family:inherit; font-size:1em; text-align:center;">
+    <div id="searchResults" style="margin-top:15px; text-align:right;"></div>
+  </div>
+
+  <script>
+    const vocabulary = [
+      { bakhtiari: "او", persian: "آب" },
+      { bakhtiari: "دا", persian: "مادر" },
+      { bakhtiari: "بو / بوو", persian: "پدر" },
+      { bakhtiari: "حونه / حوه", persian: "خانه" },
+      { bakhtiari: "دس", persian: "دست" },
+      { bakhtiari: "شو", persian: "شب" },
+      { bakhtiari: "بارو / بارون", persian: "باران" },
+      { bakhtiari: "دار / درخت", persian: "درخت" },
+      { bakhtiari: "سی / سگ", persian: "سگ" },
+      { bakhtiari: "خردن", persian: "خوردن" },
+      { bakhtiari: "رهدن / ردن", persian: "رفتن" },
+      { bakhtiari: "اویدن / اودن", persian: "آمدن" },
+      { bakhtiari: "گدن / گودن", persian: "گفتن" },
+      { bakhtiari: "چوقا", persian: "لباس سنتی مردان" },
+      { bakhtiari: "بلوط", persian: "بلوط" },
+      { bakhtiari: "چویل", persian: "گیاه خوشبو" },
+      { bakhtiari: "کلوس", persian: "کرفس کوهی" },
+      { bakhtiari: "گاگریو", persian: "سوگ‌سروده" },
+      { bakhtiari: "توشمال", persian: "نوازنده ایلی" },
+      { bakhtiari: "دوالالی", persian: "ترانه عروسی" }
+    ];
+
+    function searchWords() {
+      const input = document.getElementById("searchInput").value.trim();
+      const resultsDiv = document.getElementById("searchResults");
+      
+      if (input === "") {
+        resultsDiv.innerHTML = "";
+        return;
+      }
+
+      const results = vocabulary.filter(item => 
+        item.bakhtiari.includes(input) || item.persian.includes(input)
+      );
+
+      if (results.length === 0) {
+        resultsDiv.innerHTML = '<p style="text-align:center; color:var(--muted);">واژه‌ای یافت نشد.</p>';
+      } else {
+        resultsDiv.innerHTML = results.map(item => 
+          `<div style="background:#fff; border:1px solid var(--line); border-radius:8px; padding:10px 15px; margin-bottom:8px;">
+            <b style="color:var(--green-dark);">${item.bakhtiari}</b> — ${item.persian}
+          </div>`
+        ).join("");
+      }
+    }
+  </script>
+```
+
+---
+
+🛠 گام ۴: Commit و تست
+
+· Commit کنید (feat: add live vocabulary search).
+· صبر ۲ دقیقه → سایت را با Ctrl+Shift+R باز کنید.
+· در کادر جستجو، «آب» یا «چوقا» را تایپ کنید.
+
+---
+
+💬 این را برایم بفرستید
+
+```
+کد جستجو در index.html وجود دارد؟ [بله / خیر]
+با تایپ «آب» نتیجه می‌دهد؟ [بله / خیر]
+با تایپ «چوقا» نتیجه می‌دهد؟ [بله / خیر]
+```
+
+با این پاسخ‌ها دقیقاً می‌فهمیم مشکل کجاست و حلش می‌کنیم. 🌿
 <main>
 
   <div class="stats">
