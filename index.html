@@ -382,9 +382,7 @@
     { bakhtiari: "آفتاب", persian: "آفتاب" },
     { bakhtiari: "ماه", persian: "ماه" },
     { bakhtiari: "ستاره", persian: "ستاره" }
-  ];
-
-  function searchWords() {
+  
     const input = document.getElementById("searchInput").value.trim();
     const resultsDiv = document.getElementById("searchResults");
     
@@ -392,7 +390,9 @@
       resultsDiv.innerHTML = "";
       return;
     }
-
+<input type="text" id="searchInput" placeholder="...">
+<button onclick="searchWords()" style="padding:10px 20px; background:var(--green); color:#fff; border:none; border-radius:8px; cursor:pointer;">جستجو</button>
+<div id="searchResults"></div>
     const results = vocabulary.filter(item => 
       item.bakhtiari.includes(input) || item.persian.includes(input)
     );
