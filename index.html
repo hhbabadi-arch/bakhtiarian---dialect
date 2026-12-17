@@ -266,7 +266,254 @@
       { bakhtiari: "پونه", persian: "پونه" },
       { bakhtiari: "گل بنفشه", persian: "بنفشه" }
     ];
+«بروزرسانی پروژه» را دریافت کردم. با توجه به اینکه کتاب .tex با موفقیت کامپایل شد و سایت هم تقریباً کامل است، بیایید یک بروزرسانی نهایی جامع انجام دهیم تا همه‌چیز یکپارچه شود.
 
+---
+
+🎯 بروزرسانی نهایی: صفحه اصلی + منو + کتابخانه + کتاب
+
+۱. به‌روزرسانی منوی ناوبری (Navbar)
+
+```html
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="#" class="nav-brand">🌿 گویش بختیاری</a>
+    <div class="nav-links">
+      <a href="#speakers">گویشوران</a>
+      <a href="#tribal">ساختار ایلی</a>
+      <a href="#philosophy">فلسفه کوچ</a>
+      <a href="#vocabulary">واژگان جنگلی</a>
+      <a href="#proverbs">ضرب‌المثل‌ها</a>
+      <a href="#library">📚 کتابخانه</a>
+      <a href="#contact">📬 تماس</a>
+      <a href="Bakhtiari-book.pdf" download class="nav-download">📥 کتاب</a>
+    </div>
+  </div>
+</nav>
+```
+
+---
+
+۲. به‌روزرسانی بخش «کتابخانه دیجیتال» (۱۲ کارت)
+
+```html
+  <h2 id="library">📚 کتابخانه دیجیتال</h2>
+  <p style="text-align:center; color:var(--muted);">دسترسی سریع به تمام بخش‌های تخصصی پروژه</p>
+  <div class="library-grid">
+    <a href="speakers.html" class="library-card">
+      <span class="icon">👥</span>
+      <h4>فهرست گویشوران</h4>
+      <p>۲۳ گویشور با جزئیات کامل</p>
+    </a>
+    <a href="vocab-5lang.html" class="library-card">
+      <span class="icon">📖</span>
+      <h4>واژگان پنج‌زبانه</h4>
+      <p>۱۵۰ واژه در ۵ زبان</p>
+    </a>
+    <a href="proverbs.html" class="library-card">
+      <span class="icon">📜</span>
+      <h4>ضرب‌المثل‌ها</h4>
+      <p>امثال و حکم بختیاری</p>
+    </a>
+    <a href="khosravi.html" class="library-card">
+      <span class="icon">📖</span>
+      <h4>فرهنگ خسروی</h4>
+      <p>واژگان متنوع</p>
+    </a>
+    <a href="traditional-medecine.html" class="library-card">
+      <span class="icon">🌿</span>
+      <h4>طب سنتی</h4>
+      <p>گیاهان دارویی</p>
+    </a>
+    <a href="poetry.html" class="library-card">
+      <span class="icon">🎵</span>
+      <h4>شعر و بیت</h4>
+      <p>ادبیات شفاهی</p>
+    </a>
+    <a href="agriculture.html" class="library-card">
+      <span class="icon">🌾</span>
+      <h4>کشاورزی و درو</h4>
+      <p>واژگان کشاورزی</p>
+    </a>
+    <a href="clothing.html" class="library-card">
+      <span class="icon">👘</span>
+      <h4>پوشش سنتی</h4>
+      <p>لباس ایل بختیاری</p>
+    </a>
+    <a href="ceremonies.html" class="library-card">
+      <span class="icon">💐</span>
+      <h4>همیاری و تشریفات</h4>
+      <p>مراسم عزا و شادی</p>
+    </a>
+    <a href="language-shame.html" class="library-card">
+      <span class="icon">🧠</span>
+      <h4>شرم زبانی</h4>
+      <p>تحلیل جامعه‌شناختی</p>
+    </a>
+    <a href="genealogy.html" class="library-card">
+      <span class="icon">🌳</span>
+      <h4>شجره‌نامه</h4>
+      <p>اولادان کربلایی قربان</p>
+    </a>
+    <a href="map.html" class="library-card">
+      <span class="icon">🗺️</span>
+      <h4>نقشه ایزوگلوس</h4>
+      <p>مرزهای گویشی</p>
+    </a>
+    <a href="chapter1.html" class="library-card">
+      <span class="icon">📖</span>
+      <h4>فصل اول: معرفی پروژه</h4>
+      <p>هدف، اهمیت و ساختار کتاب</p>
+    </a>
+  </div>
+```
+
+---
+
+۳. به‌روزرسانی بخش «جستجوی واژگان»
+
+اگر بخش جستجو را قبلاً اضافه کرده‌اید، این بخش را نادیده بگیرید. اگر نه، این کد را قبل از «کتابخانه دیجیتال» اضافه کنید:
+
+```html
+  <!-- جستجوی واژگان -->
+  <h2 id="search">🔍 جستجوی سریع واژگان</h2>
+  <div class="card" style="text-align:center;">
+    <p style="color:var(--muted); font-size:.9em; margin-bottom:10px;">کلمه‌ای به فارسی یا بختیاری تایپ کنید:</p>
+    <input type="text" id="searchInput" onkeyup="searchWords()" placeholder="مثلاً: آب، مادر، چوقا، بلوط..." 
+           style="width:100%; max-width:400px; padding:12px 16px; border:1px solid var(--line); border-radius:8px; font-family:inherit; font-size:1em; text-align:center;">
+    <div id="searchResults" style="margin-top:15px; text-align:right;"></div>
+  </div>
+
+  <script>
+    const vocabulary = [
+      { bakhtiari: "او", persian: "آب" },
+      { bakhtiari: "نو / نون", persian: "نان" },
+      { bakhtiari: "دا", persian: "مادر" },
+      { bakhtiari: "بو / بوو", persian: "پدر" },
+      { bakhtiari: "حونه / حوه", persian: "خانه" },
+      { bakhtiari: "دس", persian: "دست" },
+      { bakhtiari: "شو", persian: "شب" },
+      { bakhtiari: "روز", persian: "روز" },
+      { bakhtiari: "بارو / بارون", persian: "باران" },
+      { bakhtiari: "دار / درخت", persian: "درخت" },
+      { bakhtiari: "سی / سگ", persian: "سگ" },
+      { bakhtiari: "خردن", persian: "خوردن" },
+      { bakhtiari: "رهدن / ردن", persian: "رفتن" },
+      { bakhtiari: "اویدن / اودن", persian: "آمدن" },
+      { bakhtiari: "گدن / گودن", persian: "گفتن" },
+      { bakhtiari: "تشنه / تسنه", persian: "تشنه" },
+      { bakhtiari: "گسنه", persian: "گرسنه" },
+      { bakhtiari: "تیت", persian: "توت‌فرنگی" },
+      { bakhtiari: "صاوین", persian: "صابون" },
+      { bakhtiari: "تماته", persian: "گوجه‌فرنگی" },
+      { bakhtiari: "یخدو", persian: "یخچال" },
+      { bakhtiari: "کوش / پوزار", persian: "کفش" },
+      { bakhtiari: "بهون / لت", persian: "سیاه‌چادر" },
+      { bakhtiari: "قزقون", persian: "دیگ مسی" },
+      { bakhtiari: "کمچه / قاشوق", persian: "قاشق" },
+      { bakhtiari: "چقو / چقون", persian: "چاقو" },
+      { bakhtiari: "کلیت", persian: "کلید" },
+      { bakhtiari: "نیمدری", persian: "پنجره" },
+      { bakhtiari: "بالشت", persian: "بالش" },
+      { bakhtiari: "لحاف / لوحاف", persian: "لحاف" },
+      { bakhtiari: "دوشک", persian: "تشک" },
+      { bakhtiari: "شوتور / اشتر", persian: "شتر" },
+      { bakhtiari: "قاطر", persian: "قاطر" },
+      { bakhtiari: "چپش", persian: "بز نر یک‌ساله" },
+      { bakhtiari: "کاوه", persian: "بره یک‌ساله" },
+      { bakhtiari: "شیشک", persian: "گوسفند ۶ ماهه تا ۱ ساله" },
+      { bakhtiari: "بیگ", persian: "بزغاله" },
+      { bakhtiari: "کلار", persian: "بزغاله ماده" },
+      { bakhtiari: "دَرَک", persian: "چوب بلوط" },
+      { bakhtiari: "دِلَک", persian: "سپر / تکیه‌گاه" },
+      { bakhtiari: "تال", persian: "تار مو" },
+      { bakhtiari: "مو", persian: "مو" },
+      { bakhtiari: "یادگاری", persian: "یادگاری" },
+      { bakhtiari: "سی", persian: "برای" },
+      { bakhtiari: "تنگه", persian: "تنگه" },
+      { bakhtiari: "دَنگ", persian: "سازه سنگی" },
+      { bakhtiari: "چَم", persian: "رودخانه فصلی" },
+      { bakhtiari: "کوه", persian: "کوه" },
+      { bakhtiari: "لیر", persian: "خانه (کهن)" },
+      { bakhtiari: "چوقا", persian: "لباس سنتی مردان" },
+      { bakhtiari: "کلاه خسروی", persian: "کلاه سنتی" },
+      { bakhtiari: "شال و قبا", persian: "پوشش رسمی سنتی" },
+      { bakhtiari: "دبیت", persian: "شلوار گشاد بختیاری" },
+      { bakhtiari: "گاگریو", persian: "سوگ‌سروده" },
+      { bakhtiari: "توشمال", persian: "نوازنده ایلی" },
+      { bakhtiari: "دوالالی", persian: "ترانه عروسی" },
+      { bakhtiari: "اوزی", persian: "کمک مالی در ازدواج" },
+      { bakhtiari: "باروزی", persian: "هدیه به خانه عروس" },
+      { bakhtiari: "تازِ", persian: "مراسم ترحیم (چهارلنگ)" },
+      { bakhtiari: "مافَه", persian: "مراسم ترحیم (هفت‌لنگ)" },
+      { bakhtiari: "کوشک", persian: "بنای یادبود سنگی" },
+      { bakhtiari: "کُتل", persian: "مراسم عزاداری بزرگان" },
+      { bakhtiari: "وِشَت", persian: "شیون و زاری" },
+      { bakhtiari: "بلوط", persian: "بلوط" },
+      { bakhtiari: "چویل", persian: "گیاه خوشبو" },
+      { bakhtiari: "کلوس", persian: "کرفس کوهی" },
+      { bakhtiari: "چِز", persian: "گیاه دارویی سرماخوردگی" },
+      { bakhtiari: "کلخنگ", persian: "گیاه دارویی" },
+      { bakhtiari: "اوریشم", persian: "آویشن" },
+      { bakhtiari: "پونه", persian: "پونه" },
+      { bakhtiari: "گل بنفشه", persian: "بنفشه" }
+    ];
+
+    function searchWords() {
+      const input = document.getElementById("searchInput").value.trim();
+      const resultsDiv = document.getElementById("searchResults");
+      
+      if (input === "") {
+        resultsDiv.innerHTML = "";
+        return;
+      }
+
+      const results = vocabulary.filter(item => 
+        item.bakhtiari.includes(input) || item.persian.includes(input)
+      );
+
+      if (results.length === 0) {
+        resultsDiv.innerHTML = '<p style="text-align:center; color:var(--muted);">واژه‌ای یافت نشد.</p>';
+      } else {
+        resultsDiv.innerHTML = results.map(item => 
+          `<div style="background:#fff; border:1px solid var(--line); border-radius:8px; padding:10px 15px; margin-bottom:8px;">
+            <b style="color:var(--green-dark);">${item.bakhtiari}</b> — ${item.persian}
+          </div>`
+        ).join("");
+      }
+    }
+  </script>
+```
+
+---
+
+🛠 گام‌های اعمال
+
+1. فایل index.html را باز کنید (حالت Edit).
+2. منوی ناوبری را با کد جدید جایگزین کنید.
+3. بخش کتابخانه دیجیتال را با کد جدید (۱۳ کارت) جایگزین کنید.
+4. بخش جستجو را اضافه کنید (اگر قبلاً نبود).
+5. Commit کنید: feat: comprehensive update v8.1
+6. صبر ۲ دقیقه → سایت را با Ctrl+Shift+R باز کنید.
+
+---
+
+✅ این را برایم بفرستید
+
+```
+بروزرسانی اعمال شد ✅
+منو با ۸ لینک: [دیدم / کمتر]
+کتابخانه با ۱۳ کارت: [دیدم / کمتر]
+جستجو: [کار می‌کند / نمی‌کند]
+```
+
+---
+
+📌 نکته
+
+اگر کتابخانه دیجیتال در کد فعلی شما از قبل با ۱۲ کارت وجود دارد، فقط کارت chapter1.html را اضافه کنید. نیازی به جایگزینی کل بلوک نیست.
+
+منتظر نتیجه هستم. 🌿
     function searchWords() {
       const input = document.getElementById("searchInput").value.trim();
       const resultsDiv = document.getElementById("searchResults");
