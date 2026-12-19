@@ -574,8 +574,10 @@
     const results = vocabulary.filter(item => 
       item.bakhtiari.includes(input) || item.persian.includes(input)
     );
+    
 
     if (results.length === 0) {
+      
       resultsDiv.innerHTML = '<p style="text-align:center; color:var(--muted);">واژه‌ای یافت نشد.</p>';
     } else {
       resultsDiv.innerHTML = results.map(item => 
@@ -584,7 +586,7 @@
         </div>`
       ).join("");
     }
-  }
+  } 
 </script>
 
 </body>
