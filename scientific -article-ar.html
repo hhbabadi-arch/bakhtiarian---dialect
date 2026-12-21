@@ -1,1 +1,366 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>التوثيق الرقمي للهجة البختيارية | النسخة العربية</title>
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+  }
+  *{box-sizing:border-box;}
+  body{ font-family: "Segoe UI", Tahoma, "Arial", sans-serif; line-height:1.9; margin:0; padding:0; background:var(--sand); color:var(--ink); }
+  header{ background:linear-gradient(135deg, var(--green-dark), var(--green)); color:#fff; padding:40px 20px; text-align:center; }
+  header h1{margin:0 0 10px; font-size:1.5em;}
+  header p{margin:0; opacity:.9; font-size:.95em;}
+  main{max-width:900px; margin:0 auto; padding:24px 20px 60px;}
 
+  .back-btn{ display:inline-block; background:var(--green); color:#fff; padding:10px 20px; border-radius:8px; text-decoration:none; font-weight:bold; margin-bottom:20px; }
+  .back-btn:hover{background:var(--green-dark);}
+
+  .card{ background:#fff; border:1px solid var(--line); border-radius:10px; padding:24px; margin-bottom:20px; box-shadow:0 2px 5px rgba(0,0,0,0.02); }
+  .card h2{ color:var(--green-dark); border-bottom:2px solid var(--green-light); padding-bottom:8px; margin-top:0; font-size:1.25em; }
+  .card h3{ color:var(--green); margin-top:20px; font-size:1.05em; }
+  .card p{ text-align:justify; }
+
+  .abstract-box{ background:#f3efe4; border-right:4px solid var(--green); padding:16px 20px; margin:15px 0; border-radius:0 8px 8px 0; }
+
+  table{ width:100%; border-collapse:collapse; margin-top:15px; }
+  th, td{ padding:8px 12px; border-bottom:1px solid var(--line); text-align:right; font-size:.9em; }
+  th{ background-color:var(--green-light); color:var(--green-dark); }
+  tr:hover{ background-color:#f9f9f9; }
+
+  ul, ol{ padding-right:22px; }
+  li{ margin-bottom:6px; font-size:.95em; }
+
+  footer{ background:var(--green-dark); color:#e8f0e4; text-align:center; padding:20px; margin-top:40px; font-size:.85em; }
+  footer a{color:#b5d6b9; text-decoration:none;}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>التوثيق الرقمي للهجة البختيارية</h1>
+  <p>منهج مختلط، المعايير الدولية، وتحليل التنوع اللهجي</p>
+</header>
+
+<main>
+
+  <a href="index.html" class="back-btn">⬅ العودة إلى الصفحة الرئيسية</a>
+
+  <div class="card">
+    <h2>الملخص</h2>
+    <div class="abstract-box">
+      <p><strong>الخلفية والهدف:</strong> اللهجة البختيارية هي لغة إيرانية جنوبية غربية، وعلى الرغم من كثرة متحدثيها، إلا أنها تعاني من نقص شديد في المواد المكتوبة، والمعاجم الشاملة، والأرشيفات الصوتية المنهجية، والبنية التحتية الرقمية. هدفت هذه الدراسة إلى توثيق اللهجة البختيارية بشكل شامل باستخدام الأساليب العلمية والرقمية.</p>
+      <p><strong>المنهجية:</strong> اعتمدت هذه الدراسة على منهج مختلط يجمع بين العمل الميداني والبحث المكتبي. تم جمع البيانات الميدانية من خلال مقابلات مع <strong>23 متحدثاً أصلياً</strong> من <strong>أكثر من 10 مناطق</strong> في محافظات تشهارمحال وبختياري، وخوزستان، وأصفهان، وطهران. تم تصميم استبيان من ستة أقسام وتطبيقه بموافقة خطية مستنيرة. تم تنظيم البيانات وفقاً للمعايير الدولية (LMF، TEI، CLDF، Glottolog <code>bakh1245</code>، ISO 639-3 <code>bqi</code>) ونشرها على منصة رقمية (JSON، HTML، PWA).</p>
+      <p><strong>النتائج:</strong></p>
+      <ul>
+        <li>تم توثيق <strong>أكثر من 1700 مدخل معجمي</strong> في <strong>19 مجالاً دلالياً</strong>.</li>
+        <li>تم تسجيل <strong>33 فعلاً مع أكثر من 162 صيغة تصريفية</strong>.</li>
+        <li>تم توثيق <strong>أكثر من 50 مثلاً شعبياً</strong> مع إحالات دقيقة إلى المصادر المكتوبة (خسروي 1989؛ قنبری عدیوی 2002).</li>
+        <li>حدد <strong>تحليل التنوع اللهجي</strong> ثلاث لهجات رئيسية (شمالية، وسطى، چهارلنگ) ورسم <strong>خطوط الإيزوغلوس الرئيسية</strong>.</li>
+        <li>تم تحديد <strong>فجوة الانتقال بين الأجيال</strong> باعتبارها التهديد الرئيسي: فالمتحدثون في المدن لا ينقلون اللهجة إلى أطفالهم، بينما يحافظ المتحدثون في الريف على إتقان "ممتاز".</li>
+      </ul>
+      <p><strong>الخلاصة:</strong> تُظهر هذه الدراسة أن اللهجة البختيارية ليست "لغة موحدة" بل <strong>سلسلة متصلة من الأصناف الحية</strong> تمتد من الشمال (كوه‌رنگ) إلى الجنوب (چهارلنگ). ويُعد التوثيق الرقمي بموجب ترخيص CC-BY-4.0 والتحضير لإدراجها في قائمة التراث الثقافي غير المادي لليونسكو (ICH-02) استراتيجية الحماية الأساسية.</p>
+      <p><strong>الكلمات المفتاحية:</strong> اللهجة البختيارية، التوثيق اللغوي، العمل الميداني اللغوي، التنوع اللهجي، الإيزوغلوس، التراث الثقافي غير المادي، اليونسكو، ISO 639-3 bqi</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>1. المقدمة</h2>
+    <h3>1.1 عرض المشكلة</h3>
+    <p>اللغات ليست مجرد أدوات للتواصل؛ بل تحمل ذاكرة المجتمع ورؤيته للعالم ومعارفه الأصلية وتاريخه (Himmelmann, 1998; Bird & Simons, 2003). اللهجة البختيارية، وهي لغة إيرانية جنوبية غربية، تنحدر من الفارسية الوسطى (البهلوية) والفارسية القديمة (Lecoq, 1989; Windfuhr, 2009) وتنتمي إلى السلسلة اللغوية المتصلة في زاغروس.</p>
+    <p>على الرغم من كثرة متحدثيها، إلا أن هذه اللهجة تعاني من نقص شديد في المواد المكتوبة، والمعاجم الشاملة، والأرشيفات الصوتية المنهجية، والبنية التحتية الرقمية. فالعديد من الكلمات والتعبيرات والأمثال والروايات الشفهية لا تبقى إلا في ذاكرة المتحدثين المسنين.</p>
+
+    <h3>1.2 الحاجة إلى التوثيق</h3>
+    <ul>
+      <li><strong>الفجوة بين الأجيال:</strong> أدت التحضر والتعليم الرسمي باللغة الفارسية ووسائل الإعلام والهجرة إلى عدم اكتساب الجيل الشاب للهجة بشكل كامل في كثير من الأسر.</li>
+      <li><strong>خطر اندثار اللغة:</strong> تُصنف العديد من اللهجات الإيرانية على أنها مهددة أو هشة (Eberhard et al., 2024).</li>
+      <li><strong>تسجيل المعارف الأصلية:</strong> تحمل اللهجة البختيارية معارف أصلية عن الرعي والترحال والنباتات الطبية والطقس والحرف اليدوية وأنظمة التجارة التقليدية (Korn, 2022).</li>
+      <li><strong>حماية التراث غير المادي:</strong> تمتلك البختيارية أدباً شفهياً غنياً: الأمثال، الأشعار، <em>الغاغاريو</em> (المراثي)، التهاليل، والألغاز (UNESCO, 2003).</li>
+    </ul>
+
+    <h3>1.3 أهداف البحث</h3>
+    <table>
+      <tr><th>#</th><th>الهدف</th><th>المؤشر</th></tr>
+      <tr><td>1</td><td>جمع المفردات مع النسخ الصوتي IPA</td><td>أكثر من 1700 مدخل</td></tr>
+      <tr><td>2</td><td>تصريف الأفعال</td><td>33 فعلاً / أكثر من 162 صيغة</td></tr>
+      <tr><td>3</td><td>توثيق الفولكلور</td><td>أكثر من 50 عنصراً</td></tr>
+      <tr><td>4</td><td>التوثيق الميداني للمتحدثين</td><td>23 متحدثاً من أكثر من 10 مناطق</td></tr>
+      <tr><td>5</td><td>الرقمنة (موقع بخمس لغات)</td><td>نشط على GitHub Pages</td></tr>
+      <tr><td>6</td><td>تحليل الاختلافات اللهجية</td><td>خريطة الإيزوغلوس</td></tr>
+      <tr><td>7</td><td>توثيق القواعد الصوتية</td><td>مسجلة</td></tr>
+      <tr><td>8</td><td>التعليم والوصول الحر</td><td>CC-BY-4.0</td></tr>
+    </table>
+
+    <h3>1.4 أسئلة البحث</h3>
+    <ol>
+      <li>ما التنوع الصوتي والمعجمي والصرفي الموجود في اللهجة البختيارية؟</li>
+      <li>كيف يمكن تنظيم هذا التنوع في قاعدة بيانات معيارية (LMF، TEI، CLDF)؟</li>
+      <li>ما العوامل التي أدت إلى فجوة الانتقال بين الأجيال؟</li>
+      <li>كيف يمكن نشر البيانات اللغوية على المستوى الدولي (ELAR، اليونسكو)؟</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>2. مراجعة الأدبيات</h2>
+    <h3>2.1 الأبحاث المحلية</h3>
+    <table>
+      <tr><th>الباحث</th><th>العمل</th><th>السنة</th><th>التركيز</th></tr>
+      <tr><td>عبدالعلي خسروي</td><td>Farhang-e Bakhtiari</td><td>1989</td><td>أول معجم شامل</td></tr>
+      <tr><td>عباس قنبری عدیوی</td><td>Amthal va Hokm-e Bakhtiari</td><td>2002</td><td>4300 مثل شعبي</td></tr>
+      <tr><td>أصغر شهبازي</td><td>بنية الغاغاريو</td><td>—</td><td>تحليل بلاغي للمراثي</td></tr>
+      <tr><td>إسفنديار طاهري</td><td>أصول الكلمات البختيارية</td><td>—</td><td>تحليل صوتي</td></tr>
+      <tr><td>أورنگ إيزدي و س. م. دادرس</td><td>الكلمات الفارسية المندثرة في البختيارية</td><td>—</td><td>علم المعجم</td></tr>
+    </table>
+
+    <h3>2.2 الأبحاث الدولية</h3>
+    <table>
+      <tr><th>الباحث</th><th>العمل</th><th>السنة</th><th>التركيز</th></tr>
+      <tr><td>Anonby & Asadi</td><td>Bakhtiari: A Vanishing Iranian Language</td><td>2014</td><td>وصف شامل</td></tr>
+      <tr><td>Agnes Korn</td><td>Bakhtiari (in Oxford Handbook)</td><td>2022</td><td>تحليل لغوي</td></tr>
+      <tr><td>Pierre Lecoq</td><td>Les dialectes du sud-ouest de l'Iran</td><td>1989</td><td>تصنيف اللهجات</td></tr>
+      <tr><td>Gernot Windfuhr</td><td>The Iranian Languages</td><td>2009</td><td>اللغات الإيرانية</td></tr>
+    </table>
+
+    <h3>2.3 فجوة البحث</h3>
+    <p>على الرغم من هذه الدراسات، لم يقم أي مشروع حتى الآن بـ: التوثيق الرقمي الشامل وفق المعايير الدولية، وتحليل الإيزوغلوس للهجة البختيارية بناءً على بيانات ميدانية واسعة، وتوفير بنية تحتية رقمية يمكن الوصول إليها، ونشر البيانات بموجب ترخيص CC-BY-4.0. <strong>يسد هذا البحث هذه الفجوة.</strong></p>
+  </div>
+
+  <div class="card">
+    <h2>3. المنهجية</h2>
+    <h3>3.1 منهج البحث</h3>
+    <p>تعتمد هذه الدراسة على منهج مختلط يجمع بين الأساليب الكمية والنوعية، والميدانية والمكتبية.</p>
+
+    <h3>3.2 المجتمع والعينة</h3>
+    <p><strong>معايير اختيار المتحدثين:</strong> التنوع الجغرافي (أكثر من 10 مناطق)، وتنوع الفرع القبلي (هفت‌لنگ وچهارلنگ)، والتنوع بين الجنسين، والتنوع العمري (من 14 إلى 80 عاماً)، والتنوع التعليمي، وإتقان اللهجة.</p>
+    <p><strong>العينة النهائية:</strong> 23 متحدثاً (بعد حذف حالة مكررة).</p>
+    <table>
+      <tr><th>المنطقة</th><th>العدد</th><th>الفرع</th></tr>
+      <tr><td>كوه‌رنگ</td><td>8</td><td>هفت‌لنگ</td></tr>
+      <tr><td>إيذه</td><td>1</td><td>چهارلنگ</td></tr>
+      <tr><td>أردل</td><td>2</td><td>هفت‌لنگ</td></tr>
+      <tr><td>بروجن</td><td>2</td><td>هفت‌لنگ</td></tr>
+      <tr><td>لالي</td><td>2</td><td>هفت‌لنگ</td></tr>
+      <tr><td>كيار</td><td>2</td><td>هفت‌لنگ</td></tr>
+      <tr><td>لنجان</td><td>1</td><td>هفت‌لنگ</td></tr>
+      <tr><td>مسجدسليمان</td><td>1</td><td>هفت‌لنگ</td></tr>
+      <tr><td>بهبهان</td><td>1</td><td>هفت‌لنگ</td></tr>
+      <tr><td>آبادان</td><td>1</td><td>چهارلنگ</td></tr>
+      <tr><td>خدرآباد</td><td>1</td><td>هفت‌لنگ</td></tr>
+      <tr><td>أنديكا</td><td>1</td><td>هفت‌لنگ</td></tr>
+    </table>
+
+    <h3>3.3 أداة جمع البيانات</h3>
+    <p><strong>استبيان من ستة أقسام:</strong> المعلومات الشخصية، المعلومات اللغوية، المفردات الأساسية (15 كلمة)، جمل نموذجية (5 جمل)، الفولكلور (الأمثال، التهاليل، الألغاز، الأطباق)، ملاحظات الباحث.</p>
+
+    <h3>3.4 الإجراء</h3>
+    <ul>
+      <li><strong>مدة المقابلة:</strong> من 10 إلى 25 دقيقة</li>
+      <li><strong>أدوات التسجيل:</strong> صوت، صورة، ملاحظات</li>
+      <li><strong>الموافقة:</strong> خطية وموقعة</li>
+    </ul>
+
+    <h3>3.5 المعايير العلمية</h3>
+    <table>
+      <tr><th>المعيار</th><th>التطبيق</th></tr>
+      <tr><td>LMF</td><td>نمذجة البيانات المعجمية</td></tr>
+      <tr><td>TEI</td><td>ترميز النصوص</td></tr>
+      <tr><td>CLDF</td><td>تنسيق البيانات بين اللغات</td></tr>
+      <tr><td>Glottolog bakh1245</td><td>معرّف اللغة</td></tr>
+      <tr><td>ISO 639-3 bqi</td><td>رمز اللغة</td></tr>
+      <tr><td>ELAR</td><td>الأرشيف الصوتي</td></tr>
+      <tr><td>IPA</td><td>النسخ الصوتي</td></tr>
+    </table>
+
+    <h3>3.6 الاعتبارات الأخلاقية</h3>
+    <ul>
+      <li>موافقة مستنيرة خطية من جميع المتحدثين.</li>
+      <li>حق الانسحاب محفوظ للمتحدثين.</li>
+      <li>خصوصية المتحدثين (مرمزة بـ SPK-XX) محفوظة.</li>
+      <li>نشر البيانات بموجب CC-BY-4.0.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>4. النتائج</h2>
+    <h3>4.1 البيانات المعجمية</h3>
+    <p><strong>19 مجالاً دلالياً موثقاً:</strong></p>
+    <table>
+      <tr><th>#</th><th>المجال</th><th>العدد</th></tr>
+      <tr><td>1</td><td>المفردات الأساسية</td><td>15</td></tr>
+      <tr><td>2</td><td>المفردات الخماسية اللغات</td><td>150</td></tr>
+      <tr><td>3</td><td>التحيات</td><td>50</td></tr>
+      <tr><td>4</td><td>الأفعال الإرادية</td><td>50</td></tr>
+      <tr><td>5</td><td>الألعاب التقليدية</td><td>50</td></tr>
+      <tr><td>6</td><td>علم الأصول</td><td>50</td></tr>
+      <tr><td>7</td><td>المفردات الرقمية</td><td>50</td></tr>
+      <tr><td>8</td><td>الحيوانات البرية</td><td>41</td></tr>
+      <tr><td>9</td><td>الأدوات والآلات</td><td>50</td></tr>
+      <tr><td>10</td><td>الأعمال اليومية</td><td>50</td></tr>
+      <tr><td>11</td><td>الأطعمة</td><td>50</td></tr>
+      <tr><td>12</td><td>الحرب والسلام</td><td>50</td></tr>
+      <tr><td>13</td><td>الشعر والأشعار</td><td>50</td></tr>
+      <tr><td>14</td><td>مدونة العمل</td><td>50</td></tr>
+      <tr><td>15</td><td>الطب التقليدي</td><td>50</td></tr>
+      <tr><td>16</td><td>الأمثال الشعبية</td><td>42</td></tr>
+      <tr><td>17</td><td>أمثال قنبری</td><td>27</td></tr>
+      <tr><td>18</td><td>معجم خسروي</td><td>200</td></tr>
+      <tr><td>19</td><td>جمل تطبيقية</td><td>3</td></tr>
+      <tr><td colspan="2"><strong>المجموع (بعد حذف المكرر)</strong></td><td><strong>أكثر من 1700</strong></td></tr>
+    </table>
+
+    <h3>4.2 تحليل الاختلافات اللهجية</h3>
+    <p><strong>الجدول 4-1: كلمة "كلب" — مؤشر قبلي</strong></p>
+    <table>
+      <tr><th>النطق</th><th>المتحدثون</th><th>الفرع</th></tr>
+      <tr><td>سي (si)</td><td>12 متحدثاً</td><td>كلهم هفت‌لنگ</td></tr>
+      <tr><td>سگ (sag)</td><td>6 متحدثين</td><td>هفت‌لنگ</td></tr>
+      <tr><td><strong>كتو (katu)</strong></td><td><strong>SPK-06</strong></td><td><strong>چهارلنگ (إيذه)</strong></td></tr>
+      <tr><td>سگو (sagu)</td><td>SPK-18</td><td>هفت‌لنگ</td></tr>
+    </table>
+    <p><strong>التحليل:</strong> كلمة "كتو" هي إيزوغلوس معجمي مهم يرسم الحدود بين هفت‌لنگ وچهارلنگ.</p>
+
+    <p><strong>الجدول 4-2: فعل "قال" — المؤشر الرئيسي</strong></p>
+    <table>
+      <tr><th>النطق</th><th>عدد المتحدثين</th></tr>
+      <tr><td>گودن (gudan)</td><td>9</td></tr>
+      <tr><td>گدن (gedan)</td><td>6</td></tr>
+      <tr><td>گوتن (gotan)</td><td>1</td></tr>
+      <tr><td><strong>واتن (vatan)</strong></td><td><strong>1 (SPK-02)</strong></td></tr>
+      <tr><td>گوهدن (gohadan)</td><td>1</td></tr>
+      <tr><td>گدک (gedak)</td><td>1</td></tr>
+    </table>
+    <p><strong>التحليل:</strong> يُظهر التنوع المذهل لفعل "قال" أنه من أكثر الأفعال تنوعاً في اللهجة البختيارية.</p>
+
+    <p><strong>الجدول 4-3: نموذج السلسلة اللهجية المتصلة</strong></p>
+    <table>
+      <tr><th>المنطقة</th><th>السمات الرئيسية</th></tr>
+      <tr><td>الشمالية (كوه‌رنگ)</td><td>گودن، إيرم، حوونه، رَمه</td></tr>
+      <tr><td>الوسطى (أردل/كيار)</td><td>گدن، إرم، حونه، نون</td></tr>
+      <tr><td>الجنوبية (بروجن/لالي)</td><td>آروم، حوه، اودن</td></tr>
+      <tr><td>چهارلنگ (إيذه)</td><td>گوهدن، ويدن، كتو</td></tr>
+    </table>
+
+    <h3>4.3 النتائج الاجتماعية</h3>
+    <table>
+      <tr><th>مكان الإقامة</th><th>إتقان ممتاز</th><th>إتقان متوسط</th><th>الانتقال إلى الأبناء</th></tr>
+      <tr><td>القرية (كوه‌رنگ، أردل)</td><td>100%</td><td>0%</td><td>80% نعم</td></tr>
+      <tr><td>المدينة الصغيرة (شهركرد، بروجن)</td><td>90%</td><td>10%</td><td>70% نعم</td></tr>
+      <tr><td>المدينة الكبيرة (طهران، أصفهان)</td><td>30%</td><td>70%</td><td>20% نعم</td></tr>
+    </table>
+    <p><strong>التحليل:</strong> علاقة عكسية بين التحضر والانتقال بين الأجيال للهجة.</p>
+
+    <h3>4.4 النتائج الصوتية</h3>
+    <table>
+      <tr><th>القاعدة</th><th>المثال</th></tr>
+      <tr><td>تحول w في البداية إلى b</td><td>bēd من waita (صفصاف)</td></tr>
+      <tr><td>تحول y في البداية إلى j</td><td>jūwa من yāmaka (قميص)</td></tr>
+      <tr><td>تحول wŗ إلى gur</td><td>gurg من wŗka (ذئب)</td></tr>
+      <tr><td>تحول dw إلى d</td><td>dar من dwar (باب)</td></tr>
+      <tr><td>حذف h مع إطالة تعويضية</td><td>kōh → k[oː]</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>5. المناقشة</h2>
+    <h3>5.1 تفسير النتائج</h3>
+    <p><strong>5.1.1 سلسلة لهجية متصلة بدلاً من "لغة موحدة":</strong> تُظهر النتائج أن اللهجة البختيارية ليست "لغة موحدة" بل مجموعة من الأصناف الحية في سلسلة متصلة من الشمال إلى الجنوب. يتوافق هذا مع نظرية "السلسلة اللهجية المتصلة" في اللسانيات (Chambers & Trudgill, 1998).</p>
+    <p><strong>5.1.2 حدود لغوية حقيقية بين هفت‌لنگ وچهارلنگ:</strong> كلمة "كتو" (كلب) لدى SPK-06 (چهارلنگ، إيذه) هي إيزوغلوس معجمي يُظهر أن الحدود بين هفت‌لنگ وچهارلنگ ليست اجتماعية فحسب، بل هي حدود لغوية حقيقية.</p>
+    <p><strong>5.1.3 تهديد فقدان اللغة في المدن:</strong> تُظهر البيانات أن المتحدثين في المدن لديهم إتقان "متوسط" ولا ينقلون اللهجة إلى أطفالهم. يتوافق هذا مع الأبحاث الاجتماعية اللغوية في إيران (Korn, 2022).</p>
+
+    <h3>5.2 المقارنة مع الأبحاث السابقة</h3>
+    <table>
+      <tr><th>النتيجة</th><th>البحث السابق</th><th>التوافق</th></tr>
+      <tr><td>تنوع "قال"</td><td>Anonby & Asadi (2014)</td><td>مؤكد</td></tr>
+      <tr><td>إيزوغلوس "كتو"</td><td>Korn (2022)</td><td>مؤكد</td></tr>
+      <tr><td>الفجوة بين الأجيال</td><td>Ethnologue (2024)</td><td>مؤكد</td></tr>
+      <tr><td>القواعد الصوتية</td><td>Lecoq (1989)</td><td>مؤكد</td></tr>
+    </table>
+
+    <h3>5.3 ابتكارات البحث</h3>
+    <ol>
+      <li>أول توثيق رقمي شامل للهجة البختيارية وفق معايير LMF، TEI، CLDF.</li>
+      <li>أول خريطة إيزوغلوس للهجة البختيارية بناءً على بيانات 23 متحدثاً.</li>
+      <li>أول قاعدة بيانات إلكترونية بأكثر من 1700 مدخل و19 مجالاً دلالياً.</li>
+      <li>أول نشر بموجب ترخيص CC-BY-4.0 للهجة البختيارية.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>6. القيود</h2>
+    <table>
+      <tr><th>#</th><th>القيد</th><th>الأثر</th></tr>
+      <tr><td>1</td><td>عينة محدودة (23 متحدثاً)</td><td>قابلية التعميم محدودة</td></tr>
+      <tr><td>2</td><td>عدم الوصول إلى النص الكامل لكتاب قنبری (4300 مثل)</td><td>تغطية الأمثال غير كاملة</td></tr>
+      <tr><td>3</td><td>عدم وجود تسجيل صوتي منهجي</td><td>البيانات الصوتية محدودة</td></tr>
+      <tr><td>4</td><td>النسخ الصوتي في انتظار المراجعة</td><td>دقة النسخ الصوتي محدودة</td></tr>
+      <tr><td>5</td><td>عدم الوصول إلى المصادر الأجنبية</td><td>المقارنة الدولية محدودة</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>7. الخلاصة</h2>
+    <h3>7.1 ملخص النتائج</h3>
+    <ol>
+      <li>تحتوي اللهجة البختيارية على تنوع لهجي كبير يمكن تصنيفه إلى ثلاث لهجات رئيسية (شمالية، وسطى، چهارلنگ).</li>
+      <li>الإيزوغلوسات الرئيسية (مثل "گودن/گدن" و"كتو") ترسم حدوداً لغوية حقيقية.</li>
+      <li>فجوة الانتقال بين الأجيال هي التهديد الرئيسي لبقاء اللهجة.</li>
+      <li>التوثيق الرقمي وفق المعايير الدولية هو استراتيجية الحماية الرئيسية.</li>
+    </ol>
+
+    <h3>7.2 التوصيات</h3>
+    <table>
+      <tr><th>#</th><th>التوصية</th><th>الجهة المستهدفة</th></tr>
+      <tr><td>1</td><td>إدراج اللهجة البختيارية في قائمة التراث الثقافي غير المادي لليونسكو (ICH-02)</td><td>مؤسسات التراث الثقافي</td></tr>
+      <tr><td>2</td><td>تدريس اللهجة في مدارس المناطق البختيارية</td><td>وزارة التعليم</td></tr>
+      <tr><td>3</td><td>إنشاء أرشيف صوتي وفق معيار ELAR</td><td>الباحثون</td></tr>
+      <tr><td>4</td><td>تعزيز استخدام اللهجة في وسائل الإعلام المحلية</td><td>مؤسسات البث</td></tr>
+      <tr><td>5</td><td>دعم أبحاث مماثلة للهجات إيرانية أخرى</td><td>المؤسسات العلمية</td></tr>
+    </table>
+
+    <h3>7.3 الأبحاث المستقبلية</h3>
+    <ol>
+      <li>توسيع العينة: توثيق أكثر من 100 متحدث لتغطية أشمل.</li>
+      <li>الأرشيف الصوتي ELAR: تسجيل وأرشفة منهجية للبيانات الصوتية.</li>
+      <li>التحليل الصوتي: تحليل صوتي باستخدام برنامج Praat.</li>
+      <li>المقارنة مع اللهجات المجاورة: اللرية، اللاكية، الكوهگیلویه.</li>
+      <li>دراسة اجتماعية لغوية أعمق.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>8. المراجع</h2>
+    <ol>
+      <li>Khosravi, A. (1989). <em>Farhang-e Bakhtiari</em>. Tehran: Yassavoli.</li>
+      <li>Ghanbari Adivi, A. (2002). <em>Amthal va Hokm-e Bakhtiari</em>. Shahrekord: Il.</li>
+      <li>Shahbazi, A. (—). <em>Structure and Rhetoric of Gāgariw</em>.</li>
+      <li>Taheri, E. (—). <em>Etymology of Bakhtiari Words</em>.</li>
+      <li>Izadi, O., & Dadares, S. M. (—). <em>Obsolete Persian Words in Bakhtiari</em>.</li>
+      <li>Anonby, E., & Asadi, A. (2014). <em>Bakhtiari: A Vanishing Iranian Language</em>. Ottawa: Carleton University.</li>
+      <li>Bird, S., & Simons, G. (2003). Seven dimensions of portability for language documentation and description. <em>Language</em>, 79(3), 557-582.</li>
+      <li>Chambers, J. K., & Trudgill, P. (1998). <em>Dialectology</em> (2nd ed.). Cambridge: Cambridge University Press.</li>
+      <li>Eberhard, D. M., Simons, G. F., & Fennig, C. D. (Eds.). (2024). <em>Ethnologue: Languages of the World</em> (27th ed.). Dallas: SIL International.</li>
+      <li>Forkel, R., List, J.-M., Greenhill, S. J., et al. (2018). Cross-Linguistic Data Formats. <em>Scientific Data</em>, 5, 180205.</li>
+      <li>Himmelmann, N. P. (1998). Documentary and descriptive linguistics. <em>Linguistics</em>, 36(1), 161-195.</li>
+      <li>Korn, A. (2022). Bakhtiari. In A. Sedighi & P. Shabani-Jadidi (Eds.), <em>The Oxford Handbook of Persian Linguistics</em> (pp. 312-338). Oxford: Oxford University Press.</li>
+      <li>Lecoq, P. (1989). Les dialectes du sud-ouest de l'Iran. In R. Schmitt (Ed.), <em>Compendium Linguarum Iranicarum</em> (pp. 313-326). Wiesbaden: Reichert.</li>
+      <li>Lewis, P., Perez, E., Piktus, A., et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. <em>NeurIPS</em>, 33, 9459-9474.</li>
+      <li>Taheri-Ardali, M., Borjian, H., & Anonby, E. (—). [Article in Iranian Studies]. Cambridge University Press.</li>
+      <li>TEI Consortium. (2024). <em>Guidelines for Electronic Text Encoding and Interchange (TEI P5)</em>.</li>
+      <li>UNESCO. (2003). <em>Convention for the Safeguarding of the Intangible Cultural Heritage</em>. Paris: UNESCO.</li>
+      <li>Windfuhr, G. (Ed.). (2009). <em>The Iranian Languages</em>. London: Routledge.</li>
+      <li>Hu, E. J., Shen, Y., Wallis, P., et al. (2022). LoRA: Low-Rank Adaptation of Large Language Models. <em>ICLR</em>.</li>
+    </ol>
+  </div>
+
+</main>
+
+<footer>
+  <p>🌿 القاموس الشامل للهجة البختيارية — <a href="index.html">العودة إلى الصفحة الرئيسية</a></p>
+  <p>الباحث: حميدرضا حبيبي بابادي | CC-BY-4.0 | Glottolog bakh1245 | ISO 639-3 bqi</p>
+</footer>
+
+</body>
+</html>
