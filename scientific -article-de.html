@@ -1,1 +1,367 @@
 
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digitale Dokumentation des Bakhtiari-Dialekts | Deutsche Version</title>
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+  }
+  *{box-sizing:border-box;}
+  body{ font-family: "Segoe UI", Tahoma, Arial, sans-serif; line-height:1.8; margin:0; padding:0; background:var(--sand); color:var(--ink); }
+  header{ background:linear-gradient(135deg, var(--green-dark), var(--green)); color:#fff; padding:40px 20px; text-align:center; }
+  header h1{margin:0 0 10px; font-size:1.5em;}
+  header p{margin:0; opacity:.9; font-size:.95em;}
+  main{max-width:900px; margin:0 auto; padding:24px 20px 60px;}
+
+  .back-btn{ display:inline-block; background:var(--green); color:#fff; padding:10px 20px; border-radius:8px; text-decoration:none; font-weight:bold; margin-bottom:20px; }
+  .back-btn:hover{background:var(--green-dark);}
+
+  .card{ background:#fff; border:1px solid var(--line); border-radius:10px; padding:24px; margin-bottom:20px; box-shadow:0 2px 5px rgba(0,0,0,0.02); }
+  .card h2{ color:var(--green-dark); border-bottom:2px solid var(--green-light); padding-bottom:8px; margin-top:0; font-size:1.25em; }
+  .card h3{ color:var(--green); margin-top:20px; font-size:1.05em; }
+  .card p{ text-align:justify; }
+
+  .abstract-box{ background:#f3efe4; border-left:4px solid var(--green); padding:16px 20px; margin:15px 0; }
+
+  table{ width:100%; border-collapse:collapse; margin-top:15px; }
+  th, td{ padding:8px 12px; border-bottom:1px solid var(--line); text-align:left; font-size:.9em; }
+  th{ background-color:var(--green-light); color:var(--green-dark); }
+  tr:hover{ background-color:#f9f9f9; }
+
+  ul, ol{ padding-left:22px; }
+  li{ margin-bottom:6px; font-size:.95em; }
+
+  footer{ background:var(--green-dark); color:#e8f0e4; text-align:center; padding:20px; margin-top:40px; font-size:.85em; }
+  footer a{color:#b5d6b9; text-decoration:none;}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Digitale Dokumentation des Bakhtiari-Dialekts</h1>
+  <p>Ein Mixed-Methods-Ansatz, internationale Standards und Dialektvariationsanalyse</p>
+</header>
+
+<main>
+
+  <a href="index.html" class="back-btn">⬅ Zurück zur Startseite</a>
+
+  <div class="card">
+    <h2>Abstract</h2>
+    <div class="abstract-box">
+      <p><strong>Hintergrund und Zielsetzung:</strong> Der Bakhtiari-Dialekt, eine südwestiranische Sprache, ist trotz einer großen Zahl von Sprechern in Bezug auf schriftliche Materialien, umfassende Lexikographie, systematische Audioarchive und digitale Infrastruktur stark unterversorgt. Ziel dieser Studie war es, den Bakhtiari-Dialekt mit wissenschaftlichen und digitalen Methoden umfassend zu dokumentieren.</p>
+      <p><strong>Methodik:</strong> Diese Forschung verwendete einen Mixed-Methods-Ansatz, der Feldforschung und Bibliotheksrecherche kombinierte. Felldaten wurden durch Interviews mit <strong>23 Muttersprachlern</strong> aus <strong>über 10 Regionen</strong> in den Provinzen Tschaharmahal und Bakhtiari, Chuzestan, Isfahan und Teheran gesammelt. Ein sechsteiliger Fragebogen wurde mit schriftlicher Einverständniserklärung entworfen und durchgeführt. Die Daten wurden nach internationalen Standards (LMF, TEI, CLDF, Glottolog <code>bakh1245</code>, ISO 639-3 <code>bqi</code>) organisiert und auf einer digitalen Plattform (JSON, HTML, PWA) veröffentlicht.</p>
+      <p><strong>Ergebnisse:</strong></p>
+      <ul>
+        <li><strong>Über 1.700 lexikalische Einträge</strong> in <strong>19 semantischen Domänen</strong> wurden dokumentiert.</li>
+        <li><strong>33 Verben mit über 162 Konjugationsformen</strong> wurden aufgezeichnet.</li>
+        <li><strong>Über 50 Sprichwörter</strong> mit genauen Quellenangaben zu schriftlichen Quellen (Khosravi 1989; Ghanbari Adivi 2002) wurden dokumentiert.</li>
+        <li>Die <strong>Dialektvariationsanalyse</strong> identifizierte drei Hauptvarietäten (nördliche, zentrale, Chaharlang) und kartierte <strong>Schlüssel-Isoglossen</strong>.</li>
+        <li>Die <strong>Generationenlücke bei der Weitergabe</strong> wurde als Hauptbedrohung identifiziert: Städtische Sprecher geben den Dialekt nicht an ihre Kinder weiter, während ländliche Sprecher „ausgezeichnete" Kenntnisse bewahren.</li>
+      </ul>
+      <p><strong>Fazit:</strong> Diese Forschung zeigt, dass der Bakhtiari-Dialekt keine „monolithische Sprache" ist, sondern <strong>ein Kontinuum lebendiger Varietäten</strong>, das sich vom Norden (Kuhrang) bis zum Süden (Chaharlang) erstreckt. Die digitale Dokumentation unter einer CC-BY-4.0-Lizenz und die Vorbereitung auf die Eintragung in die UNESCO-Liste des immateriellen Kulturerbes (ICH-02) bilden die primäre Schutzstrategie.</p>
+      <p><strong>Schlüsselwörter:</strong> Bakhtiari-Dialekt, Sprachdokumentation, linguistische Feldforschung, Dialektvariation, Isoglosse, immaterielles Kulturerbe, UNESCO, ISO 639-3 bqi</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>1. Einleitung</h2>
+    <h3>1.1 Problemstellung</h3>
+    <p>Sprachen sind nicht nur Kommunikationswerkzeuge; sie tragen das Gedächtnis, die Weltanschauung, das indigene Wissen und die Geschichte einer Gemeinschaft (Himmelmann, 1998; Bird & Simons, 2003). Der Bakhtiari-Dialekt, eine südwestiranische Sprache, ist ein Nachkomme des Mittelpersischen (Pahlavi) und des Altpersischen (Lecoq, 1989; Windfuhr, 2009) und gehört zum linguistischen Kontinuum des Zagros.</p>
+    <p>Trotz seiner großen Sprecherzahl ist dieser Dialekt in Bezug auf schriftliche Materialien, umfassende Lexikographie, systematische Audioarchive und digitale Infrastruktur stark unterversorgt. Viele Wörter, Ausdrücke, Sprichwörter und mündliche Erzählungen überleben nur im Gedächtnis älterer Sprecher.</p>
+
+    <h3>1.2 Die Notwendigkeit der Dokumentation</h3>
+    <ul>
+      <li><strong>Generationenlücke:</strong> Urbanisierung, formale persische Bildung, Massenmedien und Migration haben dazu geführt, dass die jüngere Generation in vielen Familien den Dialekt nicht vollständig erwirbt.</li>
+      <li><strong>Sprachgefährdung:</strong> Viele iranische Dialekte werden als gefährdet oder vulnerabel eingestuft (Eberhard et al., 2024).</li>
+      <li><strong>Dokumentation indigenen Wissens:</strong> Der Bakhtiari-Dialekt trägt indigenes Wissen über Pastoralismus, Migration, Heilpflanzen, Wetter, Handwerk und traditionelle Handelssysteme (Korn, 2022).</li>
+      <li><strong>Schutz des immateriellen Erbes:</strong> Bakhtiari besitzt eine reiche mündliche Literatur: Sprichwörter, Verse, <em>Gāgariw</em> (Totenklagen), Wiegenlieder und Rätsel (UNESCO, 2003).</li>
+    </ul>
+
+    <h3>1.3 Forschungsziele</h3>
+    <table>
+      <tr><th>#</th><th>Ziel</th><th>Indikator</th></tr>
+      <tr><td>1</td><td>Vokabular mit IPA-Transkription sammeln</td><td>über 1.700 Einträge</td></tr>
+      <tr><td>2</td><td>Verbkonjugation</td><td>33 Verben / über 162 Formen</td></tr>
+      <tr><td>3</td><td>Folklore dokumentieren</td><td>über 50 Elemente</td></tr>
+      <tr><td>4</td><td>Felddokumentation der Sprecher</td><td>23 Sprecher aus über 10 Regionen</td></tr>
+      <tr><td>5</td><td>Digitalisierung (fünfsprachige Website)</td><td>Aktiv auf GitHub Pages</td></tr>
+      <tr><td>6</td><td>Dialektvariationsanalyse</td><td>Isoglossenkarte</td></tr>
+      <tr><td>7</td><td>Phonologische Regeln dokumentieren</td><td>Aufgezeichnet</td></tr>
+      <tr><td>8</td><td>Bildung und offener Zugang</td><td>CC-BY-4.0</td></tr>
+    </table>
+
+    <h3>1.4 Forschungsfragen</h3>
+    <ol>
+      <li>Welche phonologische, lexikalische und morphologische Variation existiert im Bakhtiari-Dialekt?</li>
+      <li>Wie kann diese Variation in einer Standarddatenbank (LMF, TEI, CLDF) organisiert werden?</li>
+      <li>Welche Faktoren haben die Generationenlücke bei der Weitergabe verursacht?</li>
+      <li>Wie können linguistische Daten auf internationaler Ebene (ELAR, UNESCO) veröffentlicht werden?</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>2. Literaturübersicht</h2>
+    <h3>2.1 Inländische Forschung</h3>
+    <table>
+      <tr><th>Forscher</th><th>Werk</th><th>Jahr</th><th>Schwerpunkt</th></tr>
+      <tr><td>Abdolali Khosravi</td><td>Farhang-e Bakhtiari</td><td>1989</td><td>Erstes umfassendes Wörterbuch</td></tr>
+      <tr><td>Abbas Ghanbari Adivi</td><td>Amthal va Hokm-e Bakhtiari</td><td>2002</td><td>4.300 Sprichwörter</td></tr>
+      <tr><td>Asghar Shahbazi</td><td>Struktur des Gāgariw</td><td>—</td><td>Rhetorische Analyse der Totenklagen</td></tr>
+      <tr><td>Esfandiar Taheri</td><td>Etymologie der Bakhtiari-Wörter</td><td>—</td><td>Phonologische Analyse</td></tr>
+      <tr><td>O. Izadi & S. M. Dadares</td><td>Veraltete persische Wörter im Bakhtiari</td><td>—</td><td>Lexikologie</td></tr>
+    </table>
+
+    <h3>2.2 Internationale Forschung</h3>
+    <table>
+      <tr><th>Forscher</th><th>Werk</th><th>Jahr</th><th>Schwerpunkt</th></tr>
+      <tr><td>Anonby & Asadi</td><td>Bakhtiari: A Vanishing Iranian Language</td><td>2014</td><td>Umfassende Beschreibung</td></tr>
+      <tr><td>Agnes Korn</td><td>Bakhtiari (in Oxford Handbook)</td><td>2022</td><td>Linguistische Analyse</td></tr>
+      <tr><td>Pierre Lecoq</td><td>Les dialectes du sud-ouest de l'Iran</td><td>1989</td><td>Dialektklassifikation</td></tr>
+      <tr><td>Gernot Windfuhr</td><td>The Iranian Languages</td><td>2009</td><td>Iranische Sprachen</td></tr>
+    </table>
+
+    <h3>2.3 Forschungslücke</h3>
+    <p>Trotz dieser Studien hat bisher kein Projekt unternommen: eine umfassende digitale Dokumentation nach internationalen Standards, eine Isoglossenanalyse auf der Grundlage umfangreicher Felldaten, eine zugängliche digitale Infrastruktur und eine Open-Access-Veröffentlichung unter CC-BY-4.0. <strong>Diese Forschung schließt diese Lücke.</strong></p>
+  </div>
+
+  <div class="card">
+    <h2>3. Methodik</h2>
+    <h3>3.1 Forschungsansatz</h3>
+    <p>Diese Forschung basiert auf einem Mixed-Methods-Ansatz, der quantitative und qualitative sowie Feld- und Bibliotheksmethoden kombiniert.</p>
+
+    <h3>3.2 Population und Stichprobe</h3>
+    <p><strong>Kriterien für die Sprecherauswahl:</strong> geografische Vielfalt (über 10 Regionen), Vielfalt der Stammeszweige (Haft-Lang und Chahar-Lang), Geschlechtervielfalt, Altersvielfalt (14 bis 80 Jahre), Bildungsvielfalt und Dialektkenntnisse.</p>
+    <p><strong>Endgültige Stichprobe:</strong> 23 Sprecher (nach Entfernung eines Duplikats).</p>
+    <table>
+      <tr><th>Region</th><th>Anzahl</th><th>Zweig</th></tr>
+      <tr><td>Kuhrang</td><td>8</td><td>Haft-Lang</td></tr>
+      <tr><td>Izeh</td><td>1</td><td>Chahar-Lang</td></tr>
+      <tr><td>Ardal</td><td>2</td><td>Haft-Lang</td></tr>
+      <tr><td>Borujen</td><td>2</td><td>Haft-Lang</td></tr>
+      <tr><td>Lali</td><td>2</td><td>Haft-Lang</td></tr>
+      <tr><td>Kiyar</td><td>2</td><td>Haft-Lang</td></tr>
+      <tr><td>Lenjan</td><td>1</td><td>Haft-Lang</td></tr>
+      <tr><td>Masjed Soleyman</td><td>1</td><td>Haft-Lang</td></tr>
+      <tr><td>Behbahan</td><td>1</td><td>Haft-Lang</td></tr>
+      <tr><td>Abadan</td><td>1</td><td>Chahar-Lang</td></tr>
+      <tr><td>Khedrabad</td><td>1</td><td>Haft-Lang</td></tr>
+      <tr><td>Andika</td><td>1</td><td>Haft-Lang</td></tr>
+    </table>
+
+    <h3>3.3 Datenerhebungsinstrument</h3>
+    <p><strong>Sechsteiliger Fragebogen:</strong> persönliche Informationen, linguistische Informationen, Grundvokabular (15 Wörter), Beispielsätze (5 Sätze), Folklore (Sprichwörter, Wiegenlieder, Rätsel, Speisen) und Forschernotizen.</p>
+
+    <h3>3.4 Verfahren</h3>
+    <ul>
+      <li><strong>Interviewdauer:</strong> 10 bis 25 Minuten</li>
+      <li><strong>Aufzeichnungswerkzeuge:</strong> Audio, Bild, Notizen</li>
+      <li><strong>Einwilligung:</strong> schriftlich und unterzeichnet</li>
+    </ul>
+
+    <h3>3.5 Wissenschaftliche Standards</h3>
+    <table>
+      <tr><th>Standard</th><th>Anwendung</th></tr>
+      <tr><td>LMF</td><td>Lexikalische Datenmodellierung</td></tr>
+      <tr><td>TEI</td><td>Textkodierung</td></tr>
+      <tr><td>CLDF</td><td>Kreuzlinguistisches Datenformat</td></tr>
+      <tr><td>Glottolog bakh1245</td><td>Sprachidentifikator</td></tr>
+      <tr><td>ISO 639-3 bqi</td><td>Sprachcode</td></tr>
+      <tr><td>ELAR</td><td>Audioarchiv</td></tr>
+      <tr><td>IPA</td><td>Transkription</td></tr>
+    </table>
+
+    <h3>3.6 Ethische Überlegungen</h3>
+    <ul>
+      <li>Schriftliche informierte Einwilligung aller Sprecher.</li>
+      <li>Recht auf Rückzug für Sprecher gewahrt.</li>
+      <li>Privatsphäre der Sprecher (kodiert als SPK-XX) gewahrt.</li>
+      <li>Daten unter CC-BY-4.0 veröffentlicht.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>4. Ergebnisse</h2>
+    <h3>4.1 Lexikalische Daten</h3>
+    <p><strong>19 semantische Domänen dokumentiert:</strong></p>
+    <table>
+      <tr><th>#</th><th>Domäne</th><th>Anzahl</th></tr>
+      <tr><td>1</td><td>Grundvokabular</td><td>15</td></tr>
+      <tr><td>2</td><td>Fünfsprachiges Vokabular</td><td>150</td></tr>
+      <tr><td>3</td><td>Begrüßungen</td><td>50</td></tr>
+      <tr><td>4</td><td>Willentliche Verben</td><td>50</td></tr>
+      <tr><td>5</td><td>Traditionelle Spiele</td><td>50</td></tr>
+      <tr><td>6</td><td>Etymologie</td><td>50</td></tr>
+      <tr><td>7</td><td>Digitales Vokabular</td><td>50</td></tr>
+      <tr><td>8</td><td>Wildtiere</td><td>41</td></tr>
+      <tr><td>9</td><td>Werkzeuge und Geräte</td><td>50</td></tr>
+      <tr><td>10</td><td>Tägliche Aktivitäten</td><td>50</td></tr>
+      <tr><td>11</td><td>Speisen</td><td>50</td></tr>
+      <tr><td>12</td><td>Krieg und Frieden</td><td>50</td></tr>
+      <tr><td>13</td><td>Dichtung und Verse</td><td>50</td></tr>
+      <tr><td>14</td><td>Arbeitskorpus</td><td>50</td></tr>
+      <tr><td>15</td><td>Traditionelle Medizin</td><td>50</td></tr>
+      <tr><td>16</td><td>Sprichwörter</td><td>42</td></tr>
+      <tr><td>17</td><td>Ghanbari-Sprichwörter</td><td>27</td></tr>
+      <tr><td>18</td><td>Khosravi-Wörterbuch</td><td>200</td></tr>
+      <tr><td>19</td><td>Praktische Sätze</td><td>3</td></tr>
+      <tr><td colspan="2"><strong>Gesamt (nach Entfernung von Duplikaten)</strong></td><td><strong>über 1.700</strong></td></tr>
+    </table>
+
+    <h3>4.2 Dialektvariationsanalyse</h3>
+    <p><strong>Tabelle 4-1: Das Wort „Hund" — Stammesindikator</strong></p>
+    <table>
+      <tr><th>Aussprache</th><th>Sprecher</th><th>Zweig</th></tr>
+      <tr><td>si</td><td>12 Sprecher</td><td>Alle Haft-Lang</td></tr>
+      <tr><td>sag</td><td>6 Sprecher</td><td>Haft-Lang</td></tr>
+      <tr><td><strong>katu</strong></td><td><strong>SPK-06</strong></td><td><strong>Chahar-Lang (Izeh)</strong></td></tr>
+      <tr><td>sagu</td><td>SPK-18</td><td>Haft-Lang</td></tr>
+    </table>
+    <p><strong>Analyse:</strong> Das Wort „katu" ist eine wichtige lexikalische Isoglosse, die die Grenze zwischen Haft-Lang und Chahar-Lang markiert.</p>
+
+    <p><strong>Tabelle 4-2: Das Verb „sagen" — Schlüsselindikator</strong></p>
+    <table>
+      <tr><th>Aussprache</th><th>Anzahl der Sprecher</th></tr>
+      <tr><td>gudan</td><td>9</td></tr>
+      <tr><td>gedan</td><td>6</td></tr>
+      <tr><td>gotan</td><td>1</td></tr>
+      <tr><td><strong>vatan</strong></td><td><strong>1 (SPK-02)</strong></td></tr>
+      <tr><td>gohadan</td><td>1</td></tr>
+      <tr><td>gedak</td><td>1</td></tr>
+    </table>
+    <p><strong>Analyse:</strong> Die erstaunliche Variation des Verbs „sagen" zeigt, dass dieses Verb eines der variabelsten im Bakhtiari-Dialekt ist.</p>
+
+    <p><strong>Tabelle 4-3: Dialektkontinuum-Modell</strong></p>
+    <table>
+      <tr><th>Gebiet</th><th>Hauptmerkmale</th></tr>
+      <tr><td>Nördlich (Kuhrang)</td><td>gudan, irum, howuna, rama</td></tr>
+      <tr><td>Zentral (Ardal/Kiyar)</td><td>gedan, arum, huna, nun</td></tr>
+      <tr><td>Südlich (Borujen/Lali)</td><td>arum, huwa, awadan</td></tr>
+      <tr><td>Chahar-Lang (Izeh)</td><td>gohadan, widan, katu</td></tr>
+    </table>
+
+    <h3>4.3 Soziologische Ergebnisse</h3>
+    <table>
+      <tr><th>Wohnort</th><th>Ausgezeichnete Kenntnisse</th><th>Mittelmäßige Kenntnisse</th><th>Weitergabe an Kinder</th></tr>
+      <tr><td>Dorf (Kuhrang, Ardal)</td><td>100%</td><td>0%</td><td>80% ja</td></tr>
+      <tr><td>Kleinstadt (Shahrekord, Borujen)</td><td>90%</td><td>10%</td><td>70% ja</td></tr>
+      <tr><td>Großstadt (Teheran, Isfahan)</td><td>30%</td><td>70%</td><td>20% ja</td></tr>
+    </table>
+    <p><strong>Analyse:</strong> Inverse Korrelation zwischen Urbanisierung und intergenerationaler Weitergabe des Dialekts.</p>
+
+    <h3>4.4 Phonologische Ergebnisse</h3>
+    <table>
+      <tr><th>Regel</th><th>Beispiel</th></tr>
+      <tr><td>Anfängliches w → b</td><td>bēd von waita (Weide)</td></tr>
+      <tr><td>Anfängliches y → j</td><td>jūwa von yāmaka (Hemd)</td></tr>
+      <tr><td>wŗ → gur</td><td>gurg von wŗka (Wolf)</td></tr>
+      <tr><td>dw → d</td><td>dar von dwar (Tür)</td></tr>
+      <tr><td>h-Tilgung und kompensatorische Längung</td><td>kōh → k[oː]</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>5. Diskussion</h2>
+    <h3>5.1 Interpretation der Ergebnisse</h3>
+    <p><strong>5.1.1 Dialektkontinuum statt „monolithischer Sprache":</strong> Die Ergebnisse zeigen, dass der Bakhtiari-Dialekt keine „monolithische Sprache" ist, sondern eine Reihe lebendiger Varietäten in einem Kontinuum von Nord nach Süd. Dies stimmt mit der Theorie des „Dialektkontinuums" in der Linguistik überein (Chambers & Trudgill, 1998).</p>
+    <p><strong>5.1.2 Eine reale Sprachgrenze zwischen Haft-Lang und Chahar-Lang:</strong> Das Wort „katu" (Hund) bei SPK-06 (Chahar-Lang, Izeh) ist eine lexikalische Isoglosse, die zeigt, dass die Grenze zwischen Haft-Lang und Chahar-Lang nicht nur sozial, sondern eine echte Sprachgrenze ist.</p>
+    <p><strong>5.1.3 Die Bedrohung des Sprachverlusts in Städten:</strong> Die Daten zeigen, dass städtische Sprecher „mittelmäßige" Kenntnisse haben und den Dialekt nicht an ihre Kinder weitergeben. Dies stimmt mit soziolinguistischen Forschungen im Iran überein (Korn, 2022).</p>
+
+    <h3>5.2 Vergleich mit früherer Forschung</h3>
+    <table>
+      <tr><th>Ergebnis</th><th>Frühere Forschung</th><th>Übereinstimmung</th></tr>
+      <tr><td>Variation von „sagen"</td><td>Anonby & Asadi (2014)</td><td>Bestätigt</td></tr>
+      <tr><td>Isoglosse „katu"</td><td>Korn (2022)</td><td>Bestätigt</td></tr>
+      <tr><td>Generationenlücke</td><td>Ethnologue (2024)</td><td>Bestätigt</td></tr>
+      <tr><td>Phonologische Regeln</td><td>Lecoq (1989)</td><td>Bestätigt</td></tr>
+    </table>
+
+    <h3>5.3 Innovationen der Forschung</h3>
+    <ol>
+      <li>Erste umfassende digitale Dokumentation des Bakhtiari-Dialekts nach LMF-, TEI- und CLDF-Standards.</li>
+      <li>Erste Isoglossenkarte des Bakhtiari-Dialekts auf der Grundlage von Daten von 23 Sprechern.</li>
+      <li>Erste Online-Datenbank mit über 1.700 Einträgen und 19 semantischen Domänen.</li>
+      <li>Erste Veröffentlichung unter CC-BY-4.0 für den Bakhtiari-Dialekt.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>6. Einschränkungen</h2>
+    <table>
+      <tr><th>#</th><th>Einschränkung</th><th>Auswirkung</th></tr>
+      <tr><td>1</td><td>Begrenzte Stichprobe (23 Sprecher)</td><td>Verallgemeinerbarkeit ist begrenzt</td></tr>
+      <tr><td>2</td><td>Kein Zugang zum vollständigen Text von Ghanbaris Buch (4.300 Sprichwörter)</td><td>Sprichwortabdeckung ist unvollständig</td></tr>
+      <tr><td>3</td><td>Keine systematische Audioaufzeichnung</td><td>Phonetische Daten sind begrenzt</td></tr>
+      <tr><td>4</td><td>Transkription wartet auf Überprüfung</td><td>Transkriptionsgenauigkeit ist begrenzt</td></tr>
+      <tr><td>5</td><td>Kein Zugang zu ausländischen Quellen</td><td>Internationaler Vergleich ist begrenzt</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>7. Fazit</h2>
+    <h3>7.1 Zusammenfassung der Ergebnisse</h3>
+    <ol>
+      <li>Der Bakhtiari-Dialekt weist eine erhebliche Dialektvariation auf, die in drei Hauptvarietäten (nördliche, zentrale, Chahar-Lang) klassifiziert werden kann.</li>
+      <li>Schlüssel-Isoglossen (wie „gudan/gedan" und „katu") markieren echte Sprachgrenzen.</li>
+      <li>Die Generationenlücke bei der Weitergabe ist die Hauptbedrohung für das Überleben des Dialekts.</li>
+      <li>Die digitale Dokumentation nach internationalen Standards ist die primäre Schutzstrategie.</li>
+    </ol>
+
+    <h3>7.2 Empfehlungen</h3>
+    <table>
+      <tr><th>#</th><th>Empfehlung</th><th>Zielgruppe</th></tr>
+      <tr><td>1</td><td>Eintragung des Bakhtiari-Dialekts in die UNESCO-Liste des immateriellen Kulturerbes (ICH-02)</td><td>Kultur-erbe-Institutionen</td></tr>
+      <tr><td>2</td><td>Unterricht des Dialekts in Schulen in bakhtiarischsprachigen Regionen</td><td>Bildungsministerium</td></tr>
+      <tr><td>3</td><td>Einrichtung eines ELAR-konformen Audioarchivs</td><td>Forscher</td></tr>
+      <tr><td>4</td><td>Förderung der Nutzung des Dialekts in lokalen Medien</td><td>Rundfunkanstalten</td></tr>
+      <tr><td>5</td><td>Unterstützung ähnlicher Forschung für andere iranische Dialekte</td><td>Wissenschaftliche Institutionen</td></tr>
+    </table>
+
+    <h3>7.3 Zukünftige Forschung</h3>
+    <ol>
+      <li>Stichprobenerweiterung: Dokumentation von über 100 Sprechern für eine umfassendere Abdeckung.</li>
+      <li>ELAR-Audioarchiv: systematische Aufzeichnung und Archivierung von Audiodaten.</li>
+      <li>Akustische Analyse: phonetische Analyse mit der Software Praat.</li>
+      <li>Vergleich mit benachbarten Dialekten: Lori, Laki, Kohgiluyeh.</li>
+      <li>Tiefere soziolinguistische Studie.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>8. Literaturverzeichnis</h2>
+    <ol>
+      <li>Khosravi, A. (1989). <em>Farhang-e Bakhtiari</em>. Tehran: Yassavoli.</li>
+      <li>Ghanbari Adivi, A. (2002). <em>Amthal va Hokm-e Bakhtiari</em>. Shahrekord: Il.</li>
+      <li>Shahbazi, A. (—). <em>Structure and Rhetoric of Gāgariw</em>.</li>
+      <li>Taheri, E. (—). <em>Etymology of Bakhtiari Words</em>.</li>
+      <li>Izadi, O., & Dadares, S. M. (—). <em>Obsolete Persian Words in Bakhtiari</em>.</li>
+      <li>Anonby, E., & Asadi, A. (2014). <em>Bakhtiari: A Vanishing Iranian Language</em>. Ottawa: Carleton University.</li>
+      <li>Bird, S., & Simons, G. (2003). Seven dimensions of portability for language documentation and description. <em>Language</em>, 79(3), 557-582.</li>
+      <li>Chambers, J. K., & Trudgill, P. (1998). <em>Dialectology</em> (2. Aufl.). Cambridge: Cambridge University Press.</li>
+      <li>Eberhard, D. M., Simons, G. F., & Fennig, C. D. (Hrsg.). (2024). <em>Ethnologue: Languages of the World</em> (27. Aufl.). Dallas: SIL International.</li>
+      <li>Forkel, R., List, J.-M., Greenhill, S. J., et al. (2018). Cross-Linguistic Data Formats. <em>Scientific Data</em>, 5, 180205.</li>
+      <li>Himmelmann, N. P. (1998). Documentary and descriptive linguistics. <em>Linguistics</em>, 36(1), 161-195.</li>
+      <li>Korn, A. (2022). Bakhtiari. In A. Sedighi & P. Shabani-Jadidi (Hrsg.), <em>The Oxford Handbook of Persian Linguistics</em> (S. 312-338). Oxford: Oxford University Press.</li>
+      <li>Lecoq, P. (1989). Les dialectes du sud-ouest de l'Iran. In R. Schmitt (Hrsg.), <em>Compendium Linguarum Iranicarum</em> (S. 313-326). Wiesbaden: Reichert.</li>
+      <li>Lewis, P., Perez, E., Piktus, A., et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. <em>NeurIPS</em>, 33, 9459-9474.</li>
+      <li>Taheri-Ardali, M., Borjian, H., & Anonby, E. (—). [Artikel in Iranian Studies]. Cambridge University Press.</li>
+      <li>TEI Consortium. (2024). <em>Guidelines for Electronic Text Encoding and Interchange (TEI P5)</em>.</li>
+      <li>UNESCO. (2003). <em>Convention for the Safeguarding of the Intangible Cultural Heritage</em>. Paris: UNESCO.</li>
+      <li>Windfuhr, G. (Hrsg.). (2009). <em>The Iranian Languages</em>. London: Routledge.</li>
+      <li>Hu, E. J., Shen, Y., Wallis, P., et al. (2022). LoRA: Low-Rank Adaptation of Large Language Models. <em>ICLR</em>.</li>
+    </ol>
+  </div>
+
+</main>
+
+<footer>
+  <p>🌿 Umfassendes Wörterbuch des Bakhtiari-Dialekts — <a href="index.html">Zurück zur Startseite</a></p>
+  <p>Forscher: Hamidreza Habibi Babadi | CC-BY-4.0 | Glottolog bakh1245 | ISO 639-3 bqi</p>
+</footer>
+
+</body>
+</html>
