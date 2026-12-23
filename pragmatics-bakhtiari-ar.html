@@ -1,1 +1,397 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>البراغماتية البختيارية | القاموس الشامل للهجة البختيارية</title>
+<meta name="description" content="إطار تحليلي للبراغماتية التفاعلية لمدونة اللهجة البختيارية؛ موجّه إلى الباحثين في اللغة والأدب.">
+<style>
+  :root{
+    --ink:#1f2a24; --muted:#5c6b63; --bg:#fbfaf7; --card:#ffffff;
+    --accent:#2f6d4f; --accent-soft:#e8f1eb; --line:#dfe6e0; --warn:#8a5a00; --warn-bg:#fff6e0;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Noto Naskh Arabic","Amiri","Segoe UI",Tahoma,sans-serif;
+    line-height:1.95; font-size:17px;
+  }
+  .wrap{max-width:900px; margin:0 auto; padding:28px 20px 80px}
+  header.top{
+    display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between;
+    padding:12px 0 20px; border-bottom:1px solid var(--line); margin-bottom:28px;
+  }
+  header.top a.back{color:var(--accent); text-decoration:none; font-weight:600}
+  header.top a.back:hover{text-decoration:underline}
+  .badge{
+    display:inline-block; background:var(--accent-soft); color:var(--accent);
+    border:1px solid #cfe2d6; border-radius:999px; padding:2px 12px; font-size:.82rem;
+  }
+  h1{font-size:1.9rem; line-height:1.5; margin:.2em 0 .4em}
+  h2{font-size:1.35rem; margin:2.2em 0 .6em; padding-bottom:.3em; border-bottom:2px solid var(--accent-soft)}
+  h3{font-size:1.1rem; margin:1.6em 0 .5em; color:var(--accent)}
+  .lead{font-size:1.08rem; color:var(--muted); margin-bottom:1.5em}
+  p{margin:.75em 0; text-align:justify}
+  ul,ol{padding-inline-start:1.4em}
+  li{margin:.35em 0}
+  a{color:var(--accent)}
+  code{
+    background:#f1f4f2; border:1px solid var(--line); border-radius:6px;
+    padding:1px 6px; font-size:.9em; direction:ltr; unicode-bidi:embed;
+    font-family:ui-monospace,Consolas,monospace;
+  }
+  pre{
+    background:#0f1a14; color:#d8f0e2; border-radius:12px; padding:16px 18px;
+    overflow-x:auto; direction:ltr; text-align:left; font-size:.86rem; line-height:1.7;
+    font-family:ui-monospace,Consolas,monospace;
+  }
+  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin:16px 0}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  @media (max-width:720px){ .grid{grid-template-columns:1fr} }
+  table{width:100%; border-collapse:collapse; margin:14px 0; font-size:.94rem; background:var(--card)}
+  th,td{border:1px solid var(--line); padding:9px 11px; text-align:right; vertical-align:top}
+  th{background:var(--accent-soft); color:var(--accent); font-weight:700}
+  blockquote{
+    margin:14px 0; padding:12px 16px; border-right:4px solid var(--accent);
+    background:var(--accent-soft); border-radius:8px;
+  }
+  .note{
+    background:var(--warn-bg); border:1px solid #f0dcae; color:#5c4200;
+    border-radius:12px; padding:14px 18px; margin:16px 0; font-size:.94rem;
+  }
+  .toc{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 22px}
+  .toc ol{margin:0}
+  .refs{font-size:.92rem}
+  .refs li{margin:.55em 0}
+  .flag{color:var(--warn); font-weight:700}
+  .cite{
+    background:#f3f7f4; border:1px dashed #b9d3c2; border-radius:12px;
+    padding:14px 18px; font-size:.9rem;
+  }
+  footer.end{margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:.88rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="back" href="/">← العودة إلى القاموس الشامل للهجة البختيارية</a>
+    <span class="badge">تحليلات علمية · البراغماتية</span>
+  </header>
+
+  <h1>البراغماتية البختيارية: من الأرشيف المعجمي إلى مختبر التفاعل</h1>
+  <p class="lead">
+    إطار تحليلي للباحثين في اللغة والأدب، يقوم على التطورات الحديثة في البراغماتية التفاعلية
+    (كيتشكيش، تريسي وكريغ، ليفينسون، ومراجعات مبدأ التعاون ونظرية الصلة).
+  </p>
+
+  <div class="toc" aria-label="جدول المحتويات">
+    <strong>المحتويات</strong>
+    <ol>
+      <li><a href="#intro">المقدمة: لماذا تُعدّ البراغماتية حيوية لتوثيق اللهجة؟</a></li>
+      <li><a href="#theory">الإطار النظري: من النحو الذهني إلى البراغماتية التفاعلية</a></li>
+      <li><a href="#corpus">من النظرية إلى المدونة: ما الذي نسجّله ونحلّله؟</a></li>
+      <li><a href="#findings">نتائج أولية</a></li>
+      <li><a href="#api">الوصول للباحثين</a></li>
+      <li><a href="#refs">المراجع</a></li>
+      <li><a href="#method">ملاحظة منهجية</a></li>
+    </ol>
+  </div>
+
+  <!-- 1. المقدمة -->
+  <section id="intro">
+    <h2>1. المقدمة: لماذا تُعدّ البراغماتية حيوية لتوثيق اللهجة؟</h2>
+    <p>
+      يبدأ توثيق أي لهجة عادةً بجمع المفردات والصيغ الصرفية؛ لكن ما يجعل اللغة <em>حيّة</em> هو
+      <strong>استعمالها</strong> في التفاعل الحقيقي. ومشروع «القاموس الشامل للهجة البختيارية»، بمدونة
+      تضم أكثر من 1800 مدخل معجمي، و33 فعلًا بأكثر من 162 صيغة صرفية، والفولكلور والأمثال والأبيات
+      ومفردات البيئة، بات اليوم في موقعٍ يمكّنه من الانتقال من <em>أرشيف لغة خارجية (E-language)</em>
+      إلى <strong>مختبر براغماتي</strong>.
+    </p>
+    <p>
+      تجاوزت البراغماتية المعاصرة التركيزَ على «معنى المتكلم» إلى <strong>التفاعل والفعل والأعراف
+      الاجتماعية والإدراك الموزّع</strong>. ويفتح هذا التحول أفقًا جديدًا لقراءة بيانات البختيارية:
+      فالأمثال لم تعد مجرد «أشكال لغوية»، بل <strong>استراتيجيات لحلّ مشكلات تواصلية</strong>.
+      والأبيات ليست تراثًا أدبيًا فحسب، بل <strong>أنماطًا لأخذ الأدوار والإصلاح</strong> في مجتمع
+      كلامي. وصيغة الدعاء (التمنّي) ليست سمة نحوية هامشية، بل <strong>فعلًا مؤسَّسًا</strong> لإدارة
+      العلاقات الاجتماعية.
+    </p>
+    <p>
+      تقدّم هذه الصفحة إطارًا تحليليًا للباحثين في اللغة والأدب لإعادة قراءة المدونة الحالية في حوار
+      نقدي مع نظريات البراغماتية الراهنة، وبذلك تُخرِج البختيارية من هامش «اللهجات بلا أدب» إلى متن
+      النظريات الكونية للتفاعل.
+    </p>
+  </section>
+
+  <!-- 2. الإطار النظري -->
+  <section id="theory">
+    <h2>2. الإطار النظري: من النحو الذهني إلى البراغماتية التفاعلية</h2>
+    <p>
+      أربعة تحولات نظرية حديثة حيوية لإعادة قراءة بيانات البختيارية. نقدّم في كل منها الفكرة
+      المفتاحية، ثم <em>الدلالة بالنسبة للبختيارية</em>.
+    </p>
+
+    <h3>2.1 المقاربة الاجتماعية-الإدراكية (كيتشكيش)</h3>
+    <p>
+      يعامل كيتشكيش البراغماتية لا كمجرّد تبادل شفرات، بل كـ<strong>تفاعل دينامي بين «التمركز حول
+      الذات» و«التعاون»</strong>. ومن مفهوميه المفتاحيين:
+    </p>
+    <ul>
+      <li><strong>الأرضية المشتركة الجوهرية (Core Common Ground):</strong> معرفة مسبقة مستقرة نسبيًا (معتقدات ثقافية، معرفة معجمية مشتركة).</li>
+      <li><strong>الأرضية المشتركة الناشئة (Emergent Common Ground):</strong> معنى يُبنى في لحظة التفاعل استنادًا إلى السياق الموقفي.</li>
+    </ul>
+    <blockquote>
+      <strong>الدلالة للبختيارية:</strong> تُشفّر الأمثال والأبيات أساسًا <em>الأرضية المشتركة
+      الجوهرية</em> (المعرفة المسبقة المشتركة للمجتمع البختياري)، بينما <strong>الكلام اليومي</strong>
+      (الممثَّل تمثيلًا ناقصًا في المدونة) هو مجال بناء <em>الأرضية المشتركة الناشئة</em>. وينبغي أن
+      يميّز المشروع صراحةً أيّ البيانات تنتمي إلى أيّ طبقة.
+    </blockquote>
+
+    <h3>2.2 النظرية العملية المتجذّرة وتحليل الخطاب ذي الدلالة الفعلية (تريسي وكريغ)</h3>
+    <p>
+      في إطار <strong>Grounded Practical Theory (GPT)</strong> ومنهج <strong>AIDA</strong>، يعامل
+      تريسي وكريغ التواصلَ بوصفه <em>ممارسة</em> ذات ثلاث طبقات:
+    </p>
+    <ol>
+      <li><strong>المشكلات التواصلية:</strong> ما التحديات التفاعلية التي يواجهها المتكلمون؟</li>
+      <li><strong>الاستراتيجيات التفاعلية:</strong> ما الأدوات التي يستخدمونها لمواجهتها؟</li>
+      <li><strong>المُثُل المعيارية:</strong> ما تصوّر المجتمع لـ«كيف ينبغي أن يكون التواصل»؟</li>
+    </ol>
+    <blockquote>
+      <strong>الدلالة للبختيارية:</strong> لا يكفي تسجيل الأشكال اللغوية وحدها؛ بل يجب أن نسأل: ما
+      المشكلات التواصلية التي يواجهها المتكلم البختياري في مواقف محددة (الأعراس، التعارف، النزاع،
+      العزاء)؟ وما الاستراتيجيات التفاعلية (التعارف، التهكّم، المثل) التي يوظّفها؟ وهذا بالضبط ما
+      يميّز «القاموس الشامل» عن «قائمة مفردات».
+    </blockquote>
+
+    <h3>2.3 «محرّك التفاعل» (ليفينسون)</h3>
+    <p>
+      يرى ليفينسون، في إطار «محرّك التفاعل»، أن أصول استعمال اللغة (أخذ الأدوار، إصلاح سوء الفهم،
+      افتراض التعاون، البنية التكرارية للمحادثة)—خلافًا للنحو الذي يتنوّع ثقافيًا تنوعًا كبيرًا—هي
+      <strong>كونيّات قوية تكاد لا تستثني أحدًا</strong>. وتعود هذه الفكرة إلى دراسات مقارنة لأخذ
+      الأدوار في اللغات المنطوقة (بما فيها ليفينسون 2006؛ ستيفرز وآخرون 2009).
+    </p>
+    <blockquote>
+      <strong>الدلالة للبختيارية:</strong> يمكن استخدام مدونة الفولكلور والأبيات لاختبار الكونيّات
+      التفاعلية: هل تتوافق أنماط أخذ الأدوار في الأبيات الحوارية (مثل «بيت وجواب») مع مبادئ
+      ليفينسون؟ وهل يمكن تتبّع «الإصلاح» في الأمثال؟ هذه المقاربة تنقل البختيارية من الهامش إلى متن
+      النظرية الكونية للتفاعل.
+    </blockquote>
+
+    <h3>2.4 مراجعات مبدأ التعاون ونظرية الصلة</h3>
+    <div class="grid">
+      <div class="card">
+        <strong>مبدأ التعاون (غرايس)</strong>
+        <p>
+          تُظهر المراجعات الحديثة أن مبادئ غرايس ليست مجرد «دليل للكلام»، بل أداة لتحليل الفعالية
+          التواصلية والتنسيق الاجتماعي. وفي البختيارية، كثيرًا ما <strong>تنتهك الأمثالُ عن قصدٍ</strong>
+          مبدأ الكم أو الطريقة لتوليد <em>المعنى المضمر (implicature)</em>—مثل «دقّ الماء في الهاون»
+          للدلالة على العبث.
+        </p>
+      </div>
+      <div class="card">
+        <strong>نظرية الصلة (سبيربر وويلسون)</strong>
+        <p>
+          التواصل بوصفه عملية <strong>استدلالية إظهارية (ostensive-inferential)</strong> لا مجرد
+          ترميز. والأبيات الاستعارية البختيارية مدونة ممتازة لتحليل «الجهد الإدراكي مقابل الآثار
+          السياقية».
+        </p>
+      </div>
+      <div class="card">
+        <strong>نظرية أفعال الكلام</strong>
+        <p>
+          تحوّل من أوستن/سيرل نحو «فعل الكلام بوصفه <strong>مغيّرًا للأرضية المشتركة</strong>
+          (common ground changer)» و«أفعال الكلام المشروطة». وصيغة الدعاء (التمنّي) في البختيارية—وهي
+          أقل شيوعًا في الفارسية المعيارية—تُستخدم للدعاء والتمنّي والعزاء؛ وهي فعل كلامي مؤسَّس.
+        </p>
+      </div>
+      <div class="card">
+        <strong>نظرية التأدّب (براون وليفينسون)</strong>
+        <p>
+          لا يزال الإطار الكلاسيكي للتأدّب منتجًا في تحليل التعارف والاعتذار والتهكّم والرفض المهذّب
+          في البختيارية، لا سيّما إن دُمج مع التمييز بين الأرضية المشتركة الجوهرية/الناشئة ونظرية
+          الصلة.
+        </p>
+      </div>
+    </div>
+
+    <h3>2.5 الشواهد المتاحة عن البختيارية</h3>
+    <p>
+      الدراسة البراغماتية المباشرة الوحيدة عن البختيارية المتاحة لنا تتعلق بـ<strong>استراتيجيات
+      الاعتذار</strong> في إطار نظرية التأدّب (زندي وعماني): يميل المتكلمون إلى <strong>دمج فئات
+      الاعتذار</strong>، ويؤثّر <strong>الجنس</strong> في اختيار الاستراتيجيات
+      <span class="flag">[الإحالة قيد التحقق]</span>. وتُظهر هذه النتيجة أن للمدونة البختيارية
+      <strong>إمكانات مُثبَتة</strong> لدراسة أفعال الكلام والتأدّب.
+    </p>
+  </section>
+
+  <!-- 3. من النظرية إلى المدونة -->
+  <section id="corpus">
+    <h2>3. من النظرية إلى المدونة: ما الذي نسجّله ونحلّله؟</h2>
+    <p>
+      نقترح إضافة <strong>طبقة براغماتية</strong> منهجية إلى الموقع إلى جانب المداخل المعجمية. أربع
+      خطوات تنفيذية:
+    </p>
+
+    <h3>(أ) وسم أفعال الكلام</h3>
+    <p>
+      يُوسم كل مدخل/بيت/مثل بوسم <code>speech_act</code> (اعتذار، تهديد، تعارف، دعاء، عزاء، طلب،
+      رفض، مدح...). وهذا يتيح <strong>البحث القائم على الفعل</strong> في الـAPI (مثلًا: «جميع
+      الأدعية المسجّلة»).
+    </p>
+
+    <h3>(ب) تسجيل «الأرضية المشتركة» لكل مدخل</h3>
+    <p>استلهامًا من كيتشكيش، تُسجَّل طبقتا معرفة لكل مدخل:</p>
+    <ul>
+      <li><strong>معرفة جوهرية:</strong> المعتقد/الممارسة/القيمة الثقافية المرتبطة (مثلًا: «الدعاء في الثقافة البختيارية علامة على الصراحة والحميمية»).</li>
+      <li><strong>استعمال ناشئ:</strong> في أي سياقات تفاعلية معاصرة يُستخدم اليوم؟</li>
+    </ul>
+
+    <h3>(ج) تحليل «محرّك التفاعل» في الأبيات الحوارية</h3>
+    <p>
+      الأبيات الحوارية («بيت وجواب») وبنى المناظرات الفولكلورية بيانات طبيعية لـ<strong>أخذ الأدوار
+      والإصلاح والبنية التكرارية</strong>. ويمكن تخصيص قسم في الموقع لـ«أنماط التفاعل في البيت
+      البختياري».
+    </p>
+
+    <h3>(د) الربط بنظرية التأدّب والجهة (المودالية)</h3>
+    <ul>
+      <li><strong>الاعتذار:</strong> نتائج زندي وعماني كنقطة انطلاق، مع إثرائها ببيانات نوعية من المدونة.</li>
+      <li><strong>صيغة الدعاء (التمنّي):</strong> تحليل فعليّ للأدعية والأمنيات بوصفها <em>أفعالًا
+        كلامية مغيّرة للحالة</em> (مثلًا «خدا پشتت را بشکند» = «لِيَكْسِرِ اللهُ ظهرَك»: تهديد واهتمام
+        وإنفاذ للعرف في آنٍ واحد).</li>
+    </ul>
+
+    <h3>مخطط JSON المقترح للـAPI</h3>
+<pre>{
+  "id": "entry-1042",
+  "form": "khodā poshtat rā beshkanad",
+  "gloss": "دعاء / تعبير عن القلق",
+  "speech_act": ["curse", "warning", "solidarity"],
+  "common_ground": {
+    "core": "الدعاء في الثقافة البختيارية علامة على الصراحة والحميمية",
+    "emergent": "يُستخدم في النزاع الأسري المعاصر"
+  },
+  "politeness": { "strategy": "on-record", "face": "positive+negative" },
+  "register": "colloquial",
+  "source": { "speaker_id": "S07", "region": "چهارلنگ", "consent": true }
+}</pre>
+  </section>
+
+  <!-- 4. النتائج الأولية -->
+  <section id="findings">
+    <h2>4. نتائج أولية</h2>
+    <p>
+      يعرض الجدول أدناه نموذجًا لـ<strong>تصنيف أفعال الكلام</strong> في المدونة الحالية. والمداخل
+      المعلَّمة بـ<span class="flag">[قيد التحقق]</span> يجب مطابقتها مع بيانات المدونة الخام قبل
+      النشر النهائي.
+    </p>
+    <table>
+      <thead>
+        <tr><th>فعل الكلام</th><th>مثال من المدونة</th><th>طبقة الأرضية المشتركة</th><th>تحليل أولي</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>دعاء / إنفاذ العرف</td>
+          <td>«خدا پشتت را بشکند» <span class="flag">[قيد التحقق]</span></td>
+          <td>جوهرية</td>
+          <td>فعل متعدد الطبقات: تهديد + قلق + حميمية</td>
+        </tr>
+        <tr>
+          <td>المعنى المضمر للعبث</td>
+          <td>«آب در هاون کوبیدن» (دقّ الماء في الهاون)</td>
+          <td>جوهرية</td>
+          <td>انتهاك متعمَّد لمبدأ الكم/الطريقة لتوليد المعنى المضمر</td>
+        </tr>
+        <tr>
+          <td>التعارف / التأدّب الإيجابي</td>
+          <td>— <span class="flag">[يلزم مثال من المدونة]</span></td>
+          <td>جوهرية + ناشئة</td>
+          <td>دمج استراتيجيات التأدّب الإيجابي والسلبي</td>
+        </tr>
+        <tr>
+          <td>الاعتذار</td>
+          <td>— <span class="flag">[يلزم مثال من المدونة]</span></td>
+          <td>ناشئة</td>
+          <td>دمج الفئات؛ أثر الجنس (زندي وعماني)</td>
+        </tr>
+        <tr>
+          <td>العزاء / الأمنية (التمنّي)</td>
+          <td>— <span class="flag">[يلزم مثال من المدونة]</span></td>
+          <td>جوهرية</td>
+          <td>فعل مؤسَّس؛ مغيّر للأرضية المشتركة</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="note">
+      <strong>ملاحظة:</strong> هذا الجدول يُظهر <em>مصفوفة الوسم</em>، لا نتائج نهائية. ويجب لكل صف
+      تسجيل ثلاث شواهد موثّقة على الأقل مع معرّف المتكلم والمنطقة قبل أن تصبح النتائج قابلة للنشر.
+    </div>
+  </section>
+
+  <!-- 5. الوصول للباحثين -->
+  <section id="api">
+    <h2>5. الوصول للباحثين</h2>
+    <p>
+      بعد اكتمال الـAPI، سيتمكن الباحثون من استرجاع البيانات بصيغة قائمة على الفعل ومنظّمة:
+    </p>
+<pre>GET /api/entries?speech_act=curse
+GET /api/entries?common_ground=core
+GET /api/entries/{id}?include=pragmatics
+GET /api/search?q=curse&amp;lang=bqi</pre>
+    <p>
+      تُنشر المخرجات بصيغة <strong>JSON</strong> وبترخيص <strong>CC-BY-4.0</strong>. وللحصول على مفتاح
+      وصول أو للتعاون البحثي، يُرجى استخدام صفحة الاتصال في الموقع.
+    </p>
+    <div class="cite" dir="ltr" style="text-align:left">
+      <strong>Suggested citation:</strong><br>
+      Bakhtiari Comprehensive Dictionary Project (2026). <em>Pragmatics of Bakhtiari: From Lexical
+      Archive to Interactional Laboratory</em>. Retrieved from
+      https://[your-domain]/pragmatics-bakhtiari-ar.html — CC-BY-4.0.
+    </div>
+  </section>
+
+  <!-- 6. المراجع -->
+  <section id="refs">
+    <h2>6. المراجع</h2>
+    <ol class="refs" dir="ltr" style="text-align:left">
+      <li>Chomsky, N. (1981). <em>Lectures on Government and Binding</em>. Dordrecht: Foris.</li>
+      <li>Craig, R. T., &amp; Tracy, K. (1995). Grounded practical theory. <em>Communication Theory</em>, 5(3), 248–272.</li>
+      <li>Grice, H. P. (1975). Logic and conversation. In <em>Syntax and Semantics 3: Speech Acts</em> (pp. 41–58).</li>
+      <li>Kecskes, I. (2014). <em>Intercultural Pragmatics</em>. Oxford: OUP.</li>
+      <li>Kecskes, I. (2023). <span class="flag">[exact title under verification]</span>.</li>
+      <li>Levinson, S. C. (2006). On the human interactional engine. In <em>Roots of Human Sociality</em> (pp. 39–69).</li>
+      <li>Levinson, S. C. <em>The Interaction Engine</em>. <span class="flag">[title/year under verification]</span>.</li>
+      <li>Sperber, D., &amp; Wilson, D. (1995). <em>Relevance: Communication and Cognition</em> (2nd ed.). Oxford: Blackwell.</li>
+      <li>Stivers, T., et al. (2009). Universals and cultural variation in turn-taking. <em>PNAS</em>, 106(26), 10587–10592.</li>
+      <li>Tracy, K. (1995). Action-implicative discourse analysis. <em>Journal of Language and Social Psychology</em>, 14(1–2), 195–215.</li>
+      <li>Zandi, B., &amp; Amani, [given name]. Apology strategies in the Bakhtiari dialect. <span class="flag">[journal/year under verification]</span>.</li>
+    </ol>
+  </section>
+
+  <!-- ملاحظة منهجية -->
+  <section id="method">
+    <h2>ملاحظة منهجية</h2>
+    <div class="note">
+      <ul style="margin:0">
+        <li>البنود المعلَّمة بـ<span class="flag">[قيد التحقق]</span> يجب التحقق منها بمقارنتها بالمصدر الأصلي قبل الإحالة النهائية.</li>
+        <li>أمثلة جدول «النتائج الأولية» يجب مطابقتها مع بيانات المدونة الخام؛ وفي النسخة النهائية تُضاف معرّف المتكلم والمنطقة إلى كل مثال.</li>
+        <li>قد تتضمن بيانات الفولكلور والشعر تراكيب قديمة/أسلوبية تختلف عن الكلام اليومي؛ وهذا التمييز مراعًى في التحليل.</li>
+        <li>تُراعى الموافقة المستنيرة وإخفاء الهوية وترخيص CC-BY-4.0 في جميع المخرجات.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="end">
+    <p>
+      <strong>القاموس الشامل للهجة البختيارية</strong> — مشروع لتوثيق اللهجة البختيارية ونشرها بوصفها
+      تراثًا ثقافيًا غير مادي. المعايير: Glottolog <code>bakh1245</code>، ISO 639-3 <code>bqi</code>،
+      الترخيص <code>CC-BY-4.0</code>.
+    </p>
+  </footer>
+
+</div>
+</body>
+</html>
