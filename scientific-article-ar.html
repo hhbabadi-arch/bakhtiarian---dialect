@@ -1,1 +1,387 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مقالة علمية: التوثيق الرقمي للهجة البختيارية | القاموس الشامل للهجة البختيارية</title>
+<meta name="description" content="مقالة علمية حول مشروع التوثيق الرقمي للهجة البختيارية: المنهجية، المدونة اللغوية، الأبعاد البراغماتية والتوليدية، والطريق إلى اليونسكو.">
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Noto Naskh Arabic","Amiri","Segoe UI",Tahoma,sans-serif;
+    line-height:1.95; margin:0; padding:0; background:var(--sand); color:var(--ink); font-size:17px;
+  }
+  header.top{
+    background:linear-gradient(135deg,var(--green-dark),var(--green));
+    color:#fff; padding:32px 20px 26px; text-align:center;
+  }
+  header.top h1{margin:0 0 8px; font-size:1.7em}
+  header.top .en{font-style:italic; opacity:.9; margin:0; font-size:.95em}
+  main{max-width:900px; margin:0 auto; padding:24px 20px 60px}
+  .back{display:inline-block; margin-bottom:16px; color:var(--green); text-decoration:none; font-weight:600}
+  .back:hover{text-decoration:underline}
+  .meta{
+    background:#fff; border:1px solid var(--line); border-radius:10px;
+    padding:14px 18px; margin:16px 0; font-size:.92rem; color:var(--muted);
+  }
+  .meta b{color:var(--green-dark)}
+  .toc{background:#fff; border:1px solid var(--line); border-radius:10px; padding:14px 22px; margin:20px 0}
+  .toc ol{margin:0}
+  h2{
+    color:var(--green-dark); border-bottom:2px solid var(--green);
+    padding-bottom:6px; margin-top:38px; font-size:1.3em;
+  }
+  h3{color:var(--green); margin-top:22px; font-size:1.05em}
+  p{margin:10px 0; text-align:justify}
+  ul,ol{padding-inline-start:1.4em}
+  li{margin:6px 0}
+  .abstract{
+    background:#f3efe4; border-right:4px solid var(--green);
+    border-radius:0 8px 8px 0; padding:14px 18px; margin:16px 0;
+  }
+  .abstract strong{color:var(--green-dark)}
+  .card{background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 20px; margin:14px 0}
+  .card h3{margin-top:0}
+  table{width:100%; border-collapse:collapse; margin:14px 0; background:#fff; font-size:.94rem}
+  th,td{border:1px solid var(--line); padding:9px 11px; text-align:right; vertical-align:top}
+  th{background:var(--green-light); color:var(--green-dark); font-weight:700}
+  code{
+    background:#f1f4f2; border:1px solid var(--line); border-radius:6px;
+    padding:1px 6px; font-size:.9em; direction:ltr; unicode-bidi:embed;
+    font-family:ui-monospace,Consolas,monospace;
+  }
+  pre{
+    background:#0f1a14; color:#d8f0e2; border-radius:12px; padding:16px 18px;
+    overflow-x:auto; direction:ltr; text-align:left; font-size:.86rem; line-height:1.7;
+    font-family:ui-monospace,Consolas,monospace;
+  }
+  .note{
+    background:#fff6e0; border:1px solid #f0dcae; color:#5c4200;
+    border-radius:10px; padding:14px 18px; margin:14px 0; font-size:.94rem;
+  }
+  .cite{
+    background:#f3f7f4; border:1px dashed #b9d3c2; border-radius:10px;
+    padding:14px 18px; font-size:.9rem;
+  }
+  footer.end{
+    background:var(--green-dark); color:#e8f0e4; text-align:center;
+    padding:28px 20px; margin-top:48px; font-size:.88rem; line-height:1.9;
+  }
+  footer.end a{color:#b5d6b9}
+  @media print{ body{background:#fff} pre{background:#fff; color:#000; border:1px solid #ccc} }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <h1>التوثيق الرقمي للهجة البختيارية</h1>
+  <p class="en">Digital Documentation of the Bakhtiari Dialect — Scientific Article</p>
+</header>
+
+<main>
+
+  <a class="back" href="/">← العودة إلى القاموس الشامل للهجة البختيارية</a>
+
+  <div class="meta">
+    <p style="margin:0">
+      <b>المشروع:</b> القاموس الشامل للهجة البختيارية —
+      <b>الباحث:</b> حميد رضا حبيبي بابادي —
+      <b>المعايير:</b> Glottolog <code>bakh1245</code>،
+      ISO 639-3 <code>bqi</code> —
+      <b>الترخيص:</b> <code>CC-BY-4.0</code>
+    </p>
+  </div>
+
+  <div class="abstract">
+    <strong>الملخص:</strong>
+    تهدف هذه المقالة إلى عرض مشروع علمي ميداني ورقمي لتوثيق اللهجة البختيارية وحفظها ونشرها
+    بوصفها تراثًا ثقافيًا غير مادي. يعتمد المشروع على بيانات <b>23 متكلمًا</b> من
+    <b>12 منطقة</b> تنتمي إلى فرعي <b>هفت‌لنغ</b> و<b>جهارلنغ</b>، ويشتمل على أكثر من
+    <b>1800 مدخل معجمي</b>، و<b>33 فعلًا</b> بأكثر من <b>162 صيغة صرفية</b>، إضافة إلى الفولكلور
+    والأمثال والأبيات ومفردات البيئة، وتحليل لهجي وخرائط إيزوغلوس. تأتي المخرجات الرئيسة في كتاب
+    من 33 فصلًا مع ملاحق، وموقع تفاعلي بمكتبة رقمية، ومقالات علمية متعددة اللغات. ويتبع المشروع
+    معايير Glottolog وISO 639-3 ورخصة CC-BY-4.0، ويهدف على المدى الطويل إلى التسجيل في قائمة
+    التراث الثقافي غير المادي لليونسكو (ICH-02).
+  </div>
+
+  <div class="toc" aria-label="جدول المحتويات">
+    <strong>المحتويات</strong>
+    <ol>
+      <li><a href="#intro">المقدمة</a></li>
+      <li><a href="#method">منهجية التوثيق</a></li>
+      <li><a href="#corpus">المدونة اللغوية</a></li>
+      <li><a href="#dialect">تحليل اللهجات وخرائط الإيزوغلوس</a></li>
+      <li><a href="#standards">المعايير والممارسات</a></li>
+      <li><a href="#pragmatics">البعد البراغماتي</a></li>
+      <li><a href="#ug">البعد التوليدي (UG)</a></li>
+      <li><a href="#unesco">الطريق إلى اليونسكو</a></li>
+      <li><a href="#next">الخطوات التالية</a></li>
+      <li><a href="#conclusion">الخلاصة</a></li>
+      <li><a href="#refs">المراجع</a></li>
+    </ol>
+  </div>
+
+  <!-- 1. المقدمة -->
+  <section id="intro">
+    <h2>1. المقدمة</h2>
+    <p>
+      تُعدّ اللهجة البختيارية — من فرع اللغات الإيرانية الجنوبية-الغربية — من أوسع اللهجات
+      الإيرانية انتشارًا وأكثرها ثراءً في التراث الشفهي. ومع ذلك، تواجه اليوم ضغوطًا متزايدة
+      بفعل هيمنة اللغة الفارسية المعيارية في التعليم، والتوسّع الحضري، والانقطاع في النقل
+      بين الأجيال. ومن هنا تأتي أهمية التوثيق العلمي والرقمي لهذه اللهجة بوصفها تراثًا ثقافيًا
+      غير مادي مهددًا بالاندثار.
+    </p>
+    <p>
+      يقدّم هذا المشروع نموذجًا متكاملًا للتوثيق يجمع بين <b>العمل الميداني</b> (المتكلمون،
+      المناطق، التسجيلات)، و<b>التحليل اللغوي</b> (المعجم، الصرف، اللهجات، الإيزوغلوس)،
+      و<b>النشر الرقمي</b> (الموقع، المكتبة، المقالات)، و<b>التخطيط للمستقبل</b>
+      (أرشفة صوتية، تسجيل اليونسكو).
+    </p>
+  </section>
+
+  <!-- 2. المنهجية -->
+  <section id="method">
+    <h2>2. منهجية التوثيق</h2>
+    <p>
+      اعتمد المشروع منهجية ميدانية منتظمة تشمل:
+    </p>
+    <ul>
+      <li><b>الاختيار المنهجي للمتكلمين:</b> 23 متكلمًا (18 رجلًا، 4 نساء، 1 غير محدد) من 12 منطقة، موزّعين على فرعي هفت‌لنغ (20) و جهارلنغ (2).</li>
+      <li><b>جمع البيانات:</b> مقابلات مفتوحة وشبه موجّهة، تسجيلات صوتية، ملاحظات ميدانية، وجمع الفولكلور والأمثال والأبيات.</li>
+      <li><b>التفريغ والتصنيف:</b> تفريغ المعجم، تصنيف الأفعال، تنظيم الفولكلور حسب النوع (مثل، بيت، سوگ‌سروده).</li>
+      <li><b>التحليل:</b> تحليل صوتي وصرفي، مقارنة بين المناطق، رسم خرائط الإيزوغلوس.</li>
+      <li><b>النشر الرقمي:</b> إيداع البيانات في صيغ مفتوحة (JSON، HTML) ونشرها على الموقع.</li>
+      <li><b>أخلاقيات البحث:</b> الحصول على الموافقة المستنيرة، إخفاء هوية المتكلمين، الإفصاح عن الترخيص CC-BY-4.0.</li>
+    </ul>
+  </section>
+
+  <!-- 3. المدونة -->
+  <section id="corpus">
+    <h2>3. المدونة اللغوية</h2>
+    <p>تتوزّع المدونة الحالية للمشروع على خمسة مكوّنات رئيسة:</p>
+
+    <table>
+      <thead>
+        <tr><th>المكوّن</th><th>الحجم</th><th>الوصف</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>المعجم</td>
+          <td>أكثر من 1800 مدخل</td>
+          <td>مفردات يومية، أسماء، صفات، أفعال، أدوات</td>
+        </tr>
+        <tr>
+          <td>الأفعال</td>
+          <td>33 فعلًا بأكثر من 162 صيغة</td>
+          <td>تصريف كامل: الزمن، الجهة، الصيغة، الشخص والعدد</td>
+        </tr>
+        <tr>
+          <td>الفولكلور والأمثال والأبيات</td>
+          <td>مدونة شفهية</td>
+          <td>أمثال وحكم، أبيات حوارية، سوگ‌سروده، تراث غنائي</td>
+        </tr>
+        <tr>
+          <td>مفردات البيئة</td>
+          <td>معجم متخصص</td>
+          <td>أسماء النباتات والحيوانات، مصطلحات الرعي والزراعة</td>
+        </tr>
+        <tr>
+          <td>التحليل اللهجي</td>
+          <td>12 منطقة</td>
+          <td>تحليل صوتي وصرفي ومقارن + خرائط إيزوغلوس</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="card">
+      <h3>غنى معجمي: نموذج "البلوط"</h3>
+      <p>
+        من أبرز مؤشرات صحة اللهجة وحيويتها غناها المعجمي في المجالات المرتبطة بالبيئة المحيطة.
+        فمثلًا، تحتوي المدونة على أكثر من <b>عشرة ألفاظ</b> لأجزاء شجرة البلوط وفرآورده:
+        <code>گِمو</code> (قشر البلوط)، <code>کوزِه</code> (قبعة الثمرة)، <code>جِفت</code>
+        (القشر الداخلي)، <code>رِبگِه</code> (لبّ البلوط)، <code>شیل</code> (غصن البلوط)،
+        <code>کِلگ</code> (طحين البلوط)، <code>جِکه</code> (بلوط مجروش)، وغيرها.
+      </p>
+    </div>
+  </section>
+
+  <!-- 4. اللهجات والإيزوغلوس -->
+  <section id="dialect">
+    <h2>4. تحليل اللهجات وخرائط الإيزوغلوس</h2>
+    <p>
+      تُظهر البيانات الميدانية تباينًا لهجيًا ملحوظًا بين المناطق الاثنتي عشرة، وبين فرعي
+      هفت‌لنغ و جهارلنغ. وقد أُنتجت <b>خرائط إيزوغلوس</b> ترسم الحدود التقريبية للظواهر
+      الصوتية والصرفية والمعجمية بين المناطق.
+    </p>
+    <p>
+      من أبرز الظواهر التي رُصدت:
+    </p>
+    <ul>
+      <li>اختلافات في نطق بعض الأصوات (خاصة في المقاطع الأولى من الكلمات).</li>
+      <li>اختلافات في صيغ الأفعال بين هفت‌لنغ و جهارلنغ (مثلًا في صيغة الماضي).</li>
+      <li>اختلافات معجمية في تسمية الأشياء والأدوات والمفردات البيئية.</li>
+      <li>ظاهرة <b>حذف الضمير</b> (pro-drop) بارزة في معظم المناطق، مع تفاوت في السياقات.</li>
+    </ul>
+    <div class="note">
+      <b>ملاحظة منهجية:</b> خرائط الإيزوغلوس في هذا المشروع <b>وصفية أوّلية</b> وليست أحكامًا
+      نهائية؛ إذ تتطلب عيّنة أوسع وأدوات قياس أدقّ (مثل اختبارات القبول لدى المتكلمين) لرسم
+      حدود دقيقة.
+    </div>
+  </section>
+
+  <!-- 5. المعايير -->
+  <section id="standards">
+    <h2>5. المعايير والممارسات</h2>
+    <p>يتبع المشروع المعايير الدولية التالية:</p>
+    <ul>
+      <li><b>Glottolog <code>bakh1245</code>:</b> معرّف اللهجة البختيارية في قاعدة Glottolog.</li>
+      <li><b>ISO 639-3 <code>bqi</code>:</b> رمز اللهجة البختيارية في المعيار الدولي.</li>
+      <li><b>رخصة CC-BY-4.0:</b> حرية الاستخدام والمشاركة مع الإسناد.</li>
+      <li><b>معايير اليونسكو للتراث غير المادي (ICH-02):</b> شكل التسجيل المستهدف.</li>
+    </ul>
+    <div class="card">
+      <h3>فوائد الالتزام بالمعايير</h3>
+      <ul>
+        <li>إمكانية ربط بيانات المشروع بقواعد البيانات الدولية (Glottolog، OLAC، ELAR).</li>
+        <li>ضمان قابلية الاستشهاد والاستخدام من قِبل الباحثين.</li>
+        <li>تهيئة المشروع للتسجيل في اليونسكو.</li>
+        <li>توحيد صيغ البيانات والميتاداتا.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6. البراغماتية -->
+  <section id="pragmatics">
+    <h2>6. البعد البراغماتي</h2>
+    <p>
+      لا تكتمل قيمة المدونة إذا اقتصرت على المعجم والصرف؛ فاللهجة <b>حياة</b> تُمارَس في
+      التفاعل اليومي. وقد أضاف المشروع طبقة براغماتية تحليلية تستند إلى:
+    </p>
+    <ul>
+      <li><b>المقاربة الاجتماعية-الإدراكية (Kecskes):</b> التمييز بين <em>الأرضية المشتركة الجوهرية</em> (المعرفة الثقافية المستقرة) و<em>الناشئة</em> (المعنى الذي يُبنى في لحظة التفاعل).</li>
+      <li><b>النظرية العملية المتجذّرة (Tracy &amp; Craig):</b> تحليل التواصل بوصفه ممارسة ذات مشكلات تواصلية واستراتيجيات تفاعلية ومثل معيارية.</li>
+      <li><b>محرّك التفاعل (Levinson):</b> اختبار الكونيّات التفاعلية (أخذ الأدوار، الإصلاح، التعاون) في الأبيات الحوارية والأمثال.</li>
+      <li><b>أفعال الكلام:</b> تصنيف الأدعية والأمثال والاعتذارات والتعارف بوصفها أفعالًا كلامية مؤسَّسة.</li>
+    </ul>
+    <p>
+      من التطبيقات العملية: وسم المداخل والأمثال بـ<code>speech_act</code> (دعاء، تهديد، تعارف،
+      عزاء، طلب، رفض، مدح...)، ما يتيح <b>بحثًا قائمًا على الفعل</b> في المكتبة الرقمية.
+    </p>
+  </section>
+
+  <!-- 7. UG -->
+  <section id="ug">
+    <h2>7. البعد التوليدي (UG)</h2>
+    <p>
+      يمكن قراءة المدونة البختيارية في إطار <b>النحو الكوني (UG)</b> لتشومسكي، مع التمييز
+      الصريح بين:
+    </p>
+    <ul>
+      <li><b>I-language:</b> الكفاءة الذهنية للمتكلم (ما لا يمكن ملاحظته مباشرة).</li>
+      <li><b>E-language:</b> البيانات الخارجية (المدونة، المعجم، التسجيلات).</li>
+    </ul>
+    <p>
+      المدونة الحالية <b>E-language</b> غنية، ويمكن أن تُستخدم لاختبار فرضيات ميكرو-بارامترية
+      مثل: <b>pro-drop</b>، اتجاه الرأس، موضع أداة الاستفهام، البناء الإرغاتي المنشق، موضع
+      الضمائر المتصلة، التراكيب الموصولية، والحذف والتحكّم.
+    </p>
+    <p>
+      لتحويل هذه البيانات إلى شواهد UG، يلزم إضافة طبقتين:
+      <b>السمات الصورية</b> (POS، φ-features، TAM، الأطر الحجاجية) و<b>اختبارات أحكام
+      الصحة النحوية</b> لدى المتكلمين.
+    </p>
+    <p style="margin-top:14px;">
+      → راجع الصفحة التفصيلية: <a href="/analyses/ug/ug-bakhtiari-ar.html" style="color:var(--green); font-weight:600;">تحليل UG للبختيارية</a>
+    </p>
+  </section>
+
+  <!-- 8. اليونسكو -->
+  <section id="unesco">
+    <h2>8. الطريق إلى اليونسكو</h2>
+    <p>
+      يستهدف المشروع على المدى الطويل التسجيل في <b>قائمة التراث الثقافي غير المادي لليونسكو</b>
+      وفق الاتفاقية الدولية لعام 2003 (ICH-02). وتتطلب هذه الخطوة:
+    </p>
+    <ol>
+      <li><b>توثيق شامل</b> للغة والتراث الشفهي (المدونة الحالية).</li>
+      <li><b>أرشفة صوتية طويلة الأمد</b> (ELAR أو ما يعادلها).</li>
+      <li><b>مشاركة المجتمع</b> (المتكلمون، الجمعيات المحلية).</li>
+      <li><b>خطة صون</b> (الحفظ، النقل بين الأجيال، التعليم).</li>
+      <li><b>ملف ترشيح متكامل</b> بالصيغة المطلوبة (ICH-02) مع الوثائق الداعمة.</li>
+    </ol>
+    <p>
+      المشروع اليوم في مرحلة <b>الاستعداد</b>: المدونة والموقع جاهزان بشكل كبير، والأرشيف الصوتي
+      وملف الترشيح هما الخطوتان التاليتان.
+    </p>
+  </section>
+
+  <!-- 9. الخطوات التالية -->
+  <section id="next">
+    <h2>9. الخطوات التالية</h2>
+    <ol>
+      <li><b>إكمال الـAPI:</b> نقاط نهاية للبحث القائم على الفعل (<code>speech_act</code>) والسمات الصورية (<code>ug_phenomenon</code>).</li>
+      <li><b>الأرشيف الصوتي (ELAR):</b> إعداد حزمة التسجيلات الصوتية والميتاداتا وموافقات المتكلمين.</li>
+      <li><b>ملف اليونسكو (ICH-02):</b> صياغة ملف الترشيح بالاستناد إلى المدونة والطبقة البراغماتية بوصفها شاهدًا على "تراث حيّ وفاعل".</li>
+      <li><b>توسيع العيّنة:</b> إضافة متكلمين ومناطق جديدة، خاصة من جهارلنغ.</li>
+      <li><b>اختبارات القبول:</b> اختبارات أحكام الصحة النحوية لتحويل البيانات إلى شواهد UG.</li>
+      <li><b>ترجمة المخرجات:</b> إكمال النسخ بالفرنسية والألمانية والإنجليزية والعربية.</li>
+    </ol>
+  </section>
+
+  <!-- 10. الخلاصة -->
+  <section id="conclusion">
+    <h2>10. الخلاصة</h2>
+    <p>
+      يمثّل مشروع «القاموس الشامل للهجة البختيارية» نموذجًا متكاملًا للتوثيق العلمي والرقمي
+      للغة مهددة: مدونة غنية، ومنهجية صارمة، ونشر مفتوح، والتزام بالمعايير الدولية. وقد أضاف
+      المشروع في مراحله الأخيرة طبقتين تحليليتين — <b>براغماتية</b> و<b>توليدية</b> — ترفعان
+      قيمته العلمية من مجرّد أرشيف معجمي إلى <b>مختبر للتفاعل والنحو</b>.
+    </p>
+    <p>
+      إن الطريق إلى اليونسكو طويل لكنه واضح: إكمال الـAPI، والأرشفة الصوتية، وملف الترشيح.
+      وبفضل ما تحقق حتى الآن، فإن المشروع في موقع يؤهّله للانتقال من <b>التوثيق</b> إلى
+      <b>الصون المستدام</b>.
+    </p>
+  </section>
+
+  <!-- 11. المراجع -->
+  <section id="refs">
+    <h2>11. المراجع</h2>
+    <ol style="direction:ltr; text-align:left; font-size:.92rem;">
+      <li>Chomsky, N. (1965). <em>Aspects of the Theory of Syntax</em>. Cambridge, MA: MIT Press.</li>
+      <li>Chomsky, N. (1981). <em>Lectures on Government and Binding</em>. Dordrecht: Foris.</li>
+      <li>Chomsky, N. (1995). <em>The Minimalist Program</em>. Cambridge, MA: MIT Press.</li>
+      <li>Craig, R. T., &amp; Tracy, K. (1995). Grounded practical theory. <em>Communication Theory</em>, 5(3), 248–272.</li>
+      <li>Grice, H. P. (1975). Logic and conversation. In <em>Syntax and Semantics 3: Speech Acts</em> (pp. 41–58).</li>
+      <li>Kecskes, I. (2014). <em>Intercultural Pragmatics</em>. Oxford: OUP.</li>
+      <li>Levinson, S. C. (2006). On the human interactional engine. In <em>Roots of Human Sociality</em> (pp. 39–69).</li>
+      <li>Sperber, D., &amp; Wilson, D. (1995). <em>Relevance: Communication and Cognition</em> (2nd ed.). Oxford: Blackwell.</li>
+      <li>Stivers, T., et al. (2009). Universals and cultural variation in turn-taking. <em>PNAS</em>, 106(26), 10587–10592.</li>
+      <li>Tracy, K. (1995). Action-implicative discourse analysis. <em>Journal of Language and Social Psychology</em>, 14(1–2), 195–215.</li>
+      <li>UNESCO (2003). <em>Convention for the Safeguarding of the Intangible Cultural Heritage</em>.</li>
+    </ol>
+  </section>
+
+  <div class="cite">
+    <strong>Suggested citation:</strong><br>
+    Bakhtiari Comprehensive Dictionary Project (2026). <em>Digital Documentation of the Bakhtiari
+    Dialect: A Scientific Article</em>. Retrieved from
+    https://[your-domain]/scientific-article-ar.html — CC-BY-4.0.
+  </div>
+
+</main>
+
+<footer class="end">
+  <p><strong>القاموس الشامل للهجة البختيارية</strong> — التوثيق والحفظ والنشر.</p>
+  <p style="opacity:.9">Glottolog <code style="direction:ltr; display:inline-block; background:rgba(255,255,255,.1); border-color:rgba(255,255,255,.2); color:#d8f0e2">bakh1245</code> · ISO 639-3 <code style="direction:ltr; display:inline-block; background:rgba(255,255,255,.1); border-color:rgba(255,255,255,.2); color:#d8f0e2">bqi</code> · CC-BY-4.0</p>
+  <p style="margin-top:10px"><a href="/">→ العودة إلى الصفحة الرئيسة</a></p>
+</footer>
+
+</body>
+</html>
