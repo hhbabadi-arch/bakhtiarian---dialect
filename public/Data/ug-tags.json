@@ -34,3 +34,22 @@
   "pragmatic_note": "این واژه در معنای کنایی، کنشی چندلایه است: هم توبیخ (reprimand) و هم برچسب‌زنی هویتی (labeling)؛ در نظریهٔ ادب، تهدید وجه مثبت شنونده محسوب می‌شود، اما در بافت‌های صمیمی می‌تواند کارکرد همبستگی (solidarity) نیز داشته باشد.",
   "source": { "speaker_id": "—", "region": "—", "consent": true }
 }
+{
+  "entry_id": "bard-gowri-0001",
+  "formal_features": {
+    "pos": "noun",
+    "number": "singular (base form)",
+    "gender": "none (Bakhtiari lacks grammatical gender)",
+    "definiteness": "bare (no indefinite marker in base form)",
+    "compound_structure": "bard (N) + gowr-i (N + derivational suffix -i)"
+  },
+  "ug_phenomena": [
+    "endocentric compounding (N+N)",
+    "derivational suffix -i (relational/adjectival)",
+    "semantic shift: concrete → figurative (metonymy based on material property)"
+  ],
+  "minimalist_op": ["Merge:N+N → N", "Merge:N+-i → A/N"],
+  "morphophonology": "بدون تغییر واجی در مرز ترکیب؛ تکیه بر هجای اول «بَرد»",
+  "confidence": "medium",
+  "note": "ساخت ترکیبی «برد + گور + ی» نمونه‌ای از ترکیب درون‌مرکز (endocentric) و اشتقاق صفت‌ساز است. بررسی دقیق‌تر نیازمند داده‌های بیشتر از گویشوران است."
+}
