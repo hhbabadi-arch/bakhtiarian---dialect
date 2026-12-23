@@ -1,1 +1,18 @@
 
+{
+  "schema": "ug-tags/v1",
+  "entries": [
+    {
+      "entry_id": "entry-1042",
+      "formal_features": {
+        "pos": "verb",
+        "phi": ["3sg"],
+        "tam": ["past", "optative"],
+        "theta_grid": ["agent", "goal"]
+      },
+      "ug_phenomena": ["pro-drop", "split-ergativity"],
+      "minimalist_op": ["Agree:T↔Subj"],
+      "confidence": "medium"
+    }
+  ]
+}
