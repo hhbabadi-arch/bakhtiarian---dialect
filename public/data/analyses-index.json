@@ -1,1 +1,29 @@
 
+{
+  "analyses": [
+    {
+      "id": "ug",
+      "title": { "fa": "نظریهٔ دستور جهانی (UG)", "en": "Universal Grammar (UG)", "ar": "النحو الكوني" },
+      "files": {
+        "fa": "/analyses/ug/ug-bakhtiari-fa.html",
+        "en": "/analyses/ug/ug-bakhtiari-en.html",
+        "ar": "/analyses/ug/ug-bakhtiari-ar.html"
+      },
+      "theory": "Chomsky (1965, 1981, 1995)",
+      "status": "published",
+      "version": "1.0"
+    },
+    {
+      "id": "pragmatics",
+      "title": { "fa": "پراگماتیسم تعاملی", "en": "Interactional Pragmatics", "ar": "البراغماتية التفاعلية" },
+      "files": {
+        "fa": "/analyses/pragmatics/pragmatics-bakhtiari-fa.html",
+        "en": "/analyses/pragmatics/pragmatics-bakhtiari-en.html",
+        "ar": "/analyses/pragmatics/pragmatics-bakhtiari-ar.html"
+      },
+      "theory": "Kecskes; Tracy & Craig; Levinson; Grice; Sperber & Wilson",
+      "status": "published",
+      "version": "1.0"
+    }
+  ]
+}
