@@ -1,1 +1,403 @@
 
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pragmatics of Bakhtiari | Comprehensive Dictionary of the Bakhtiari Dialect</title>
+<meta name="description" content="An interactional-pragmatics framework for the Bakhtiari corpus; addressed to researchers in linguistics and literature.">
+<style>
+  :root{
+    --ink:#1f2a24; --muted:#5c6b63; --bg:#fbfaf7; --card:#ffffff;
+    --accent:#2f6d4f; --accent-soft:#e8f1eb; --line:#dfe6e0; --warn:#8a5a00; --warn-bg:#fff6e0;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.75; font-size:17px;
+  }
+  .wrap{max-width:900px; margin:0 auto; padding:28px 20px 80px}
+  header.top{
+    display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between;
+    padding:12px 0 20px; border-bottom:1px solid var(--line); margin-bottom:28px;
+  }
+  header.top a.back{color:var(--accent); text-decoration:none; font-weight:600}
+  header.top a.back:hover{text-decoration:underline}
+  .badge{
+    display:inline-block; background:var(--accent-soft); color:var(--accent);
+    border:1px solid #cfe2d6; border-radius:999px; padding:2px 12px; font-size:.82rem;
+  }
+  h1{font-size:1.9rem; line-height:1.35; margin:.2em 0 .4em}
+  h2{font-size:1.35rem; margin:2.2em 0 .6em; padding-bottom:.3em; border-bottom:2px solid var(--accent-soft)}
+  h3{font-size:1.1rem; margin:1.6em 0 .5em; color:var(--accent)}
+  .lead{font-size:1.08rem; color:var(--muted); margin-bottom:1.5em}
+  p{margin:.75em 0; text-align:justify}
+  ul,ol{padding-inline-start:1.4em}
+  li{margin:.35em 0}
+  a{color:var(--accent)}
+  code{
+    background:#f1f4f2; border:1px solid var(--line); border-radius:6px;
+    padding:1px 6px; font-size:.9em;
+    font-family:ui-monospace,Consolas,monospace;
+  }
+  pre{
+    background:#0f1a14; color:#d8f0e2; border-radius:12px; padding:16px 18px;
+    overflow-x:auto; font-size:.86rem; line-height:1.7;
+    font-family:ui-monospace,Consolas,monospace;
+  }
+  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin:16px 0}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  @media (max-width:720px){ .grid{grid-template-columns:1fr} }
+  table{width:100%; border-collapse:collapse; margin:14px 0; font-size:.94rem; background:var(--card)}
+  th,td{border:1px solid var(--line); padding:9px 11px; text-align:left; vertical-align:top}
+  th{background:var(--accent-soft); color:var(--accent); font-weight:700}
+  blockquote{
+    margin:14px 0; padding:12px 16px; border-left:4px solid var(--accent);
+    background:var(--accent-soft); border-radius:8px;
+  }
+  .note{
+    background:var(--warn-bg); border:1px solid #f0dcae; color:#5c4200;
+    border-radius:12px; padding:14px 18px; margin:16px 0; font-size:.94rem;
+  }
+  .toc{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 22px}
+  .toc ol{margin:0}
+  .refs{font-size:.92rem}
+  .refs li{margin:.55em 0}
+  .flag{color:var(--warn); font-weight:700}
+  .cite{
+    background:#f3f7f4; border:1px dashed #b9d3c2; border-radius:12px;
+    padding:14px 18px; font-size:.9rem;
+  }
+  footer.end{margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:.88rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="back" href="/">← Back to the Comprehensive Dictionary of Bakhtiari</a>
+    <span class="badge">Scientific Analyses · Pragmatics</span>
+  </header>
+
+  <h1>Pragmatics of Bakhtiari: From Lexical Archive to Interactional Laboratory</h1>
+  <p class="lead">
+    An analytical framework for researchers in linguistics and literature, grounded in recent
+    developments in interactional pragmatics (Kecskes, Tracy &amp; Craig, Levinson, and revisions
+    of the Cooperative Principle and Relevance Theory).
+  </p>
+
+  <div class="toc" aria-label="Table of contents">
+    <strong>Contents</strong>
+    <ol>
+      <li><a href="#intro">Introduction: Why pragmatics is vital for documenting a dialect</a></li>
+      <li><a href="#theory">Theoretical framework: from mental grammar to interactional pragmatics</a></li>
+      <li><a href="#corpus">From theory to corpus: what to record and analyze</a></li>
+      <li><a href="#findings">Preliminary findings</a></li>
+      <li><a href="#api">Access for researchers</a></li>
+      <li><a href="#refs">References</a></li>
+      <li><a href="#method">Methodological note</a></li>
+    </ol>
+  </div>
+
+  <!-- 1. Introduction -->
+  <section id="intro">
+    <h2>1. Introduction: Why pragmatics is vital for documenting a dialect</h2>
+    <p>
+      Documenting a dialect usually begins with collecting vocabulary and inflectional forms; but what
+      makes a language <em>alive</em> is its <strong>use</strong> in real interaction. The
+      "Comprehensive Dictionary of the Bakhtiari Dialect," with a corpus of more than 1,800 lexical
+      entries, 33 verbs with 162+ inflected forms, folklore, proverbs, verses, and ecological vocabulary,
+      is now positioned to move from an <em>E-language archive</em> to a <strong>pragmatic laboratory</strong>.
+    </p>
+    <p>
+      Contemporary pragmatics has moved beyond "speaker meaning" toward <strong>interaction, action,
+      social norms, and distributed cognition</strong>. This shift opens a new horizon for reading
+      Bakhtiari data: proverbs are no longer merely "linguistic forms"—they are <strong>strategies for
+      solving communicative problems</strong>. Verses are not only literary heritage, but <strong>patterns
+      of turn-taking and repair</strong> in a speech community. The optative mood is not a marginal
+      grammatical feature, but an <strong>institutionalized action</strong> for managing social relations.
+    </p>
+    <p>
+      This page provides an analytical framework for researchers in linguistics and literature to
+      re-read the existing corpus in critical dialogue with current pragmatic theories, and thereby to
+      bring Bakhtiari from the margins of "dialects without literature" into the mainstream of
+      universal theories of interaction.
+    </p>
+  </section>
+
+  <!-- 2. Theory -->
+  <section id="theory">
+    <h2>2. Theoretical framework: from mental grammar to interactional pragmatics</h2>
+    <p>
+      Four recent theoretical developments are vital for re-reading Bakhtiari data. For each, we give
+      the key idea, then the <em>implication for Bakhtiari</em>.
+    </p>
+
+    <h3>2.1 The socio-cognitive approach (Kecskes)</h3>
+    <p>
+      Kecskes treats pragmatics not as code exchange, but as a <strong>dynamic interaction between
+      "egocentrism" and "cooperation."</strong> Two key notions:
+    </p>
+    <ul>
+      <li><strong>Core Common Ground:</strong> relatively stable prior knowledge (cultural beliefs, shared lexical knowledge).</li>
+      <li><strong>Emergent Common Ground:</strong> meaning constructed at the moment of interaction, based on situational context.</li>
+    </ul>
+    <blockquote>
+      <strong>Implication for Bakhtiari:</strong> proverbs and verses mainly encode <em>core common
+      ground</em> (the shared prior knowledge of Bakhtiari society), whereas <strong>everyday speech</strong>
+      (under-represented in the corpus) is where <em>emergent common ground</em> is built. The project
+      should explicitly distinguish which data belong to which layer.
+    </blockquote>
+
+    <h3>2.2 Grounded Practical Theory and Action-Implicative Discourse Analysis (Tracy &amp; Craig)</h3>
+    <p>
+      Under <strong>Grounded Practical Theory (GPT)</strong> and the <strong>AIDA</strong> method,
+      Tracy &amp; Craig treat communication as a <em>practice</em> with three layers:
+    </p>
+    <ol>
+      <li><strong>Communicative problems:</strong> what interactional challenges do speakers face?</li>
+      <li><strong>Interactional strategies:</strong> what tools do they use to address them?</li>
+      <li><strong>Normative ideals:</strong> what is the community's notion of "how communication ought to be"?</li>
+    </ol>
+    <blockquote>
+      <strong>Implication for Bakhtiari:</strong> recording linguistic forms alone is not enough; we must
+      ask what communicative problems Bakhtiari speakers face in specific situations (celebrations,
+      politeness rituals, conflict, mourning) and which interactional strategies (ta'ārof, irony,
+      proverbs) they employ. This is precisely what distinguishes a "comprehensive dictionary" from a
+      mere "word list."
+    </blockquote>
+
+    <h3>2.3 The Interaction Engine (Levinson)</h3>
+    <p>
+      Within the "interaction engine" framework, Levinson argues that unlike grammar, which shows high
+      cultural variation, the <strong>principles of language use</strong> (turn-taking, repair,
+      presumption of cooperation, recursive structure of conversation) are strong, near-exceptionless
+      universals. This idea is rooted in comparative studies of turn-taking in spoken languages
+      (including Levinson 2006; Stivers et al. 2009).
+    </p>
+    <blockquote>
+      <strong>Implication for Bakhtiari:</strong> the folklore and verse corpus can be used to test
+      interactional universals: do turn-taking patterns in dialogic verses (such as <em>bayt-o javāb</em>)
+      conform to Levinson's principles? Is "repair" traceable in proverbs? This approach brings
+      Bakhtiari from the margins into the mainstream of universal interaction theory.
+    </blockquote>
+
+    <h3>2.4 Revisions of the Cooperative Principle and Relevance Theory</h3>
+    <div class="grid">
+      <div class="card">
+        <strong>The Cooperative Principle (Grice)</strong>
+        <p>
+          Recent revisions show that Grice's maxims are not only a "guide to speech" but a tool for
+          analyzing communicative efficiency and social coordination. In Bakhtiari, proverbs often
+          <strong>deliberately violate</strong> the maxims of quantity or manner to generate
+          <em>implicature</em>—e.g. "pounding water in a mortar" for futility.
+        </p>
+      </div>
+      <div class="card">
+        <strong>Relevance Theory (Sperber &amp; Wilson)</strong>
+        <p>
+          Communication as an <strong>ostensive-inferential</strong> process rather than mere encoding.
+          Bakhtiari metaphorical verses are excellent data for analyzing "cognitive effort versus
+          contextual effects."
+        </p>
+      </div>
+      <div class="card">
+        <strong>Speech Act Theory</strong>
+        <p>
+          A shift from Austin/Searle toward "speech act as <strong>common ground changer</strong>" and
+          "conditional speech acts." The optative mood in Bakhtiari—rarer in Standard Persian—is used
+          for curses, wishes, and mourning; it is an institutionalized speech act.
+        </p>
+      </div>
+      <div class="card">
+        <strong>Politeness Theory (Brown &amp; Levinson)</strong>
+        <p>
+          The classic politeness framework remains productive for analyzing ta'ārof, apology, irony,
+          and polite refusal in Bakhtiari—especially when combined with the core/emergent common ground
+          distinction and Relevance Theory.
+        </p>
+      </div>
+    </div>
+
+    <h3>2.5 Existing evidence on Bakhtiari</h3>
+    <p>
+      The only directly pragmatic study of Bakhtiari available to us concerns <strong>apology
+      strategies</strong> within politeness theory (Zandi &amp; Amani): speakers tend to <strong>combine
+      apology categories</strong>, and <strong>gender</strong> affects strategy choice
+      <span class="flag">[citation under verification]</span>. This finding shows that the Bakhtiari
+      corpus has <strong>demonstrated potential</strong> for studying speech acts and politeness.
+    </p>
+  </section>
+
+  <!-- 3. Corpus -->
+  <section id="corpus">
+    <h2>3. From theory to corpus: what to record and analyze</h2>
+    <p>
+      We propose adding a systematic <strong>pragmatic layer</strong> to the website alongside lexical
+      entries. Four operational steps:
+    </p>
+
+    <h3>(a) Speech-act tagging</h3>
+    <p>
+      Each entry/verse/proverb receives a <code>speech_act</code> tag (apology, threat, ta'ārof,
+      curse, mourning, request, refusal, praise...). This enables <strong>action-based search</strong>
+      in the API (e.g. "all recorded curses").
+    </p>
+
+    <h3>(b) Recording "common ground" per entry</h3>
+    <p>Inspired by Kecskes, two knowledge layers per entry:</p>
+    <ul>
+      <li><strong>Core knowledge:</strong> the relevant cultural belief/practice/value (e.g. "a curse in Bakhtiari culture signals frankness and intimacy").</li>
+      <li><strong>Emergent use:</strong> in which current interactional contexts is it used today?</li>
+    </ul>
+
+    <h3>(c) Analyzing the "interaction engine" in dialogic verses</h3>
+    <p>
+      Dialogic verses (<em>bayt-o javāb</em>) and folk debate structures are natural data for
+      <strong>turn-taking, repair, and recursive structure</strong>. A section of the site can be
+      devoted to "interactional patterns in Bakhtiari verse."
+    </p>
+
+    <h3>(d) Linking to politeness theory and modality</h3>
+    <ul>
+      <li><strong>Apology:</strong> Zandi &amp; Amani's findings as a starting point, enriched with qualitative corpus data.</li>
+      <li><strong>Optative mood:</strong> an action-theoretic analysis of curses and wishes as
+        <em>status-changing speech acts</em> (e.g. "may God break your back" is simultaneously threat,
+        expression of concern, and norm-enforcement).</li>
+    </ul>
+
+    <h3>Proposed JSON schema for the API</h3>
+<pre>{
+  "id": "entry-1042",
+  "form": "khodā poshtat rā beshkanad",
+  "gloss": "curse / expression of concern",
+  "speech_act": ["curse", "warning", "solidarity"],
+  "common_ground": {
+    "core": "A curse in Bakhtiari culture signals frankness and intimacy",
+    "emergent": "used in contemporary family conflict"
+  },
+  "politeness": { "strategy": "on-record", "face": "positive+negative" },
+  "register": "colloquial",
+  "source": { "speaker_id": "S07", "region": "Chahār-Lang", "consent": true }
+}</pre>
+  </section>
+
+  <!-- 4. Findings -->
+  <section id="findings">
+    <h2>4. Preliminary findings</h2>
+    <p>
+      The table below illustrates a <strong>classification of speech acts</strong> in the existing
+      corpus. Entries marked <span class="flag">[under verification]</span> must be reconciled with
+      the raw corpus data before final publication.
+    </p>
+    <table>
+      <thead>
+        <tr><th>Speech act</th><th>Corpus example</th><th>Common-ground layer</th><th>Preliminary analysis</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Curse / norm-enforcement</td>
+          <td>"khodā poshtat rā beshkanad" <span class="flag">[under verification]</span></td>
+          <td>Core</td>
+          <td>Multilayered action: threat + concern + intimacy</td>
+        </tr>
+        <tr>
+          <td>Implicature of futility</td>
+          <td>"āv dar hāvan kubidan" (pounding water in a mortar)</td>
+          <td>Core</td>
+          <td>Deliberate maxim violation for implicature</td>
+        </tr>
+        <tr>
+          <td>Ta'ārof / positive politeness</td>
+          <td>— <span class="flag">[corpus example needed]</span></td>
+          <td>Core + emergent</td>
+          <td>Combination of positive and negative politeness strategies</td>
+        </tr>
+        <tr>
+          <td>Apology</td>
+          <td>— <span class="flag">[corpus example needed]</span></td>
+          <td>Emergent</td>
+          <td>Category combination; gender effect (Zandi &amp; Amani)</td>
+        </tr>
+        <tr>
+          <td>Mourning / wish (optative)</td>
+          <td>— <span class="flag">[corpus example needed]</span></td>
+          <td>Core</td>
+          <td>Institutionalized action; common ground changer</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="note">
+      <strong>Note:</strong> this table shows a <em>tagging matrix</em>, not final results. For each row,
+      at least three documented examples with speaker ID and region must be recorded before results are
+      publishable.
+    </div>
+  </section>
+
+  <!-- 5. API -->
+  <section id="api">
+    <h2>5. Access for researchers</h2>
+    <p>
+      Once the API is complete, researchers will be able to retrieve data in an action-based,
+      structured format:
+    </p>
+<pre>GET /api/entries?speech_act=curse
+GET /api/entries?common_ground=core
+GET /api/entries/{id}?include=pragmatics
+GET /api/search?q=curse&amp;lang=bqi</pre>
+    <p>
+      Outputs are published in <strong>JSON</strong> under the <strong>CC-BY-4.0</strong> license. For an
+      access key or research collaboration, please use the contact page on the site.
+    </p>
+    <div class="cite">
+      <strong>Suggested citation:</strong><br>
+      Bakhtiari Comprehensive Dictionary Project (2026). <em>Pragmatics of Bakhtiari: From Lexical
+      Archive to Interactional Laboratory</em>. Retrieved from
+      https://[your-domain]/pragmatics-bakhtiari-en.html — CC-BY-4.0.
+    </div>
+  </section>
+
+  <!-- 6. References -->
+  <section id="refs">
+    <h2>6. References</h2>
+    <ol class="refs">
+      <li>Chomsky, N. (1981). <em>Lectures on Government and Binding</em>. Dordrecht: Foris.</li>
+      <li>Craig, R. T., &amp; Tracy, K. (1995). Grounded practical theory. <em>Communication Theory</em>, 5(3), 248–272.</li>
+      <li>Grice, H. P. (1975). Logic and conversation. In <em>Syntax and Semantics 3: Speech Acts</em> (pp. 41–58).</li>
+      <li>Kecskes, I. (2014). <em>Intercultural Pragmatics</em>. Oxford: OUP.</li>
+      <li>Kecskes, I. (2023). <span class="flag">[exact title under verification]</span>.</li>
+      <li>Levinson, S. C. (2006). On the human interactional engine. In <em>Roots of Human Sociality</em> (pp. 39–69).</li>
+      <li>Levinson, S. C. <em>The Interaction Engine</em>. <span class="flag">[title/year under verification]</span>.</li>
+      <li>Sperber, D., &amp; Wilson, D. (1995). <em>Relevance: Communication and Cognition</em> (2nd ed.). Oxford: Blackwell.</li>
+      <li>Stivers, T., et al. (2009). Universals and cultural variation in turn-taking. <em>PNAS</em>, 106(26), 10587–10592.</li>
+      <li>Tracy, K. (1995). Action-implicative discourse analysis. <em>Journal of Language and Social Psychology</em>, 14(1–2), 195–215.</li>
+      <li>Zandi, B., &amp; Amani, [given name]. Apology strategies in the Bakhtiari dialect. <span class="flag">[journal/year under verification]</span>.</li>
+    </ol>
+  </section>
+
+  <!-- Methodological note -->
+  <section id="method">
+    <h2>Methodological note</h2>
+    <div class="note">
+      <ul style="margin:0">
+        <li>Items marked <span class="flag">[under verification]</span> must be checked against primary sources before final citation.</li>
+        <li>Examples in the "Preliminary findings" table must be reconciled with raw corpus data; in the final version, speaker ID and region will be added to each example.</li>
+        <li>Folklore and poetic data may contain archaic/stylistic constructions that differ from everyday speech; this distinction is reflected in the analysis.</li>
+        <li>Informed consent, anonymization, and the CC-BY-4.0 license are observed in all outputs.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="end">
+    <p>
+      <strong>Comprehensive Dictionary of the Bakhtiari Dialect</strong> — a project to document and
+      disseminate Bakhtiari as intangible cultural heritage.
+      Standards: Glottolog <code>bakh1245</code>, ISO 639-3 <code>bqi</code>, license <code>CC-BY-4.0</code>.
+    </p>
+  </footer>
+
+</div>
+</body>
+</html>
