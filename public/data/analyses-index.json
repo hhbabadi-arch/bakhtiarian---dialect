@@ -27,3 +27,50 @@
     }
   ]
 }
+
+{
+  "analyses": [
+    {
+      "id": "ug",
+      "title": {
+        "fa": "نظریهٔ دستور جهانی (UG)",
+        "en": "Universal Grammar (UG)",
+        "ar": "النحو الكوني (UG)"
+      },
+      "summary": {
+        "fa": "از I-language/E-language تا آزمون ریزپارامتری در پیکرهٔ بختیاری",
+        "en": "From I-language/E-language to micro-parametric testing in the Bakhtiari corpus",
+        "ar": "من I-language/E-language إلى الاختبار الميكرو-بارامتري في مدونة البختيارية"
+      },
+      "files": {
+        "fa": "/analyses/ug/ug-bakhtiari-fa.html",
+        "en": "/analyses/ug/ug-bakhtiari-en.html",
+        "ar": "/analyses/ug/ug-bakhtiari-ar.html"
+      },
+      "theory": "Chomsky (1965, 1981, 1995); Baker (2001)",
+      "status": "published",
+      "version": "1.0"
+    },
+    {
+      "id": "pragmatics",
+      "title": {
+        "fa": "پراگماتیسم تعاملی",
+        "en": "Interactional Pragmatics",
+        "ar": "البراغماتية التفاعلية"
+      },
+      "summary": {
+        "fa": "از آرشیو واژگانی به آزمایشگاه کنش ارتباطی",
+        "en": "From lexical archive to interactional laboratory",
+        "ar": "من الأرشيف المعجمي إلى مختبر التفاعل"
+      },
+      "files": {
+        "fa": "/analyses/pragmatics/pragmatics-bakhtiari-fa.html",
+        "en": "/analyses/pragmatics/pragmatics-bakhtiari-en.html",
+        "ar": "/analyses/pragmatics/pragmatics-bakhtiari-ar.html"
+      },
+      "theory": "Kecskes; Tracy & Craig; Levinson; Grice; Sperber & Wilson",
+      "status": "published",
+      "version": "1.0"
+    }
+  ]
+}
