@@ -1,1 +1,765 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحلیل‌های علمی | فرهنگ جامع گویش بختیاری</title>
+<meta name="description" content="تحلیل‌های علمی پیکرهٔ گویش بختیاری — UG چامسکی و پراگماتیسم معاصر به سه زبان.">
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+    --warn:#8a5a00; --warn-bg:#fff6e0;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:Tahoma,"Segoe UI","Iranian Sans",sans-serif;
+    line-height:1.9; margin:0; padding:0;
+    background:var(--sand); color:var(--ink);
+  }
+  .navbar{
+    position:sticky; top:0; background:rgba(30,61,38,.95);
+    backdrop-filter:blur(8px); z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,.2); padding:10px 20px;
+  }
+  .nav-container{
+    max-width:1000px; margin:0 auto;
+    display:flex; justify-content:space-between; align-items:center;
+    flex-wrap:wrap; gap:10px;
+  }
+  .nav-brand{color:#fff; text-decoration:none; font-weight:bold; font-size:1.05em}
+  .nav-links{display:flex; gap:14px; flex-wrap:wrap}
+  .nav-links a{color:#e8f0e4; text-decoration:none; font-size:.9em}
+  .nav-links a:hover{color:#fff; text-decoration:underline}
+  header.top{
+    background:linear-gradient(135deg,var(--green-dark),var(--green));
+    color:#fff; padding:34px 20px 26px; text-align:center;
+  }
+  header.top h1{margin:0 0 8px; font-size:1.7em}
+  header.top p{margin:0; opacity:.92; font-size:.95em}
+  main{max-width:1000px; margin:0 auto; padding:24px 20px 60px}
+
+  .tabs{
+    display:flex; flex-wrap:wrap; gap:8px;
+    background:#fff; border:1px solid var(--line);
+    border-radius:12px; padding:10px; margin-bottom:20px;
+  }
+  .tab-btn{
+    padding:8px 16px; border:1px solid var(--line);
+    background:#fff; color:var(--ink); border-radius:8px;
+    cursor:pointer; font-family:inherit; font-size:.9em;
+    font-weight:600; transition:all .2s;
+  }
+  .tab-btn:hover{background:var(--green-light); border-color:var(--green)}
+  .tab-btn.active{background:var(--green); color:#fff; border-color:var(--green)}
+
+  .tab-content{
+    display:none;
+    background:#fff; border:1px solid var(--line);
+    border-radius:12px; padding:24px 28px;
+    margin-bottom:24px;
+    line-height:1.95;
+    font-size:16px;
+  }
+  .tab-content.active{display:block}
+  .tab-content[dir="ltr"]{text-align:left}
+  .tab-content[dir="rtl"]{text-align:right}
+
+  .tab-content h1{font-size:1.55em; color:var(--green-dark); margin:0 0 10px; line-height:1.5}
+  .tab-content h2{
+    font-size:1.18em; color:var(--green-dark);
+    border-bottom:2px solid var(--green-light);
+    padding-bottom:4px; margin-top:28px;
+  }
+  .tab-content h3{font-size:1.02em; color:var(--green); margin-top:20px}
+  .tab-content p{margin:10px 0; text-align:justify}
+  .tab-content ul, .tab-content ol{padding-inline-start:1.4em}
+  .tab-content li{margin:6px 0}
+  .tab-content code{
+    background:#f1f4f2; border:1px solid var(--line);
+    border-radius:6px; padding:1px 6px; font-size:.9em;
+    direction:ltr; unicode-bidi:embed;
+    font-family:ui-monospace,Consolas,monospace;
+  }
+  .tab-content pre{
+    background:#0f1a14; color:#d8f0e2;
+    border-radius:10px; padding:14px 16px;
+    overflow-x:auto; direction:ltr; text-align:left;
+    font-size:.84em; line-height:1.7;
+    font-family:ui-monospace,Consolas,monospace;
+  }
+  .tab-content table{
+    width:100%; border-collapse:collapse; margin:14px 0;
+    background:#fff; font-size:.93em;
+  }
+  .tab-content th, .tab-content td{
+    border:1px solid var(--line); padding:9px 11px;
+    vertical-align:top;
+  }
+  .tab-content[dir="ltr"] th, .tab-content[dir="ltr"] td{text-align:left}
+  .tab-content[dir="rtl"] th, .tab-content[dir="rtl"] td{text-align:right}
+  .tab-content th{
+    background:var(--green-light); color:var(--green-dark);
+    font-weight:700;
+  }
+  .tab-content blockquote{
+    margin:14px 0; padding:12px 16px;
+    background:var(--green-light); border-radius:8px;
+  }
+  .tab-content[dir="rtl"] blockquote{border-right:4px solid var(--green)}
+  .tab-content[dir="ltr"] blockquote{border-left:4px solid var(--green)}
+  .tab-content .note{
+    background:var(--warn-bg); border:1px solid #f0dcae;
+    color:#5c4200; border-radius:10px; padding:12px 16px;
+    margin:14px 0; font-size:.94em;
+  }
+  .tab-content .grid{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+  @media(max-width:720px){.tab-content .grid{grid-template-columns:1fr}}
+  .tab-content .card{
+    background:#fbfaf7; border:1px solid var(--line);
+    border-radius:10px; padding:14px 18px;
+  }
+  .tab-content .card strong{color:var(--green-dark)}
+  .tab-content .refs{font-size:.92em}
+  .tab-content .refs li{margin:5px 0}
+
+  .back-link{
+    display:inline-block; margin-bottom:16px;
+    color:var(--green); text-decoration:none; font-weight:600;
+  }
+  .back-link:hover{text-decoration:underline}
+
+  footer.end{
+    background:var(--green-dark); color:#e8f0e4;
+    text-align:center; padding:26px 20px; margin-top:40px;
+    font-size:.88em; line-height:1.9;
+  }
+  footer.end a{color:#b5d6b9}
+
+  @media(max-width:600px){
+    header.top h1{font-size:1.35em}
+    .tab-content{padding:18px 16px}
+    .tab-btn{padding:6px 12px; font-size:.85em}
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">🌿 گویش بختیاری</a>
+    <div class="nav-links">
+      <a href="index.html">صفحهٔ اصلی</a>
+      <a href="language.html">مقالات چندزبانه</a>
+      <a href="#tabs">تحلیل‌ها</a>
+    </div>
+  </div>
+</nav>
+
+<header class="top">
+  <h1>📊 تحلیل‌های علمی</h1>
+  <p>نظریهٔ دستور جهانی (UG) و پراگماتیسم معاصر — به سه زبان</p>
+</header>
+
+<main>
+
+  <a class="back-link" href="index.html">← بازگشت به صفحهٔ اصلی</a>
+
+  <div class="tabs" id="tabs" role="tablist">
+    <button class="tab-btn active" data-tab="ug-fa" role="tab">🧠 UG — فارسی</button>
+    <button class="tab-btn" data-tab="ug-en" role="tab">🧠 UG — English</button>
+    <button class="tab-btn" data-tab="ug-ar" role="tab">🧠 UG — العربية</button>
+    <button class="tab-btn" data-tab="prag-fa" role="tab">💬 پراگماتیک — فارسی</button>
+    <button class="tab-btn" data-tab="prag-en" role="tab">💬 Pragmatics — English</button>
+    <button class="tab-btn" data-tab="prag-ar" role="tab">💬 البراغماتية — العربية</button>
+  </div>
+
+  <!-- ════════════════ 1. UG — PERSIAN ════════════════ -->
+  <div id="ug-fa" class="tab-content active" dir="rtl" lang="fa">
+    <h1>تحلیل زبان‌شناختی با استناد به نظریهٔ دستور جهانی (UG) چامسکی</h1>
+    <p>از تفکیک I-language/E-language تا آزمون ریزپارامتری: چارچوبی برای خوانش پیکرهٔ بختیاری در چارچوب زبان‌شناسی زایشی (Chomsky 1965, 1981, 1995).</p>
+
+    <h2>۱. موضع نظری: I-language در برابر E-language</h2>
+    <p>در چارچوب چامسکی، <strong>UG</strong> مجموعه اصول ذاتی و مشترکِ توانش زبانی انسان است که در تعامل با تجربه، به <strong>I-language</strong> (زبان درونی/توانش ذهنی گویشور) شکل می‌دهد؛ در حالی که پیکره‌ها، واژه‌نامه‌ها، متون فولکلور و نقشه‌های ایزوگلوس عمدتاً <strong>E-language</strong> (داده‌های بیرونی/رفتاری) هستند.</p>
+    <p>پروژهٔ بختیاری را نمی‌توان مستقیماً «اثبات UG» دانست، اما می‌تواند به‌عنوان <strong>پیکرهٔ طبیعی برای آزمون فرضیه‌های ریزپارامتری و تنوع بینازبانی</strong> به کار رود. همهٔ گویش‌ها از منظر UG «زبان کامل»اند و تفاوت‌ها عمدتاً در <strong>تنظیم پارامترها</strong> و <strong>ویژگی‌های واژگانی</strong> است، نه در نقص توانش.</p>
+
+    <h2>۲. نگاشت اجزای پروژه به مفاهیم UG</h2>
+    <table>
+      <thead><tr><th>جزء پروژه</th><th>ارتباط با UG</th><th>ملاحظهٔ روش‌شناختی</th></tr></thead>
+      <tbody>
+        <tr><td>+۱٬۸۰۰ مدخل واژگانی</td><td>ویژگی‌های صوری واژه‌ها (POS، ظرفیت موضوعی، صرف)</td><td>نیاز به برچسب‌گذاری POS و قاب موضوعی</td></tr>
+        <tr><td>۳۳ فعل / +۱۶۲ صورت</td><td>بسته‌های φ-features و TAM؛ صرف تصریفی و Agreement</td><td>نگاشت صورت‌ها به ویژگی‌های انتزاعی</td></tr>
+        <tr><td>فولکلور، مثل، بیت</td><td>داده‌های <strong>Performance</strong>؛ ساخت‌های پیچیده، شرطی، نسبی، حذف</td><td>تفکیک داده‌های کهن/سبکی از گفتار روزمره</td></tr>
+        <tr><td>تحلیل لهجه‌ای و ایزوگلوس</td><td>تنوع E-language؛ خوشه‌های ریزپارامتری</td><td>ایزوگلوس به‌تنهایی پارامتر UG را اثبات نمی‌کند</td></tr>
+        <tr><td>۲۳ گویشور، ۱۲ منطقه</td><td>تنوع اجتماعی-گویشی؛ مقایسهٔ تنظیم پارامتر</td><td>نمونه کیفی است؛ نه آماری</td></tr>
+      </tbody>
+    </table>
+
+    <h2>۳. فرضیه‌های قابل آزمون</h2>
+    <ol>
+      <li><strong>پارامتر pro-drop:</strong> آیا بختیاری مانند فارسی، زبان ضمیرانداز است؟</li>
+      <li><strong>جهت هسته (Head Direction):</strong> آرایش SOV و هسته‌پایانی در VP/TP؛ وضعیت CP و wh قابل آزمون.</li>
+      <li><strong>جایگاه پرسش‌واژه (Wh-parameter):</strong> wh-in-situ یا حرکت آشکار.</li>
+      <li><strong>ارگتیو شکافته:</strong> در صورت وجود در گذشتهٔ متعدی، تعامل Agreement/Case/Ergative.</li>
+      <li><strong>Clitic Placement:</strong> جایگاه ضمایر پیوسته و میزبان‌گزینی.</li>
+      <li><strong>ساخت موصولی و متمم‌سازی:</strong> وجود متمم‌ساز، الگوی نسبی، و Recursion/Merge.</li>
+      <li><strong>حذف، کنترل و مرجع‌گزینی:</strong> Binding/Control و ساخت‌های بی‌فاعل.</li>
+    </ol>
+
+    <h2>۴. تحلیل‌های چامسکی‌محور پیشنهادی</h2>
+    <div class="grid">
+      <div class="card">
+        <strong>Minimalism</strong>
+        <p>صورت‌های صرفی ۱۶۲گانهٔ فعل به‌صورت <strong>ویژگی‌های قابل ارزش‌گذاری</strong> (φ-features، TAM) و عملیات <strong>Merge/Agree</strong>. صرف شخص/شمار در حال/گذشته نشان‌دهندهٔ تعامل T با فاعل است.</p>
+      </div>
+      <div class="card">
+        <strong>Principles &amp; Parameters</strong>
+        <p>تفاوت‌های هفت‌لنگ/چهارلنگ و مناطق به‌صورت <strong>تنظیم‌های ریزپارامتری</strong> (pro-drop، جایگاه clitic، الگوی ارگتیو)، نه تفاوت در اصول UG.</p>
+      </div>
+      <div class="card">
+        <strong>Lexicalism</strong>
+        <p>۱٬۸۰۰ مدخل، واژگان زبان‌ویژه است؛ اما ویژگی‌های صوری واژه‌ها ورودی محاسبهٔ نحوی‌اند. فرهنگ باید <strong>قاب نحوی و ویژگی‌های صرفی</strong> را نیز ثبت کند.</p>
+      </div>
+      <div class="card">
+        <strong>Competence/Performance</strong>
+        <p>ضرب‌المثل‌ها و بیت‌ها داده‌های عملکردی‌اند؛ برای استنباط I-language باید <strong>قضاوت‌های دستوری‌بودن</strong> و <strong>جفت‌های کمینه</strong> از گویشوران گرفته شود.</p>
+      </div>
+    </div>
+
+    <h2>۵. محدودیت‌ها و هشدار روش‌شناختی</h2>
+    <div class="note">
+      <ul>
+        <li>UG نظریه‌ای دربارهٔ توانش ذهنی است؛ شمارش واژه یا نقشهٔ ایزوگلوس به‌تنهایی شاهد UG نیست.</li>
+        <li>داده‌های فولکلور و شعر ممکن است ساخت‌های کهن/سبکی داشته باشند و با گفتار روزمره یکسان نباشند.</li>
+        <li>نمونهٔ ۲۳ گویشور برای تعمیم‌های پارامتری کافی نیست، اما برای مطالعهٔ کیفی ریزپارامتری ارزشمند است.</li>
+        <li>رضایت آگاهانه، ناشناس‌سازی و CC-BY-4.0 باید رعایت شود.</li>
+      </ul>
+    </div>
+
+    <h2>۶. پیشنهادهای پژوهشی</h2>
+    <ol>
+      <li><strong>پیکرهٔ نحوی حاشیه‌نویسی‌شده:</strong> لایه‌های POS، ویژگی‌های صرفی، قاب موضوعی، ساخت سازه‌ای به API.</li>
+      <li><strong>آزمون‌های کنترل‌شده:</strong> جفت‌های کمینه برای pro-drop، wh، clitic، ارگتیو، نسبی، حذف.</li>
+      <li><strong>ماتریس ریزپارامتری:</strong> کدگذاری هر منطقه/شاخه + تحلیل خوشه‌ای.</li>
+      <li><strong>مطالعهٔ تطبیقی:</strong> با فارسی، لری، دیگر زبان‌های ایرانی جنوب‌غربی.</li>
+      <li><strong>گزارش علمی:</strong> «شواهدی از ریزپارامتری در گویش بختیاری: درآمدی بر تحلیل کمینه‌گرا».</li>
+    </ol>
+
+    <h2>۷. منابع</h2>
+    <ol class="refs" dir="ltr" style="text-align:left">
+      <li>Chomsky, N. (1965). <em>Aspects of the Theory of Syntax</em>. MIT Press.</li>
+      <li>Chomsky, N. (1981). <em>Lectures on Government and Binding</em>. Foris.</li>
+      <li>Chomsky, N. (1995). <em>The Minimalist Program</em>. MIT Press.</li>
+      <li>Baker, M. C. (2001). <em>The Atoms of Language</em>. Basic Books.</li>
+      <li>Cinque, G. (1999). <em>Adverbs and Functional Heads</em>. OUP.</li>
+      <li>Rizzi, L. (1997). The fine structure of the left periphery. In <em>Elements of Grammar</em>.</li>
+    </ol>
+  </div>
+
+  <!-- ════════════════ 2. UG — ENGLISH ════════════════ -->
+  <div id="ug-en" class="tab-content" dir="ltr" lang="en">
+    <h1>A Linguistic Analysis of the Project within Chomsky's Universal Grammar (UG)</h1>
+    <p>From the I-language/E-language distinction to micro-parametric testing: a framework for reading the Bakhtiari corpus in generative linguistics (Chomsky 1965, 1981, 1995).</p>
+
+    <h2>1. Theoretical position: I-language vs. E-language</h2>
+    <p>Within Chomsky's framework, <strong>UG</strong> is the set of innate, shared principles of the human language faculty that, interacting with experience, shapes <strong>I-language</strong> (the speaker's internal competence); whereas corpora, dictionaries, folklore texts, and isogloss maps are primarily <strong>E-language</strong> (external/behavioral data).</p>
+    <p>The Bakhtiari project cannot directly "prove UG," but can serve as a <strong>natural corpus for testing micro-parametric hypotheses and cross-linguistic variation</strong>. All dialects are "complete languages"; differences lie mainly in <strong>parameter settings</strong> and <strong>lexical features</strong>, not in a defective competence.</p>
+
+    <h2>2. Mapping project components to UG concepts</h2>
+    <table>
+      <thead><tr><th>Project component</th><th>Relation to UG</th><th>Methodological note</th></tr></thead>
+      <tbody>
+        <tr><td>+1,800 lexical entries</td><td>Formal features of words (POS, argument structure, inflection)</td><td>Requires POS tagging and theta-grid annotation</td></tr>
+        <tr><td>33 verbs / 162+ forms</td><td>Feature bundles for TAM and φ-features; agreement</td><td>Word forms must be mapped to abstract features</td></tr>
+        <tr><td>Folklore, proverbs, verses</td><td><strong>Performance</strong> data; complex, conditional, relative, elliptical constructions</td><td>Separate archaic/stylistic data from everyday speech</td></tr>
+        <tr><td>Dialect analysis and isogloss map</td><td>E-language variation; micro-parametric clusters</td><td>Isoglosses alone do not prove UG parameters</td></tr>
+        <tr><td>23 speakers, 12 regions</td><td>Socio-dialectal variation; parameter comparison</td><td>Qualitative sample, not statistical</td></tr>
+      </tbody>
+    </table>
+
+    <h2>3. Testable hypotheses</h2>
+    <ol>
+      <li><strong>Pro-drop parameter:</strong> Is Bakhtiari, like Persian, a pro-drop language?</li>
+      <li><strong>Head direction:</strong> SOV and head-final VP/TP; CP and wh status testable.</li>
+      <li><strong>Wh-parameter:</strong> wh-in-situ vs. overt movement.</li>
+      <li><strong>Split ergativity:</strong> if present in transitive past, Agreement/Case/Ergative interaction.</li>
+      <li><strong>Clitic placement:</strong> enclitic position and host selection.</li>
+      <li><strong>Relative clauses and complementation:</strong> complementizers, relative patterns, Recursion/Merge.</li>
+      <li><strong>Ellipsis, control, and binding:</strong> Binding/Control and subjectless constructions.</li>
+    </ol>
+
+    <h2>4. Proposed Chomskyan analyses</h2>
+    <div class="grid">
+      <div class="card">
+        <strong>Minimalism</strong>
+        <p>The 162+ verbal forms modeled as <strong>valued/unvalued features</strong> (φ-features, TAM) and <strong>Merge/Agree</strong> operations.</p>
+      </div>
+      <div class="card">
+        <strong>Principles &amp; Parameters</strong>
+        <p>Haft-Lang/Chahār-Lang and regional differences as <strong>micro-parametric settings</strong> (pro-drop, clitic placement, ergative pattern).</p>
+      </div>
+      <div class="card">
+        <strong>Lexicalism</strong>
+        <p>The 1,800 entries constitute the lexicon; but formal features of words are inputs to syntactic computation. The dictionary should record <strong>syntactic frames and inflectional features</strong>.</p>
+      </div>
+      <div class="card">
+        <strong>Competence/Performance</strong>
+        <p>Proverbs and verses are performance data; inferring I-language requires <strong>grammaticality judgments</strong> and <strong>minimal pairs</strong> from speakers.</p>
+      </div>
+    </div>
+
+    <h2>5. Limitations and methodological caveats</h2>
+    <div class="note">
+      <ul>
+        <li>UG is a theory of <strong>mental competence</strong>; word counts or isogloss maps alone are not evidence for UG.</li>
+        <li>Folklore and poetic data may contain <strong>archaic/stylistic constructions</strong> that differ from everyday speech.</li>
+        <li>A sample of 23 speakers is insufficient for parametric generalizations, but valuable for <strong>qualitative micro-parametric study</strong>.</li>
+        <li>Informed consent, anonymization, and CC-BY-4.0 license must be observed.</li>
+      </ul>
+    </div>
+
+    <h2>6. Research proposals</h2>
+    <ol>
+      <li><strong>Annotated syntactic corpus:</strong> add POS, inflectional features, argument structure, phrase structure to the API.</li>
+      <li><strong>Controlled tests:</strong> minimal pairs for pro-drop, wh, clitic, ergative, relative, ellipsis.</li>
+      <li><strong>Micro-parametric matrix:</strong> code each region/branch + cluster analysis.</li>
+      <li><strong>Comparative study:</strong> with Persian, Luri, and other Southwestern Iranian languages.</li>
+      <li><strong>Research paper:</strong> "Evidence for Micro-Parametric Variation in Bakhtiari: A Minimalist Approach."</li>
+    </ol>
+
+    <h2>7. References</h2>
+    <ol class="refs">
+      <li>Chomsky, N. (1965). <em>Aspects of the Theory of Syntax</em>. MIT Press.</li>
+      <li>Chomsky, N. (1981). <em>Lectures on Government and Binding</em>. Foris.</li>
+      <li>Chomsky, N. (1995). <em>The Minimalist Program</em>. MIT Press.</li>
+      <li>Baker, M. C. (2001). <em>The Atoms of Language</em>. Basic Books.</li>
+      <li>Cinque, G. (1999). <em>Adverbs and Functional Heads</em>. OUP.</li>
+      <li>Rizzi, L. (1997). The fine structure of the left periphery. In <em>Elements of Grammar</em>.</li>
+    </ol>
+  </div>
+
+  <!-- ════════════════ 3. UG — ARABIC ════════════════ -->
+  <div id="ug-ar" class="tab-content" dir="rtl" lang="ar">
+    <h1>تحليل لغوي للمشروع استنادًا إلى نظرية النحو الكوني (UG) لتشومسكي</h1>
+    <p>من التمييز بين I-language وE-language إلى الاختبار الميكرو-بارامتري: إطار لقراءة مدونة البختيارية في اللسانيات التوليدية (Chomsky 1965, 1981, 1995).</p>
+
+    <h2>1. الموقف النظري: I-language مقابل E-language</h2>
+    <p>في إطار تشومسكي، <strong>UG</strong> هي مجموعة المبادئ الفطرية المشتركة لملكة اللغة البشرية التي تتشكّل بتفاعلها مع التجربة إلى <strong>I-language</strong> (الكفاءة الذهنية للمتكلم)؛ بينما المدونات والمعاجم ونصوص الفولكلور وخرائط الإيزوغلوس هي أساسًا <strong>E-language</strong> (بيانات خارجية/سلوكية).</p>
+    <p>لا يمكن عدّ مشروع البختيارية «إثباتًا مباشرًا لـUG»، لكنه يمكن أن يكون <strong>مدونة طبيعية لاختبار الفرضيات الميكرو-بارامترية والتنوع بين اللغات</strong>. جميع اللهجات «لغات كاملة»، والاختلافات تكمن أساسًا في <strong>ضبط البارامترات</strong> و<strong>السمات المعجمية</strong>، لا في نقص الكفاءة.</p>
+
+    <h2>2. مطابقة مكونات المشروع مع مفاهيم UG</h2>
+    <table>
+      <thead><tr><th>مكوّن المشروع</th><th>صلته بـUG</th><th>ملاحظة منهجية</th></tr></thead>
+      <tbody>
+        <tr><td>أكثر من 1800 مدخل</td><td>السمات الصورية للكلمات (POS، البنية الحجاجية، الصرف)</td><td>يلزم وسم POS والأطر الحجاجية</td></tr>
+        <tr><td>33 فعلًا بأكثر من 162 صيغة</td><td>حزم السمات للزمن/الجهة/الصيغة والشخص/العدد؛ التطابق</td><td>إسقاط الصيغ على سمات مجرّدة</td></tr>
+        <tr><td>الفولكلور والأمثال والأبيات</td><td>بيانات <strong>الأداء</strong>؛ تراكيب مركّبة وشرطية وموصولية وحذف</td><td>الفصل بين البيانات القديمة/الأسلوبية والكلام اليومي</td></tr>
+        <tr><td>تحليل اللهجات والإيزوغلوس</td><td>تنوّع E-language؛ عناقيد ميكرو-بارامترية</td><td>الإيزوغلوس وحده لا يثبت بارامتر UG</td></tr>
+        <tr><td>23 متكلمًا، 12 منطقة</td><td>تنوّع اجتماعي-لهجي؛ مقارنة ضبط البارامترات</td><td>عيّنة نوعية؛ لا إحصائية</td></tr>
+      </tbody>
+    </table>
+
+    <h2>3. فرضيات قابلة للاختبار</h2>
+    <ol>
+      <li><strong>بارامتر pro-drop:</strong> هل البختيارية، كالفارسية، لغة حذف الضمير؟</li>
+      <li><strong>اتجاه الرأس:</strong> رتبة SOV ورأس نهائي في VP/TP؛ وضع CP وموضع wh قابل للاختبار.</li>
+      <li><strong>بارامتر Wh:</strong> هل تبقى أداة الاستفهام في موضعها أم تتحرك؟</li>
+      <li><strong>البناء الإرغاتي المنشق:</strong> في الماضي المتعدّي، تفاعل Agreement/Case/Ergative.</li>
+      <li><strong>موضع الضمائر المتصلة (Clitic Placement):</strong> الموقع واختيار المضيف.</li>
+      <li><strong>التراكيب الموصولية والإكمال:</strong> وجود المتمّمات، أنماط الصلة، Recursion/Merge.</li>
+      <li><strong>الحذف والتحكّم والربط:</strong> Binding/Control والتراكيب بلا فاعل.</li>
+    </ol>
+
+    <h2>4. تحليلات مقترحة على نهج تشومسكي</h2>
+    <div class="grid">
+      <div class="card">
+        <strong>برنامج الحد الأدنى (Minimalism)</strong>
+        <p>الصيغ الصرفية (162+) بوصفها <strong>سمات قابلة للتقييم</strong> (φ-features، TAM) وعمليات <strong>Merge/Agree</strong>.</p>
+      </div>
+      <div class="card">
+        <strong>Principles &amp; Parameters</strong>
+        <p>اختلافات هفت‌لنگ/چهارلنگ والمناطق بوصفها <strong>ضبطًا ميكرو-بارامتريًا</strong> (pro-drop، موضع clitic، النمط الإرغاتي).</p>
+      </div>
+      <div class="card">
+        <strong>Lexicalism</strong>
+        <p>المداخل الـ1800 هي المعجم؛ لكن السمات الصورية للكلمات مُدخَلات في الحساب النحوي. يجب تسجيل <strong>الأطر النحوية والسمات الصرفية</strong>.</p>
+      </div>
+      <div class="card">
+        <strong>Competence/Performance</strong>
+        <p>الأمثال والأبيات بيانات أدائية؛ استنباط I-language يقتضي <strong>أحكام الصحة النحوية</strong> و<strong>الأزواج الدنيا</strong> من المتكلمين.</p>
+      </div>
+    </div>
+
+    <h2>5. القيود والتحفظات المنهجية</h2>
+    <div class="note">
+      <ul>
+        <li>UG نظرية في الكفاءة الذهنية؛ إحصاء المفردات أو الإيزوغلوس وحدها ليست شاهدًا.</li>
+        <li>قد تتضمن بيانات الفولكلور والشعر تراكيب قديمة/أسلوبية تختلف عن الكلام اليومي.</li>
+        <li>عيّنة 23 متكلمًا لا تكفي لتعميمات بارامترية، لكنها قيّمة للدراسة النوعية.</li>
+        <li>يجب إدارة الموافقة المستنيرة وإخفاء الهوية وترخيص CC-BY-4.0 بعناية.</li>
+      </ul>
+    </div>
+
+    <h2>6. مقترحات بحثية</h2>
+    <ol>
+      <li><strong>مدونة نحوية موسومة:</strong> إضافة POS والسمات الصرفية والبنية الحجاجية والبنية العبارية إلى الـAPI.</li>
+      <li><strong>اختبارات مضبوطة:</strong> أزواج دنيا لـpro-drop وwh وclitic والإرغاتي والموصول والحذف.</li>
+      <li><strong>مصفوفة ميكرو-بارامترية:</strong> ترميز كل منطقة/فرع + تحليل عنقودي.</li>
+      <li><strong>دراسة مقارنة:</strong> مع الفارسية واللرية وغيرها من اللغات الإيرانية الجنوبية-الغربية.</li>
+      <li><strong>ورقة بحثية:</strong> «شواهد على التنوع الميكرو-بارامتري في البختيارية».</li>
+    </ol>
+
+    <h2>7. المراجع</h2>
+    <ol class="refs" dir="ltr" style="text-align:left">
+      <li>Chomsky, N. (1965). <em>Aspects of the Theory of Syntax</em>. MIT Press.</li>
+      <li>Chomsky, N. (1981). <em>Lectures on Government and Binding</em>. Foris.</li>
+      <li>Chomsky, N. (1995). <em>The Minimalist Program</em>. MIT Press.</li>
+      <li>Baker, M. C. (2001). <em>The Atoms of Language</em>. Basic Books.</li>
+      <li>Cinque, G. (1999). <em>Adverbs and Functional Heads</em>. OUP.</li>
+      <li>Rizzi, L. (1997). The fine structure of the left periphery. In <em>Elements of Grammar</em>.</li>
+    </ol>
+  </div>
+
+  <!-- ════════════════ 4. PRAGMATICS — PERSIAN ════════════════ -->
+  <div id="prag-fa" class="tab-content" dir="rtl" lang="fa">
+    <h1>پراگماتیسم بختیاری: از آرشیو واژگانی به آزمایشگاه کنش ارتباطی</h1>
+    <p>چارچوبی تحلیلی برای پژوهشگران زبان و ادبیات، بر پایهٔ تحولات اخیر پراگماتیسم تعاملی (Kecskes، Tracy &amp; Craig، Levinson، بازنگری‌های اصول همکاری و نظریهٔ ارتباط‌رسانی).</p>
+
+    <h2>۱. مقدمه: چرا پراگماتیسم برای ثبت یک گویش حیاتی است؟</h2>
+    <p>مستندسازی یک گویش معمولاً با گردآوری واژگان و صورت‌های صرفی آغاز می‌شود؛ اما آنچه «زنده بودن» یک زبان را می‌سازد، <strong>کاربرد</strong> آن در تعامل واقعی است. پروژهٔ بختیاری با پیکره‌ای شامل ۱٬۸۰۰+ مدخل، ۳۳ فعل با ۱۶۲+ صورت، فولکلور، ضرب‌المثل‌ها، بیت‌ها، امروز می‌تواند از یک <em>آرشیو E-language</em> به یک <strong>آزمایشگاه پراگماتیک</strong> ارتقا یابد.</p>
+
+    <h2>۲. چارچوب نظری</h2>
+    <h3>۲.۱ رویکرد اجتماعی-شناختی (Kecskes)</h3>
+    <p>Kecskes پراگماتیسم را تعامل پویا میان «خودمحوری» و «همکاری» می‌داند. دو مفهوم کلیدی:</p>
+    <ul>
+      <li><strong>زمینهٔ مشترک هسته‌ای (Core Common Ground):</strong> دانش پیشینی و نسبتاً ثابت.</li>
+      <li><strong>زمینهٔ مشترک نوظهور (Emergent Common Ground):</strong> معنایی که در لحظهٔ تعامل ساخته می‌شود.</li>
+    </ul>
+    <blockquote><strong>دلالت برای بختیاری:</strong> ضرب‌المثل‌ها و بیت‌ها عمدتاً «زمینهٔ مشترک هسته‌ای» را رمزگذاری می‌کنند؛ گفتار روزمره محل ساخت «زمینهٔ مشترک نوظهور» است. پروژه باید تفکیک کند کدام داده به کدام لایه تعلق دارد.</blockquote>
+
+    <h3>۲.۲ نظریهٔ عملی ریشه‌دار (Tracy &amp; Craig)</h3>
+    <p>ارتباط یک <em>عمل</em> است با سه لایه: <strong>مسائل ارتباطی</strong>، <strong>راهبردهای تعاملی</strong>، <strong>آرمان‌های هنجاری</strong>.</p>
+    <blockquote><strong>دلالت:</strong> باید پرسید گویشوران بختیاری در موقعیت‌های خاص (مهمانی، تعارض، سوگ) با چه مسائل ارتباطی روبه‌رو می‌شوند و از کدام راهبردها (تعارف، کنایه، مثل) استفاده می‌کنند. این تفاوت «فرهنگ جامع» با «واژه‌نامه» است.</blockquote>
+
+    <h3>۲.۳ موتور تعامل (Levinson)</h3>
+    <p>برخلاف دستور که تنوع فرهنگی بالایی دارد، <strong>اصول کاربرد زبان</strong> (نوبت‌گیری، ترمیم، فرض همکاری، ساختار بازگشتی) جهان‌شمول‌های قوی و تقریباً بی‌استثنا هستند.</p>
+    <blockquote><strong>دلالت:</strong> پیکرهٔ بیت‌های گفت‌وگویی (مثل «بیت و جواب») را می‌توان برای آزمون جهان‌شمول‌های تعامل به کار برد. این رویکرد بختیاری را از حاشیه به متن نظریهٔ جهان‌شمول تعامل می‌آورد.</blockquote>
+
+    <h3>۲.۴ بازنگری اصول همکاری و نظریهٔ ارتباط‌رسانی</h3>
+    <div class="grid">
+      <div class="card"><strong>Grice</strong><p>بازنگری‌ها نشان می‌دهد اصول گرایس ابزار تحلیل کارآمدی و هماهنگی اجتماعی‌اند. در بختیاری، ضرب‌المثل‌ها اغلب <strong>نقض عامدانهٔ</strong> اصل کمیت یا شیوه‌اند تا ضمنی‌گفتار تولید کنند.</p></div>
+      <div class="card"><strong>Sperber &amp; Wilson</strong><p>ارتباط به‌عنوان فرایند <strong>استنباطی آشکارساز</strong>. بیت‌های استعاری بختیاری نمونه‌های عالی برای تحلیل «تلاش شناختی در برابر اثرات بافتی»اند.</p></div>
+      <div class="card"><strong>Speech Act Theory</strong><p>تحول از آستین/سرل به «کنش گفتاری به‌عنوان <strong>تغییردهندهٔ زمینهٔ مشترک</strong>». وجه دعایی بختیاری برای نفرین، آرزو، سوگ به کار می‌رود—کنشی نهادی‌شده.</p></div>
+      <div class="card"><strong>Brown &amp; Levinson</strong><p>چارچوب کلاسیک ادب برای تحلیل تعارف، عذرخواهی، کنایه، رد مؤدبانه در بختیاری کارآمد است.</p></div>
+    </div>
+
+    <h3>۲.۵ شواهد موجود دربارهٔ بختیاری</h3>
+    <p>تنها مطالعهٔ پراگماتیک مستقیم دربارهٔ بختیاری به <strong>راهبردهای عذرخواهی</strong> بر پایهٔ نظریهٔ ادب پرداخته (زندی و امانی): گویشوران تمایل به <strong>ترکیب مقوله‌های عذرخواهی</strong> دارند و <strong>جنسیت</strong> بر انتخاب راهبردها اثر می‌گذارد. پتانسیل اثبات‌شده برای مطالعهٔ کنش‌های گفتاری و ادب.</p>
+
+    <h2>۳. از نظریه به پیکره: ۴ گام عملیاتی</h2>
+    <h3>الف) برچسب‌گذاری کنش گفتاری</h3>
+    <p>هر مدخل/بیت/مثل برچسب بگیرد: <code>speech_act</code> (عذرخواهی، تهدید، تعارف، نفرین، سوگ، درخواست، رد، ستایش). جستجوی کنش‌محور در API.</p>
+
+    <h3>ب) ثبت «زمینهٔ مشترک» ذیل هر مدخل</h3>
+    <ul>
+      <li><strong>دانش هسته‌ای:</strong> باور/رسم/ارزش فرهنگی مرتبط.</li>
+      <li><strong>کاربرد نوظهور:</strong> در چه موقعیت‌های تعاملی امروز به کار می‌رود؟</li>
+    </ul>
+
+    <h3>ج) تحلیل «موتور تعامل» در بیت‌های گفت‌وگویی</h3>
+    <p>بیت‌های «بیت و جواب» و مناظره‌های فولکلور، داده‌های طبیعی برای نوبت‌گیری، ترمیم، ساختار بازگشتی.</p>
+
+    <h3>د) پیوند با نظریهٔ ادب و وجهیت</h3>
+    <ul>
+      <li><strong>عذرخواهی:</strong> یافته‌های زندی و امانی به‌عنوان نقطهٔ شروع.</li>
+      <li><strong>وجه دعایی:</strong> تحلیل نفرین‌ها و آرزوها به‌عنوان کنش‌های گفتاری تغییردهندهٔ وضعیت (مثلاً «خدا پشتت را بشکند»: تهدید + نگرانی + هنجارساز).</li>
+    </ul>
+
+    <h3>اسکیمای پیشنهادی JSON برای API</h3>
+    <pre>{
+  "id": "entry-1042",
+  "form": "خدا پشتت را بشکند",
+  "gloss": "نفرین / ابراز نگرانی",
+  "speech_act": ["curse", "warning", "solidarity"],
+  "common_ground": {
+    "core": "نفرین نشانهٔ صراحت و صمیمیت است",
+    "emergent": "کاربرد در تعارض خانوادگی امروز"
+  },
+  "politeness": { "strategy": "on-record", "face": "positive+negative" },
+  "register": "colloquial",
+  "source": { "speaker_id": "S07", "region": "چهارلنگ", "consent": true }
+}</pre>
+
+    <h2>۴. یافته‌های مقدماتی</h2>
+    <table>
+      <thead><tr><th>کنش گفتاری</th><th>نمونه</th><th>لایهٔ زمینه</th><th>تحلیل</th></tr></thead>
+      <tbody>
+        <tr><td>نفرین/هنجارسازی</td><td>«خدا پشتت را بشکند»</td><td>هسته‌ای</td><td>چندلایه: تهدید + نگرانی + صمیمیت</td></tr>
+        <tr><td>ضمنی‌گفتار بیهودگی</td><td>«آب در هاون کوبیدن»</td><td>هسته‌ای</td><td>نقض اصل کمیت/شیوه</td></tr>
+        <tr><td>تعارف/ادب مثبت</td><td>—</td><td>هسته‌ای+نوظهور</td><td>ترکیب راهبردها</td></tr>
+        <tr><td>عذرخواهی</td><td>—</td><td>نوظهور</td><td>ترکیب مقوله‌ها؛ اثر جنسیت</td></tr>
+        <tr><td>سوگ/آرزو (دعایی)</td><td>—</td><td>هسته‌ای</td><td>کنش نهادی‌شده</td></tr>
+      </tbody>
+    </table>
+    <div class="note"><strong>توجه:</strong> این جدول «ماتریس برچسب‌گذاری» را نشان می‌دهد، نه نتیجهٔ نهایی. برای هر ردیف باید حداقل ۳ نمونهٔ مستند با شناسهٔ گویشور و منطقه ثبت شود.</div>
+
+    <h2>۵. منابع</h2>
+    <ol class="refs" dir="ltr" style="text-align:left">
+      <li>Craig, R. T., &amp; Tracy, K. (1995). Grounded practical theory. <em>Communication Theory</em>, 5(3), 248–272.</li>
+      <li>Grice, H. P. (1975). Logic and conversation. In <em>Syntax and Semantics 3</em>.</li>
+      <li>Kecskes, I. (2014). <em>Intercultural Pragmatics</em>. OUP.</li>
+      <li>Levinson, S. C. (2006). On the human interactional engine. In <em>Roots of Human Sociality</em>.</li>
+      <li>Sperber, D., &amp; Wilson, D. (1995). <em>Relevance: Communication and Cognition</em>. Blackwell.</li>
+      <li>Stivers, T., et al. (2009). Universals and cultural variation in turn-taking. <em>PNAS</em>, 106(26).</li>
+      <li>Tracy, K. (1995). Action-implicative discourse analysis. <em>JLSP</em>, 14(1–2).</li>
+    </ol>
+  </div>
+
+  <!-- ════════════════ 5. PRAGMATICS — ENGLISH ════════════════ -->
+  <div id="prag-en" class="tab-content" dir="ltr" lang="en">
+    <h1>Pragmatics of Bakhtiari: From Lexical Archive to Interactional Laboratory</h1>
+    <p>An analytical framework for researchers in linguistics and literature, grounded in recent developments in interactional pragmatics (Kecskes, Tracy &amp; Craig, Levinson, revisions of the Cooperative Principle and Relevance Theory).</p>
+
+    <h2>1. Introduction: Why pragmatics is vital for documenting a dialect</h2>
+    <p>Documenting a dialect usually begins with collecting vocabulary and inflectional forms; but what makes a language <em>alive</em> is its <strong>use</strong> in real interaction. The Bakhtiari project, with 1,800+ lexical entries, 33 verbs with 162+ inflected forms, folklore, proverbs, and verses, is now positioned to move from an <em>E-language archive</em> to a <strong>pragmatic laboratory</strong>.</p>
+
+    <h2>2. Theoretical framework</h2>
+    <h3>2.1 The socio-cognitive approach (Kecskes)</h3>
+    <p>Kecskes treats pragmatics as a dynamic interaction between egocentrism and cooperation. Two key notions:</p>
+    <ul>
+      <li><strong>Core Common Ground:</strong> relatively stable prior knowledge.</li>
+      <li><strong>Emergent Common Ground:</strong> meaning constructed at the moment of interaction.</li>
+    </ul>
+    <blockquote><strong>Implication for Bakhtiari:</strong> proverbs and verses mainly encode core common ground; everyday speech (under-represented in the corpus) is where emergent common ground is built. The project should explicitly distinguish which data belong to which layer.</blockquote>
+
+    <h3>2.2 Grounded Practical Theory and AIDA (Tracy &amp; Craig)</h3>
+    <p>Communication is a <em>practice</em> with three layers: <strong>communicative problems</strong>, <strong>interactional strategies</strong>, <strong>normative ideals</strong>.</p>
+    <blockquote><strong>Implication:</strong> recording linguistic forms alone is not enough; we must ask what communicative problems Bakhtiari speakers face in specific situations and which interactional strategies (ta'ārof, irony, proverbs) they employ. This distinguishes a "comprehensive dictionary" from a mere "word list."</blockquote>
+
+    <h3>2.3 The Interaction Engine (Levinson)</h3>
+    <p>Unlike grammar, which shows high cultural variation, the <strong>principles of language use</strong> (turn-taking, repair, presumption of cooperation, recursive structure) are strong, near-exceptionless universals.</p>
+    <blockquote><strong>Implication:</strong> the folklore and verse corpus can be used to test interactional universals. Dialogic verses (bayt-o javāb) can be analyzed for turn-taking, repair, and recursive structure.</blockquote>
+
+    <h3>2.4 Revisions of Cooperative Principle and Relevance Theory</h3>
+    <div class="grid">
+      <div class="card"><strong>Grice</strong><p>Recent revisions show Grice's maxims are tools for analyzing communicative efficiency and social coordination. In Bakhtiari, proverbs often <strong>deliberately violate</strong> maxims to generate implicature.</p></div>
+      <div class="card"><strong>Sperber &amp; Wilson</strong><p>Communication as an <strong>ostensive-inferential</strong> process. Bakhtiari metaphorical verses are excellent data for analyzing "cognitive effort versus contextual effects."</p></div>
+      <div class="card"><strong>Speech Act Theory</strong><p>A shift toward "speech act as <strong>common ground changer</strong>." The optative mood in Bakhtiari is an institutionalized speech act for curses, wishes, mourning.</p></div>
+      <div class="card"><strong>Brown &amp; Levinson</strong><p>The classic politeness framework remains productive for analyzing ta'ārof, apology, irony, and polite refusal in Bakhtiari.</p></div>
+    </div>
+
+    <h3>2.5 Existing evidence on Bakhtiari</h3>
+    <p>The only directly pragmatic study of Bakhtiari concerns <strong>apology strategies</strong> (Zandi &amp; Amani): speakers tend to <strong>combine apology categories</strong>, and <strong>gender</strong> affects strategy choice. This shows demonstrated potential for studying speech acts and politeness.</p>
+
+    <h2>3. From theory to corpus: four operational steps</h2>
+    <h3>(a) Speech-act tagging</h3>
+    <p>Each entry/verse/proverb receives a <code>speech_act</code> tag (apology, threat, ta'ārof, curse, mourning, request, refusal, praise). Enables action-based search in the API.</p>
+
+    <h3>(b) Recording "common ground" per entry</h3>
+    <ul>
+      <li><strong>Core knowledge:</strong> the relevant cultural belief/practice/value.</li>
+      <li><strong>Emergent use:</strong> in which current interactional contexts is it used today?</li>
+    </ul>
+
+    <h3>(c) Analyzing the "interaction engine" in dialogic verses</h3>
+    <p>Dialogic verses (bayt-o javāb) and folk debate structures are natural data for turn-taking, repair, and recursive structure.</p>
+
+    <h3>(d) Linking to politeness theory and modality</h3>
+    <ul>
+      <li><strong>Apology:</strong> Zandi &amp; Amani's findings as a starting point.</li>
+      <li><strong>Optative mood:</strong> an action-theoretic analysis of curses and wishes as <em>status-changing speech acts</em>.</li>
+    </ul>
+
+    <h3>Proposed JSON schema for the API</h3>
+    <pre>{
+  "id": "entry-1042",
+  "form": "khodā poshtat rā beshkanad",
+  "gloss": "curse / expression of concern",
+  "speech_act": ["curse", "warning", "solidarity"],
+  "common_ground": {
+    "core": "A curse signals frankness and intimacy",
+    "emergent": "used in contemporary family conflict"
+  },
+  "politeness": { "strategy": "on-record", "face": "positive+negative" },
+  "register": "colloquial",
+  "source": { "speaker_id": "S07", "region": "Chahār-Lang", "consent": true }
+}</pre>
+
+    <h2>4. Preliminary findings</h2>
+    <table>
+      <thead><tr><th>Speech act</th><th>Example</th><th>Common-ground layer</th><th>Analysis</th></tr></thead>
+      <tbody>
+        <tr><td>Curse/norm-enforcement</td><td>"khodā poshtat rā beshkanad"</td><td>Core</td><td>Threat + concern + intimacy</td></tr>
+        <tr><td>Implicature of futility</td><td>"āv dar hāvan kubidan"</td><td>Core</td><td>Deliberate maxim violation</td></tr>
+        <tr><td>Ta'ārof/positive politeness</td><td>—</td><td>Core+emergent</td><td>Combination of strategies</td></tr>
+        <tr><td>Apology</td><td>—</td><td>Emergent</td><td>Category combination; gender effect</td></tr>
+        <tr><td>Mourning/wish (optative)</td><td>—</td><td>Core</td><td>Institutionalized action</td></tr>
+      </tbody>
+    </table>
+    <div class="note"><strong>Note:</strong> this table shows a <em>tagging matrix</em>, not final results. For each row, at least three documented examples with speaker ID and region must be recorded.</div>
+
+    <h2>5. References</h2>
+    <ol class="refs">
+      <li>Craig, R. T., &amp; Tracy, K. (1995). Grounded practical theory. <em>Communication Theory</em>, 5(3), 248–272.</li>
+      <li>Grice, H. P. (1975). Logic and conversation. In <em>Syntax and Semantics 3</em>.</li>
+      <li>Kecskes, I. (2014). <em>Intercultural Pragmatics</em>. OUP.</li>
+      <li>Levinson, S. C. (2006). On the human interactional engine. In <em>Roots of Human Sociality</em>.</li>
+      <li>Sperber, D., &amp; Wilson, D. (1995). <em>Relevance: Communication and Cognition</em>. Blackwell.</li>
+      <li>Stivers, T., et al. (2009). Universals and cultural variation in turn-taking. <em>PNAS</em>, 106(26).</li>
+      <li>Tracy, K. (1995). Action-implicative discourse analysis. <em>JLSP</em>, 14(1–2).</li>
+    </ol>
+  </div>
+
+  <!-- ════════════════ 6. PRAGMATICS — ARABIC ════════════════ -->
+  <div id="prag-ar" class="tab-content" dir="rtl" lang="ar">
+    <h1>البراغماتية البختيارية: من الأرشيف المعجمي إلى مختبر التفاعل</h1>
+    <p>إطار تحليلي للباحثين في اللغة والأدب، يقوم على التطورات الحديثة في البراغماتية التفاعلية (كيتشكيش، تريسي وكريغ، ليفينسون، ومراجعات مبدأ التعاون ونظرية الصلة).</p>
+
+    <h2>1. المقدمة: لماذا تُعدّ البراغماتية حيوية لتوثيق اللهجة؟</h2>
+    <p>يبدأ توثيق أي لهجة عادةً بجمع المفردات والصيغ الصرفية؛ لكن ما يجعل اللغة <em>حيّة</em> هو <strong>استعمالها</strong> في التفاعل الحقيقي. مشروع «القاموس الشامل للهجة البختيارية»، بمدونة تضم أكثر من 1800 مدخل، و33 فعلًا بأكثر من 162 صيغة، والفولكلور والأمثال والأبيات، بات في موقع يمكّنه من الانتقال من <em>أرشيف لغة خارجية</em> إلى <strong>مختبر براغماتي</strong>.</p>
+
+    <h2>2. الإطار النظري</h2>
+    <h3>2.1 المقاربة الاجتماعية-الإدراكية (كيتشكيش)</h3>
+    <p>يعامل كيتشكيش البراغماتية كتفاعل دينامي بين «التمركز حول الذات» و«التعاون». مفهومان:</p>
+    <ul>
+      <li><strong>الأرضية المشتركة الجوهرية:</strong> معرفة مسبقة مستقرة نسبيًا.</li>
+      <li><strong>الأرضية المشتركة الناشئة:</strong> معنى يُبنى في لحظة التفاعل.</li>
+    </ul>
+    <blockquote><strong>الدلالة للبختيارية:</strong> تُشفّر الأمثال والأبيات أساسًا الأرضية الجوهرية؛ الكلام اليومي مجال بناء الأرضية الناشئة. ينبغي التمييز صراحةً.</blockquote>
+
+    <h3>2.2 النظرية العملية المتجذّرة (تريسي وكريغ)</h3>
+    <p>التواصل <em>ممارسة</em> ذات ثلاث طبقات: <strong>المشكلات التواصلية</strong>، <strong>الاستراتيجيات التفاعلية</strong>، <strong>المُثُل المعيارية</strong>.</p>
+    <blockquote><strong>الدلالة:</strong> يجب أن نسأل ما المشكلات التواصلية التي يواجهها المتكلم في مواقف محددة، وما الاستراتيجيات (التعارف، التهكّم، المثل) التي يوظّفها. هذا ما يميّز «القاموس الشامل» عن «قائمة مفردات».</blockquote>
+
+    <h3>2.3 «محرّك التفاعل» (ليفينسون)</h3>
+    <p>خلافًا للنحو الذي يتنوّع ثقافيًا، أصول استعمال اللغة (أخذ الأدوار، الإصلاح، افتراض التعاون، البنية التكرارية) <strong>كونيّات قوية</strong>.</p>
+    <blockquote><strong>الدلالة:</strong> يمكن استخدام الأبيات الحوارية (مثل «بيت وجواب») لاختبار الكونيّات التفاعلية. هذا ينقل البختيارية من الهامش إلى متن النظرية الكونية للتفاعل.</blockquote>
+
+    <h3>2.4 مراجعات مبدأ التعاون ونظرية الصلة</h3>
+    <div class="grid">
+      <div class="card"><strong>غرايس</strong><p>المراجعات الحديثة تُظهر أن مبادئ غرايس أداة لتحليل الفعالية التواصلية. في البختيارية، كثيرًا ما <strong>تنتهك الأمثالُ عن قصدٍ</strong> مبدأ الكم أو الطريقة لتوليد المعنى المضمر.</p></div>
+      <div class="card"><strong>سبيربر وويلسون</strong><p>التواصل بوصفه عملية <strong>استدلالية إظهارية</strong>. الأبيات الاستعارية البختيارية مدونة ممتازة لتحليل «الجهد الإدراكي مقابل الآثار السياقية».</p></div>
+      <div class="card"><strong>أفعال الكلام</strong><p>تحوّل نحو «فعل الكلام بوصفه <strong>مغيّرًا للأرضية المشتركة</strong>». صيغة الدعاء في البختيارية فعل كلامي مؤسَّس.</p></div>
+      <div class="card"><strong>براون وليفينسون</strong><p>الإطار الكلاسيكي للتأدّب منتج في تحليل التعارف والاعتذار والتهكّم والرفض المهذّب.</p></div>
+    </div>
+
+    <h3>2.5 الشواهد المتاحة</h3>
+    <p>الدراسة البراغماتية المباشرة الوحيدة عن البختيارية تتعلق بـ<strong>استراتيجيات الاعتذار</strong> (زندي وعماني): يميل المتكلمون إلى <strong>دمج فئات الاعتذار</strong>، ويؤثّر <strong>الجنس</strong> في اختيار الاستراتيجيات.</p>
+
+    <h2>3. من النظرية إلى المدونة: أربع خطوات</h2>
+    <h3>(أ) وسم أفعال الكلام</h3>
+    <p>يُوسم كل مدخل/بيت/مثل بـ<code>speech_act</code> (اعتذار، تهديد، تعارف، دعاء، عزاء، طلب، رفض، مدح). بحث قائم على الفعل في الـAPI.</p>
+
+    <h3>(ب) تسجيل «الأرضية المشتركة» لكل مدخل</h3>
+    <ul>
+      <li><strong>معرفة جوهرية:</strong> المعتقد/الممارسة/القيمة الثقافية المرتبطة.</li>
+      <li><strong>استعمال ناشئ:</strong> في أي سياقات تفاعلية معاصرة يُستخدم اليوم؟</li>
+    </ul>
+
+    <h3>(ج) تحليل «محرّك التفاعل» في الأبيات الحوارية</h3>
+    <p>الأبيات الحوارية («بيت وجواب») وبنى المناظرات بيانات طبيعية لأخذ الأدوار والإصلاح والبنية التكرارية.</p>
+
+    <h3>(د) الربط بنظرية التأدّب والجهة</h3>
+    <ul>
+      <li><strong>الاعتذار:</strong> نتائج زندي وعماني كنقطة انطلاق.</li>
+      <li><strong>صيغة الدعاء:</strong> تحليل فعليّ للأدعية بوصفها <em>أفعالًا كلامية مغيّرة للحالة</em>.</li>
+    </ul>
+
+    <h3>مخطط JSON المقترح للـAPI</h3>
+    <pre>{
+  "id": "entry-1042",
+  "form": "khodā poshtat rā beshkanad",
+  "gloss": "دعاء / تعبير عن القلق",
+  "speech_act": ["curse", "warning", "solidarity"],
+  "common_ground": {
+    "core": "الدعاء علامة على الصراحة والحميمية",
+    "emergent": "يُستخدم في النزاع الأسري المعاصر"
+  },
+  "politeness": { "strategy": "on-record", "face": "positive+negative" },
+  "register": "colloquial",
+  "source": { "speaker_id": "S07", "region": "چهارلنگ", "consent": true }
+}</pre>
+
+    <h2>4. نتائج أولية</h2>
+    <table>
+      <thead><tr><th>فعل الكلام</th><th>مثال</th><th>طبقة الأرضية</th><th>تحليل</th></tr></thead>
+      <tbody>
+        <tr><td>دعاء/إنفاذ العرف</td><td>«خدا پشتت را بشکند»</td><td>جوهرية</td><td>تهديد + قلق + حميمية</td></tr>
+        <tr><td>المعنى المضمر للعبث</td><td>«آب در هاون کوبیدن»</td><td>جوهرية</td><td>انتهاك متعمَّد لمبدأ الكم/الطريقة</td></tr>
+        <tr><td>التعارف/التأدّب الإيجابي</td><td>—</td><td>جوهرية+ناشئة</td><td>دمج استراتيجيات</td></tr>
+        <tr><td>الاعتذار</td><td>—</td><td>ناشئة</td><td>دمج الفئات؛ أثر الجنس</td></tr>
+        <tr><td>العزاء/الأمنية (التمنّي)</td><td>—</td><td>جوهرية</td><td>فعل مؤسَّس</td></tr>
+      </tbody>
+    </table>
+    <div class="note"><strong>ملاحظة:</strong> هذا الجدول يُظهر <em>مصفوفة الوسم</em>، لا نتائج نهائية. ويجب لكل صف تسجيل ثلاث شواهد موثّقة على الأقل مع معرّف المتكلم والمنطقة.</div>
+
+    <h2>5. المراجع</h2>
+    <ol class="refs" dir="ltr" style="text-align:left">
+      <li>Craig, R. T., &amp; Tracy, K. (1995). Grounded practical theory. <em>Communication Theory</em>, 5(3), 248–272.</li>
+      <li>Grice, H. P. (1975). Logic and conversation. In <em>Syntax and Semantics 3</em>.</li>
+      <li>Kecskes, I. (2014). <em>Intercultural Pragmatics</em>. OUP.</li>
+      <li>Levinson, S. C. (2006). On the human interactional engine. In <em>Roots of Human Sociality</em>.</li>
+      <li>Sperber, D., &amp; Wilson, D. (1995). <em>Relevance: Communication and Cognition</em>. Blackwell.</li>
+      <li>Stivers, T., et al. (2009). Universals and cultural variation in turn-taking. <em>PNAS</em>, 106(26).</li>
+      <li>Tracy, K. (1995). Action-implicative discourse analysis. <em>JLSP</em>, 14(1–2).</li>
+    </ol>
+  </div>
+
+</main>
+
+<footer class="end">
+  <p><strong>فرهنگ جامع گویش بختیاری</strong> — تحلیل‌های علمی</p>
+  <p style="opacity:.85; font-size:.85em; margin-top:6px">
+    مجوز CC-BY-4.0 · Glottolog bakh1245 · ISO 639-3 bqi
+  </p>
+  <p style="margin-top:10px">
+    <a href="index.html">→ بازگشت به صفحهٔ اصلی</a>
+  </p>
+</footer>
+
+<script>
+(function(){
+  const buttons = document.querySelectorAll('.tab-btn');
+  const contents = document.querySelectorAll('.tab-content');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    contents.forEach(c => c.classList.toggle('active', c.id === tabId));
+    // ذخیره در hash برای لینک مستقیم
+    if (history.replaceState) {
+      history.replaceState(null, '', '#' + tabId);
+    } else {
+      location.hash = tabId;
+    }
+  }
+
+  buttons.forEach(b => {
+    b.addEventListener('click', () => activate(b.dataset.tab));
+  });
+
+  // پشتیبانی از ?tab=... در URL
+  const params = new URLSearchParams(location.search);
+  const tabParam = params.get('tab');
+
+  // اولویت: ?tab= بعد #hash
+  if (tabParam && document.getElementById(tabParam)) {
+    activate(tabParam);
+  } else if (location.hash && document.getElementById(location.hash.slice(1))) {
+    activate(location.hash.slice(1));
+  }
+  // در غیر این صورت، اولین تب فعال (پیش‌فرض: ug-fa)
+
+  // گوش دادن به تغییرات hash (برای لینک‌های مستقیم)
+  window.addEventListener('hashchange', () => {
+    const id = location.hash.slice(1);
+    if (id && document.getElementById(id)) {
+      activate(id);
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
