@@ -1,1 +1,18 @@
 
+{
+  "schema": "pragmatics-tags/v1",
+  "entries": [
+    {
+      "entry_id": "entry-1042",
+      "form": "خدا پشتت را بشکند",
+      "speech_act": ["curse", "warning", "solidarity"],
+      "common_ground": {
+        "core": "نفرین نشانهٔ صراحت و صمیمیت است",
+        "emergent": "کاربرد در تعارض خانوادگی امروز"
+      },
+      "politeness": { "strategy": "on-record", "face": "positive+negative" },
+      "register": "colloquial",
+      "source": { "speaker_id": "S07", "region": "چهارلنگ", "consent": true }
+    }
+  ]
+}
