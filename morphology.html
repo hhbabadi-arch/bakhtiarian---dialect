@@ -1,1 +1,873 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحلیل صرفی (مرفولوژی) | فرهنگ جامع گویش بختیاری</title>
+<meta name="description" content="تحلیل علمی پیکرهٔ گویش بختیاری از منظر صرف: چارچوب‌های نظری، نگاشت پیکره، فرضیه‌ها، و اسکیمای پیشنهادی.">
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+    --warn:#8a5a00; --warn-bg:#fff6e0;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:Tahoma,"Segoe UI","Iranian Sans",sans-serif;
+    line-height:1.9; margin:0; padding:0; background:var(--sand); color:var(--ink);
+    font-size:17px;
+  }
+
+  .navbar{
+    position:sticky; top:0; background:rgba(30,61,38,.96);
+    backdrop-filter:blur(8px); z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,.2); padding:10px 20px;
+  }
+  .nav-container{
+    max-width:1050px; margin:0 auto;
+    display:flex; justify-content:space-between; align-items:center;
+    flex-wrap:wrap; gap:10px;
+  }
+  .nav-brand{color:#fff; text-decoration:none; font-weight:bold; font-size:1.05em}
+  .nav-links{display:flex; gap:14px; flex-wrap:wrap}
+  .nav-links a{color:#e8f0e4; text-decoration:none; font-size:.9em}
+  .nav-links a:hover{color:#fff; text-decoration:underline}
+
+  header.top{
+    background:linear-gradient(135deg,var(--green-dark),var(--green));
+    color:#fff; padding:42px 20px 32px; text-align:center;
+  }
+  header.top h1{margin:0 0 8px; font-size:1.7em}
+  header.top .en{font-style:italic; opacity:.92; margin:0 0 6px; font-size:.96em}
+  header.top .sub{opacity:.9; font-size:.88em; margin:0}
+
+  main{max-width:1050px; margin:0 auto; padding:28px 20px 60px}
+
+  .back-link{
+    display:inline-block; margin-bottom:16px;
+    color:var(--green); text-decoration:none; font-weight:600;
+  }
+  .back-link:hover{text-decoration:underline}
+
+  .lead{
+    background:#fff; border:1px solid var(--line); border-radius:12px;
+    padding:16px 22px; margin:0 0 22px;
+    font-size:.96em; color:var(--muted);
+    text-align:center;
+  }
+
+  .toc{
+    background:#fff; border:1px solid var(--line); border-radius:12px;
+    padding:16px 24px; margin:20px 0 30px;
+  }
+  .toc strong{color:var(--green-dark); font-size:1.05em}
+  .toc ol{margin:8px 0 0; padding-inline-start:1.4em}
+  .toc li{margin:4px 0}
+  .toc a{color:var(--green); text-decoration:none}
+  .toc a:hover{text-decoration:underline}
+
+  section{margin-bottom:32px}
+  section > h2{
+    color:var(--green-dark); border-bottom:2px solid var(--green);
+    padding-bottom:6px; margin:24px 0 14px; font-size:1.3em;
+  }
+  h3{color:var(--green); margin-top:20px; font-size:1.05em}
+  p{margin:.8em 0; text-align:justify}
+  ul,ol{padding-inline-start:1.4em}
+  li{margin:.35em 0}
+
+  table{
+    width:100%; border-collapse:collapse; margin:14px 0;
+    background:#fff; font-size:.93em;
+  }
+  th,td{
+    border:1px solid var(--line); padding:9px 12px;
+    text-align:right; vertical-align:top;
+  }
+  th{
+    background:var(--green-light); color:var(--green-dark);
+    font-weight:700;
+  }
+
+  blockquote{
+    margin:14px 0; padding:12px 16px;
+    background:var(--green-light); border-right:4px solid var(--green);
+    border-radius:0 8px 8px 0;
+  }
+
+  code{
+    background:#f1f4f2; border:1px solid var(--line); border-radius:6px;
+    padding:1px 6px; font-size:.9em; direction:ltr; unicode-bidi:embed;
+    font-family:ui-monospace,Consolas,monospace;
+  }
+  pre{
+    background:#0f1a14; color:#d8f0e2;
+    border-radius:10px; padding:14px 16px;
+    overflow-x:auto; direction:ltr; text-align:left;
+    font-size:.85em; line-height:1.7;
+    font-family:ui-monospace,Consolas,monospace;
+  }
+
+  .note{
+    background:var(--warn-bg); border:1px solid #f0dcae; color:#5c4200;
+    border-radius:10px; padding:14px 18px; margin:14px 0; font-size:.93em;
+  }
+
+  .cite{
+    background:#f3f7f4; border:1px dashed #b9d3c2;
+    border-radius:10px; padding:14px 18px; font-size:.9em;
+  }
+
+  .refs{font-size:.92em}
+  .refs li{margin:.5em 0}
+
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:14px 0}
+  @media(max-width:720px){.grid{grid-template-columns:1fr}}
+  .card{
+    background:#fff; border:1px solid var(--line);
+    border-radius:10px; padding:16px 20px;
+  }
+  .card strong{color:var(--green-dark); display:block; margin-bottom:6px}
+
+  .paradigm{
+    background:#fff; border:1px solid var(--line); border-radius:10px;
+    padding:16px 20px; margin:16px 0;
+  }
+  .paradigm h4{
+    margin:0 0 8px; color:var(--green-dark);
+    font-size:1em; padding-bottom:6px; border-bottom:1px dashed var(--line);
+  }
+  .paradigm .form{
+    display:flex; justify-content:space-between;
+    padding:4px 0; font-size:.94em;
+    border-bottom:1px dotted #eee;
+  }
+  .paradigm .form:last-child{border-bottom:none}
+  .paradigm .form span:first-child{color:var(--muted)}
+  .paradigm .form span:last-child{
+    font-weight:600; color:var(--green-dark);
+    direction:ltr; text-align:left;
+  }
+
+  .flag{
+    display:inline-block; background:var(--warn-bg);
+    color:var(--warn); border:1px solid #f0dcae;
+    border-radius:4px; padding:1px 6px;
+    font-size:.8em; font-weight:700;
+  }
+
+  footer.end{
+    background:var(--green-dark); color:#e8f0e4;
+    text-align:center; padding:26px 20px; margin-top:48px;
+    font-size:.88em; line-height:1.9;
+  }
+  footer.end a{color:#b5d6b9}
+
+  @media(max-width:600px){
+    header.top h1{font-size:1.4em}
+    body{font-size:16px}
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">🌿 گویش بختیاری</a>
+    <div class="nav-links">
+      <a href="index.html">صفحهٔ اصلی</a>
+      <a href="language.html">مقالات چندزبانه</a>
+      <a href="analyses.html">تحلیل‌های علمی</a>
+      <a href="bard-gowri.html">بَردگوری</a>
+    </div>
+  </div>
+</nav>
+
+<header class="top">
+  <h1>🔬 تحلیل صرفی (مرفولوژی)</h1>
+  <p class="en">Morphological Analysis of the Bakhtiari Corpus</p>
+  <p class="sub">چارچوبی نظری و عملی برای مطالعهٔ صرف گویش بختیاری</p>
+</header>
+
+<main>
+
+  <a class="back-link" href="index.html">← بازگشت به صفحهٔ اصلی</a>
+
+  <div class="lead">
+    تحلیل پیکرهٔ «فرهنگ جامع گویش بختیاری» از منظر نظریه‌های معاصر صرف:
+    صرف ساخت‌گرا، صرف توزیعی، صرف الگو-بنیاد، و صرف طبیعی — همراه با
+    نگاشت پیکره، فرضیه‌های قابل آزمون، شکاف‌های داده‌ای، و اسکیمای پیشنهادی.
+  </div>
+
+  <div class="toc" aria-label="فهرست مطالب">
+    <strong>فهرست مطالب</strong>
+    <ol>
+      <li><a href="#abstract">چکیده</a></li>
+      <li><a href="#why">چرا صرف برای این پروژه حیاتی است؟</a></li>
+      <li><a href="#theory">چارچوب نظری: چهار رویکرد معاصر</a></li>
+      <li><a href="#mapping">نگاشت پیکره به مقولات صرفی</a></li>
+      <li><a href="#paradigm">نمونهٔ الگوی صرفی فعل «رفتن»</a></li>
+      <li><a href="#hypotheses">فرضیه‌های قابل آزمون</a></li>
+      <li><a href="#gaps">شکاف‌های داده‌ای</a></li>
+      <li><a href="#schema">اسکیمای پیشنهادی برای برچسب‌گذاری صرفی</a></li>
+      <li><a href="#findings">یافته‌های مقدماتی از پیکرهٔ فعلی</a></li>
+      <li><a href="#recommendations">پیشنهادهای عملی</a></li>
+      <li><a href="#conclusion">جمع‌بندی</a></li>
+      <li><a href="#refs">منابع</a></li>
+    </ol>
+  </div>
+
+  <!-- 1. چکیده -->
+  <section id="abstract">
+    <h2>۱. چکیده</h2>
+    <p>
+      پروژهٔ «فرهنگ جامع گویش بختیاری» با پیکره‌ای شامل <strong>۱٬۸۰۰+ مدخل واژگانی</strong>،
+      <strong>۳۳ فعل با ۱۶۲+ صورت صرفی</strong>، فولکلور و بیت‌ها، و داده‌های ۲۳ گویشور از
+      ۱۲ منطقه، از منظر صرفی هم یک <strong>آرشیو صورت‌ها</strong> و هم یک
+      <strong>آزمایشگاه ساخت‌واژه و صرف تصریفی</strong> است. این سند، چارچوبی تحلیلی برای
+      بازخوانی پیکره از دیدگاه نظریه‌های معاصر صرف ارائه می‌دهد و فرضیه‌های قابل آزمون،
+      شکاف‌های داده‌ای، و پیشنهادهای عملی را صورت‌بندی می‌کند.
+    </p>
+  </section>
+
+  <!-- 2. چرا صرف -->
+  <section id="why">
+    <h2>۲. چرا صرف برای این پروژه حیاتی است؟</h2>
+    <p>صرف، «پل» میان واژگان و نحو است. در یک گویش ایرانی مانند بختیاری، صرف سه نقش کلیدی دارد:</p>
+
+    <div class="grid">
+      <div class="card">
+        <strong>۱) هویت‌بخشی به گویش</strong>
+        <p>
+          بخش بزرگی از تفاوت‌های بختیاری با فارسی معیار در <strong>صرف</strong> است:
+          ستاک‌های فعلی، شناسه‌ها، ساخت ارگتیو، جایگاه پی‌بست‌ها.
+        </p>
+      </div>
+      <div class="card">
+        <strong>۲) شاهد تاریخی</strong>
+        <p>
+          صرف، محافظه‌کارتر از واژگان است؛ صورت‌های صرفی کهن‌تر را حفظ می‌کند و می‌تواند
+          به بازسازی مراحل تاریخی کمک کند.
+        </p>
+      </div>
+      <div class="card">
+        <strong>۳) شاهد نظری</strong>
+        <p>
+          تنوع صرفی میان هفت‌لنگ و چهارلنگ، داده‌ای برای آزمون فرضیه‌های
+          <strong>ریزپارامتری</strong> و <strong>صرف توزیعی</strong> فراهم می‌کند.
+        </p>
+      </div>
+      <div class="card">
+        <strong>وضعیت پیکره</strong>
+        <p>
+          پیکرهٔ فعلی هم <strong>دادهٔ غنی</strong> دارد (۳۳ فعل، ۱۶۲ صورت) و هم
+          <strong>شکاف‌های جدی</strong> (میانگین ~۵ صورت برای هر فعل، در حالی که یک فعل
+          بختیاری می‌تواند ۲۰–۳۰ صورت صرفی داشته باشد).
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. چارچوب نظری -->
+  <section id="theory">
+    <h2>۳. چارچوب نظری: چهار رویکرد معاصر</h2>
+
+    <h3>۳.۱ صرف ساخت‌گرا / الگو-بنیاد (Construction Morphology — Booij)</h3>
+    <p>
+      در این چارچوب، واژه‌ها <strong>ساخت‌های صرفی</strong> هستند که با
+      <strong>طرح‌واره‌های انتزاعی (schemas)</strong> تولید می‌شوند:
+    </p>
+    <ul>
+      <li>طرح‌وارهٔ <strong>ترکیب اسمی درون‌مرکز:</strong> <code>[N N]_N</code> → <code>بَرد+گور</code> = «گور سنگی»</li>
+      <li>طرح‌وارهٔ <strong>اشتقاق صفت‌ساز:</strong> <code>[N -i]_A/N</code> → <code>گور+ی</code> = «گوری/گبری»</li>
+    </ul>
+    <blockquote>
+      <strong>دلالت برای بختیاری:</strong> مدخل «بَردگوری» و ساخت‌های مشابه
+      (<code>دار دُو</code>، <code>کمچه کولی</code>، <code>کاسه کورینه</code>) نمونه‌های عالی
+      برای آزمون <strong>بهره‌وری (productivity)</strong> طرح‌واره‌های ترکیبی در بختیاری هستند.
+    </blockquote>
+
+    <h3>۳.۲ صرف توزیعی (Distributed Morphology — Halle &amp; Marantz)</h3>
+    <p>در DM، صرف تصریفی به سه مؤلفه تجزیه می‌شود:</p>
+    <ol>
+      <li><strong>ساختار نحوی انتزاعی</strong> (با گره‌های صرفی مثل T، Agr، v)</li>
+      <li><strong>عملیات واژه‌سازی (Vocabulary Insertion)</strong> که صورت‌های آوایی را به گره‌ها نگاشت می‌کند</li>
+      <li><strong>بازآرایی صرفی (Morphological Merger)</strong> که جایگاه پی‌بست‌ها را تعیین می‌کند</li>
+    </ol>
+    <blockquote>
+      <strong>دلالت برای بختیاری:</strong> صرف فعل بختیاری—با ستاک‌های حال/گذشته،
+      شناسه‌های شخص/شمار، و پیشوندهای TAM—می‌تواند به‌صورت
+      <strong>درج واژگانی در بافت‌های نحوی</strong> مدل شود. این مدل، هم‌گونه‌گی ستاک و
+      تقسیم کار شناسه/ستاک را به‌طور طبیعی توضیح می‌دهد.
+    </blockquote>
+
+    <h3>۳.۳ صرف الگو-بنیاد (Word-and-Paradigm — Blevins)</h3>
+    <p>
+      در WP، <strong>واژهٔ کامل</strong> واحد تحلیل است و صورت‌های صرفی از طریق
+      <strong>تطبیق با الگوی صرفی (paradigm)</strong> استنتاج می‌شوند. مثلاً
+      «اگر ستاک گذشته را داری، این ۱۲ صورت را بساز».
+    </p>
+    <blockquote>
+      <strong>دلالت برای بختیاری:</strong> پیکرهٔ ۳۳ فعل با ۱۶۲ صورت—اگر به‌صورت
+      <strong>جدول‌های صرفی کامل</strong> بازسازی شود—می‌تواند مبنای استخراج
+      <strong>الگوهای صرفی (paradigm templates)</strong> برای بختیاری باشد. مثلاً
+      «الگوی فعل سالم»، «الگوی فعل بی‌قاعده (مثل بودن/رفتن/دیدن)».
+    </blockquote>
+
+    <h3>۳.۴ صرف طبیعی (Natural Morphology — Dressler, Mayerthaler)</h3>
+    <p>
+      در NM، صورت‌های صرفی بر اساس <strong>معیارهای طبیعی‌بودن</strong> (شفافیت،
+      نشان‌داری، یکنواختی) ارزیابی می‌شوند. مثلاً «صورتی که با قاعده‌مندی بیشتر و
+      نشان‌داری کمتر ساخته شود، طبیعی‌تر است».
+    </p>
+    <blockquote>
+      <strong>دلالت برای بختیاری:</strong> مقایسهٔ صورت‌های صرفی هفت‌لنگ و چهارلنگ از منظر
+      «کدام گونه صورت‌های طبیعی‌تر تولید می‌کند؟»—یک پرسش تجربی جذاب.
+    </blockquote>
+  </section>
+
+  <!-- 4. نگاشت پیکره -->
+  <section id="mapping">
+    <h2>۴. نگاشت پیکره به مقولات صرفی</h2>
+
+    <h3>۴.۱ صرف اسمی (Nominal Morphology)</h3>
+    <table>
+      <thead>
+        <tr><th>مقوله</th><th>داده‌های پیکره</th><th>وضعیت</th><th>شکاف</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>جمع</td>
+          <td>پراکنده (مثل <code>دالویل</code> «پیرزن‌ها»، <code>گله</code>)</td>
+          <td>🟡 نیازمند نظام‌مندسازی</td>
+          <td>شناسه‌های جمع (<code>-ل</code>؟ <code>-ون</code>؟ <code>-ها</code>؟) کدگذاری نشده</td>
+        </tr>
+        <tr>
+          <td>معرفه/نکره</td>
+          <td><code>ی</code> نکره در <code>پیا</code> («مردی») و مشابه</td>
+          <td>🟡 جزئی</td>
+          <td>نشانگرهای نکره/معرفه باید فهرست شود</td>
+        </tr>
+        <tr>
+          <td>اضافه (ezafe)</td>
+          <td>ساخت‌های <code>مالِ</code>، <code>دَسِ</code>، <code>کُتِلِ</code></td>
+          <td>🟡 غیرنظام‌مند</td>
+          <td>صورت‌های اضافه (پس از صامت/مصوت) ثبت نشده</td>
+        </tr>
+        <tr>
+          <td>جنسیت</td>
+          <td><strong>غایب</strong> (بختیاری جنسیت ندارد)</td>
+          <td>✅ تأییدشده</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>حالت (case)</td>
+          <td>در ساخت ارگتیو گذشته (اگر وجود داشته باشد)</td>
+          <td>🔴 آزمون‌نشده</td>
+          <td>داده‌های کنترل‌شده لازم است</td>
+        </tr>
+        <tr>
+          <td>مصغر</td>
+          <td><code>کمچه کولی</code>، <code>گلر</code> (ماهی کوچک) — واژگانی نه صرفی</td>
+          <td>🟡 عمدتاً واژگانی</td>
+          <td>پسوند مصغر (<code>-ک</code>؟ <code>-و</code>؟) بررسی شود</td>
+        </tr>
+        <tr>
+          <td>ملکی / تخصیص</td>
+          <td><code>مالِ</code>، <code>خو</code> («خود»)، ضمایر ملکی</td>
+          <td>🟡 جزئی</td>
+          <td>ضمایر پی‌بستی (<code>-م</code>، <code>-ت</code>، <code>-ش</code>) نظام‌مند ثبت شود</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>۴.۲ صرف فعلی (Verbal Morphology)</h3>
+    <p>این <strong>غنی‌ترین بخش</strong> پیکره است (۳۳ فعل، ۱۶۲ صورت = میانگین ۴.۹ صورت/فعل).</p>
+    <table>
+      <thead>
+        <tr><th>سازوکار</th><th>نمونه (احتمالی)</th><th>وضعیت</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>ستاک حال / گذشته</td><td><code>رَهدن / رَفتن</code>، <code>اویدن / اومدن</code>، <code>گدن / گُفتن</code></td><td>🟡 جزئی</td></tr>
+        <tr><td>شناسه‌های شخص/شمار</td><td><code>-م</code>، <code>-ی</code>، <code>-ه</code>، <code>-یم</code>، <code>-ید</code>، <code>-ن</code></td><td>🟡 پراکنده</td></tr>
+        <tr><td>پیشوند نفی</td><td><code>نِـ</code> / <code>نَـ</code></td><td>🟡 جزئی</td></tr>
+        <tr><td>پیشوند التزامی</td><td><code>بِـ</code> در <code>بِشکَنَد</code>، <code>بِزَنُم</code></td><td>🟡 محتمل</td></tr>
+        <tr><td>پیشوند استمراری</td><td><code>اِیـ</code> در <code>اِیبُو</code>، <code>اِیبُوه</code></td><td>🟡 نیازمند تأیید</td></tr>
+        <tr><td>جهت مجهول</td><td>—</td><td>🔴 نامعلوم</td></tr>
+        <tr><td>مصدرساز</td><td><code>-ن</code> (<code>رهدن</code>، <code>گدن</code>، <code>خردن</code>)</td><td>✅ واضح</td></tr>
+        <tr><td>صفت مفعولی</td><td><code>-ه</code> (<code>کرده</code>، <code>رفته</code>)</td><td>🟡 نیازمند بررسی</td></tr>
+        <tr><td>وجه امری</td><td><code>بُرو</code>، <code>بیا</code></td><td>🟡 جزئی</td></tr>
+      </tbody>
+    </table>
+
+    <h3>۴.۳ صرف اشتقاقی (Derivational Morphology)</h3>
+
+    <p><strong>ساخت‌های ترکیبی — غنی:</strong></p>
+    <table>
+      <thead>
+        <tr><th>ساخت</th><th>تحلیل</th><th>نوع</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>بَردگوری</code></td><td><code>بَرد (N) + گور (N) + -ی (اشتقاقی)</code></td><td>درون‌مرکز</td></tr>
+        <tr><td><code>کمچه کولی</code></td><td><code>کمچه (N) + کولی (N)</code></td><td>وابسته-هسته</td></tr>
+        <tr><td><code>کاسه کورینه</code></td><td><code>کاسه (N) + کورینه (N)</code></td><td>درون‌مرکز</td></tr>
+        <tr><td><code>بید بی کس</code></td><td><code>بید (N) + بی (پیشوند) + کس (N)</code></td><td>ترکیب + سلب</td></tr>
+        <tr><td><code>اشگفت مش دوتعلی</code></td><td><code>اشگفت (N) + مش (اسم/لقب) + دوتعلی (اسم خاص)</code></td><td>اسم‌خاص مرکب</td></tr>
+        <tr><td><code>دار دُو</code></td><td><code>دار (N) + دُو (N)</code></td><td>درون‌مرکز</td></tr>
+        <tr><td><code>دست تمنا</code></td><td><code>دست (N) + تمنا (N)</code></td><td>ترکیب اضافی‌وار</td></tr>
+      </tbody>
+    </table>
+
+    <p><strong>پسوندهای اشتقاقی قابل ردیابی:</strong></p>
+    <table>
+      <thead>
+        <tr><th>پسوند</th><th>کارکرد</th><th>نمونه</th><th>وضعیت</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>-ی</code></td><td>صفت‌ساز / اسم‌ساز</td><td><code>گوری</code>، <code>بَردگوری</code></td><td>🟡 محتمل</td></tr>
+        <tr><td><code>-ار</code></td><td>اسم‌ساز (فاعلی)</td><td>(نیازمند داده)</td><td>🔴</td></tr>
+        <tr><td><code>-ه</code></td><td>صفت مفعولی</td><td><code>نخونده</code></td><td>🟡</td></tr>
+        <tr><td><code>-ین</code></td><td>صفت‌ساز</td><td>(نیازمند داده)</td><td>🔴</td></tr>
+        <tr><td><code>-ک</code></td><td>مصغر</td><td>(نیازمند داده)</td><td>🔴</td></tr>
+      </tbody>
+    </table>
+
+    <p><strong>پیشوندهای قابل ردیابی:</strong></p>
+    <table>
+      <thead>
+        <tr><th>پیشوند</th><th>کارکرد</th><th>نمونه</th><th>وضعیت</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>بیـ</code></td><td>نفی/سلب</td><td><code>بید بی کس</code></td><td>🟡</td></tr>
+        <tr><td><code>نَـ / نِـ</code></td><td>نفی</td><td><code>نخونده</code></td><td>✅</td></tr>
+        <tr><td><code>اِیـ</code></td><td>استمراری</td><td><code>اِیبُو</code>، <code>اِیبُوه</code></td><td>🟡 محتمل</td></tr>
+        <tr><td><code>بِـ</code></td><td>التزامی</td><td><code>بِزَنُم</code>، <code>بِشکَنَد</code></td><td>🟡 محتمل</td></tr>
+      </tbody>
+    </table>
+
+    <h3>۴.۴ پی‌بست‌ها (Clitics) — حوزهٔ بحرانی</h3>
+    <p>
+      بختیاری، مانند بسیاری از زبان‌های ایرانی، <strong>پی‌بست‌های شخصی</strong>
+      (<code>-م</code>، <code>-ت</code>، <code>-ش</code>، <code>-مون</code>، <code>-تون</code>،
+      <code>-شون</code>) را در نقش‌های گوناگون به کار می‌برد:
+    </p>
+    <table>
+      <thead>
+        <tr><th>نقش</th><th>مثال فرضی</th><th>نیاز به تأیید</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>ملکی</td><td><code>حونه‌م</code> (خانه‌ام)، <code>دَسِت</code> (دستت)</td><td>🔴 داده‌های پیکره لازم است</td></tr>
+        <tr><td>مفعولی</td><td><code>دیدمِش</code> (او را دیدم)</td><td>🔴</td></tr>
+        <tr><td>متممی</td><td><code>گُفتُمِت</code> (به تو گفتم)</td><td>🔴</td></tr>
+        <tr><td>فاعلی در گذشتهٔ متعدی (ارگتیو)</td><td><code>مَن گُفتُم</code></td><td>🟡 در دست بررسی</td></tr>
+      </tbody>
+    </table>
+
+    <blockquote>
+      <strong>جایگاه پی‌بست (Clitic Placement):</strong> در بختیاری (مانند فارسی)، پی‌بست
+      می‌تواند به <strong>میزبان‌های مختلف</strong> بچسبد (فعل، اسم، حرف اضافه، قید).
+      در ساخت‌های ارگتیو گذشته، پی‌بست فاعلی به <strong>اولین سازهٔ جمله</strong> می‌چسبد
+      (Wackernagel-like). این <strong>پدیده‌ای ریزپارامتری</strong> است و داده‌های
+      کنترل‌شده لازم دارد.
+    </blockquote>
+  </section>
+
+  <!-- 5. نمونهٔ الگوی صرفی -->
+  <section id="paradigm">
+    <h2>۵. نمونهٔ الگوی صرفی فعل «رفتن»</h2>
+
+    <p>
+      جدول زیر <strong>الگوی ساختاری صرف فعل «رفتن»</strong> را نشان می‌دهد. همهٔ صورت‌ها
+      <span class="flag">فرضی</span> هستند و پیش از انتشار نهایی باید با داده‌های میدانی
+      از گویشوران تأیید شوند.
+    </p>
+
+    <div class="grid">
+      <div class="paradigm">
+        <h4>ماضی ساده (گذشتهٔ ساده)</h4>
+        <div class="form"><span>1sg</span><span>رَفتُم</span></div>
+        <div class="form"><span>2sg</span><span>رَفتی</span></div>
+        <div class="form"><span>3sg</span><span>رَفت</span></div>
+        <div class="form"><span>1pl</span><span>رَفتیم</span></div>
+        <div class="form"><span>2pl</span><span>رَفتید</span></div>
+        <div class="form"><span>3pl</span><span>رَفتن</span></div>
+      </div>
+
+      <div class="paradigm">
+        <h4>مضارع استمراری</h4>
+        <div class="form"><span>1sg</span><span>اِی‌رَم</span></div>
+        <div class="form"><span>2sg</span><span>اِی‌ری</span></div>
+        <div class="form"><span>3sg</span><span>اِی‌رِه</span></div>
+        <div class="form"><span>1pl</span><span>اِی‌ریم</span></div>
+        <div class="form"><span>2pl</span><span>اِی‌رید</span></div>
+        <div class="form"><span>3pl</span><span>اِی‌رِن</span></div>
+      </div>
+
+      <div class="paradigm">
+        <h4>التزامی (Subjunctive)</h4>
+        <div class="form"><span>1sg</span><span>بِرَم</span></div>
+        <div class="form"><span>2sg</span><span>بِری</span></div>
+        <div class="form"><span>3sg</span><span>بِرِه</span></div>
+        <div class="form"><span>1pl</span><span>بِریم</span></div>
+        <div class="form"><span>2pl</span><span>بِرید</span></div>
+        <div class="form"><span>3pl</span><span>بِرِن</span></div>
+      </div>
+
+      <div class="paradigm">
+        <h4>امری (Imperative)</h4>
+        <div class="form"><span>2sg</span><span>بُرو</span></div>
+        <div class="form"><span>2pl</span><span>بُرید</span></div>
+        <div class="form"><span>مصدر</span><span>رَهدن</span></div>
+        <div class="form"><span>ستاک حال</span><span>رَ</span></div>
+        <div class="form"><span>ستاک گذشته</span><span>رَفت</span></div>
+      </div>
+    </div>
+
+    <div class="note">
+      <strong>یادداشت:</strong> همهٔ صورت‌های جدول بالا <strong>فرضی</strong> هستند و صرفاً
+      ساختار صرفی را نشان می‌دهند. برای انتشار نهایی، باید با گویشوران (هفت‌لنگ و چهارلنگ)
+      راستی‌آزمایی شوند. تفاوت‌های احتمالی میان دو شاخه (مثل <code>اِی‌رَم</code> در برابر
+      <code>می‌رَم</code>) نیازمند ثبت جداگانه است.
+    </div>
+  </section>
+
+  <!-- 6. فرضیه‌ها -->
+  <section id="hypotheses">
+    <h2>۶. فرضیه‌های قابل آزمون</h2>
+
+    <h3>۶.۱ فرضیه‌های توصیفی</h3>
+    <table>
+      <thead>
+        <tr><th>#</th><th>فرضیه</th><th>آزمون</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>H1</td><td>بختیاری <strong>الگوهای صرفی منظمی</strong> برای افعال سالم دارد (مثل فارسی)</td><td>استخراج جدول صرفی ۱۰ فعل سالم و مقایسه</td></tr>
+        <tr><td>H2</td><td><strong>ستاک‌های فعلی</strong> بختیاری با فارسی تفاوت‌های نظام‌مند دارند (مثل <code>رَهدن</code> / <code>رفتن</code>)</td><td>تهیهٔ فهرست تطبیقی ستاک‌ها</td></tr>
+        <tr><td>H3</td><td><strong>ساخت ارگتیو شکافته</strong> در گذشتهٔ متعدی وجود دارد</td><td>جفت‌های کمینه: <code>مَن گُفتُم</code> vs <code>مَن رَفتُم</code></td></tr>
+        <tr><td>H4</td><td><strong>پی‌بست‌های شخصی</strong> هم در نقش ملکی و هم مفعولی به کار می‌روند</td><td>فهرست نظام‌مند کاربردها</td></tr>
+        <tr><td>H5</td><td><strong>ترکیب‌های اسم+فعل سبک</strong> بهره‌ورند (مثل <code>گَپ زدن</code>)</td><td>فهرست ترکیب‌ها و بسامد</td></tr>
+      </tbody>
+    </table>
+
+    <h3>۶.۲ فرضیه‌های تطبیقی</h3>
+    <table>
+      <thead>
+        <tr><th>#</th><th>فرضیه</th><th>آزمون</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>H6</td><td>ستاک‌های فعلی بختیاری <strong>بازمانده‌های ایرانی میانه</strong> را حفظ کرده‌اند</td><td>مقایسه با فارسی میانه / پهلوی</td></tr>
+        <tr><td>H7</td><td><strong>هفت‌لنگ و چهارلنگ</strong> در برخی صورت‌های صرفی تفاوت دارند (مثل <code>اِیـ</code> در برابر <code>می‌ـ</code>)</td><td>مقایسهٔ جدولی دو گونه</td></tr>
+        <tr><td>H8</td><td><strong>صورت‌های امری</strong> در بختیاری محافظه‌کارترند</td><td>مقایسه با فارسی و لری</td></tr>
+      </tbody>
+    </table>
+
+    <h3>۶.۳ فرضیه‌های نظری</h3>
+    <table>
+      <thead>
+        <tr><th>#</th><th>فرضیه</th><th>آزمون</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>H9</td><td>صرف فعل بختیاری <strong>مدل توزیعی (DM)</strong> را بهتر از مدل الگو-بنیاد توضیح می‌دهد</td><td>تحلیل ۵ فعل نمونه با هر دو مدل</td></tr>
+        <tr><td>H10</td><td><strong>ترکیب‌های اسمی</strong> بختیاری <strong>طرح‌واره‌های بهره‌ور</strong> دارند</td><td>استخراج ۲۰ ترکیب و آزمون بهره‌وری</td></tr>
+        <tr><td>H11</td><td><strong>واژه‌سازی صرفی</strong> در بختیاری <strong>شفافیت (transparency)</strong> بالایی دارد</td><td>محاسبهٔ شفافیت برای ۳۰ واژه</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 7. شکاف‌های داده‌ای -->
+  <section id="gaps">
+    <h2>۷. شکاف‌های داده‌ای — اولویت‌بندی</h2>
+
+    <table>
+      <thead>
+        <tr><th>#</th><th>شکاف</th><th>اهمیت</th><th>اقدام پیشنهادی</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>۱</td>
+          <td><strong>جدول‌های صرفی کامل افعال</strong> (میانگین ۴.۹ صورت/فعل کافی نیست)</td>
+          <td>🔴 بحرانی</td>
+          <td>حداقل ۳۰ صورت برای ۱۰ فعل پرکاربرد (بودن، رفتن، آمدن، دیدن، گفتن، خوردن، دادن، کردن، گرفتن، زدن)</td>
+        </tr>
+        <tr>
+          <td>۲</td>
+          <td><strong>ستاک‌های فعلی نظام‌مند</strong> (فهرست تطبیقی حال/گذشته)</td>
+          <td>🔴 بحرانی</td>
+          <td>جدول ۳ ستونی: مصدر، ستاک حال، ستاک گذشته، ستاک امری</td>
+        </tr>
+        <tr>
+          <td>۳</td>
+          <td><strong>پی‌بست‌های شخصی</strong> در نقش‌های گوناگون</td>
+          <td>🔴 بحرانی</td>
+          <td>فهرست کاربردها با مثال از پیکره</td>
+        </tr>
+        <tr>
+          <td>۴</td>
+          <td><strong>نشانگرهای جمع</strong> (فهرست صورت‌ها)</td>
+          <td>🟡 مهم</td>
+          <td>جستجوی نظام‌مند در پیکره و استخراج</td>
+        </tr>
+        <tr>
+          <td>۵</td>
+          <td><strong>ساخت ارگتیو گذشته</strong></td>
+          <td>🟡 مهم</td>
+          <td>جفت‌های کمینه از گویشوران</td>
+        </tr>
+        <tr>
+          <td>۶</td>
+          <td><strong>پسوندهای اشتقاقی</strong> (فهرست کامل با بسامد)</td>
+          <td>🟡 مهم</td>
+          <td>استخراج از ۱٬۸۰۰ مدخل</td>
+        </tr>
+        <tr>
+          <td>۷</td>
+          <td><strong>نشانگرهای نکره/معرفه</strong></td>
+          <td>🟡 مهم</td>
+          <td>جستجوی نظام‌مند</td>
+        </tr>
+        <tr>
+          <td>۸</td>
+          <td><strong>صورت‌های اضافه (ezafe)</strong> پس از صامت/مصوت</td>
+          <td>🟡 مهم</td>
+          <td>کدگذاری در پیکره</td>
+        </tr>
+        <tr>
+          <td>۹</td>
+          <td><strong>صورت‌های امری</strong> (فهرست کامل)</td>
+          <td>🟡 مهم</td>
+          <td>استخراج از پیکره</td>
+        </tr>
+        <tr>
+          <td>۱۰</td>
+          <td><strong>مقایسهٔ نظام‌مند هفت‌لنگ/چهارلنگ</strong></td>
+          <td>🟢 مفید</td>
+          <td>جدول تطبیقی ۵ فعل</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 8. اسکیما -->
+  <section id="schema">
+    <h2>۸. اسکیمای پیشنهادی برای برچسب‌گذاری صرفی</h2>
+
+    <p>
+      برای اتصال لایهٔ صرفی به API و امکان جستجوی صرف‌محور:
+    </p>
+
+<pre>{
+  "entry_id": "verb-raftan-001",
+  "lexeme": "رَهدن",
+  "gloss": "رفتن",
+  "stems": {
+    "present": "رَ",
+    "past": "رَفت",
+    "imperative": "رَ",
+    "infinitive": "رَهدن"
+  },
+  "paradigm": {
+    "present": {
+      "1sg": "اِی‌رَم", "2sg": "اِی‌ری", "3sg": "اِی‌رِه",
+      "1pl": "اِی‌ریم", "2pl": "اِی‌رید", "3pl": "اِی‌رِن"
+    },
+    "past": {
+      "1sg": "رَفتُم", "2sg": "رَفتی", "3sg": "رَفت",
+      "1pl": "رَفتیم", "2pl": "رَفتید", "3pl": "رَفتن"
+    },
+    "subjunctive": {
+      "1sg": "بِرَم", "2sg": "بِری", "3sg": "بِرِه",
+      "1pl": "بِریم", "2pl": "بِرید", "3pl": "بِرِن"
+    },
+    "imperative": { "2sg": "بُرو", "2pl": "بُرید" }
+  },
+  "morph_features": {
+    "stem_type": "irregular",
+    "agreement_marker": "suffix",
+    "negation_prefix": "نَـ",
+    "tam_prefix": "اِیـ / بِـ",
+    "split_ergativity": false
+  },
+  "regional_variants": {
+    "haft_lang": "اِی‌رَم",
+    "chahar_lang": "می‌رَم"
+  },
+  "source": { "speaker_id": "S03", "region": "چهارلنگ", "consent": true }
+}</pre>
+
+    <p><strong>مزایای این اسکیما:</strong></p>
+    <ul>
+      <li>پشتیبانی از <strong>جستجوی صرف‌محور</strong> (<code>?stem_type=irregular</code>، <code>?split_ergativity=true</code>)</li>
+      <li>امکان مقایسهٔ <strong>هفت‌لنگ/چهارلنگ</strong> به‌صورت داده‌ای</li>
+      <li>اتصال به لایهٔ UG (<code>ug_phenomenon: ["pro-drop", "agreement"]</code>)</li>
+      <li>اتصال به لایهٔ پراگماتیک (کاربرد صرفی در کنش گفتاری)</li>
+    </ul>
+  </section>
+
+  <!-- 9. یافته‌ها -->
+  <section id="findings">
+    <h2>۹. یافته‌های مقدماتی از پیکرهٔ فعلی</h2>
+
+    <h3>۹.۱ مصدرسازی با <code>-ن</code></h3>
+    <ul>
+      <li><code>رهدن</code>، <code>گدن</code>، <code>خردن</code>، <code>پُختِن</code>، <code>شُستِن</code>، <code>خُسیدِن</code></li>
+      <li>این پسوند <strong>تقریباً هم‌ارز فارسی <code>-ن</code></strong> است، اما ستاک‌های متفاوتی دارد.</li>
+    </ul>
+
+    <h3>۹.۲ ستاک‌های فعلی متمایز</h3>
+    <table>
+      <thead>
+        <tr><th>مصدر</th><th>ستاک حال</th><th>ستاک گذشته</th><th>مقایسه با فارسی</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>رَهدن</code></td><td><code>رَ</code></td><td><code>رَفت</code></td><td>مصدر متفاوت</td></tr>
+        <tr><td><code>اویدن</code></td><td><code>آ</code></td><td><code>اومد</code></td><td>ستاک متفاوت</td></tr>
+        <tr><td><code>گدن</code></td><td><code>گـ</code></td><td><code>گُفت</code></td><td>مصدر متفاوت</td></tr>
+        <tr><td><code>دیثَن</code></td><td><code>بین</code></td><td><code>دید</code></td><td>مصدر متفاوت</td></tr>
+        <tr><td><code>خُسیدِن</code></td><td>—</td><td>—</td><td>مصدر متفاوت</td></tr>
+      </tbody>
+    </table>
+    <p>
+      این الگو نشان می‌دهد که <strong>ستاک‌های فعلی بختیاری</strong> در برخی موارد با فارسی
+      تفاوت دارند (<code>دیثَن</code> در برابر <code>دیدن</code>، <code>گدن</code> در برابر
+      <code>گفتن</code>، <code>خُسیدِن</code> در برابر <code>خوابیدن</code>).
+    </p>
+
+    <h3>۹.۳ شناسه‌های شخص/شمار (فرضی)</h3>
+    <ul>
+      <li><code>-م</code> (1sg)، <code>-ی</code> (2sg)، <code>-ه</code> / <code>∅</code> (3sg)، <code>-یم</code> (1pl)، <code>-ید</code> (2pl)، <code>-ن</code> (3pl)</li>
+      <li>این نظام <strong>شبیه فارسی</strong> است، اما ممکن است در جزئیات (مثل ۳sg) تفاوت‌هایی وجود داشته باشد.</li>
+    </ul>
+
+    <h3>۹.۴ پیشوندهای TAM</h3>
+    <ul>
+      <li><code>اِیـ</code> (استمراری) در <code>اِیبُو</code> («می‌شود»)، <code>اِیبُوه</code></li>
+      <li><code>بِـ</code> (التزامی) در <code>بِشکَنَد</code> («بشکند»)</li>
+    </ul>
+
+    <h3>۹.۵ ساخت‌های ترکیبی و اشتقاقی</h3>
+    <p><strong>ترکیب‌های درون‌مرکز (endocentric):</strong></p>
+    <ul>
+      <li><code>بَرد+گور+ی</code> = گور سنگی → الگوی <code>N+N+-i</code></li>
+      <li><code>دار+دُو</code> = جنگل → الگوی <code>N+N</code></li>
+      <li><code>کمچه+کولی</code> = بچه قورباغه → الگوی <code>N+N</code></li>
+    </ul>
+    <p><strong>ترکیب‌های اضافی‌وار:</strong></p>
+    <ul>
+      <li><code>دست+تمنا</code> = احوال‌پرسی</li>
+      <li><code>کاسه+کورینه</code> = سر و صدای بی‌نتیجه</li>
+      <li><code>بید+بی+کس</code> = درخت بید کهن</li>
+    </ul>
+
+    <h3>۹.۶ پی‌بست‌ها (نیازمند نظام‌مندسازی)</h3>
+    <p>
+      پیکره هنوز <strong>پی‌بست‌های شخصی را به‌صورت نظام‌مند کدگذاری نکرده</strong>، اما
+      نمونه‌های موجود (<code>مالِ</code>، <code>دَسِ</code>) نشان می‌دهد که این حوزه
+      <strong>حضور پررنگی</strong> در بختیاری دارد.
+    </p>
+  </section>
+
+  <!-- 10. پیشنهادها -->
+  <section id="recommendations">
+    <h2>۱۰. پیشنهادهای عملی برای پیکره</h2>
+
+    <h3>۱۰.۱ کدگذاری صرفی نظام‌مند</h3>
+    <ol>
+      <li><strong>افزودن لایهٔ <code>morph</code> به مدخل‌ها:</strong> هر مدخل با <code>pos</code>، <code>stem_type</code>، <code>inflectional_class</code> برچسب‌گذاری شود.</li>
+      <li><strong>تکمیل جدول‌های صرفی:</strong> حداقل ۱۰ فعل پرکاربرد با ۳۰ صورت کامل.</li>
+      <li><strong>فهرست ستاک‌های تطبیقی:</strong> جدول ۳ ستونی (مصدر، ستاک حال، ستاک گذشته) برای ۳۳ فعل موجود.</li>
+    </ol>
+
+    <h3>۱۰.۲ آزمون‌های تجربی</h3>
+    <ol>
+      <li><strong>آزمون قضاوت صرفی:</strong> ۲۰ صورت صرفی ساخته‌شده به گویشوران عرضه شود تا درستی‌شان تأیید شود.</li>
+      <li><strong>آزمون جفت‌های کمینه:</strong> برای ارگتیو، پی‌بست، و شناسه‌ها.</li>
+      <li><strong>آزمون بهره‌وری ترکیب:</strong> ۱۰ ترکیب ساخته‌شده (مثل <code>سنگ+سنگ</code>، <code>درخت+دار</code>) به گویشوران عرضه شود.</li>
+    </ol>
+
+    <h3>۱۰.۳ تحلیل تطبیقی</h3>
+    <ol>
+      <li><strong>مقایسهٔ هفت‌لنگ/چهارلنگ</strong> در ۵ فعل کلیدی (رفتن، آمدن، بودن، خوردن، گفتن).</li>
+      <li><strong>مقایسه با فارسی معیار</strong> (ستاک‌ها، شناسه‌ها، پیشوندها).</li>
+      <li><strong>مقایسه با لری</strong> (برای تفکیک نوآوری از حفظ).</li>
+    </ol>
+
+    <h3>۱۰.۴ انتشار و اتصال به API</h3>
+    <ol>
+      <li><strong>جدول‌های صرفی JSON</strong> در <code>data/morphology.json</code>.</li>
+      <li><strong>API:</strong> <code>GET /api/verbs/{id}/paradigm</code> و <code>GET /api/verbs?stem_type=irregular</code>.</li>
+      <li><strong>اتصال به analyses.html:</strong> افزودن کارت «تحلیل صرفی» به فهرست تحلیل‌ها.</li>
+    </ol>
+  </section>
+
+  <!-- 11. جمع‌بندی -->
+  <section id="conclusion">
+    <h2>۱۱. جمع‌بندی</h2>
+
+    <p>پروژهٔ بختیاری از منظر صرف، <strong>دو چهره</strong> دارد:</p>
+
+    <p><strong>نقاط قوت:</strong></p>
+    <ul>
+      <li>پیکرهٔ ۳۳ فعل با ۱۶۲+ صورت، <strong>هستهٔ اولیهٔ صرف فعلی</strong> را فراهم کرده است.</li>
+      <li>۱٬۸۰۰+ مدخل واژگانی، <strong>ساخت‌های ترکیبی و اشتقاقی</strong> را به‌وفور نمایندگی می‌کنند (<code>بَردگوری</code>، <code>کمچه کولی</code>، <code>کاسه کورینه</code>، <code>دست تمنا</code>).</li>
+      <li>تنوع هفت‌لنگ/چهارلنگ، <strong>دادهٔ تطبیقی</strong> برای مطالعهٔ ریزپارامتری فراهم می‌کند.</li>
+    </ul>
+
+    <p><strong>شکاف‌های بحرانی:</strong></p>
+    <ul>
+      <li><strong>میانگین ۴.۹ صورت/فعل</strong> برای استخراج الگوهای کامل صرفی کافی نیست؛ نیاز به ۳۰ صورت برای ۱۰ فعل پرکاربرد.</li>
+      <li><strong>ستاک‌های فعلی</strong> به‌صورت تطبیقی فهرست نشده‌اند.</li>
+      <li><strong>پی‌بست‌های شخصی</strong> (حوزهٔ بحرانی بختیاری) نظام‌مند کدگذاری نشده‌اند.</li>
+      <li><strong>ساخت ارگتیو</strong> (اگر وجود داشته باشد) نیازمند داده‌های کنترل‌شده است.</li>
+    </ul>
+
+    <p><strong>افق نظری:</strong></p>
+    <ul>
+      <li>صرف بختیاری می‌تواند <strong>میدان آزمون</strong> برای چهار رویکرد معاصر باشد: صرف ساخت‌گرا (برای ترکیب)، صرف توزیعی (برای تصریف)، صرف الگو-بنیاد (برای جدول‌های صرفی)، و صرف طبیعی (برای مقایسهٔ گونه‌ها).</li>
+      <li>با <strong>کدگذاری صرفی نظام‌مند</strong>، پروژه از یک «فرهنگ واژگانی» به یک <strong>«پایگاه دادهٔ صرفی»</strong> ارتقا می‌یابد که هم برای پژوهشگران زبان‌های ایرانی، هم برای نظریه‌پردازان صرف، ارزش استنادی دارد.</li>
+    </ul>
+
+    <p>
+      <strong>گام بعدی پیشنهادی:</strong> ساخت <strong>جدول صرفی ۱۰ فعل پرکاربرد</strong> با
+      ۳۰ صورت (در قالب <code>data/morphology.json</code>) و افزودن لینک این صفحه به
+      <code>analyses.html</code> و <code>index.html</code>.
+    </p>
+  </section>
+
+  <!-- 12. منابع -->
+  <section id="refs">
+    <h2>۱۲. منابع</h2>
+    <ol class="refs" dir="ltr" style="text-align:left">
+      <li>Blevins, J. P. (2006). Word-based morphology. <em>Journal of Linguistics</em>, 42(3), 531–573.</li>
+      <li>Booij, G. (2010). <em>Construction Morphology</em>. Oxford: OUP.</li>
+      <li>Chomsky, N. (1995). <em>The Minimalist Program</em>. Cambridge, MA: MIT Press.</li>
+      <li>Dressler, W. U. (1985). On the predictiveness of Natural Morphology. <em>Journal of Linguistics</em>, 21(2), 321–337.</li>
+      <li>Halle, M., &amp; Marantz, A. (1993). Distributed Morphology and the pieces of inflection. In <em>The View from Building 20</em> (pp. 111–176).</li>
+      <li>Mayerthaler, W. (1981). <em>Morphological Naturalness</em>. Ann Arbor: Karoma.</li>
+      <li>Stump, G. T. (2001). <em>Inflectional Morphology: A Theory of Paradigm Structure</em>. Cambridge: CUP.</li>
+      <li>Spencer, A. (1991). <em>Morphological Theory</em>. Oxford: Blackwell.</li>
+      <li>Zandi, B., &amp; Amani, [given name]. Apology strategies in the Bakhtiari dialect. <span style="color:var(--warn)">[journal/year under verification]</span>.</li>
+    </ol>
+  </section>
+
+  <div class="cite">
+    <strong>استناد پیشنهادی:</strong><br>
+    پروژهٔ فرهنگ جامع گویش بختیاری (۲۰۲۶). <em>تحلیل صرفی (مرفولوژی) پیکرهٔ گویش بختیاری</em>.
+    بازیابی‌شده از https://hhbabadi-arch.github.io/bakhtiarian---dialect/morphology.html — مجوز CC-BY-4.0.
+  </div>
+
+</main>
+
+<footer class="end">
+  <p><strong>فرهنگ جامع گویش بختیاری</strong> — تحلیل‌های علمی · میراث ناملموس</p>
+  <p style="opacity:.85; font-size:.85em; margin-top:6px">
+    مجوز CC-BY-4.0 · Glottolog bakh1245 · ISO 639-3 bqi
+  </p>
+  <p style="margin-top:10px">
+    <a href="index.html">→ بازگشت به صفحهٔ اصلی</a>
+  </p>
+</footer>
+
+</body>
+</html>
