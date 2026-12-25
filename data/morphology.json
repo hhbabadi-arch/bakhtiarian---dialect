@@ -1,4 +1,170 @@
+<!-- ═══════════ بخش جدید: نمایشگر جدول‌های صرفی ═══════════ -->
+<section id="paradigm-viewer" style="margin-top:40px;">
+  <h2 style="color:var(--green-dark); border-bottom:2px solid var(--green); padding-bottom:6px; font-size:1.3em;">
+    ۱۳. جدول صرفی ۱۰ فعل پرکاربرد
+  </h2>
+  <p style="color:var(--muted); font-size:.93em;">
+    داده‌ها از فایل <code>data/morphology.json</code> بارگذاری می‌شوند.
+    صورت‌های با نشانگر <span style="background:#f0dcae;color:#5c4200;padding:1px 6px;border-radius:4px;font-size:.85em;">متوسط</span>
+    یا <span style="background:#f8d7da;color:#842029;padding:1px 6px;border-radius:4px;font-size:.85em;">کم</span>
+    نیازمند راستی‌آزمایی میدانی هستند.
+  </p>
 
+  <div id="verb-selector" style="margin:14px 0;">
+    <label for="verbSelect" style="font-weight:600; color:var(--green-dark);">فعل را انتخاب کنید:</label>
+    <select id="verbSelect" style="padding:8px 14px; border:1px solid var(--line); border-radius:8px; font-family:inherit; font-size:1em; margin-inline-start:10px;">
+      <option value="">— بارگذاری... —</option>
+    </select>
+  </div>
+
+  <div id="paradigmDisplay" style="margin-top:16px;"></div>
+</section>
+
+<style>
+  .paradigm-viewer-table {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin: 16px 0;
+  }
+  .p-tensor {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 14px 18px;
+  }
+  .p-tensor h4 {
+    margin: 0 0 10px; color: var(--green-dark);
+    font-size: 1em; padding-bottom: 6px;
+    border-bottom: 2px solid var(--green-light);
+  }
+  .p-form {
+    display: flex; justify-content: space-between;
+    align-items: center; padding: 6px 0;
+    border-bottom: 1px dashed #eee; font-size: .92em;
+  }
+  .p-form:last-child { border-bottom: none; }
+  .p-form .label { color: var(--muted); font-size: .85em; }
+  .p-form .form { font-weight: 600; color: var(--green-dark); }
+  .confidence-high { color: #1e7e34; }
+  .confidence-medium { color: #8a5a00; }
+  .confidence-low { color: #a02020; }
+  .conf-badge {
+    display: inline-block; padding: 0 5px; border-radius: 3px;
+    font-size: .7em; font-weight: 700; margin-inline-start: 4px;
+  }
+  .conf-badge.medium { background: #fff6e0; color: #8a5a00; }
+  .conf-badge.low { background: #f8d7da; color: #842029; }
+  .verb-meta {
+    background: #f3f7f4; border: 1px dashed #b9d3c2;
+    border-radius: 8px; padding: 12px 16px;
+    margin: 12px 0; font-size: .9em;
+  }
+  .verb-meta strong { color: var(--green-dark); }
+</style>
+
+<script>
+(function(){
+  const sel = document.getElementById('verbSelect');
+  const disp = document.getElementById('paradigmDisplay');
+  let data = null;
+
+  function confBadge(conf){
+    if (conf === 'high') return '';
+    if (conf === 'medium') return '<span class="conf-badge medium">متوسط</span>';
+    return '<span class="conf-badge low">کم</span>';
+  }
+
+  function renderParadigm(verb){
+    if (!verb) { disp.innerHTML = ''; return; }
+
+    let html = `
+      <div class="verb-meta">
+        <strong>${verb.lexeme}</strong> — ${verb.gloss_fa}
+        ${verb.gloss_en ? `<span style="color:var(--muted)"> (${verb.gloss_en})</span>` : ''}
+        <br>
+        <span style="color:var(--muted); font-size:.9em">
+          ستاک حال: <code>${verb.stems?.present || '—'}</code> ·
+          ستاک گذشته: <code>${verb.stems?.past || '—'}</code> ·
+          مصدر: <code>${verb.stems?.infinitive || '—'}</code>
+        </span>
+      </div>
+    `;
+
+    const tenses = [
+      { key: 'past', label: 'ماضی ساده' },
+      { key: 'present', label: 'مضارع' },
+      { key: 'subjunctive', label: 'التزامی' },
+      { key: 'imperative', label: 'امری' },
+      { key: 'negative_past', label: 'ماضی منفی' }
+    ];
+
+    html += '<div class="paradigm-viewer-table">';
+    tenses.forEach(({key, label}) => {
+      const tensor = verb.paradigm?.[key];
+      if (!tensor || Object.keys(tensor).length === 0) return;
+
+      html += `<div class="p-tensor"><h4>${label}</h4>`;
+      ['1sg','2sg','3sg','1pl','2pl','3pl'].forEach(person => {
+        if (!tensor[person]) return;
+        const item = tensor[person];
+        const form = typeof item === 'string' ? item : item.form;
+        const conf = typeof item === 'object' ? item.confidence : 'medium';
+        html += `<div class="p-form">
+          <span class="label">${person}</span>
+          <span class="form confidence-${conf}">${form || '—'}${confBadge(conf)}</span>
+        </div>`;
+      });
+      html += '</div>';
+    });
+    html += '</div>';
+
+    if (verb.morph_features) {
+      html += '<div class="verb-meta" style="background:#fff; border-color:var(--line);">';
+      html += '<strong>ویژگی‌های صرفی:</strong><ul style="margin:6px 0 0; padding-inline-start:1.4em; font-size:.9em;">';
+      Object.entries(verb.morph_features).forEach(([k, v]) => {
+        html += `<li><code>${k}</code>: ${v}</li>`;
+      });
+      html += '</ul></div>';
+    }
+
+    disp.innerHTML = html;
+  }
+
+  async function loadData(){
+    try {
+      const res = await fetch('data/morphology.json');
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      data = await res.json();
+
+      sel.innerHTML = '<option value="">— انتخاب فعل —</option>';
+      data.verbs.forEach((v, i) => {
+        const opt = document.createElement('option');
+        opt.value = i;
+        opt.textContent = `${v.lexeme} (${v.gloss_fa})`;
+        sel.appendChild(opt);
+      });
+
+      sel.addEventListener('change', () => {
+        const idx = sel.value;
+        renderParadigm(idx ? data.verbs[idx] : null);
+      });
+
+      // پیش‌بارگذاری اولین فعل
+      if (data.verbs[0]) {
+        sel.value = '0';
+        renderParadigm(data.verbs[0]);
+      }
+    } catch (e) {
+      sel.innerHTML = '<option>— خطا در بارگذاری —</option>';
+      disp.innerHTML = '<p style="color:#8a5a00; text-align:center;">خطا در بارگذاری <code>data/morphology.json</code>. لطفاً مسیر و انکودینگ فایل را بررسی کنید.</p>';
+      console.error('morphology.json load failed:', e);
+    }
+  }
+
+  loadData();
+})();
+</script>
 {
   "version": "1.0",
   "generated": "2026-12-25",
