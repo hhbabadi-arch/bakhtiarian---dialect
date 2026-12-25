@@ -1,3 +1,4 @@
+
 <!-- ═══════════ بخش جدید: نمایشگر جدول‌های صرفی ═══════════ -->
 <section id="paradigm-viewer" style="margin-top:40px;">
   <h2 style="color:var(--green-dark); border-bottom:2px solid var(--green); padding-bottom:6px; font-size:1.3em;">
@@ -165,7 +166,7 @@
   loadData();
 })();
 </script>
-{
+
   "version": "1.0",
   "generated": "2026-12-25",
   "project": "فرهنگ جامع گویش بختیاری",
