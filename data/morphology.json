@@ -1,1 +1,42 @@
 
+{
+  "version": "1.0",
+  "generated": "2026-12-25",
+  "project": "فرهنگ جامع گویش بختیاری",
+  "verbs": [
+    {
+      "entry_id": "verb-raftan-001",
+      "lexeme": "رَهدن",
+      "gloss_fa": "رفتن",
+      "gloss_en": "to go",
+      "stems": {
+        "infinitive": "رَهدن",
+        "present": "رَ",
+        "past": "رَفت",
+        "imperative": "رَ"
+      },
+      "paradigm": {
+        "past": {
+          "1sg": { "form": "رَفتُم", "confidence": "high" },
+          "2sg": { "form": "رَفتی", "confidence": "high" },
+          "3sg": { "form": "رَفت", "confidence": "high" }
+        },
+        "present": {
+          "1sg": { "form": "اِی‌رَم", "confidence": "low" },
+          "2sg": { "form": "اِی‌ری", "confidence": "low" },
+          "3sg": { "form": "اِی‌رِه", "confidence": "low" }
+        }
+      },
+      "morph_features": {
+        "stem_type": "irregular",
+        "negation_prefix": "نَـ",
+        "tam_prefix": "اِیـ / بِـ"
+      },
+      "source": { "speaker_id": null, "region": null, "consent": true }
+    }
+  ],
+  "morphology_summary": {
+    "total_verbs": 1,
+    "total_forms": 6
+  }
+}
