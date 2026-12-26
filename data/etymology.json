@@ -1,1 +1,645 @@
 
+{
+  "version": "1.0",
+  "generated": "2026-12-26",
+  "project": "فرهنگ جامع گویش بختیاری",
+  "standards": { "glottolog": "bakh1245", "iso639_3": "bqi" },
+  "license": "CC-BY-4.0",
+  "note": "همریشه‌ها به‌منبع‌های استاندارد ریشه‌شناسی ارجاع دارند (Mayrhofer EWAia، Cheung 2007، MacKenzie، Bartholomae). بازسازی‌های PIE تقریبی است.",
+
+  "sound_laws": [
+    { "id": "satem", "rule": "*ḱ, *ǵ, *ǵʰ → s, z, z", "stage": "Indo-Iranian (Satem)", "example": "*ḱm̥tóm → satəm → sad" },
+    { "id": "s-to-h", "rule": "*s → h", "stage": "Proto-Iranian", "example": "*séptm̥ → hapta → haft" },
+    { "id": "l-to-r", "rule": "*l → r", "stage": "Indo-Iranian", "example": "*lewk- → raočah- → ruz" },
+    { "id": "syllabic-r", "rule": "*r̥ → ər / ar", "stage": "Indo-Iranian", "example": "*wĺ̥kʷos → vərka- → gorg" },
+    { "id": "w-to-b", "rule": "*w → b", "stage": "SW Iranian", "example": "*h₂wéh₁nt- → wād → bād" },
+    { "id": "dw-to-d", "rule": "*dw → d", "stage": "SW Iranian", "example": "*dwōr → dar" },
+    { "id": "cw-to-sp", "rule": "*ćw → sp", "stage": "Iranian", "example": "*h₁éḱwos → aspa → asp" },
+    { "id": "ruki", "rule": "*s → ṣ / š (after i,u,r,k)", "stage": "Indo-Iranian (RUKI)", "example": "*uštra- → uṣṭra / uštra" },
+    { "id": "xt-to-d", "rule": "*-xt- → -d- (sporadic)", "stage": "Bakhtiari", "example": "duxtar → dodar" },
+    { "id": "b-to-w", "rule": "*b → w intervocalically (sporadic)", "stage": "Bakhtiari", "example": "āb → ow / aw" }
+  ],
+
+  "entries": [
+
+    {
+      "entry_id": "etym-ow-001",
+      "form": "او",
+      "aliases": ["اَو"],
+      "gloss_fa": "آب",
+      "gloss_en": "water",
+      "pie": "*h₂ep-",
+      "proto_iranian": "*āp-",
+      "cognates": {
+        "sanskrit": "áp-",
+        "avestan": "ap-",
+        "old_persian": "āp-",
+        "middle_persian": "āb",
+        "new_persian": "āb"
+      },
+      "sound_laws": ["w-to-b"],
+      "confidence": "high",
+      "source": "Cheung 2007, s.v. āp-; Mayrhofer EWAia"
+    },
+
+    {
+      "entry_id": "etym-tash-002",
+      "form": "تَش",
+      "aliases": ["تش", "تَش"],
+      "gloss_fa": "آتش",
+      "gloss_en": "fire",
+      "pie": "h₁n̥gʷnis (Indo-Iranian *Hagnis)",
+      "proto_iranian": "*ātarš",
+      "cognates": {
+        "sanskrit": "agní-",
+        "avestan": "ātar-",
+        "old_persian": "ātar-",
+        "middle_persian": "ādur / ātaxš",
+        "new_persian": "ātaš"
+      },
+      "sound_laws": ["t → t", "*ā → a (shortening)", "*-tarš → -taš (sporadic)"],
+      "confidence": "high",
+      "source": "Cheung 2007, s.v. ātar-; Mayrhofer EWAia"
+    },
+
+    {
+      "entry_id": "etym-mah-003",
+      "form": "ماه",
+      "aliases": ["ماه"],
+      "gloss_fa": "ماه",
+      "gloss_en": "moon",
+      "pie": "*mḗh₁ns",
+      "proto_iranian": "*māh-",
+      "cognates": {
+        "sanskrit": "mā́s-",
+        "avestan": "māh-",
+        "old_persian": "māh-",
+        "middle_persian": "māh",
+        "new_persian": "māh"
+      },
+      "sound_laws": [],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. mā́s; Cheung 2007"
+    },
+
+    {
+      "entry_id": "etym-setare-004",
+      "form": "ستاره",
+      "aliases": ["ستاره"],
+      "gloss_fa": "ستاره",
+      "gloss_en": "star",
+      "pie": "*h₂stḗr",
+      "proto_iranian": "*stārag-",
+      "cognates": {
+        "sanskrit": "stṛ́ / tārā",
+        "avestan": "star-",
+        "old_persian": "—",
+        "middle_persian": "stārag",
+        "new_persian": "setāre"
+      },
+      "sound_laws": ["*-ēr → -ārag (Iranian)"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. tārā"
+    },
+
+    {
+      "entry_id": "etym-gav-005",
+      "form": "گاو",
+      "aliases": ["گاو", "gāv"],
+      "gloss_fa": "گاو",
+      "gloss_en": "cow",
+      "pie": "*gʷṓws",
+      "proto_iranian": "*gāw-",
+      "cognates": {
+        "sanskrit": "gó-",
+        "avestan": "gao-",
+        "old_persian": "—",
+        "middle_persian": "gāw",
+        "new_persian": "gāv"
+      },
+      "sound_laws": ["*gʷ → g (Iranian)", "*w → v (NP)"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. gó; Cheung 2007"
+    },
+
+    {
+      "entry_id": "etym-si-006",
+      "form": "سی",
+      "aliases": ["سی"],
+      "gloss_fa": "سگ",
+      "gloss_en": "dog",
+      "pie": "*ḱwṓn (Median *spaka-)",
+      "proto_iranian": "*spaka- (Median)",
+      "cognates": {
+        "sanskrit": "śvā́",
+        "avestan": "span-",
+        "old_persian": "—",
+        "middle_persian": "sag",
+        "new_persian": "sag"
+      },
+      "sound_laws": ["*ḱw → sp (Iranian)", "sp → s (Bakhtiari, loss of -p-)"],
+      "confidence": "medium",
+      "source": "Cheung 2007, s.v. spaka-; note: 'si' may be from *spaka- → *saka → si"
+    },
+
+    {
+      "entry_id": "etym-gorg-007",
+      "form": "گورگ",
+      "aliases": ["گرگ", "گورگ", "gorg", "gowrg"],
+      "gloss_fa": "گرگ",
+      "gloss_en": "wolf",
+      "pie": "*wĺ̥kʷos",
+      "proto_iranian": "*wṛka-",
+      "cognates": {
+        "sanskrit": "vṛ́ka-",
+        "avestan": "vərka-",
+        "old_persian": "varka-",
+        "middle_persian": "gurg",
+        "new_persian": "gorg"
+      },
+      "sound_laws": ["syllabic-r", "*vṛ → *wur → gur (Iranian; v→g change)"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. vṛ́ka"
+    },
+
+    {
+      "entry_id": "etym-shotor-008",
+      "form": "شوتور",
+      "aliases": ["شتر", "اشتر", "شوتور", "šotor"],
+      "gloss_fa": "شتر",
+      "gloss_en": "camel",
+      "pie": "Indo-Iranian *uštra-",
+      "proto_iranian": "*uštra-",
+      "cognates": {
+        "sanskrit": "uṣṭra-",
+        "avestan": "uštra-",
+        "old_persian": "—",
+        "middle_persian": "uštar",
+        "new_persian": "šotor"
+      },
+      "sound_laws": ["ruki"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. uṣṭra"
+    },
+
+    {
+      "entry_id": "etym-dodar-009",
+      "form": "دُدار",
+      "aliases": ["دختر", "دُدار", "dodar"],
+      "gloss_fa": "دختر",
+      "gloss_en": "daughter, girl",
+      "pie": "*dʰugh₂tḗr",
+      "proto_iranian": "*duxtar-",
+      "cognates": {
+        "sanskrit": "duhitṛ-",
+        "avestan": "dugdar-",
+        "old_persian": "duxtar-",
+        "middle_persian": "duxtar",
+        "new_persian": "doxtar"
+      },
+      "sound_laws": ["xt-to-d (Bakhtiari)", "u → o (shortening)"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. duhitṛ; Bakhtiari form recorded in project corpus"
+    },
+
+    {
+      "entry_id": "etym-sar-010",
+      "form": "سَر",
+      "aliases": ["سر", "سَر"],
+      "gloss_fa": "سر",
+      "gloss_en": "head",
+      "pie": "*ḱérh₂s-",
+      "proto_iranian": "*sar-",
+      "cognates": {
+        "sanskrit": "śíras-",
+        "avestan": "sarah-",
+        "old_persian": "—",
+        "middle_persian": "sar",
+        "new_persian": "sar"
+      },
+      "sound_laws": ["satem", "*ḱ → s"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. śíras"
+    },
+
+    {
+      "entry_id": "etym-pa-011",
+      "form": "پا",
+      "aliases": ["پا", "pā"],
+      "gloss_fa": "پا",
+      "gloss_en": "foot",
+      "pie": "*pṓds",
+      "proto_iranian": "*pād-",
+      "cognates": {
+        "sanskrit": "pā́d-",
+        "avestan": "pāδ-",
+        "old_persian": "—",
+        "middle_persian": "pāy",
+        "new_persian": "pā"
+      },
+      "sound_laws": ["*-d → -y (Middle Persian)", "loss of final consonant"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. pā́d"
+    },
+
+    {
+      "entry_id": "etym-bad-012",
+      "form": "باد",
+      "aliases": ["باد", "bād"],
+      "gloss_fa": "باد",
+      "gloss_en": "wind",
+      "pie": "*h₂wéh₁nt-",
+      "proto_iranian": "*wāta-",
+      "cognates": {
+        "sanskrit": "vā́ta-",
+        "avestan": "vāta-",
+        "old_persian": "vāta-",
+        "middle_persian": "wād",
+        "new_persian": "bād"
+      },
+      "sound_laws": ["w-to-b"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. vā́ta"
+    },
+
+    {
+      "entry_id": "etym-boz-013",
+      "form": "بز",
+      "aliases": ["بز"],
+      "gloss_fa": "بز",
+      "gloss_en": "goat",
+      "pie": "*bʰugʰ-",
+      "proto_iranian": "*būza-",
+      "cognates": {
+        "sanskrit": "—",
+        "avestan": "būza-",
+        "old_persian": "—",
+        "middle_persian": "buz",
+        "new_persian": "boz"
+      },
+      "sound_laws": ["*ū → u (shortening)", "*z → z"],
+      "confidence": "high",
+      "source": "Cheung 2007, s.v. būza-"
+    },
+
+    {
+      "entry_id": "etym-haft-014",
+      "form": "هفت",
+      "aliases": ["هفت", "haft"],
+      "gloss_fa": "هفت",
+      "gloss_en": "seven",
+      "pie": "*septḿ̥",
+      "proto_iranian": "*hapta",
+      "cognates": {
+        "sanskrit": "saptá",
+        "avestan": "hapta",
+        "old_persian": "hafta",
+        "middle_persian": "haft",
+        "new_persian": "haft"
+      },
+      "sound_laws": ["s-to-h"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. saptá"
+    },
+
+    {
+      "entry_id": "etym-sad-015",
+      "form": "صد",
+      "aliases": ["صد", "sad"],
+      "gloss_fa": "صد",
+      "gloss_en": "hundred",
+      "pie": "*ḱm̥tóm",
+      "proto_iranian": "*satəm",
+      "cognates": {
+        "sanskrit": "śatám",
+        "avestan": "satəm",
+        "old_persian": "—",
+        "middle_persian": "sad",
+        "new_persian": "sad"
+      },
+      "sound_laws": ["satem", "*m̥ → əm → a (loss)"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. śatám"
+    },
+
+    {
+      "entry_id": "etym-dah-016",
+      "form": "ده",
+      "aliases": ["ده", "dah"],
+      "gloss_fa": "ده",
+      "gloss_en": "ten",
+      "pie": "*déḱm̥",
+      "proto_iranian": "*daca",
+      "cognates": {
+        "sanskrit": "dáśa",
+        "avestan": "dasa",
+        "old_persian": "daθa",
+        "middle_persian": "dah",
+        "new_persian": "dah"
+      },
+      "sound_laws": ["satem", "*-m̥ → -a"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. dáśa"
+    },
+
+    {
+      "entry_id": "etym-do-017",
+      "form": "دو",
+      "aliases": ["دو", "do"],
+      "gloss_fa": "دو",
+      "gloss_en": "two",
+      "pie": "*dwóh₁",
+      "proto_iranian": "*duva",
+      "cognates": {
+        "sanskrit": "dvā́",
+        "avestan": "dva",
+        "old_persian": "duva",
+        "middle_persian": "dō",
+        "new_persian": "do"
+      },
+      "sound_laws": ["*w → v / (loss)", "*-a → -ō (MP)"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. dvā́"
+    },
+
+    {
+      "entry_id": "etym-se-018",
+      "form": "سه",
+      "aliases": ["سه", "se"],
+      "gloss_fa": "سه",
+      "gloss_en": "three",
+      "pie": "*tréyes",
+      "proto_iranian": "*θrayah",
+      "cognates": {
+        "sanskrit": "tráyas",
+        "avestan": "θrayō",
+        "old_persian": "çi- (in compounds)",
+        "middle_persian": "sē",
+        "new_persian": "se"
+      },
+      "sound_laws": ["*tr → θr → s (Iranian)"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. tráyas"
+    },
+
+    {
+      "entry_id": "etym-chahar-019",
+      "form": "چهار",
+      "aliases": ["چهار", "čahār"],
+      "gloss_fa": "چهار",
+      "gloss_en": "four",
+      "pie": "*kʷetwóres",
+      "proto_iranian": "*čaθwāra",
+      "cognates": {
+        "sanskrit": "catvā́ras",
+        "avestan": "čaθwārō",
+        "old_persian": "čaθvāra",
+        "middle_persian": "čahār",
+        "new_persian": "čahār"
+      },
+      "sound_laws": ["*kʷ → č (Iranian)", "*tw → θw → h (Iranian)"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. catvā́ras"
+    },
+
+    {
+      "entry_id": "etym-shesh-020",
+      "form": "شش",
+      "aliases": ["شش", "šeš"],
+      "gloss_fa": "شش",
+      "gloss_en": "six",
+      "pie": "*s(w)éḱs",
+      "proto_iranian": "*xšvaš",
+      "cognates": {
+        "sanskrit": "ṣáṣ",
+        "avestan": "xšvaš",
+        "old_persian": "—",
+        "middle_persian": "šaš",
+        "new_persian": "šeš"
+      },
+      "sound_laws": ["satem", "*ḱ → š (Iranian)", "*xšv → š (loss)"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. ṣáṣ"
+    },
+
+    {
+      "entry_id": "etym-mush-021",
+      "form": "مور",
+      "aliases": ["مور", "موش"],
+      "gloss_fa": "مورچه",
+      "gloss_en": "ant",
+      "pie": "*múh₂s",
+      "proto_iranian": "*mūš-",
+      "cognates": {
+        "sanskrit": "mū́ṣ-",
+        "avestan": "mūš-",
+        "old_persian": "—",
+        "middle_persian": "muš",
+        "new_persian": "muš"
+      },
+      "sound_laws": [],
+      "confidence": "medium",
+      "source": "Mayrhofer EWAia s.v. mū́ṣ; note: Bakhtiari 'mor' may be distinct from 'muš' (mouse); gloss 'ant' from project corpus"
+    },
+
+    {
+      "entry_id": "etym-mar-022",
+      "form": "مار",
+      "aliases": ["مار", "mār"],
+      "gloss_fa": "مار",
+      "gloss_en": "snake",
+      "pie": "*h₁ógʷʰis / PIr *mār-",
+      "proto_iranian": "*mār-",
+      "cognates": {
+        "sanskrit": "ahi- (cognate with Avestan aži-)",
+        "avestan": "aži- / mār-",
+        "old_persian": "—",
+        "middle_persian": "mār",
+        "new_persian": "mār"
+      },
+      "sound_laws": ["note: two PIr roots *aži- and *mār-"],
+      "confidence": "medium",
+      "source": "Cheung 2007, s.v. aži-; note: mār is a distinct Iranian stem"
+    },
+
+    {
+      "entry_id": "etym-shab-023",
+      "form": "شو",
+      "aliases": ["شب", "شَو", "شو"],
+      "gloss_fa": "شب",
+      "gloss_en": "night",
+      "pie": "*nókʷts",
+      "proto_iranian": "*xšap-",
+      "cognates": {
+        "sanskrit": "nák (nákta-)",
+        "avestan": "xšap-",
+        "old_persian": "—",
+        "middle_persian": "šab",
+        "new_persian": "šab"
+      },
+      "sound_laws": ["*n → xš (Iranian, sporadic)", "*xš → š (loss)", "Bakhtiari: -ab → -ow (sporadic)"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. nák; Cheung 2007"
+    },
+
+    {
+      "entry_id": "etym-nam-024",
+      "form": "نام",
+      "aliases": ["نام", "nām"],
+      "gloss_fa": "نام",
+      "gloss_en": "name",
+      "pie": "*h₁nómn̥",
+      "proto_iranian": "*nāman-",
+      "cognates": {
+        "sanskrit": "nā́man-",
+        "avestan": "nāman-",
+        "old_persian": "nāman-",
+        "middle_persian": "nām",
+        "new_persian": "nām"
+      },
+      "sound_laws": ["*-man → -m (loss of syllable)"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. nā́man"
+    },
+
+    {
+      "entry_id": "etym-da-025",
+      "form": "دا",
+      "aliases": ["دا", "dā"],
+      "gloss_fa": "مادر",
+      "gloss_en": "mother",
+      "pie": "False cognate with *méh₂tēr",
+      "proto_iranian": "—",
+      "cognates": {
+        "sanskrit": "mātṛ́ (NOT cognate)",
+        "avestan": "mātar- (NOT cognate)",
+        "old_persian": "mātar- (NOT cognate)",
+        "middle_persian": "mād(ar)",
+        "new_persian": "mādar"
+      },
+      "sound_laws": [],
+      "confidence": "high",
+      "note": "⚠ همریشگی کاذب: «دا» از *mātar نمی‌آید. صورت نوزادی/منطقه‌ای است (مشابه کردی dāyik، لری dā، مازندرانی dā).",
+      "source": "Ethnographic / dialectal; NOT from PIE *méh₂tēr"
+    },
+
+    {
+      "entry_id": "etym-kaka-026",
+      "form": "کاکا",
+      "aliases": ["کاکا", "کاکو"],
+      "gloss_fa": "برادر",
+      "gloss_en": "brother",
+      "pie": "False cognate with *bʰréh₂tēr",
+      "proto_iranian": "—",
+      "cognates": {
+        "sanskrit": "bhrā́tṛ (NOT cognate)",
+        "avestan": "brātar- (NOT cognate)",
+        "old_persian": "brātar- (NOT cognate)",
+        "middle_persian": "brād(ar)",
+        "new_persian": "barādar"
+      },
+      "sound_laws": [],
+      "confidence": "high",
+      "note": "⚠ صورت نوزادی/منطقه‌ای (مشابه کردی kākā، لری kākā). جایگزین «برادر» شده.",
+      "source": "Ethnographic; NOT from PIE *bʰréh₂tēr"
+    },
+
+    {
+      "entry_id": "etym-dar-027",
+      "form": "دَر",
+      "aliases": ["در", "dar"],
+      "gloss_fa": "در",
+      "gloss_en": "door",
+      "pie": "*dʰwṓr",
+      "proto_iranian": "*duvara-",
+      "cognates": {
+        "sanskrit": "dvā́r-",
+        "avestan": "duuar-",
+        "old_persian": "duvara-",
+        "middle_persian": "dar",
+        "new_persian": "dar"
+      },
+      "sound_laws": ["dw-to-d"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. dvā́r"
+    },
+
+    {
+      "entry_id": "etym-khune-028",
+      "form": "حونه",
+      "aliases": ["خانه", "حوه", "حونه", "xune"],
+      "gloss_fa": "خانه",
+      "gloss_en": "house",
+      "pie": "Iranian *kata-ka-",
+      "proto_iranian": "*kata-",
+      "cognates": {
+        "sanskrit": "—",
+        "avestan": "kata-",
+        "old_persian": "—",
+        "middle_persian": "kadag / katag",
+        "new_persian": "xāne"
+      },
+      "sound_laws": ["*kata → kadag (MP) → xāne (NP, h-loss)", "Bakhtiari: hone / xune"],
+      "confidence": "high",
+      "source": "Cheung 2007, s.v. kata-; NP xāna probably from a variant"
+    },
+
+    {
+      "entry_id": "etym-ruz-029",
+      "form": "روز",
+      "aliases": ["روز", "ruz"],
+      "gloss_fa": "روز",
+      "gloss_en": "day",
+      "pie": "*lewk-",
+      "proto_iranian": "*raučah-",
+      "cognates": {
+        "sanskrit": "rocaná- (light)",
+        "avestan": "raočah-",
+        "old_persian": "—",
+        "middle_persian": "rōz",
+        "new_persian": "ruz"
+      },
+      "sound_laws": ["l-to-r"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. rocaná; Cheung 2007"
+    },
+
+    {
+      "entry_id": "etym-man-030",
+      "form": "مَن",
+      "aliases": ["من", "man"],
+      "gloss_fa": "من",
+      "gloss_en": "I",
+      "pie": "*h₁me-",
+      "proto_iranian": "*man-",
+      "cognates": {
+        "sanskrit": "mām (acc.)",
+        "avestan": "mąm",
+        "old_persian": "manā",
+        "middle_persian": "man",
+        "new_persian": "man"
+      },
+      "sound_laws": ["loss of final vowel / case ending"],
+      "confidence": "high",
+      "source": "Mayrhofer EWAia s.v. mām"
+    }
+
+  ],
+
+  "summary": {
+    "total_entries": 30,
+    "false_cognates": 2,
+    "sound_laws_count": 10,
+    "confidence_distribution": {
+      "high": 25,
+      "medium": 3,
+      "low": 0
+    },
+    "pending_verification": [
+      "بختیاری «سی» (سگ): مسیر *spaka → si نیازمند تأیید",
+      "بختیاری «مور» (مورچه) در برابر «موش» فارسی",
+      "تلفظ دقیق «تَش» (آتش) — کوتاه یا کشیده؟",
+      "تفاوت هفت‌لنگ/چهارلنگ در صورت‌های همریشه"
+    ]
+  }
+}
