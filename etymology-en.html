@@ -1,1 +1,459 @@
 
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Historical Etymology | Comprehensive Dictionary of the Bakhtiari Dialect</title>
+<meta name="description" content="Historical-comparative etymology of the Bakhtiari dialect: from PIE to today, with cognate tables and sound laws.">
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+    --warn:#8a5a00; --warn-bg:#fff6e0;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.75; margin:0; padding:0; background:var(--sand); color:var(--ink);
+    font-size:17px;
+  }
+  .navbar{position:sticky; top:0; background:rgba(30,61,38,.96); backdrop-filter:blur(8px); z-index:1000; box-shadow:0 2px 10px rgba(0,0,0,.2); padding:10px 20px}
+  .nav-container{max-width:1050px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px}
+  .nav-brand{color:#fff; text-decoration:none; font-weight:bold; font-size:1.05em}
+  .nav-links{display:flex; gap:14px; flex-wrap:wrap}
+  .nav-links a{color:#e8f0e4; text-decoration:none; font-size:.9em}
+  .nav-links a:hover{color:#fff; text-decoration:underline}
+  header.top{background:linear-gradient(135deg,var(--green-dark),var(--green)); color:#fff; padding:42px 20px 32px; text-align:center}
+  header.top h1{margin:0 0 8px; font-size:1.7em}
+  header.top .en{font-style:italic; opacity:.92; margin:0 0 6px; font-size:.96em}
+  header.top .sub{opacity:.9; font-size:.88em; margin:0}
+  main{max-width:1050px; margin:0 auto; padding:28px 20px 60px}
+  .back-link{display:inline-block; margin-bottom:16px; color:var(--green); text-decoration:none; font-weight:600}
+  .back-link:hover{text-decoration:underline}
+  .lead{background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 22px; margin:0 0 22px; font-size:.96em; color:var(--muted); text-align:center}
+  .toc{background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 24px; margin:20px 0 30px}
+  .toc strong{color:var(--green-dark); font-size:1.05em}
+  .toc ol{margin:8px 0 0; padding-inline-start:1.4em}
+  .toc li{margin:4px 0}
+  .toc a{color:var(--green); text-decoration:none}
+  .toc a:hover{text-decoration:underline}
+  section{margin-bottom:32px}
+  section > h2{color:var(--green-dark); border-bottom:2px solid var(--green); padding-bottom:6px; margin:24px 0 14px; font-size:1.3em}
+  h3{color:var(--green); margin-top:20px; font-size:1.05em}
+  p{margin:.8em 0; text-align:justify}
+  ul,ol{padding-inline-start:1.4em}
+  li{margin:.35em 0}
+  table{width:100%; border-collapse:collapse; margin:14px 0; background:#fff; font-size:.93em}
+  th,td{border:1px solid var(--line); padding:8px 12px; text-align:left; vertical-align:top}
+  th{background:var(--green-light); color:var(--green-dark); font-weight:700}
+  blockquote{margin:14px 0; padding:12px 16px; background:var(--green-light); border-left:4px solid var(--green); border-radius:0 8px 8px 0}
+  code{background:#f1f4f2; border:1px solid var(--line); border-radius:6px; padding:1px 6px; font-size:.9em; font-family:ui-monospace,Consolas,monospace}
+  pre{background:#0f1a14; color:#d8f0e2; border-radius:10px; padding:14px 16px; overflow-x:auto; font-size:.85em; line-height:1.7; font-family:ui-monospace,Consolas,monospace}
+  .note{background:var(--warn-bg); border:1px solid #f0dcae; color:#5c4200; border-radius:10px; padding:14px 18px; margin:14px 0; font-size:.93em}
+  .cite{background:#f3f7f4; border:1px dashed #b9d3c2; border-radius:10px; padding:14px 18px; font-size:.9em}
+  .refs{font-size:.92em}
+  .refs li{margin:.5em 0}
+  .tree{
+    background:#fff; border:1px solid var(--line); border-radius:10px;
+    padding:18px; margin:14px 0; font-family:ui-monospace,Consolas,monospace;
+    font-size:.85em; line-height:1.9; overflow-x:auto; white-space:pre;
+    color:var(--green-dark);
+  }
+  footer.end{background:var(--green-dark); color:#e8f0e4; text-align:center; padding:26px 20px; margin-top:48px; font-size:.88em; line-height:1.9}
+  footer.end a{color:#b5d6b9}
+  @media(max-width:600px){ header.top h1{font-size:1.4em} body{font-size:16px} }
+
+  .etym-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 14px 0; padding: 12px 16px; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+  .etym-controls label { font-weight: 600; color: var(--green-dark); font-size: .92em; }
+  .etym-controls select, .etym-controls input { padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; font-family: inherit; font-size: .95em; }
+  .etym-card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin: 12px 0; }
+  .etym-card:hover { border-color: var(--green); box-shadow: 0 4px 14px rgba(47,93,58,.1); }
+  .etym-head { display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline; padding-bottom: 10px; margin-bottom: 10px; border-bottom: 1px dashed var(--line); }
+  .etym-form { font-size: 1.15em; font-weight: 700; color: var(--green-dark); font-family: "Vazirmatn", "Segoe UI", Tahoma, sans-serif; }
+  .etym-gloss { color: var(--muted); font-size: .95em; }
+  .etym-pie { color: var(--green); font-size: .9em; font-family: ui-monospace, Consolas, monospace; }
+  .etym-cognates { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px; margin: 10px 0; }
+  .cog-item { background: #f9f7f2; border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; font-size: .88em; }
+  .cog-lang { display: block; color: var(--muted); font-size: .78em; margin-bottom: 2px; }
+  .cog-form { font-weight: 600; color: var(--green-dark); font-family: ui-monospace, Consolas, monospace; }
+  .cog-form.false-cog { color: #a02020; text-decoration: line-through; }
+  .etym-laws { font-size: .82em; color: var(--muted); margin-top: 8px; padding-top: 8px; border-top: 1px dashed #eee; }
+  .law-chip { display: inline-block; background: var(--green-light); color: var(--green-dark); border-radius: 4px; padding: 2px 8px; margin: 2px; font-family: ui-monospace, Consolas, monospace; font-size: .85em; }
+  .etym-note { margin-top: 8px; padding: 8px 12px; background: var(--warn-bg); border-radius: 6px; color: var(--warn); font-size: .85em; }
+  .etym-conf { display: inline-block; padding: 1px 8px; border-radius: 4px; font-size: .78em; font-weight: 700; }
+  .conf-high { background: #d4edda; color: #1e7e34; }
+  .conf-medium { background: #fff3cd; color: #856404; }
+  .empty-msg { text-align: center; padding: 30px; color: var(--muted); font-size: .95em; }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">🌿 Bakhtiari Dialect</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="language.html">Multilingual Articles</a>
+      <a href="analyses.html">Scientific Analyses</a>
+      <a href="morphology-en.html">Morphology</a>
+      <a href="etymology.html">نسخهٔ فارسی</a>
+    </div>
+  </div>
+</nav>
+
+<header class="top">
+  <h1>🗺️ Historical Etymology</h1>
+  <p class="en">Historical-Comparative Etymology of the Bakhtiari Dialect</p>
+  <p class="sub">From PIE to today: a linguistic-historical guide to the Bakhtiari corpus</p>
+</header>
+
+<main>
+
+  <a class="back-link" href="index.html">← Back to Home</a>
+
+  <div class="lead">
+    A historical-comparative analysis of the Bakhtiari dialect from Proto-Indo-European
+    to the present, with cognate tables (Sanskrit, Avestan, Old Persian, Middle Persian,
+    New Persian), sound laws, and methodological caveats.
+  </div>
+
+  <div class="toc" aria-label="Table of contents">
+    <strong>Table of Contents</strong>
+    <ol>
+      <li><a href="#warning">Methodological caution: Sanskrit is not the "ancestor" of Bakhtiari</a></li>
+      <li><a href="#tree">Genealogical tree</a></li>
+      <li><a href="#timeline">Timeline of development</a></li>
+      <li><a href="#laws">Signature sound laws</a></li>
+      <li><a href="#viewer">Interactive cognate table (30 entries)</a></li>
+      <li><a href="#archaicisms">Bakhtiari archaicisms</a></li>
+      <li><a href="#borrowings">Contact layers (borrowings)</a></li>
+      <li><a href="#methodology">Methodological caveats</a></li>
+      <li><a href="#conclusion">Conclusion</a></li>
+      <li><a href="#refs">References</a></li>
+    </ol>
+  </div>
+
+  <section id="warning">
+    <h2>1. Methodological caution: Sanskrit is not the "ancestor" of Bakhtiari</h2>
+    <div class="note">
+      <p>
+        A common misconception in popular discourse is that "Bakhtiari comes from Sanskrit."
+        <strong>This is incorrect.</strong> Sanskrit (Indo-Aryan branch) and the Iranian
+        languages (including Bakhtiari) are <strong>sisters</strong>, not mother and daughter.
+      </p>
+      <p>
+        Both descend from a shared ancestor, <strong>Proto-Indo-Iranian</strong> (~2000 BCE).
+        Scientific comparison is between Sanskrit and <strong>Avestan/Old Persian</strong> —
+        the two oldest written representatives of the two sister branches.
+      </p>
+    </div>
+  </section>
+
+  <section id="tree">
+    <h2>2. Genealogical tree</h2>
+    <div class="tree">                    Proto-Indo-European (PIE)
+                              │
+                Proto-Indo-Iranian (~2000 BCE)
+                 ┌────────────┴────────────┐
+        Indo-Aryan                      Iranian
+             │                             │
+      Vedic Sanskrit          ┌────────────┴────────────┐
+                        Old Iranian              Middle Iranian
+                   (Avestan, Old Persian)    (Middle Persian, Parthian,
+                                                      Sogdian, Bactrian)
+                                                  │
+                                          New Iranian (~9th c. CE)
+                                       ┌──────────┼──────────┐
+                                   Persian     Kurdish   Luri-Bakhtiari
+                                                              │
+                                                        Bakhtiari (today)</div>
+  </section>
+
+  <section id="timeline">
+    <h2>3. Timeline of development</h2>
+    <table>
+      <thead>
+        <tr><th>Period</th><th>Approx. date</th><th>Representative varieties</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Proto-Indo-European (PIE)</td><td>~4500–3500 BCE</td><td>Reconstructed (no written record)</td></tr>
+        <tr><td>Proto-Indo-Iranian</td><td>~2000 BCE</td><td>Common ancestor of Sanskrit and Iranian</td></tr>
+        <tr><td>Proto-Iranian</td><td>~1500–1000 BCE</td><td>Common ancestor of all Iranian languages</td></tr>
+        <tr><td>Old Iranian</td><td>~1200–330 BCE</td><td>Avestan, Old Persian (Achaemenid)</td></tr>
+        <tr><td>Middle Iranian</td><td>~224–900 CE</td><td>Middle Persian (Pahlavi), Parthian, Sogdian, Bactrian, Khotanese</td></tr>
+        <tr><td>New Iranian</td><td>from ~9th c. CE</td><td>New Persian, Kurdish, Luri, Bakhtiari, Balochi…</td></tr>
+        <tr><td>Distinct Bakhtiari</td><td>2nd millennium CE onward</td><td>Coinciding with the formation of the Bakhtiari tribe in the Zagros</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="laws">
+    <h2>4. Signature sound laws</h2>
+    <p>
+      These changes form the "signature" of the transition from PIE to Iranian and then to
+      Southwestern Iranian, and are reflected in Bakhtiari as well:
+    </p>
+    <table>
+      <thead>
+        <tr><th>Law</th><th>PIE</th><th>Sanskrit</th><th>Iranian</th><th>Persian/Bakhtiari</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>*s → h</code> (Iranian)</td><td>*séptm̥</td><td>saptá</td><td>hapta</td><td>haft</td></tr>
+        <tr><td><code>*ḱ → s</code> (Satem)</td><td>*ḱm̥tóm</td><td>śatám</td><td>satəm</td><td>sad</td></tr>
+        <tr><td><code>*l → r</code> (Indo-Iranian)</td><td>*lewk-</td><td>rocaná</td><td>raučah-</td><td>ruz (day)</td></tr>
+        <tr><td><code>*r̥ → ar/ər</code></td><td>*wĺ̥kʷos</td><td>vṛ́ka</td><td>vərka-</td><td>gorg (wolf)</td></tr>
+        <tr><td><code>*w → b</code> (SW Iranian)</td><td>*h₂wéh₁nt-</td><td>vā́ta</td><td>wād</td><td>bād (wind)</td></tr>
+        <tr><td><code>*dw → d</code></td><td>*dwar-</td><td>dvār</td><td>duvar</td><td>dar (door)</td></tr>
+        <tr><td><code>RUKI (*s → ṣ/š)</code></td><td>*uštra-</td><td>uṣṭra</td><td>uštra</td><td>šotor (camel)</td></tr>
+        <tr><td><code>*ćw → sp</code></td><td>*h₁éḱwos</td><td>áśva</td><td>aspa</td><td>asp (horse)</td></tr>
+        <tr><td><code>*-xt- → -d-</code> (Bakhtiari)</td><td>—</td><td>duhitṛ</td><td>duxtar</td><td>dodar (daughter)</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="viewer">
+    <h2>5. Interactive cognate table (30 entries)</h2>
+    <p style="color:var(--muted); font-size:.93em;">
+      Data loaded from <code>data/etymology.json</code>. You can search or filter by sound law.
+    </p>
+
+    <div class="etym-controls">
+      <label for="etySearch">Search:</label>
+      <input id="etySearch" type="text" placeholder="e.g. water, fire, cow, haft, *w→b...">
+      <label for="etyLaw">Filter by law:</label>
+      <select id="etyLaw">
+        <option value="">All</option>
+        <option value="satem">*ḱ → s (Satem)</option>
+        <option value="s-to-h">*s → h</option>
+        <option value="l-to-r">*l → r</option>
+        <option value="w-to-b">*w → b</option>
+        <option value="dw-to-d">*dw → d</option>
+        <option value="xt-to-d">*xt → d (Bakhtiari)</option>
+        <option value="ruki">RUKI</option>
+      </select>
+      <span id="etyCount" style="color:var(--muted); font-size:.85em; margin-left:auto;"></span>
+    </div>
+
+    <div id="etyResults">
+      <p class="empty-msg">Loading…</p>
+    </div>
+  </section>
+
+  <section id="archaicisms">
+    <h2>6. Bakhtiari archaicisms (what is preserved)</h2>
+    <table>
+      <thead>
+        <tr><th>Phenomenon</th><th>Description</th><th>Status in corpus</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Split ergativity</td><td>In transitive past, subject and object marked differently (Middle Iranian feature)</td><td>🟡 Minimal-pair testing needed</td></tr>
+        <tr><td>Archaic verbal stems</td><td><code>rahdan/raftan</code>, <code>godan/goftan</code>, <code>disan/didan</code>, <code>khosidan/khābidan</code></td><td>✅ Recorded</td></tr>
+        <tr><td>Archaic vocabulary</td><td><code>bard</code> (stone), <code>taš</code> (fire), <code>varzā</code> (bull)</td><td>✅ Recorded</td></tr>
+        <tr><td>Conservative imperative</td><td><code>buro</code>, <code>biyā</code></td><td>🟡 Complete list needed</td></tr>
+        <tr><td>Endocentric compounds</td><td><code>bard-gowri</code> = bard+gowr+i</td><td>✅ Recorded</td></tr>
+      </tbody>
+    </table>
+
+    <div class="note">
+      <strong>Warning: false cognates.</strong> Some Bakhtiari words look different but are
+      actually <strong>regional innovations or replacements</strong>, not archaicisms:
+      <ul style="margin:6px 0 0; padding-inline-start:1.4em;">
+        <li><strong>dā (mother)</strong> — NOT from <code>*mātar</code>; nursery/regional form</li>
+        <li><strong>bu (father)</strong> — nursery/regional</li>
+        <li><strong>kākā (brother)</strong> — nursery/regional</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="borrowings">
+    <h2>7. Contact layers (borrowings)</h2>
+    <table>
+      <thead>
+        <tr><th>Source</th><th>Corpus example</th><th>Type</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Standard Persian</td><td><code>hone/xāne</code> (house), <code>kelit/kelid</code> (key)</td><td>Surface influence</td></tr>
+        <tr><td>Arabic</td><td><code>sāvin</code> (from <code>ṣābūn</code> &lt; Latin <code>sāpō</code>)</td><td>Historical borrowing</td></tr>
+        <tr><td>Turkic/Qashqai</td><td><code>tamāte</code> (tomato)</td><td>Nomadic contact</td></tr>
+        <tr><td>Indo-Aryan</td><td><code>šoγāl</code> (from Sanskrit <code>sṛgāla</code>)</td><td>The only genuine "Sanskrit root" case</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      <strong>Key point:</strong> The only genuine "Sanskrit root" cases in Bakhtiari are
+      <strong>loanwords</strong> (like <em>jackal</em> and <em>pepper</em>), NOT direct descent.
+      This distinction is fundamental.
+    </blockquote>
+  </section>
+
+  <section id="methodology">
+    <h2>8. Methodological caveats</h2>
+    <table>
+      <thead>
+        <tr><th>Risk</th><th>Example</th><th>Explanation</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>False cognate</td><td>"dā" ↔ mātṛ</td><td><code>dā</code> is NOT from <code>*mātar</code></td></tr>
+        <tr><td>Direct comparison with Sanskrit</td><td>"gorg" ↔ vṛka</td><td>The bridge is Proto-Iranian, not Sanskrit</td></tr>
+        <tr><td>Irregular change</td><td>"gorg" (v→g)</td><td>This is a sporadic change, not a regular law</td></tr>
+        <tr><td>Small sample</td><td>23 speakers</td><td>Insufficient for statistical claims, valuable for qualitative comparison</td></tr>
+        <tr><td>Transcription</td><td>No unified IPA</td><td>Without it, extracting sound laws is impossible</td></tr>
+        <tr><td>"Aryan" concept</td><td>—</td><td>Scientific term is "Indo-Iranian"; the racial use of "Aryan" must be avoided</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="conclusion">
+    <h2>9. Conclusion</h2>
+    <ul>
+      <li>Bakhtiari is a Southwestern Iranian language, the <strong>sister</strong> of Sanskrit (not its descendant).</li>
+      <li>Path of development: PIE ← Indo-Iranian ← Iranian ← Old ← Middle ← New ← modern Bakhtiari.</li>
+      <li>The project corpus shows both <strong>Iranian archaicisms</strong> (ergativity, verbal stems, vocabulary) and <strong>innovations/borrowings</strong>.</li>
+      <li>The only genuine connection of Sanskrit to Bakhtiari is <strong>common descent from Proto-Indo-Iranian</strong> and <strong>a few loanwords</strong> (such as "jackal").</li>
+    </ul>
+
+    <p>
+      <strong>Proposed next step:</strong> add an <code>etymology</code> field to each entry
+      in <code>data/words.json</code> referencing <code>data/etymology.json</code>, and
+      connect the etymological search to the API
+      (<code>GET /api/entries?pie_root=*h₂ep-</code>).
+    </p>
+  </section>
+
+  <section id="refs">
+    <h2>10. References</h2>
+    <ol class="refs">
+      <li>Bartholomae, C. (1904). <em>Altiranisches Wörterbuch</em>. Strassburg.</li>
+      <li>Cheung, J. (2007). <em>Etymological Dictionary of the Iranian Verb</em>. Leiden: Brill.</li>
+      <li>MacKenzie, D. N. (1971). <em>A Concise Pahlavi Dictionary</em>. London: OUP.</li>
+      <li>Mayrhofer, M. (1986–2001). <em>Etymologisches Wörterbuch des Altindoarischen</em>. Heidelberg.</li>
+      <li>Skjærvø, P. O. (2009). Old Iranian. In <em>The Iranian Languages</em> (pp. 43–78).</li>
+      <li>Windfuhr, G. (ed.) (2009). <em>The Iranian Languages</em>. London: Routledge.</li>
+      <li>Lorimer, D. L. R. (1922). <em>The Phonology of the Bakhtiari, Badakhshani, and Madaglashti Dialects of Modern Persian</em>. London: Royal Asiatic Society.</li>
+    </ol>
+  </section>
+
+  <div class="cite">
+    <strong>Suggested citation:</strong><br>
+    Bakhtiari Comprehensive Dictionary Project (2026). <em>Historical-Comparative Etymology of the Bakhtiari Dialect</em>.
+    Retrieved from https://hhbabadi-arch.github.io/bakhtiarian---dialect/etymology-en.html — CC-BY-4.0.
+  </div>
+
+</main>
+
+<footer class="end">
+  <p><strong>Comprehensive Dictionary of the Bakhtiari Dialect</strong> — Scientific Analyses · Intangible Heritage</p>
+  <p style="opacity:.85; font-size:.85em; margin-top:6px">
+    License CC-BY-4.0 · Glottolog bakh1245 · ISO 639-3 bqi
+  </p>
+  <p style="margin-top:10px">
+    <a href="index.html">→ Back to Home</a>
+  </p>
+</footer>
+
+<script>
+(function(){
+  const searchInput = document.getElementById('etySearch');
+  const lawSelect = document.getElementById('etyLaw');
+  const results = document.getElementById('etyResults');
+  const countEl = document.getElementById('etyCount');
+  let data = null;
+
+  function normalize(s){
+    if (!s) return "";
+    return s.toString()
+      .replace(/[\u064B-\u0652\u0670\u0640]/g, "")
+      .replace(/[يى]/g, "ی")
+      .replace(/[ك]/g, "ک")
+      .replace(/[أإآٱا]/g, "ا")
+      .replace(/[ۀةه]/g, "ه")
+      .replace(/[\u200c\u200e\u200f]/g, "")
+      .replace(/[\s\-_]+/g, "")
+      .toLowerCase()
+      .trim();
+  }
+
+  function confBadge(conf){
+    if (!conf) return '';
+    const cls = conf === 'high' ? 'conf-high' : 'conf-medium';
+    const label = conf === 'high' ? 'high confidence' : 'medium confidence';
+    return `<span class="etym-conf ${cls}">${label}</span>`;
+  }
+
+  function renderEntry(entry){
+    const cogsHtml = Object.entries(entry.cognates || {}).map(([lang, form]) => {
+      const isNotCog = form && form.includes('NOT cognate');
+      return `<div class="cog-item">
+        <span class="cog-lang">${lang}</span>
+        <span class="cog-form ${isNotCog ? 'false-cog' : ''}">${form || '—'}</span>
+      </div>`;
+    }).join('');
+
+    const lawsHtml = (entry.sound_laws || []).length
+      ? `<div class="etym-laws">Sound laws: ${entry.sound_laws.map(l => `<span class="law-chip">${l}</span>`).join('')}</div>`
+      : '';
+
+    const noteHtml = entry.note
+      ? `<div class="etym-note"><strong>Note:</strong> ${entry.note}</div>`
+      : '';
+
+    return `<div class="etym-card">
+      <div class="etym-head">
+        <span class="etym-form">${entry.form}</span>
+        <span class="etym-gloss">${entry.gloss_en || entry.gloss_fa || ''}</span>
+        <span class="etym-pie">PIE: ${entry.pie || '—'} → PIr: ${entry.proto_iranian || '—'}</span>
+        ${confBadge(entry.confidence)}
+      </div>
+      <div class="etym-cognates">${cogsHtml}</div>
+      ${lawsHtml}
+      ${noteHtml}
+    </div>`;
+  }
+
+  function filterEntries(){
+    if (!data) return;
+    const q = normalize(searchInput.value);
+    const law = lawSelect.value;
+
+    const filtered = data.entries.filter(e => {
+      if (law && !(e.sound_laws || []).includes(law)) return false;
+      if (!q) return true;
+      const haystack = [
+        e.form, e.gloss_fa, e.gloss_en, e.pie, e.proto_iranian,
+        ...Object.values(e.cognates || {}),
+        ...(e.sound_laws || []),
+        e.note || ''
+      ];
+      return haystack.some(f => normalize(f).includes(q));
+    });
+
+    countEl.textContent = `${filtered.length} of ${data.entries.length} entries`;
+
+    if (filtered.length === 0) {
+      results.innerHTML = '<p class="empty-msg">No entries found. Try changing the filters.</p>';
+      return;
+    }
+    results.innerHTML = filtered.map(renderEntry).join('');
+  }
+
+  async function loadData(){
+    try {
+      const res = await fetch('data/etymology.json');
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      data = await res.json();
+      filterEntries();
+    } catch (e) {
+      results.innerHTML = '<p class="empty-msg" style="color:#8a5a00">Error loading <code>data/etymology.json</code>. Please check the path and file encoding.</p>';
+      console.error('etymology.json load failed:', e);
+    }
+  }
+
+  searchInput.addEventListener('input', filterEntries);
+  lawSelect.addEventListener('change', filterEntries);
+  loadData();
+})();
+</script>
+
+</body>
+</html>
