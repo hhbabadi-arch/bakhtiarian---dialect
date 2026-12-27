@@ -1,1 +1,693 @@
 
+{
+  "version": "1.0",
+  "generated": "2026-12-27",
+  "project": "فرهنگ جامع گویش بختیاری",
+  "standards": { "glottolog": "bakh1245", "iso639_3": "bqi" },
+  "license": "CC-BY-4.0",
+  "note": "توپونیم‌های بختیاری از شهرستان کوهرنگ و مناطق مجاور. ریشه‌شناسی‌های علامت‌خورده با confidence='low' یا 'medium' نیازمند راستی‌آزمایی میدانی هستند.",
+
+  "categories": {
+    "spring": "چشمه",
+    "waterfall": "آبشار",
+    "mountain": "کوه / قله",
+    "glacier": "یخچال",
+    "cave": "غار",
+    "plain": "دشت",
+    "forest": "جنگل",
+    "village": "روستا",
+    "town": "شهر / مرکز",
+    "region": "منطقه",
+    "tree": "درخت کهن",
+    "other": "سایر"
+  },
+
+  "toponyms": [
+
+    {
+      "id": "top-001",
+      "name": "چشمه دیمه",
+      "aliases": ["Dimeh", "دیمه"],
+      "type": "spring",
+      "region": "کوهرنگ",
+      "gloss_fa": "چشمه دیمه (سرد و گوارا)",
+      "gloss_en": "Dimeh Spring",
+      "etymology": {
+        "components": [
+          { "form": "دیمه", "gloss": "چهره/صورت یا چشمهٔ کوهستانی" }
+        ],
+        "literal_meaning": "چشمهٔ چهره‌مانند / چشمهٔ کوهستانی",
+        "confidence": "medium",
+        "note": "«دیمه» در چند نقطهٔ زاگرس تکرار می‌شود؛ ریشهٔ دقیق نیازمند بررسی تطبیقی است."
+      },
+      "description_fa": "چشمه‌ای سرد و گوارا در روستای دیمه که اهالی آن را منسوب به کیکاووس می‌دانند.",
+      "description_en": "A cold, sweet spring in the village of Dimeh, traditionally attributed to Kay Kavus.",
+      "cultural_note": "منسوب به کیکاووس اسطوره‌ای؛ نشان‌دهندهٔ پیوند میان چشمه‌های طبیعی و روایت‌های اسطوره‌ای در باور بختیاری.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-002",
+      "name": "چشمه کوهرنگ",
+      "aliases": ["Kuhrang Spring"],
+      "type": "spring",
+      "region": "کوهرنگ",
+      "gloss_fa": "چشمهٔ کوهرنگ (سرشاخهٔ کارون)",
+      "gloss_en": "Kuhrang Spring",
+      "etymology": {
+        "components": [
+          { "form": "کوه", "gloss": "کوه" },
+          { "form": "رنگ", "gloss": "رنگ، رنگارنگ" }
+        ],
+        "literal_meaning": "کوهِ رنگارنگ",
+        "confidence": "high"
+      },
+      "description_fa": "در دامنهٔ زردکوه و از سرچشمه‌های مهم منطقه (سرشاخهٔ کارون).",
+      "description_en": "Located on the slopes of Zardkuh, a major source of the Karun River.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-003",
+      "name": "آبشار شیخ علیخان",
+      "aliases": ["Sheikh Alikhan Waterfall"],
+      "type": "waterfall",
+      "region": "کوهرنگ",
+      "gloss_fa": "آبشار شیخ علیخان",
+      "gloss_en": "Sheikh Ali Khan Waterfall",
+      "etymology": {
+        "components": [
+          { "form": "شیخ", "gloss": "لقب مذهبی/اجتماعی" },
+          { "form": "علیخان", "gloss": "نام خاص" }
+        ],
+        "literal_meaning": "آبشارِ شیخ علیخان (منسوب به شخصیت محلی)",
+        "confidence": "high"
+      },
+      "description_fa": "در روستای شیخ علیخان، از پرطرفدارترین جاذبه‌های اطراف چلگرد.",
+      "description_en": "Located in the village of Sheikh Ali Khan, among the most popular attractions near Chelgard.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-004",
+      "name": "آبشار و دریاچه نیاکان",
+      "aliases": ["Niakan Waterfall", "نیاکان"],
+      "type": "waterfall",
+      "region": "کوهرنگ",
+      "gloss_fa": "آبشار و دریاچهٔ نیاکان",
+      "gloss_en": "Niakan Waterfall and Lake",
+      "etymology": {
+        "components": [
+          { "form": "نیا", "gloss": "اجداد، نیاکان" },
+          { "form": "کان", "gloss": "پسوند مکان (جمع)" }
+        ],
+        "literal_meaning": "محل نیاکان / جایگاه اجداد",
+        "confidence": "high"
+      },
+      "description_fa": "در نزدیکی روستای نیاکان، از مناطق بکر و خوش‌آب کوهرنگ.",
+      "description_en": "Near the village of Niakan; a pristine, well-watered area of Kuhrang.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-005",
+      "name": "آبشار مهلوک",
+      "aliases": ["Maheluk", "خویه", "Khoyeh Waterfall"],
+      "type": "waterfall",
+      "region": "کوهرنگ",
+      "gloss_fa": "آبشار مهلوک (معروف به آبشار خویه)",
+      "gloss_en": "Maheluk Waterfall (also called Khoyeh)",
+      "etymology": {
+        "components": [
+          { "form": "مه", "gloss": "بزرگ" },
+          { "form": "لوک", "gloss": "آبشار، جریان" }
+        ],
+        "literal_meaning": "آبشار بزرگ",
+        "confidence": "medium",
+        "note": "دو نام موازی: «مهلوک» (آبشار بزرگ) و «خویه» (چشمهٔ کوچک)."
+      },
+      "description_fa": "در نزدیکی روستای خویه.",
+      "description_en": "Near the village of Khoyeh.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-006",
+      "name": "آبشار تونل اول کوهرنگ",
+      "aliases": ["First Kuhrang Tunnel Waterfall"],
+      "type": "waterfall",
+      "region": "کوهرنگ",
+      "gloss_fa": "آبشار تونل اول کوهرنگ",
+      "gloss_en": "First Kuhrang Tunnel Waterfall",
+      "etymology": {
+        "components": [],
+        "confidence": "high"
+      },
+      "description_fa": "در مسیر تونل‌های کوهرنگ — از جاذبه‌های تاریخی و مهندسی منطقه.",
+      "description_en": "Along the Kuhrang tunnels — a historic and engineering landmark.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-007",
+      "name": "زردکوه بختیاری",
+      "aliases": ["Zardkuh", "Zardkuh-e Bakhtiari"],
+      "type": "mountain",
+      "region": "کوهرنگ",
+      "gloss_fa": "رشته‌کوه زردکوه بختیاری",
+      "gloss_en": "Zardkuh (Bakhtiari) Mountain Range",
+      "etymology": {
+        "components": [
+          { "form": "زرد", "gloss": "زرد (به‌خاطر رنگ سنگ‌هایش)" },
+          { "form": "کوه", "gloss": "کوه" }
+        ],
+        "literal_meaning": "کوه زرد",
+        "confidence": "high"
+      },
+      "description_fa": "رشته‌کوه معروف و نماد طبیعی منطقه، با قله‌هایی مانند کلوچین، زرده، شاه شهیدان، هفت‌تنان، دوزرده، چری و کینو.",
+      "description_en": "A famous mountain range and natural symbol of the region, with peaks including Koluchin, Zardeh, Shah Shahidan, Haft-Tanan, Do-Zardeh, Cheri, and Kinu.",
+      "cultural_note": "زردکوه در اسطوره‌ها و باورهای بختیاری نماد استواری و پیوند با آسمان است.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-008",
+      "name": "کلوچین",
+      "aliases": ["Klonchin"],
+      "type": "mountain",
+      "region": "زردکوه",
+      "gloss_fa": "قلهٔ کلوچین",
+      "gloss_en": "Kluchin Peak",
+      "etymology": {
+        "components": [
+          { "form": "کِل", "gloss": "قله، تپه" },
+          { "form": "چین", "gloss": "چین‌خورده، لایه‌لایه" }
+        ],
+        "literal_meaning": "قلهٔ چین‌دار",
+        "confidence": "medium"
+      },
+      "description_fa": "از قله‌های شاخص زردکوه.",
+      "description_en": "One of the prominent peaks of Zardkuh.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-009",
+      "name": "زرده",
+      "aliases": ["Zardeh"],
+      "type": "mountain",
+      "region": "زردکوه",
+      "gloss_fa": "قلهٔ زرده",
+      "gloss_en": "Zardeh Peak",
+      "etymology": {
+        "components": [{ "form": "زرد", "gloss": "زرد" }],
+        "literal_meaning": "قلهٔ زرد",
+        "confidence": "high"
+      },
+      "description_fa": "قلهٔ زردرنگ زردکوه.",
+      "description_en": "A yellowish peak of Zardkuh.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-010",
+      "name": "شاه شهیدان",
+      "aliases": ["Shah Shahidan"],
+      "type": "mountain",
+      "region": "زردکوه",
+      "gloss_fa": "قلهٔ شاه شهیدان",
+      "gloss_en": "Shah Shahidan Peak",
+      "etymology": {
+        "components": [
+          { "form": "شاه", "gloss": "شاه، بزرگ" },
+          { "form": "شهیدان", "gloss": "شهیدان (جمع شهید)" }
+        ],
+        "literal_meaning": "شاهِ شهیدان",
+        "confidence": "medium",
+        "note": "نامی که در مناطق عشایری با باورهای مذهبی/زیارتی پیوند دارد."
+      },
+      "description_fa": "قله‌ای از رشته‌کوه زردکوه.",
+      "description_en": "A peak of the Zardkuh range.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-011",
+      "name": "هفت‌تنان",
+      "aliases": ["Haft-Tanan"],
+      "type": "mountain",
+      "region": "زردکوه",
+      "gloss_fa": "قلهٔ هفت‌تنان",
+      "gloss_en": "Haft-Tanan Peak",
+      "etymology": {
+        "components": [
+          { "form": "هفت", "gloss": "هفت" },
+          { "form": "تنان", "gloss": "تن‌ها، پیکرها" }
+        ],
+        "literal_meaning": "هفت‌پیکر / هفت‌قله",
+        "confidence": "medium"
+      },
+      "description_fa": "قلهٔ هفت‌تنان از ارتفاعات زردکوه.",
+      "description_en": "One of the high peaks of Zardkuh.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-012",
+      "name": "دوزرده",
+      "aliases": ["Do-Zardeh"],
+      "type": "mountain",
+      "region": "زردکوه",
+      "gloss_fa": "قلهٔ دوزرده",
+      "gloss_en": "Do-Zardeh Peak",
+      "etymology": {
+        "components": [
+          { "form": "دو", "gloss": "دو" },
+          { "form": "زرده", "gloss": "قلهٔ زرد" }
+        ],
+        "literal_meaning": "دو قلهٔ زرد",
+        "confidence": "high"
+      },
+      "description_fa": "قلهٔ دوزرده در زردکوه.",
+      "description_en": "Do-Zardeh peak in Zardkuh.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-013",
+      "name": "چری",
+      "aliases": ["Cheri"],
+      "type": "mountain",
+      "region": "زردکوه",
+      "gloss_fa": "قلهٔ چری",
+      "gloss_en": "Cheri Peak",
+      "etymology": {
+        "components": [{ "form": "چری", "gloss": "نام محلی" }],
+        "confidence": "low",
+        "note": "ریشهٔ واژه نیازمند بررسی تطبیقی است."
+      },
+      "description_fa": "قله‌ای از زردکوه.",
+      "description_en": "A peak of Zardkuh.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-014",
+      "name": "کینو",
+      "aliases": ["Kinu"],
+      "type": "mountain",
+      "region": "زردکوه",
+      "gloss_fa": "قلهٔ کینو",
+      "gloss_en": "Kinu Peak",
+      "etymology": {
+        "components": [
+          { "form": "کی", "gloss": "قله (احتمال)" },
+          { "form": "نو", "gloss": "نو، جدید" }
+        ],
+        "literal_meaning": "قلهٔ نو (احتمال)",
+        "confidence": "low"
+      },
+      "description_fa": "قله‌ای از زردکوه.",
+      "description_en": "A peak of Zardkuh.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-015",
+      "name": "غار یخی چما",
+      "aliases": ["Chama Ice Cave", "چما"],
+      "type": "cave",
+      "region": "کوهرنگ",
+      "gloss_fa": "غار یخی چما",
+      "gloss_en": "Chama Ice Cave",
+      "etymology": {
+        "components": [
+          { "form": "چما", "gloss": "چشمه، فرورفتگی، یخ" }
+        ],
+        "literal_meaning": "غار یخی / فرورفتگی یخی",
+        "confidence": "medium"
+      },
+      "description_fa": "غاری یخی و دیدنی در نزدیکی روستای شیخ علیخان.",
+      "description_en": "An ice cave near the village of Sheikh Ali Khan.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-016",
+      "name": "ایلوک",
+      "aliases": ["Iluk"],
+      "type": "glacier",
+      "region": "زردکوه",
+      "gloss_fa": "یخچال طبیعی ایلوک (طولانی‌ترین یخچال ایران)",
+      "gloss_en": "Iluk Glacier (longest glacier in Iran)",
+      "etymology": {
+        "components": [
+          { "form": "ایل", "gloss": "ایل، قبیله" },
+          { "form": "لوک", "gloss": "آبشار، جریان" }
+        ],
+        "literal_meaning": "آبشار/جریان ایل",
+        "confidence": "medium"
+      },
+      "description_fa": "طولانی‌ترین یخچال طبیعی ایران در دامنهٔ زردکوه.",
+      "description_en": "Iran's longest natural glacier, on the slopes of Zardkuh.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-017",
+      "name": "پورسونان",
+      "aliases": ["Pursunan"],
+      "type": "glacier",
+      "region": "زردکوه",
+      "gloss_fa": "یخچال طبیعی پورسونان",
+      "gloss_en": "Pursunan Glacier",
+      "etymology": {
+        "components": [
+          { "form": "پور", "gloss": "پسر/فرزند (احتمال)" },
+          { "form": "سونان", "gloss": "محل روشن (احتمال)" }
+        ],
+        "literal_meaning": "محل روشن (احتمال)",
+        "confidence": "low"
+      },
+      "description_fa": "از یخچال‌های طبیعی زردکوه.",
+      "description_en": "One of the natural glaciers of Zardkuh.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-018",
+      "name": "خرسان",
+      "aliases": ["Khorsan"],
+      "type": "glacier",
+      "region": "زردکوه",
+      "gloss_fa": "یخچال طبیعی خرسان",
+      "gloss_en": "Khorsan Glacier",
+      "etymology": {
+        "components": [
+          { "form": "خور", "gloss": "آفتاب (مقایسه با خورشید)" },
+          { "form": "سان", "gloss": "پسوند مکان" }
+        ],
+        "literal_meaning": "محل آفتاب",
+        "confidence": "medium"
+      },
+      "description_fa": "از یخچال‌های طبیعی زردکوه.",
+      "description_en": "One of the natural glaciers of Zardkuh.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-019",
+      "name": "دشت لاله‌های واژگون",
+      "aliases": ["گل بگریو", "Gol-e Begeryow", "اشک مریم", "Ashk-e Maryam"],
+      "type": "plain",
+      "region": "کوهرنگ",
+      "gloss_fa": "دشت لاله‌های واژگون",
+      "gloss_en": "Inverted Tulip Plain",
+      "etymology": {
+        "components": [
+          { "form": "گل", "gloss": "گل" },
+          { "form": "بگریو", "gloss": "گریه‌کنان (بگری + و)" }
+        ],
+        "literal_meaning": "گلِ گریان",
+        "confidence": "high",
+        "note": "نام بختیاری «گل بگریو» ترجمهٔ آوایی «لالهٔ واژگون» نیست، بلکه استعارهٔ خودی است: گل سرافکنده → گویی «گریه می‌کند»."
+      },
+      "description_fa": "دشت لاله‌های واژگون در کوهرنگ؛ در بختیاری به آن «گل بگریو» (گل گریان) یا «اشک مریم» می‌گویند.",
+      "description_en": "The inverted tulip plain in Kuhrang; in Bakhtiari called Gol-e Begeryow (weeping flower) or Ashk-e Maryam.",
+      "cultural_note": "نمونهٔ درخشان رویکرد بختیاری در نام‌گذاری مبتنی بر استعارهٔ انسانی.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-020",
+      "name": "جنگل‌های بلوط",
+      "aliases": ["Bakhtiari Oak Forests", "بلوط"],
+      "type": "forest",
+      "region": "زردکوه و بازفت",
+      "gloss_fa": "جنگل‌های بلوط زردکوه و بازفت",
+      "gloss_en": "Zardkuh and Bazaft Oak Forests",
+      "etymology": {
+        "components": [
+          { "form": "بلوط", "gloss": "درخت بلوط (از ایرانی باستان)" }
+        ],
+        "confidence": "high"
+      },
+      "description_fa": "دامنه‌های زردکوه و منطقهٔ بازفت را پوشانده‌اند.",
+      "description_en": "Covering the slopes of Zardkuh and the Bazaft region.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-021",
+      "name": "چلگرد",
+      "aliases": ["Chelgard"],
+      "type": "town",
+      "region": "کوهرنگ",
+      "gloss_fa": "چلگرد (مرکز شهرستان کوهرنگ)",
+      "gloss_en": "Chelgard (capital of Kuhrang County)",
+      "etymology": {
+        "components": [
+          { "form": "چِل", "gloss": "چهل" },
+          { "form": "گرد", "gloss": "دور، گرد" }
+        ],
+        "literal_meaning": "مکانِ گرد با چهل چشمه/گردنه",
+        "confidence": "medium"
+      },
+      "description_fa": "مرکز شهرستان کوهرنگ و یکی از سردترین شهرهای ایران.",
+      "description_en": "Capital of Kuhrang County and one of Iran's coldest cities.",
+      "cultural_note": "در بیت «پرسش از مسیر» (صفحهٔ اصلی) نام «چلگرد سراژدیون» آمده است.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-022",
+      "name": "بازفت",
+      "aliases": ["Bazaft"],
+      "type": "region",
+      "region": "کوهرنگ",
+      "gloss_fa": "بازفت",
+      "gloss_en": "Bazaft",
+      "etymology": {
+        "components": [
+          { "form": "باز", "gloss": "باز، بلند" },
+          { "form": "فت", "gloss": "تپه، صخره" }
+        ],
+        "literal_meaning": "تپهٔ بلند",
+        "confidence": "medium"
+      },
+      "description_fa": "منطقه‌ای وسیع و کوهستانی در غرب کوهرنگ.",
+      "description_en": "A vast mountainous region west of Kuhrang.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-023",
+      "name": "سرآقاسید",
+      "aliases": ["Sar Aqa Seyyed"],
+      "type": "village",
+      "region": "کوهرنگ",
+      "gloss_fa": "سرآقاسید (ماسولهٔ زاگرس)",
+      "gloss_en": "Sar Aqa Seyyed ('Masuleh of the Zagros')",
+      "etymology": {
+        "components": [
+          { "form": "سر", "gloss": "بالا، قله" },
+          { "form": "آقا", "gloss": "لقب مذهبی" },
+          { "form": "سید", "gloss": "لقب زیارتی" }
+        ],
+        "literal_meaning": "بالای آقا سید (محل زیارتگاه)",
+        "confidence": "high"
+      },
+      "description_fa": "روستایی پلکانی و دیدنی که به «ماسولهٔ زاگرس» شهرت دارد.",
+      "description_en": "A terraced village known as the 'Masuleh of the Zagros'.",
+      "cultural_note": "نام روستا با زیارتگاه محلی پیوند دارد.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-024",
+      "name": "روستای دیمه",
+      "aliases": ["Dimeh Village"],
+      "type": "village",
+      "region": "کوهرنگ",
+      "gloss_fa": "روستای دیمه",
+      "gloss_en": "Dimeh Village",
+      "etymology": {
+        "components": [{ "form": "دیمه", "gloss": "هم‌ریشه با چشمهٔ دیمه" }],
+        "confidence": "medium"
+      },
+      "description_fa": "در مجاورت چشمهٔ دیمه.",
+      "description_en": "Adjacent to Dimeh Spring.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-025",
+      "name": "روستای شیخ علیخان",
+      "aliases": ["Sheikh Ali Khan Village"],
+      "type": "village",
+      "region": "کوهرنگ",
+      "gloss_fa": "روستای شیخ علیخان",
+      "gloss_en": "Sheikh Ali Khan Village",
+      "etymology": {
+        "components": [
+          { "form": "شیخ", "gloss": "لقب مذهبی" },
+          { "form": "علیخان", "gloss": "نام خاص" }
+        ],
+        "confidence": "high"
+      },
+      "description_fa": "محل قرارگیری آبشار و غار چما.",
+      "description_en": "Site of the waterfall and Chama Cave.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-026",
+      "name": "روستای خویه",
+      "aliases": ["Khoyeh Village"],
+      "type": "village",
+      "region": "کوهرنگ",
+      "gloss_fa": "روستای خویه",
+      "gloss_en": "Khoyeh Village",
+      "etymology": {
+        "components": [{ "form": "خوی", "gloss": "چشمهٔ کوچک (احتمال)" }],
+        "confidence": "medium"
+      },
+      "description_fa": "نزدیک آبشار مهلوک.",
+      "description_en": "Near Maheluk Waterfall.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-027",
+      "name": "پیست اسکی چلگرد",
+      "aliases": ["Chelgard Ski Resort"],
+      "type": "other",
+      "region": "کوهرنگ",
+      "gloss_fa": "پیست اسکی چلگرد",
+      "gloss_en": "Chelgard Ski Resort",
+      "etymology": {
+        "components": [{ "form": "چلگرد", "gloss": "همان نام شهر" }],
+        "confidence": "high"
+      },
+      "description_fa": "پیست اسکی زمستانی و تابستانی در ارتفاعات زردکوه.",
+      "description_en": "Winter and summer ski resort in the Zardkuh highlands.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-028",
+      "name": "تونل‌های کوهرنگ",
+      "aliases": ["Kuhrang Tunnels"],
+      "type": "other",
+      "region": "کوهرنگ",
+      "gloss_fa": "تونل‌های کوهرنگ",
+      "gloss_en": "Kuhrang Tunnels",
+      "etymology": {
+        "components": [{ "form": "کوهرنگ", "gloss": "همان نام شهر" }],
+        "confidence": "high"
+      },
+      "description_fa": "از جاذبه‌های تاریخی و مهندسی منطقه (تونل‌های انتقال آب کارون به زاینده‌رود).",
+      "description_en": "Historic and engineering landmark (Karun-to-Zayandeh-Rud water transfer tunnels).",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-029",
+      "name": "بید بی کس",
+      "aliases": ["Bid-bi-kas", "بید بی‌کس"],
+      "type": "tree",
+      "region": "چمدر کوهرنگ",
+      "gloss_fa": "بید بی کس (درخت کهن)",
+      "gloss_en": "Bid-bi-kas (ancient willow)",
+      "etymology": {
+        "components": [
+          { "form": "بید", "gloss": "درخت بید" },
+          { "form": "بی", "gloss": "پیشوند سلب (بدون)" },
+          { "form": "کس", "gloss": "شخص" }
+        ],
+        "literal_meaning": "بیدِ بی‌کس / بیدِ تنها",
+        "confidence": "high"
+      },
+      "description_fa": "نام درخت بید کهنی در منطقهٔ چمدر کوهرنگ با داستان‌های قدیمی (بیشتر تخیلی).",
+      "description_en": "Name of an ancient willow tree in the Chamdar region of Kuhrang, with old (mostly fictional) stories.",
+      "cultural_note": "دارای داستان‌های فولکلوریک، بیشتر با جنبهٔ تخیلی.",
+      "source": "مشاهدات میدانی پروژه",
+      "related_page": "bid-bi-kas.html"
+    },
+
+    {
+      "id": "top-030",
+      "name": "اشگفت مش دوتعلی",
+      "aliases": ["Ashgoft-e Mosh Do-ta'li", "اشکفت مش دوتعلی"],
+      "type": "cave",
+      "region": "تنگه گزی پورک / غلام‌آباد کوهرنگ",
+      "gloss_fa": "اشگفت مش دوتعلی (غار معروف)",
+      "gloss_en": "Ashgoft-e Mosh Do-ta'li (famous cave)",
+      "etymology": {
+        "components": [
+          { "form": "اشگفت", "gloss": "غار" },
+          { "form": "مش", "gloss": "لقب/نام محلی" },
+          { "form": "دوتعلی", "gloss": "نام خاص محلی" }
+        ],
+        "literal_meaning": "غارِ مش دوتعلی",
+        "confidence": "medium"
+      },
+      "description_fa": "نام غاری معروف در منطقهٔ تنگه گزی پورک و غلام‌آباد کوهرنگ.",
+      "description_en": "A famous cave in the Tangeh Gazi Purk and Gholamabad area of Kuhrang.",
+      "source": "مشاهدات میدانی پروژه"
+    },
+
+    {
+      "id": "top-031",
+      "name": "دهنو سفلی",
+      "aliases": ["Dehno-ye Sofla"],
+      "type": "village",
+      "region": "بخش مرکزی کوهرنگ",
+      "gloss_fa": "دهنو سفلی",
+      "gloss_en": "Dehno-ye Sofla",
+      "etymology": {
+        "components": [
+          { "form": "ده", "gloss": "روستا" },
+          { "form": "نو", "gloss": "جدید" },
+          { "form": "سفلی", "gloss": "پایین" }
+        ],
+        "literal_meaning": "روستای جدیدِ پایین",
+        "confidence": "high"
+      },
+      "description_fa": "روستایی در بخش مرکزی کوهرنگ؛ دارای اماکن دیدنی.",
+      "description_en": "A village in the central district of Kuhrang with local sights.",
+      "source": "مشاهدات میدانی پروژه",
+      "related_page": "dehno-sights.html"
+    }
+
+  ],
+
+  "summary": {
+    "total_toponyms": 31,
+    "by_type": {
+      "spring": 2,
+      "waterfall": 4,
+      "mountain": 8,
+      "glacier": 3,
+      "cave": 2,
+      "plain": 1,
+      "forest": 1,
+      "village": 4,
+      "town": 1,
+      "region": 1,
+      "tree": 1,
+      "other": 2
+    },
+    "confidence_distribution": {
+      "high": 17,
+      "medium": 11,
+      "low": 3
+    },
+    "pending_verification": [
+      "ریشه‌شناسی «دیمه» — نیازمند بررسی تطبیقی با دیگر نقاط زاگرس",
+      "ریشه‌شناسی «چری» — نامی محلی با منشأ نامعلوم",
+      "ریشه‌شناسی «پورسونان» و «کینو» — نیازمند داده‌های بیشتر",
+      "تلفظ دقیق IPA همهٔ نام‌ها — نیازمند ثبت صوتی از گویشوران"
+    ]
+  }
+}
