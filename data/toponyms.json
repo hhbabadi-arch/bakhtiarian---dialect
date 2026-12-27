@@ -658,7 +658,436 @@
       "description_en": "A village in the central district of Kuhrang with local sights.",
       "source": "مشاهدات میدانی پروژه",
       "related_page": "dehno-sights.html"
-    }
+  },
+
+  {
+    "id": "top-032",
+    "name": "کیکاوس",
+    "aliases": ["Kikavus", "Kikāvus"],
+    "type": "village",
+    "region": "بازفت بالا",
+    "gloss_fa": "روستای کیکاوس",
+    "gloss_en": "Kikavus village",
+    "etymology": {
+      "components": [{ "form": "کیکاوس", "gloss": "نام اسطوره‌ای ایرانی (کیکاووس)" }],
+      "literal_meaning": "منسوب به کیکاووس",
+      "confidence": "high"
+    },
+    "description_fa": "روستایی در دهستان بازفت بالا؛ نام آن برگرفته از نام اسطوره‌ای کیکاووس است.",
+    "description_en": "A village in Bazaft-e Bala subdistrict; named after the mythical Persian king Kay Kavus.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-033",
+    "name": "بردگپ",
+    "aliases": ["Bardgap"],
+    "type": "village",
+    "region": "بازفت بالا",
+    "gloss_fa": "روستای بردگپ",
+    "gloss_en": "Bardgap village",
+    "etymology": {
+      "components": [
+        { "form": "بَرد", "gloss": "سنگ" },
+        { "form": "گَپ", "gloss": "شکاف، دره" }
+      ],
+      "literal_meaning": "شکاف سنگی",
+      "confidence": "high",
+      "note": "در پیکرهٔ واژگانی: «بَرد» = سنگ؛ «گَپ» = بزرگ/دره. ترکیب معنایی: درهٔ سنگی."
+    },
+    "description_fa": "روستایی در بازفت بالا؛ نام بختیاری به معنای «شکاف/درهٔ سنگی».",
+    "description_en": "A village in Bazaft-e Bala; Bakhtiari name meaning 'rocky gorge'.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-034",
+    "name": "تنگ هونی",
+    "aliases": ["Tang-e Huni"],
+    "type": "village",
+    "region": "بازفت بالا",
+    "gloss_fa": "روستای تنگ هونی",
+    "gloss_en": "Tang-e Huni village",
+    "etymology": {
+      "components": [
+        { "form": "تنگ", "gloss": "تنگه، گردنه" },
+        { "form": "هونی", "gloss": "نام محلی" }
+      ],
+      "literal_meaning": "تنگهٔ هونی",
+      "confidence": "medium"
+    },
+    "description_fa": "روستایی در بازفت بالا.",
+    "description_en": "A village in Bazaft-e Bala.",
+    "source": "تقسیمات کشوری"
+  },
+
+  {
+    "id": "top-035",
+    "name": "جماروند",
+    "aliases": ["Jamarwand"],
+    "type": "village",
+    "region": "بازفت بالا",
+    "gloss_fa": "روستای جماروند",
+    "gloss_en": "Jamarwand village",
+    "etymology": {
+      "components": [
+        { "form": "جمار", "gloss": "نام محلی (احتمال)" },
+        { "form": "ـوند", "gloss": "پسوند طایفه‌ای/نسبی" }
+      ],
+      "literal_meaning": "منسوب به جمار",
+      "confidence": "medium",
+      "note": "پسوند -وند در بسیاری از نام‌های طوایف بختیاری (مثل فولادوند، حاجی‌وند) دیده می‌شود."
+    },
+    "description_fa": "روستایی در بازفت بالا؛ نام آن با پسوند طایفه‌ای -وند ساخته شده است.",
+    "description_en": "A village in Bazaft-e Bala; the name uses the tribal suffix -wand.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-036",
+    "name": "چم عباسعلی",
+    "aliases": ["Cham-e Abbas-Ali"],
+    "type": "village",
+    "region": "بازفت بالا",
+    "gloss_fa": "روستای چم عباسعلی",
+    "gloss_en": "Cham-e Abbas-Ali village",
+    "etymology": {
+      "components": [
+        { "form": "چَم", "gloss": "رودخانهٔ فصلی، زمین آباد کنار رودخانه" },
+        { "form": "عباسعلی", "gloss": "نام خاص" }
+      ],
+      "literal_meaning": "رودخانهٔ عباسعلی",
+      "confidence": "high",
+      "note": "«چَم» در پیکرهٔ واژگانی به‌معنای «رودخانهٔ فصلی» ثبت شده است."
+    },
+    "description_fa": "روستایی در بازفت بالا؛ نامش به رودخانهٔ فصلی مجاور اشاره دارد.",
+    "description_en": "A village in Bazaft-e Bala; the name refers to the adjacent seasonal river.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-037",
+    "name": "چم قلعه",
+    "aliases": ["Cham-e Qal'eh"],
+    "type": "village",
+    "region": "بازفت بالا",
+    "gloss_fa": "روستای چم قلعه",
+    "gloss_en": "Cham-e Qal'eh village",
+    "etymology": {
+      "components": [
+        { "form": "چَم", "gloss": "رودخانهٔ فصلی" },
+        { "form": "قلعه", "gloss": "قلعه" }
+      ],
+      "literal_meaning": "رودخانهٔ قلعه",
+      "confidence": "high"
+    },
+    "description_fa": "روستایی در بازفت بالا.",
+    "description_en": "A village in Bazaft-e Bala.",
+    "source": "تقسیمات کشوری"
+  },
+
+  {
+    "id": "top-038",
+    "name": "چم غریب",
+    "aliases": ["Cham-e Gharib"],
+    "type": "village",
+    "region": "بازفت بالا",
+    "gloss_fa": "روستای چم غریب",
+    "gloss_en": "Cham-e Gharib village",
+    "etymology": {
+      "components": [
+        { "form": "چَم", "gloss": "رودخانهٔ فصلی" },
+        { "form": "غریب", "gloss": "غریب، تنها" }
+      ],
+      "literal_meaning": "رودخانهٔ غریب (تنها)",
+      "confidence": "high"
+    },
+    "description_fa": "روستایی در بازفت بالا.",
+    "description_en": "A village in Bazaft-e Bala.",
+    "source": "تقسیمات کشوری"
+  },
+
+  {
+    "id": "top-039",
+    "name": "دورک",
+    "aliases": ["Durak", "Durak-e Sofla", "Durak-e Olya", "دورک سفلی/علیا"],
+    "type": "village",
+    "region": "بازفت بالا",
+    "gloss_fa": "دورک (درهٔ کوچک)",
+    "gloss_en": "Durak (small valley)",
+    "etymology": {
+      "components": [
+        { "form": "دور", "gloss": "دور، گرد" },
+        { "form": "ـک", "gloss": "پسوند مصغر" }
+      ],
+      "literal_meaning": "درهٔ کوچکِ گرد",
+      "confidence": "medium",
+      "note": "چند روستا با نام «دورک» در پیکره: دورک سفلی، دورک علیا، دورک قاسمعلی‌وند، دورک مازه رشته."
+    },
+    "description_fa": "نامی برای چند روستا در بازفت بالا و پایین.",
+    "description_en": "A name shared by several villages in Bazaft-e Bala and Bazaft-e Pain.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-040",
+    "name": "مازه سوخته",
+    "aliases": ["Mazeh Sukhteh"],
+    "type": "village",
+    "region": "بازفت بالا",
+    "gloss_fa": "روستای مازه سوخته (شهرک)",
+    "gloss_en": "Mazeh Sukhteh village",
+    "etymology": {
+      "components": [
+        { "form": "مازه", "gloss": "چراگاه کوهستانی، مرتع" },
+        { "form": "سوخته", "gloss": "سوخته" }
+      ],
+      "literal_meaning": "چراگاه سوخته",
+      "confidence": "medium",
+      "note": "«مازه» در بختیاری به چراگاه‌های ارتفاعات گفته می‌شود."
+    },
+    "description_fa": "روستایی در بازفت بالا؛ نامش به چراگاه کوهستانی سوخته اشاره دارد.",
+    "description_en": "A village in Bazaft-e Bala; the name refers to a burnt mountain pasture.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-041",
+    "name": "مازه فرامرزی",
+    "aliases": ["Mazeh Faramarzi"],
+    "type": "village",
+    "region": "بازفت بالا",
+    "gloss_fa": "روستای مازه فرامرزی",
+    "gloss_en": "Mazeh Faramarzi village",
+    "etymology": {
+      "components": [
+        { "form": "مازه", "gloss": "چراگاه کوهستانی" },
+        { "form": "فرامرزی", "gloss": "نام خاص/طایفه‌ای" }
+      ],
+      "literal_meaning": "چراگاهِ فرامرزی",
+      "confidence": "medium"
+    },
+    "description_fa": "روستایی در بازفت بالا.",
+    "description_en": "A village in Bazaft-e Bala.",
+    "source": "تقسیمات کشوری"
+  },
+
+  {
+    "id": "top-042",
+    "name": "گزستان",
+    "aliases": ["Gazestan"],
+    "type": "village",
+    "region": "بازفت بالا",
+    "gloss_fa": "روستای گزستان",
+    "gloss_en": "Gazestan village",
+    "etymology": {
+      "components": [
+        { "form": "گز", "gloss": "درخت گز" },
+        { "form": "ستان", "gloss": "پسوند مکان" }
+      ],
+      "literal_meaning": "جایگاه گز",
+      "confidence": "high"
+    },
+    "description_fa": "روستایی در بازفت بالا؛ نامش به رویش درخت گز اشاره دارد.",
+    "description_en": "A village in Bazaft-e Bala; the name refers to tamarisk trees.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-043",
+    "name": "مورز",
+    "aliases": ["Muraz"],
+    "type": "village",
+    "region": "بازفت بالا",
+    "gloss_fa": "روستای مورز",
+    "gloss_en": "Muraz village",
+    "etymology": {
+      "components": [
+        { "form": "مور", "gloss": "مورچه" },
+        { "form": "ز", "gloss": "پسوند محلی (احتمال)" }
+      ],
+      "literal_meaning": "جایگاه مورچه (احتمال)",
+      "confidence": "low",
+      "note": "در پیکره: «مور» = مورچه؛ اما ریشهٔ کامل «مورز» نیازمند بررسی است."
+    },
+    "description_fa": "روستایی در بازفت بالا.",
+    "description_en": "A village in Bazaft-e Bala.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-044",
+    "name": "الگی",
+    "aliases": ["Algi", "Algi-ye Sofla", "Algi-ye Olya"],
+    "type": "village",
+    "region": "بازفت پایین",
+    "gloss_fa": "الگی (سفلی/علیا)",
+    "gloss_en": "Algi (Sofla / Olya)",
+    "etymology": {
+      "components": [
+        { "form": "ال", "gloss": "ایل (احتمال)" },
+        { "form": "گی", "gloss": "پسوند نسبت/محل" }
+      ],
+      "literal_meaning": "منسوب به ایل (احتمال)",
+      "confidence": "low",
+      "note": "«الگی» احتمالاً صورت محلیِ «ایلگی» (وابسته به ایل) باشد؛ نیازمند تأیید."
+    },
+    "description_fa": "دو روستا در بازفت پایین (سفلی و علیا).",
+    "description_en": "Two villages in Bazaft-e Pain (Sofla and Olya).",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-045",
+    "name": "ای ناز",
+    "aliases": ["Ey Naz", "Inaz"],
+    "type": "village",
+    "region": "میانکوه موگویی",
+    "gloss_fa": "روستای ای ناز",
+    "gloss_en": "Ey Naz village",
+    "etymology": {
+      "components": [
+        { "form": "ای", "gloss": "ندا (احتمال)" },
+        { "form": "ناز", "gloss": "ناز، زیبا" }
+      ],
+      "literal_meaning": "ای ناز (ندا به زیبایی)",
+      "confidence": "medium"
+    },
+    "description_fa": "روستایی در میانکوه موگویی.",
+    "description_en": "A village in Miyankuh-e Moguyi.",
+    "source": "تقسیمات کشوری"
+  },
+
+  {
+    "id": "top-046",
+    "name": "بیراهگان",
+    "aliases": ["Birahgan"],
+    "type": "village",
+    "region": "میانکوه موگویی",
+    "gloss_fa": "روستای بیراهگان",
+    "gloss_en": "Birahgan village",
+    "etymology": {
+      "components": [
+        { "form": "بی", "gloss": "بدون" },
+        { "form": "راه", "gloss": "راه" },
+        { "form": "گان", "gloss": "پسوند جمع/مکان" }
+      ],
+      "literal_meaning": "بی‌راهان (جای بی‌راه)",
+      "confidence": "high"
+    },
+    "description_fa": "روستایی در میانکوه موگویی؛ نامش به دشواری دسترسی اشاره دارد.",
+    "description_en": "A village in Miyankuh-e Moguyi; the name suggests difficult access.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-047",
+    "name": "چغاخرگوش",
+    "aliases": ["Chugha Khargush"],
+    "type": "village",
+    "region": "شوراب تنگزی",
+    "gloss_fa": "روستای چغاخرگوش",
+    "gloss_en": "Chugha Khargush village",
+    "etymology": {
+      "components": [
+        { "form": "چغا", "gloss": "کوه، تپه (در بختیاری/لری)" },
+        { "form": "خرگوش", "gloss": "خرگوش" }
+      ],
+      "literal_meaning": "کوه خرگوش",
+      "confidence": "high",
+      "note": "«چغا» در لری و بختیاری به‌معنای «کوه/تپه» رایج است."
+    },
+    "description_fa": "روستایی در شوراب تنگزی.",
+    "description_en": "A village in Shurab-e Tangezi.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-048",
+    "name": "پاچه گاو",
+    "aliases": ["Pacheh Gav"],
+    "type": "village",
+    "region": "شوراب تنگزی",
+    "gloss_fa": "روستای پاچه گاو",
+    "gloss_en": "Pacheh Gav village",
+    "etymology": {
+      "components": [
+        { "form": "پاچه", "gloss": "پای کوچک، ساق" },
+        { "form": "گاو", "gloss": "گاو" }
+      ],
+      "literal_meaning": "ساقِ گاو",
+      "confidence": "medium"
+    },
+    "description_fa": "روستایی در شوراب تنگزی.",
+    "description_en": "A village in Shurab-e Tangezi.",
+    "source": "تقسیمات کشوری"
+  },
+
+  {
+    "id": "top-049",
+    "name": "انجرتون",
+    "aliases": ["Anjerton"],
+    "type": "village",
+    "region": "بازفت پایین",
+    "gloss_fa": "روستای انجرتون",
+    "gloss_en": "Anjerton village",
+    "etymology": {
+      "components": [
+        { "form": "انجیر", "gloss": "درخت انجیر" },
+        { "form": "تون", "gloss": "پسوند مکان" }
+      ],
+      "literal_meaning": "جایگاه انجیر",
+      "confidence": "medium"
+    },
+    "description_fa": "روستایی در بازفت پایین.",
+    "description_en": "A village in Bazaft-e Pain.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-050",
+    "name": "لا باریک",
+    "aliases": ["La Barik"],
+    "type": "village",
+    "region": "بازفت پایین",
+    "gloss_fa": "روستای لا باریک",
+    "gloss_en": "La Barik village",
+    "etymology": {
+      "components": [
+        { "form": "لا", "gloss": "گردنه، راه باریک (بختیاری)" },
+        { "form": "باریک", "gloss": "باریک" }
+      ],
+      "literal_meaning": "گردنهٔ باریک",
+      "confidence": "medium"
+    },
+    "description_fa": "روستایی در بازفت پایین.",
+    "description_en": "A village in Bazaft-e Pain.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-051",
+    "name": "وزگا",
+    "aliases": ["Vazga"],
+    "type": "village",
+    "region": "بازفت بالا",
+    "gloss_fa": "روستای وزگا",
+    "gloss_en": "Vazga village",
+    "etymology": {
+      "components": [
+        { "form": "وزگ", "gloss": "بزغاله (بختیاری)" },
+        { "form": "ا", "gloss": "پسوند محلی" }
+      ],
+      "literal_meaning": "جایگاه بزغاله",
+      "confidence": "medium",
+      "note": "«بیگ» در پیکره به‌معنای بزغاله ثبت شده؛ «وزگ» صورت محلی آن است."
+    },
+    "description_fa": "روستایی در بازفت بالا.",
+    "description_en": "A village in Bazaft-e Bala.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  }
+
+],
 
   ],
 
