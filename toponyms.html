@@ -1,1 +1,440 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>توپونیم‌های بختیاری | فرهنگ جامع گویش بختیاری</title>
+<meta name="description" content="فهرست تعاملی توپونیم‌های بختیاری: نام‌های مکانی، ریشه‌شناسی، دسته‌بندی و تحلیل زبانی.">
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+    --warn:#8a5a00; --warn-bg:#fff6e0;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:Tahoma,"Segoe UI","Iranian Sans",sans-serif;
+    line-height:1.85; margin:0; padding:0; background:var(--sand); color:var(--ink);
+    font-size:17px;
+  }
+  .navbar{
+    position:sticky; top:0; background:rgba(30,61,38,.96);
+    backdrop-filter:blur(8px); z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,.2); padding:10px 20px;
+  }
+  .nav-container{
+    max-width:1100px; margin:0 auto;
+    display:flex; justify-content:space-between; align-items:center;
+    flex-wrap:wrap; gap:10px;
+  }
+  .nav-brand{color:#fff; text-decoration:none; font-weight:bold; font-size:1.05em}
+  .nav-links{display:flex; gap:14px; flex-wrap:wrap}
+  .nav-links a{color:#e8f0e4; text-decoration:none; font-size:.9em}
+  .nav-links a:hover{color:#fff; text-decoration:underline}
+  header.top{
+    background:linear-gradient(135deg,var(--green-dark),var(--green));
+    color:#fff; padding:42px 20px 32px; text-align:center;
+  }
+  header.top h1{margin:0 0 8px; font-size:1.7em}
+  header.top .en{font-style:italic; opacity:.92; margin:0 0 6px; font-size:.96em}
+  header.top .sub{opacity:.9; font-size:.88em; margin:0}
+  main{max-width:1100px; margin:0 auto; padding:28px 20px 60px}
+  .back-link{display:inline-block; margin-bottom:16px; color:var(--green); text-decoration:none; font-weight:600}
+  .back-link:hover{text-decoration:underline}
+
+  .stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(130px, 1fr));
+    gap:12px; margin:18px 0;
+  }
+  .stat{
+    background:#fff; border:1px solid var(--line); border-radius:12px;
+    padding:14px 16px; text-align:center;
+  }
+  .stat b{display:block; font-size:1.5em; color:var(--green-dark); line-height:1.2; margin-bottom:4px}
+  .stat span{font-size:.82em; color:var(--muted)}
+
+  .controls{
+    background:#fff; border:1px solid var(--line); border-radius:12px;
+    padding:14px 18px; margin:16px 0;
+    display:flex; flex-wrap:wrap; gap:10px; align-items:center;
+  }
+  .controls label{font-weight:600; color:var(--green-dark); font-size:.9em}
+  .controls input, .controls select{
+    padding:8px 12px; border:1px solid var(--line); border-radius:8px;
+    font-family:inherit; font-size:.93em;
+  }
+  .controls input{min-width:200px; flex:1}
+  #resultCount{color:var(--muted); font-size:.85em; margin-inline-start:auto}
+
+  .t-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(340px, 1fr));
+    gap:14px; margin:16px 0;
+  }
+  @media(max-width:720px){.t-grid{grid-template-columns:1fr}}
+
+  .t-card{
+    background:#fff; border:1px solid var(--line); border-radius:12px;
+    padding:16px 20px;
+    transition:transform .2s, box-shadow .2s, border-color .2s;
+    display:flex; flex-direction:column;
+  }
+  .t-card:hover{
+    transform:translateY(-2px);
+    border-color:var(--green);
+    box-shadow:0 6px 16px rgba(47,93,58,.12);
+  }
+
+  .t-head{
+    display:flex; flex-wrap:wrap; gap:8px; align-items:baseline;
+    padding-bottom:8px; margin-bottom:10px;
+    border-bottom:1px dashed var(--line);
+  }
+  .t-name{
+    font-size:1.1em; font-weight:700; color:var(--green-dark);
+    margin:0;
+  }
+  .t-alias{
+    font-size:.8em; color:var(--muted);
+    direction:ltr; font-family:ui-monospace,Consolas,monospace;
+  }
+  .t-badges{
+    display:flex; gap:6px; flex-wrap:wrap; margin-inline-start:auto;
+  }
+  .t-badge{
+    display:inline-block; padding:1px 9px; border-radius:999px;
+    font-size:.72em; font-weight:700;
+  }
+  .t-badge.type{background:var(--green-light); color:var(--green-dark)}
+  .t-badge.region{background:#f3f4f1; color:var(--muted); font-weight:500}
+
+  .t-gloss{font-size:.94em; color:var(--ink); margin:4px 0}
+  .t-gloss-en{font-size:.85em; color:var(--muted); direction:ltr; text-align:left; font-style:italic}
+  .t-desc{font-size:.9em; color:var(--muted); margin:6px 0}
+
+  .t-etym{
+    background:#f3f7f4; border-inline-start:3px solid var(--green);
+    border-radius:0 6px 6px 0; padding:8px 12px; margin:8px 0 0;
+    font-size:.83em; color:var(--muted);
+  }
+  .t-etym strong{color:var(--green-dark)}
+  .t-etym ul{margin:.3em 0 0; padding-inline-start:1.4em}
+  .t-etym li{margin:.15em 0}
+
+  .t-conf{
+    display:inline-block; padding:1px 7px;
+    border-radius:4px; font-size:.72em; font-weight:700;
+    margin-top:4px;
+  }
+  .t-conf.high{background:#d4edda; color:#1e7e34}
+  .t-conf.medium{background:#fff3cd; color:#856404}
+  .t-conf.low{background:#f8d7da; color:#842029}
+
+  .t-note{
+    background:var(--warn-bg); border:1px solid #f0dcae;
+    border-radius:6px; padding:6px 10px; margin-top:6px;
+    color:var(--warn); font-size:.82em;
+  }
+
+  .t-link{
+    display:inline-block; margin-top:8px;
+    padding:5px 12px; background:var(--green); color:#fff;
+    text-decoration:none; border-radius:6px; font-size:.82em;
+    font-weight:600; align-self:flex-start;
+  }
+  .t-link:hover{background:var(--green-dark)}
+
+  .empty-msg{text-align:center; padding:40px; color:var(--muted)}
+  .cite{background:#f3f7f4; border:1px dashed #b9d3c2; border-radius:12px; padding:14px 18px; font-size:.9rem; margin-top:24px}
+  footer.end{background:var(--green-dark); color:#e8f0e4; text-align:center; padding:26px 20px; margin-top:48px; font-size:.88em; line-height:1.9}
+  footer.end a{color:#b5d6b9}
+
+  @media(max-width:600px){
+    header.top h1{font-size:1.4em}
+    body{font-size:16px}
+    .t-card{padding:14px 16px}
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">🌿 گویش بختیاری</a>
+    <div class="nav-links">
+      <a href="index.html">صفحهٔ اصلی</a>
+      <a href="language.html">مقالات چندزبانه</a>
+      <a href="analyses.html">تحلیل‌های علمی</a>
+      <a href="kuhrang-sights.html">اماکن دیدنی</a>
+      <a href="kuhrang-villages.html">روستاها</a>
+    </div>
+  </div>
+</nav>
+
+<header class="top">
+  <h1>🗺️ توپونیم‌های بختیاری</h1>
+  <p class="en">Bakhtiari Toponyms — Interactive Index</p>
+  <p class="sub">نام‌های مکانی کوهرنگ و مناطق مجاور، با ریشه‌شناسی و دسته‌بندی زبانی</p>
+</header>
+
+<main>
+
+  <a class="back-link" href="index.html">← بازگشت به صفحهٔ اصلی</a>
+
+  <p style="color:var(--muted); font-size:.96em; text-align:center;">
+    داده‌ها از <code style="direction:ltr; display:inline-block; font-family:ui-monospace,Consolas,monospace; background:#f1f4f2; padding:1px 6px; border-radius:4px;">data/toponyms.json</code>
+    بارگذاری می‌شوند. می‌توانید جستجو کنید یا بر اساس دسته‌بندی، منطقه، یا سطح اعتماد فیلتر کنید.
+  </p>
+
+  <div class="stats" id="stats">
+    <div class="stat"><b id="statTotal">—</b><span>توپونیم</span></div>
+    <div class="stat"><b id="statSpring">—</b><span>چشمه</span></div>
+    <div class="stat"><b id="statWaterfall">—</b><span>آبشار</span></div>
+    <div class="stat"><b id="statMountain">—</b><span>کوه/قله</span></div>
+    <div class="stat"><b id="statVillage">—</b><span>روستا</span></div>
+    <div class="stat"><b id="statOther">—</b><span>سایر</span></div>
+  </div>
+
+  <div class="controls">
+    <label for="searchInput">جستجو:</label>
+    <input id="searchInput" type="text" placeholder="نام، ریشه‌شناسی، منطقه...">
+    <label for="typeFilter">دسته:</label>
+    <select id="typeFilter">
+      <option value="">همه</option>
+    </select>
+    <label for="regionFilter">منطقه:</label>
+    <select id="regionFilter">
+      <option value="">همه</option>
+    </select>
+    <label for="confFilter">اعتماد:</label>
+    <select id="confFilter">
+      <option value="">همه</option>
+      <option value="high">بالا</option>
+      <option value="medium">متوسط</option>
+      <option value="low">کم</option>
+    </select>
+    <span id="resultCount"></span>
+  </div>
+
+  <div id="results">
+    <p class="empty-msg">در حال بارگذاری…</p>
+  </div>
+
+  <div class="cite">
+    <strong>استناد:</strong> پروژهٔ فرهنگ جامع گویش بختیاری (۲۰۲۶). <em>توپونیم‌های بختیاری</em>.
+    بازیابی‌شده از https://hhbabadi-arch.github.io/bakhtiarian---dialect/toponyms.html — CC-BY-4.0.
+    <br>مجوز CC-BY-4.0 · Glottolog bakh1245 · ISO 639-3 bqi
+  </div>
+
+</main>
+
+<footer class="end">
+  <p><strong>فرهنگ جامع گویش بختیاری</strong> — میراث ناملموس · توپونیم‌شناسی</p>
+  <p style="opacity:.85; font-size:.85em; margin-top:6px">
+    مجوز CC-BY-4.0 · Glottolog bakh1245 · ISO 639-3 bqi
+  </p>
+  <p style="margin-top:10px">
+    <a href="index.html">→ بازگشت به صفحهٔ اصلی</a>
+  </p>
+</footer>
+
+<script>
+(function(){
+  const dataUrl = 'data/toponyms.json';
+  let DATA = null;
+
+  const searchEl = document.getElementById('searchInput');
+  const typeEl = document.getElementById('typeFilter');
+  const regionEl = document.getElementById('regionFilter');
+  const confEl = document.getElementById('confFilter');
+  const resultsEl = document.getElementById('results');
+  const countEl = document.getElementById('resultCount');
+
+  const statTotal = document.getElementById('statTotal');
+  const statSpring = document.getElementById('statSpring');
+  const statWaterfall = document.getElementById('statWaterfall');
+  const statMountain = document.getElementById('statMountain');
+  const statVillage = document.getElementById('statVillage');
+  const statOther = document.getElementById('statOther');
+
+  const TYPE_LABELS = {
+    spring: 'چشمه', waterfall: 'آبشار', mountain: 'کوه/قله',
+    glacier: 'یخچال', cave: 'غار', plain: 'دشت',
+    forest: 'جنگل', village: 'روستا', town: 'شهر',
+    region: 'منطقه', tree: 'درخت کهن', other: 'سایر'
+  };
+
+  function normalizeFa(s){
+    if (!s) return "";
+    return s.toString()
+      .replace(/[\u064B-\u0652\u0670\u0640]/g, "")
+      .replace(/[يى]/g, "ی")
+      .replace(/[ك]/g, "ک")
+      .replace(/[أإآٱا]/g, "ا")
+      .replace(/[ۀةه]/g, "ه")
+      .replace(/[\u200c\u200e\u200f]/g, "")
+      .replace(/[\s\-_]+/g, "")
+      .toLowerCase()
+      .trim();
+  }
+
+  function confLabel(conf){
+    if (conf === 'high') return { text: 'اعتماد بالا', cls: 'high' };
+    if (conf === 'medium') return { text: 'اعتماد متوسط', cls: 'medium' };
+    if (conf === 'low') return { text: 'اعتماد کم', cls: 'low' };
+    return { text: 'نامشخص', cls: 'low' };
+  }
+
+  function renderToponym(t){
+    const ety = t.etymology || {};
+    const conf = confLabel(ety.confidence);
+    const aliasesText = (t.aliases || []).filter(a => a !== t.name).join(' · ');
+
+    const componentsHtml = (ety.components || []).length
+      ? `<ul>${ety.components.map(c => `<li><code>${c.form}</code> = ${c.gloss}</li>`).join('')}</ul>`
+      : '';
+
+    const literalHtml = ety.literal_meaning
+      ? `<div><strong>معنای لفظی:</strong> ${ety.literal_meaning}</div>`
+      : '';
+
+    const etyNoteHtml = ety.note
+      ? `<div style="margin-top:6px; color:var(--green-dark);"><strong>یادداشت:</strong> ${ety.note}</div>`
+      : '';
+
+    const culturalHtml = t.cultural_note
+      ? `<div class="t-note"><strong>یادداشت فرهنگی:</strong> ${t.cultural_note}</div>`
+      : '';
+
+    const relatedHtml = t.related_page
+      ? `<a class="t-link" href="${t.related_page}">صفحهٔ اختصاصی ←</a>`
+      : '';
+
+    const descFa = t.description_fa ? `<p class="t-desc">${t.description_fa}</p>` : '';
+    const descEn = t.description_en ? `<p class="t-gloss-en">${t.description_en}</p>` : '';
+    const glossFa = t.gloss_fa ? `<div class="t-gloss">${t.gloss_fa}</div>` : '';
+
+    return `<article class="t-card">
+      <div class="t-head">
+        <h3 class="t-name">${t.name}</h3>
+        ${aliasesText ? `<span class="t-alias">${aliasesText}</span>` : ''}
+        <div class="t-badges">
+          ${t.type ? `<span class="t-badge type">${TYPE_LABELS[t.type] || t.type}</span>` : ''}
+          ${t.region ? `<span class="t-badge region">${t.region}</span>` : ''}
+        </div>
+      </div>
+      ${glossFa}
+      ${descFa}
+      ${descEn}
+      <div class="t-etym">
+        <strong>ریشه‌شناسی:</strong>
+        ${componentsHtml}
+        ${literalHtml}
+        <span class="t-conf ${conf.cls}">${conf.text}</span>
+        ${etyNoteHtml}
+      </div>
+      ${culturalHtml}
+      ${relatedHtml}
+    </article>`;
+  }
+
+  function filterToponyms(){
+    if (!DATA) return [];
+    const q = normalizeFa(searchEl.value);
+    const type = typeEl.value;
+    const region = regionEl.value;
+    const conf = confEl.value;
+
+    return DATA.toponyms.filter(t => {
+      if (type && t.type !== type) return false;
+      if (region && t.region !== region) return false;
+      if (conf && (!t.etymology || t.etymology.confidence !== conf)) return false;
+      if (!q) return true;
+      const haystack = [
+        t.name, ...(t.aliases || []),
+        t.gloss_fa, t.gloss_en,
+        t.description_fa, t.description_en,
+        t.region,
+        t.etymology?.literal_meaning,
+        ...(t.etymology?.components || []).flatMap(c => [c.form, c.gloss]),
+        t.etymology?.note,
+        t.cultural_note
+      ];
+      return haystack.some(f => f && normalizeFa(f).includes(q));
+    });
+  }
+
+  function render(){
+    if (!DATA) return;
+    const filtered = filterToponyms();
+    countEl.textContent = `${filtered.length} از ${DATA.toponyms.length} توپونیم`;
+
+    if (filtered.length === 0){
+      resultsEl.innerHTML = '<p class="empty-msg">توپونیمی یافت نشد. فیلترها را تغییر دهید.</p>';
+      return;
+    }
+
+    resultsEl.innerHTML = `<div class="t-grid">${filtered.map(renderToponym).join('')}</div>`;
+  }
+
+  function computeStats(){
+    const t = DATA.toponyms;
+    statTotal.textContent = t.length;
+    const byType = {};
+    t.forEach(x => { byType[x.type] = (byType[x.type] || 0) + 1; });
+    statSpring.textContent = byType.spring || 0;
+    statWaterfall.textContent = byType.waterfall || 0;
+    statMountain.textContent = byType.mountain || 0;
+    statVillage.textContent = byType.village || 0;
+
+    const handled = ['spring','waterfall','mountain','village'];
+    const other = t.filter(x => !handled.includes(x.type)).length;
+    statOther.textContent = other;
+  }
+
+  function populateFilters(){
+    const types = [...new Set(DATA.toponyms.map(t => t.type).filter(Boolean))];
+    types.forEach(type => {
+      const opt = document.createElement('option');
+      opt.value = type;
+      opt.textContent = TYPE_LABELS[type] || type;
+      typeEl.appendChild(opt);
+    });
+
+    const regions = [...new Set(DATA.toponyms.map(t => t.region).filter(Boolean))];
+    regions.forEach(region => {
+      const opt = document.createElement('option');
+      opt.value = region;
+      opt.textContent = region;
+      regionEl.appendChild(opt);
+    });
+  }
+
+  async function loadData(){
+    try {
+      const res = await fetch(dataUrl);
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      DATA = await res.json();
+      if (!Array.isArray(DATA.toponyms)) throw new Error('ساختار JSON نامعتبر');
+      computeStats();
+      populateFilters();
+      render();
+    } catch (e) {
+      resultsEl.innerHTML = '<p class="empty-msg" style="color:var(--warn)">خطا در بارگذاری <code>data/toponyms.json</code>. مسیر و انکودینگ فایل را بررسی کنید.</p>';
+      console.error('toponyms.json load error:', e);
+    }
+  }
+
+  searchEl.addEventListener('input', render);
+  typeEl.addEventListener('change', render);
+  regionEl.addEventListener('change', render);
+  confEl.addEventListener('change', render);
+  loadData();
+})();
+</script>
+
+</body>
+</html>
