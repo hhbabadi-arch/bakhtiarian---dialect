@@ -1,1 +1,354 @@
 
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Villages of Kuhrang County | Comprehensive Dictionary of the Bakhtiari Dialect</title>
+<meta name="description" content="Complete list of villages in Kuhrang County by district and subdistrict, with linguistic analysis of Bakhtiari toponyms.">
+<style>
+  :root{
+    --ink:#1f2a24; --muted:#5c6b63; --bg:#fbfaf7; --card:#ffffff;
+    --accent:#2f6d4f; --accent-soft:#e8f1eb; --line:#dfe6e0; --warn:#8a5a00; --warn-bg:#fff6e0;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.75; font-size:17px;
+  }
+  .wrap{max-width:1000px; margin:0 auto; padding:28px 20px 80px}
+  header.top{
+    display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between;
+    padding:12px 0 20px; border-bottom:1px solid var(--line); margin-bottom:24px;
+  }
+  header.top a.back{color:var(--accent); text-decoration:none; font-weight:600}
+  h1{font-size:1.85rem; margin:.2em 0 .3em; color:var(--accent); line-height:1.4}
+  .lead{color:var(--muted); font-size:1.02rem; margin-bottom:1em; text-align:justify}
+  h2{
+    font-size:1.3rem; margin:2em 0 .5em; padding-bottom:.3em;
+    border-bottom:2px solid var(--accent-soft); color:var(--accent);
+  }
+  p{margin:.7em 0; text-align:justify}
+
+  .stats{display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:12px; margin:20px 0}
+  .stat{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; text-align:center}
+  .stat b{display:block; font-size:1.6em; color:var(--accent); line-height:1.2; margin-bottom:4px}
+  .stat span{font-size:.85em; color:var(--muted)}
+
+  .controls{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:12px; padding:14px 18px; margin:16px 0;
+    display:flex; flex-wrap:wrap; gap:10px; align-items:center;
+  }
+  .controls label{font-weight:600; color:var(--accent); font-size:.92em}
+  .controls input, .controls select{
+    padding:8px 12px; border:1px solid var(--line);
+    border-radius:8px; font-family:inherit; font-size:.95em;
+  }
+  .controls input{min-width:220px; flex:1}
+
+  .district-tabs{display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 20px}
+  .district-tab{
+    padding:9px 18px; border:1px solid var(--line);
+    background:#fff; color:var(--ink); border-radius:8px;
+    cursor:pointer; font-family:inherit; font-size:.92em;
+    font-weight:600; transition:all .2s;
+  }
+  .district-tab:hover{background:var(--accent-soft); border-color:var(--accent)}
+  .district-tab.active{background:var(--accent); color:#fff; border-color:var(--accent)}
+
+  .subdistrict{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:12px; margin:14px 0; overflow:hidden;
+  }
+  .subdistrict summary{
+    padding:14px 20px; cursor:pointer;
+    background:linear-gradient(135deg, var(--accent-soft), #fff);
+    font-weight:700; color:var(--accent); font-size:1.02em;
+    list-style:none; display:flex; justify-content:space-between; align-items:center;
+    border-bottom:1px solid var(--line);
+  }
+  .subdistrict summary::-webkit-details-marker{display:none}
+  .subdistrict summary::after{content:"▼"; font-size:.75em; color:var(--muted); transition:transform .2s}
+  .subdistrict[open] summary::after{transform:rotate(180deg)}
+  .subdistrict .summary-meta{font-size:.85em; color:var(--muted); font-weight:400}
+  .subdistrict .villages{padding:14px 18px 18px; display:flex; flex-wrap:wrap; gap:8px}
+
+  .v-chip{
+    display:inline-block; padding:4px 12px; background:#f3f4f1;
+    border:1px solid var(--line); border-radius:8px; font-size:.9em; color:var(--ink);
+    font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif;
+  }
+  .v-chip.bakhtiari{
+    background:var(--accent-soft); border-color:#b9d3c2;
+    color:var(--accent); font-weight:600; cursor:help;
+  }
+  .v-chip .note{
+    display:block; font-size:.78em; color:var(--muted);
+    font-weight:400; margin-top:2px; direction:rtl;
+  }
+
+  .note-box{
+    background:var(--warn-bg); border:1px solid #f0dcae; color:#5c4200;
+    border-radius:12px; padding:14px 18px; margin:16px 0; font-size:.92rem;
+  }
+  .legend{
+    display:flex; flex-wrap:wrap; gap:14px;
+    background:#fff; border:1px solid var(--line);
+    border-radius:10px; padding:10px 16px; margin:14px 0; font-size:.88em;
+  }
+  .legend-item{display:flex; align-items:center; gap:6px}
+  .legend-swatch{width:20px; height:20px; border-radius:4px; border:1px solid var(--line)}
+  .legend-swatch.bakhtiari{background:var(--accent-soft); border-color:#b9d3c2}
+
+  code{background:#f1f4f2; border:1px solid var(--line); border-radius:6px; padding:1px 6px; font-size:.9em; font-family:ui-monospace,Consolas,monospace}
+  .cite{background:#f3f7f4; border:1px dashed #b9d3c2; border-radius:12px; padding:14px 18px; font-size:.9rem}
+  footer.end{margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:.88rem}
+  footer.end a{color:var(--accent); text-decoration:none; font-weight:600}
+
+  @media(max-width:640px){
+    h1{font-size:1.35rem}
+    .v-chip{font-size:.85em; padding:3px 10px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="back" href="index.html">← Back to the Comprehensive Dictionary of Bakhtiari</a>
+    <span class="badge" style="background:var(--accent-soft); color:var(--accent); padding:2px 12px; border-radius:999px; font-size:.82rem;">Regional Toponyms</span>
+    <span class="badge" style="background:var(--accent-soft); color:var(--accent); padding:2px 12px; border-radius:999px; font-size:.82rem;">3 Districts · 7 Subdistricts</span>
+  </header>
+
+  <h1>🏡 Villages of Kuhrang County</h1>
+  <p class="lead">
+    Complete list of villages in Kuhrang County by district and subdistrict. Names with Bakhtiari
+    origin are highlighted in color; their etymological notes are shown in tooltips and below each name.
+  </p>
+
+  <div class="stats">
+    <div class="stat"><b id="statTotal">—</b><span>Villages</span></div>
+    <div class="stat"><b id="statDistricts">—</b><span>Districts</span></div>
+    <div class="stat"><b id="statSubdistricts">—</b><span>Subdistricts</span></div>
+    <div class="stat"><b id="statBakhtiari">—</b><span>Bakhtiari names</span></div>
+  </div>
+
+  <div class="legend">
+    <div class="legend-item">
+      <span class="legend-swatch bakhtiari"></span>
+      <span>Bakhtiari origin (with etymology)</span>
+    </div>
+    <div class="legend-item">
+      <span class="legend-swatch" style="background:#f3f4f1;"></span>
+      <span>Other names</span>
+    </div>
+  </div>
+
+  <div class="controls">
+    <label for="searchInput">Search:</label>
+    <input id="searchInput" type="text" placeholder="e.g. Kikavus, mazeh, cham, abad...">
+    <label for="originFilter">Filter:</label>
+    <select id="originFilter">
+      <option value="">All</option>
+      <option value="b">Bakhtiari names only</option>
+      <option value="abad">Suffix -abad only</option>
+    </select>
+  </div>
+
+  <div class="district-tabs" id="districtTabs"></div>
+
+  <div id="results">
+    <p style="color:var(--muted); text-align:center; padding:30px;">Loading…</p>
+  </div>
+
+  <div class="note-box">
+    <strong>Methodological note:</strong>
+    <ul style="margin:.5em 0 0; padding-inline-start:1.4em;">
+      <li><strong>Statistical discrepancy:</strong> some subdistricts show a difference between "declared count" and "listed count" (e.g., Bazaft-e Bala: 55 declared, 65 listed). Incomplete lists (Bazaft-e Pain, Shahriari) are marked with a note.</li>
+      <li><strong>Linguistic classification:</strong> names with suffix <code>-abad</code> or prefix <code>qal'eh</code> (fort) are typically administrative/Persian; names with <code>bard</code> (stone), <code>mazeh</code> (mountain pasture), <code>tang</code> (gorge), <code>durak</code> (small valley), <code>cham</code> (seasonal river), <code>gaz</code> (tamarisk) have Bakhtiari roots.</li>
+      <li><strong>Verification:</strong> some etymologies (Soh, Lāveh, Qiqāj, Mordel) require field verification and comparative study.</li>
+      <li><strong>Link to corpus:</strong> names like "Kikavus," "Mazeh," "Cham," "Tang," "Durak," "Gazestan" also appear in the vocabulary on the home page and can link to specialized entries.</li>
+    </ul>
+  </div>
+
+  <div class="cite">
+    <p>
+      <strong>Source:</strong> Administrative divisions of Kuhrang County (districts: Bazaft, Markazi, Doab-e Samsami) — with analytical annotations from the project.
+    </p>
+    <p><strong>Citation:</strong> Bakhtiari Comprehensive Dictionary Project (2026). "Villages of Kuhrang County." Retrieved from https://hhbabadi-arch.github.io/bakhtiarian---dialect/kuhrang-villages-en.html — CC-BY-4.0.</p>
+  </div>
+
+  <footer class="end">
+    <p><strong>Comprehensive Dictionary of the Bakhtiari Dialect</strong> — Intangible Heritage · Documentation, Preservation, and Dissemination.</p>
+    <p style="margin-top:10px">
+      <a href="index.html">→ Back to Home</a>
+    </p>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  const dataUrl = 'data/kuhrang-villages.json';
+  let DATA = null;
+  let CURRENT_DISTRICT = 'all';
+
+  const tabsEl = document.getElementById('districtTabs');
+  const resultsEl = document.getElementById('results');
+  const searchEl = document.getElementById('searchInput');
+  const originEl = document.getElementById('originFilter');
+
+  const statTotal = document.getElementById('statTotal');
+  const statDistricts = document.getElementById('statDistricts');
+  const statSubdistricts = document.getElementById('statSubdistricts');
+  const statBakhtiari = document.getElementById('statBakhtiari');
+
+  function normalize(s){
+    if (!s) return "";
+    return s.toString()
+      .replace(/[\u064B-\u0652\u0670\u0640]/g, "")
+      .replace(/[يى]/g, "ی")
+      .replace(/[ك]/g, "ک")
+      .replace(/[أإآٱا]/g, "ا")
+      .replace(/[ۀةه]/g, "ه")
+      .replace(/[\u200c\u200e\u200f]/g, "")
+      .replace(/[\s\-_]+/g, "")
+      .toLowerCase()
+      .trim();
+  }
+
+  function parseVillage(v){
+    if (typeof v === 'string') return { name: v, origin: null, note: null };
+    return { name: v.name, origin: v.origin || null, note: v.note || null };
+  }
+
+  function renderVillage(v){
+    const p = parseVillage(v);
+    if (p.origin === 'b' && p.note){
+      return `<span class="v-chip bakhtiari" title="${p.note}">${p.name}<span class="note">${p.note}</span></span>`;
+    }
+    return `<span class="v-chip">${p.name}</span>`;
+  }
+
+  function computeStats(){
+    let total = 0, bakhtiari = 0, subdistricts = 0;
+    DATA.districts.forEach(d => {
+      d.subdistricts.forEach(sd => {
+        subdistricts++;
+        (sd.villages || []).forEach(v => {
+          total++;
+          const p = parseVillage(v);
+          if (p.origin === 'b') bakhtiari++;
+        });
+      });
+    });
+    statTotal.textContent = total;
+    statDistricts.textContent = DATA.districts.length;
+    statSubdistricts.textContent = subdistricts;
+    statBakhtiari.textContent = bakhtiari;
+  }
+
+  function buildTabs(){
+    tabsEl.innerHTML = '';
+    const allBtn = document.createElement('button');
+    allBtn.className = 'district-tab active';
+    allBtn.textContent = '🌍 All districts';
+    allBtn.dataset.district = 'all';
+    allBtn.addEventListener('click', () => {
+      CURRENT_DISTRICT = 'all';
+      document.querySelectorAll('.district-tab').forEach(b => b.classList.remove('active'));
+      allBtn.classList.add('active');
+      render();
+    });
+    tabsEl.appendChild(allBtn);
+
+    DATA.districts.forEach(d => {
+      const btn = document.createElement('button');
+      btn.className = 'district-tab';
+      btn.textContent = '📍 ' + (d.name_en || d.name);
+      btn.dataset.district = d.id;
+      btn.addEventListener('click', () => {
+        CURRENT_DISTRICT = d.id;
+        document.querySelectorAll('.district-tab').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        render();
+      });
+      tabsEl.appendChild(btn);
+    });
+  }
+
+  function matchesFilter(v){
+    const p = parseVillage(v);
+    const q = normalize(searchEl.value);
+    const of = originEl.value;
+    if (of === 'b' && p.origin !== 'b') return false;
+    if (of === 'abad' && !p.name.endsWith('آباد')) return false;
+    if (!q) return true;
+    const haystack = [p.name, p.note || '', p.origin === 'b' ? 'bakhtiari' : ''];
+    return haystack.some(f => normalize(f).includes(q));
+  }
+
+  function render(){
+    if (!DATA) return;
+    const districts = CURRENT_DISTRICT === 'all'
+      ? DATA.districts
+      : DATA.districts.filter(d => d.id === CURRENT_DISTRICT);
+
+    let html = '';
+    districts.forEach(d => {
+      d.subdistricts.forEach(sd => {
+        const filtered = (sd.villages || []).filter(matchesFilter);
+        if (filtered.length === 0) return;
+
+        const declared = sd.declared_count
+          ? ` · ${sd.declared_count} declared`
+          : '';
+        const listed = filtered.length !== (sd.villages || []).length
+          ? ` · ${filtered.length} of ${(sd.villages || []).length}`
+          : ` · ${filtered.length} villages`;
+
+        html += `
+          <details class="subdistrict" open>
+            <summary>
+              <span>${d.name_en || d.name} › ${sd.name_en || sd.name}</span>
+              <span class="summary-meta">${listed}${declared}</span>
+            </summary>
+            <div class="villages">
+              ${filtered.map(renderVillage).join('')}
+            </div>
+            ${sd.note ? `<p style="padding:0 18px 12px; color:var(--warn); font-size:.88em;">⚠ ${sd.note}</p>` : ''}
+          </details>
+        `;
+      });
+    });
+
+    if (!html){
+      html = '<p style="text-align:center; color:var(--muted); padding:30px;">No results. Try changing the filters.</p>';
+    }
+    resultsEl.innerHTML = html;
+  }
+
+  async function loadData(){
+    try {
+      const res = await fetch(dataUrl);
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      DATA = await res.json();
+      computeStats();
+      buildTabs();
+      render();
+    } catch (e) {
+      resultsEl.innerHTML = '<p style="color:var(--warn); text-align:center; padding:30px;">Error loading <code>data/kuhrang-villages.json</code>. Please check the path and file encoding.</p>';
+      console.error('load error:', e);
+    }
+  }
+
+  searchEl.addEventListener('input', render);
+  originEl.addEventListener('change', render);
+  loadData();
+})();
+</script>
+
+</body>
+</html>
