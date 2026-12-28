@@ -238,4 +238,129 @@
   }
 }
 
+[
+  {
+    "entry_id": "suleh-001",
+    "headword": "سوله",
+    "aliases": ["سُوله", "سوله نان"],
+    "pos": "noun",
+    "senses": [
+      {
+        "fa": "نوعی نان محلی که از آرد و آب تهیه می‌شود",
+        "en": "a type of local bread made from flour and water"
+      },
+      {
+        "fa": "پوسته (مثل پوست تخم‌مرغ یا گردو)",
+        "en": "shell (e.g. eggshell or walnut shell)"
+      }
+    ],
+    "cultural_note": "نان تیری از آرد و آب تهیه می‌شود و از نان‌های سنتی بختیاری است.",
+    "tags": ["نان", "خوراک", "فرهنگ"],
+    "source": { "consent": true }
+  },
+  {
+    "entry_id": "ard-suleh-002",
+    "headword": "آرد سوله کردن",
+    "aliases": ["آرد سوله‌کردن", "آردسوله کردن"],
+    "pos": "compound verb",
+    "senses": [
+      {
+        "fa": "آماده کردن آرد برای پختن نان محلی (سوله)",
+        "en": "to prepare flour for baking the local bread (suleh)"
+      }
+    ],
+    "tags": ["نان", "فعل مرکب"],
+    "source": { "consent": true }
+  },
+  {
+    "entry_id": "no-tiri-003",
+    "headword": "نو تیری",
+    "aliases": ["نون تیری", "نان تیری", "نو‌تیری", "نون‌تیری", "فایر", "پتر"],
+    "pos": "noun",
+    "senses": [
+      {
+        "fa": "نان تیری؛ نان ضخیم محلی که زیر خاکستر آتش پخته می‌شود",
+        "en": "flatbread baked directly under ash (a thick local bread)"
+      }
+    ],
+    "cultural_note": "روش پخت سنتی: نان را زیر خاکستر آتش (اَنگُشت) می‌گذارند تا بپزد.",
+    "tags": ["نان", "خوراک", "فرهنگ"],
+    "source": { "consent": true }
+  },
+  {
+    "entry_id": "angosht-004",
+    "headword": "انگشت",
+    "aliases": ["اَنگُشت"],
+    "pos": "noun",
+    "senses": [
+      {
+        "fa": "خاکستر آتش",
+        "en": "ash (of fire)"
+      }
+    ],
+    "note": "⚠ توجه: «انگشت» در فارسی معیار به‌معنای «finger» است. در بختیاری، علاوه بر این، به «خاکستر آتش» نیز اشاره دارد — معنایی که در فارسی معیار رایج نیست. این یک نمونهٔ چندمعنایی جالب است.",
+    "tags": ["آتش", "طبیعت"],
+    "source": { "consent": true }
+  },
+  {
+    "entry_id": "guh-005",
+    "headword": "گوه",
+    "aliases": ["گُوه"],
+    "pos": "noun",
+    "senses": [
+      {
+        "fa": "نوعی غذا که با گندم پوست‌گرفته تهیه می‌شود",
+        "en": "a dish made from hulled wheat"
+      }
+    ],
+    "cultural_note": "غذای سنتی بختیاری؛ گندم پس از پوست‌گیری، پخته و مصرف می‌شود.",
+    "tags": ["خوراک", "کشاورزی"],
+    "source": { "consent": true }
+  },
+  {
+    "entry_id": "bardar-006",
+    "headword": "بردر",
+    "aliases": ["بُردُر", "بَردَر"],
+    "pos": "noun",
+    "senses": [
+      {
+        "fa": "آسیاب سنگی",
+        "en": "stone mill / hand-mill"
+      }
+    ],
+    "etymology": {
+      "components": [
+        { "form": "بَرد", "gloss": "سنگ" },
+        { "form": "ـَر", "gloss": "پسوند ابزار/مکان" }
+      ],
+      "literal_meaning": "سنگ‌آسیاب",
+      "confidence": "medium"
+    },
+    "tags": ["ابزار", "کشاورزی", "سنگ"],
+    "source": { "consent": true }
+  },
+  {
+    "entry_id": "barterana-007",
+    "headword": "برترنا",
+    "aliases": ["بُرتُرنا", "بَرتُرنا"],
+    "pos": "noun",
+    "senses": [
+      {
+        "fa": "غلطک سنگی با دستهٔ چوبی یا فلزی (ابزار خرد کردن)",
+        "en": "stone rolling-pin with a wooden or metal handle (crushing tool)"
+      }
+    ],
+    "etymology": {
+      "components": [
+        { "form": "بَر / بُر", "gloss": "سنگ (احتمال)" },
+        { "form": "تُرنا", "gloss": "غلطک/استوانه (احتمال)" }
+      ],
+      "literal_meaning": "استوانهٔ سنگی",
+      "confidence": "low",
+      "note": "این ریشه‌شناسی نیازمند بررسی تطبیقی است."
+    },
+    "tags": ["ابزار", "سنگ", "کشاورزی"],
+    "source": { "consent": true }
+  }
+]
 "ضعیف و کم‌بنیه به دلیل نخوردن گوشت و پروتئین": "تمارزو | Weak due to lack of meat and protein | ضعيف بسبب عدم تناول اللحم والبروتين | Faible par manque de viande et de protéines | Schwach durch Mangel an Fleisch und Protein"
