@@ -1,1 +1,361 @@
 
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toponyms of Choghakhor | Comprehensive Dictionary of the Bakhtiari Dialect</title>
+<meta name="description" content="Complete list of Choghakhor toponyms: villages, mountains, springs, rivers, wetland, and etymology.">
+<style>
+  :root{
+    --ink:#1f2a24; --muted:#5c6b63; --bg:#fbfaf7; --card:#ffffff;
+    --accent:#2f6d4f; --accent-soft:#e8f1eb; --line:#dfe6e0; --warn:#8a5a00; --warn-bg:#fff6e0;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.75; font-size:17px;
+  }
+  .wrap{max-width:1000px; margin:0 auto; padding:28px 20px 80px}
+  header.top{
+    display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between;
+    padding:12px 0 20px; border-bottom:1px solid var(--line); margin-bottom:24px;
+  }
+  header.top a.back{color:var(--accent); text-decoration:none; font-weight:600}
+  h1{font-size:1.85rem; margin:.2em 0 .3em; color:var(--accent); line-height:1.4}
+  .lead{color:var(--muted); font-size:1.02rem; margin-bottom:1em; text-align:justify}
+  .badge{
+    display:inline-block; background:var(--accent-soft); color:var(--accent);
+    border:1px solid #cfe2d6; border-radius:999px; padding:2px 12px; font-size:.82rem; margin-inline-end:6px;
+  }
+  h2{
+    font-size:1.3rem; margin:2em 0 .5em; padding-bottom:.3em;
+    border-bottom:2px solid var(--accent-soft); color:var(--accent);
+  }
+  h3{font-size:1.05rem; margin:1.2em 0 .4em; color:var(--accent)}
+  p{margin:.7em 0; text-align:justify}
+  ul,ol{padding-inline-start:1.4em}
+  li{margin:.35em 0}
+
+  .tabs{display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 20px}
+  .tab-btn{
+    padding:9px 16px; border:1px solid var(--line);
+    background:#fff; color:var(--ink); border-radius:8px;
+    cursor:pointer; font-family:inherit; font-size:.92em;
+    font-weight:600; transition:all .2s;
+  }
+  .tab-btn:hover{background:var(--accent-soft); border-color:var(--accent)}
+  .tab-btn.active{background:var(--accent); color:#fff; border-color:var(--accent)}
+
+  .tab-content{display:none}
+  .tab-content.active{display:block}
+
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(280px, 1fr));
+    gap:14px; margin:14px 0 24px;
+  }
+  .card{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:12px; padding:14px 18px;
+    transition:box-shadow .2s, border-color .2s, transform .2s;
+    display:flex; flex-direction:column;
+  }
+  .card:hover{
+    transform:translateY(-2px);
+    box-shadow:0 4px 14px rgba(47,109,79,.1);
+    border-color:var(--accent);
+  }
+  .card .name{
+    font-weight:700; font-size:1.05rem; color:var(--accent);
+    margin-bottom:.3em;
+    font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif;
+  }
+  .card .alt{
+    display:inline-block; background:var(--accent-soft); color:var(--accent);
+    border-radius:6px; padding:1px 8px; font-size:.78em;
+    margin-inline-start:6px;
+    font-family:ui-monospace,Consolas,monospace;
+  }
+  .card .meta{color:var(--muted); font-size:.86rem; margin-top:4px}
+  .card .meta b{color:var(--accent)}
+  .card .tribe{
+    background:#f9f7f2; border-left:3px solid var(--accent);
+    border-radius:0 6px 6px 0; padding:6px 10px;
+    margin-top:8px; font-size:.86rem; color:var(--muted);
+    font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif;
+    direction:rtl; text-align:right;
+  }
+  .card .tribe b{color:var(--accent)}
+
+  .stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(130px, 1fr));
+    gap:12px; margin:20px 0;
+  }
+  .stat{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:12px; padding:14px 16px; text-align:center;
+  }
+  .stat b{display:block; font-size:1.6em; color:var(--accent); line-height:1.2; margin-bottom:4px}
+  .stat span{font-size:.85em; color:var(--muted)}
+
+  .ety{
+    background:#f3f7f4; border:1px dashed #b9d3c2;
+    border-radius:10px; padding:16px 20px; margin:14px 0;
+  }
+  .ety strong{color:var(--accent)}
+  .ety ul{margin:.4em 0; padding-inline-start:1.4em}
+  .ety li{margin:.3em 0; font-size:.94em}
+  .ety .ref{font-size:.85em; color:var(--muted); font-style:italic; margin-top:8px}
+
+  .note{
+    background:var(--warn-bg); border:1px solid #f0dcae; color:#5c4200;
+    border-radius:12px; padding:14px 18px; margin:16px 0; font-size:.93rem;
+  }
+  code{
+    background:#f1f4f2; border:1px solid var(--line); border-radius:6px;
+    padding:1px 6px; font-size:.9em;
+    font-family:ui-monospace,Consolas,monospace;
+  }
+  .cite{
+    background:#f3f7f4; border:1px dashed #b9d3c2;
+    border-radius:12px; padding:14px 18px; font-size:.9rem;
+  }
+  footer.end{
+    margin-top:48px; padding-top:20px;
+    border-top:1px solid var(--line); color:var(--muted); font-size:.88rem;
+  }
+  footer.end a{color:var(--accent); text-decoration:none; font-weight:600}
+  @media(max-width:600px){
+    h1{font-size:1.35rem}
+    body{font-size:16px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="back" href="index.html">← Back to the Comprehensive Dictionary of Bakhtiari</a>
+    <span class="badge">Regional Toponyms</span>
+    <span class="badge">Choghakhor</span>
+    <a href="choghakhor.html" style="color:var(--accent); text-decoration:none; font-size:.85rem; font-weight:600;">نسخهٔ فارسی ←</a>
+  </header>
+
+  <h1>🏞️ Toponyms of Choghakhor</h1>
+  <p class="lead">
+    The Choghakhor region in Borujen County (Chaharmahal and Bakhtiari) has a rich set of
+    <strong>toponyms</strong>: village names, mountains, springs, rivers, and historical names.
+    This page presents a comprehensive list with etymology and linguistic analysis.
+  </p>
+
+  <div class="stats">
+    <div class="stat"><b>14</b><span>Villages</span></div>
+    <div class="stat"><b>7</b><span>Mountains</span></div>
+    <div class="stat"><b>11</b><span>Springs</span></div>
+    <div class="stat"><b>2</b><span>Rivers</span></div>
+    <div class="stat"><b>1</b><span>Wetland</span></div>
+  </div>
+
+  <div class="tabs" role="tablist">
+    <button class="tab-btn active" data-tab="villages" role="tab">🏘️ Villages</button>
+    <button class="tab-btn" data-tab="mountains" role="tab">⛰️ Mountains</button>
+    <button class="tab-btn" data-tab="springs" role="tab">💧 Springs &amp; Water</button>
+    <button class="tab-btn" data-tab="etymology" role="tab">📜 Etymology</button>
+  </div>
+
+  <!-- Villages -->
+  <div id="villages" class="tab-content active">
+    <h2>🏘️ Villages (Settlement Toponyms)</h2>
+    <p>
+      The Choghakhor subdistrict contains numerous villages, many named after the
+      <strong>tribes</strong> living there or the <strong>geographical location</strong>.
+    </p>
+
+    <div class="grid">
+      <div class="card"><div class="name">اورگان <span class="alt">اورگون</span></div><div class="meta">Subdistrict center — largest village</div><div class="tribe"><b>Tribe:</b> Orgāni (from the Zurāsvand clans)</div></div>
+      <div class="card"><div class="name">سیبک</div><div class="meta">Also the name of an important spring</div><div class="tribe"><b>Tribe:</b> Khodar-Sorkh</div></div>
+      <div class="card"><div class="name">دستگرد</div><div class="tribe"><b>Tribe:</b> Ahmad-Khosravi</div></div>
+      <div class="card"><div class="name">سنگچین</div><div class="tribe"><b>Tribe:</b> Kāyid</div></div>
+      <div class="card"><div class="name">گلوگرد</div><div class="tribe"><b>Tribe:</b> Tūshmāl and others</div></div>
+      <div class="card"><div class="name">سیف‌آباد</div><div class="tribe"><b>Tribe:</b> Seifvand</div></div>
+      <div class="card"><div class="name">خدرآباد</div><div class="tribe"><b>Tribe:</b> Khodari</div></div>
+      <div class="card"><div class="name">خانی‌آباد</div><div class="tribe"><b>Tribe:</b> Gorgah</div></div>
+      <div class="card"><div class="name">زوردگان</div><div class="tribe"><b>Tribe:</b> Alāsvand and Zanbur</div></div>
+      <div class="card"><div class="name">کلبی‌بک <span class="alt">کل بیک</span></div></div>
+      <div class="card"><div class="name">حسین‌آباد</div></div>
+      <div class="card"><div class="name">متویی</div></div>
+      <div class="card"><div class="name">ساکی‌آباد</div></div>
+      <div class="card"><div class="name">احمدآباد</div></div>
+    </div>
+  </div>
+
+  <!-- Mountains -->
+  <div id="mountains" class="tab-content">
+    <h2>⛰️ Mountains and Elevations</h2>
+
+    <div class="grid">
+      <div class="card"><div class="name">کوه کلار <span class="alt">Kūh-e Kalār</span></div><div class="meta">Main and highest peak — <b>3,830 m</b></div><div class="meta">The <b>wetland</b> lies on its slopes</div></div>
+      <div class="card"><div class="name">کوه برآفتاب</div><div class="meta">Northeast of the wetland</div></div>
+      <div class="card"><div class="name">کوه شاهپور ناز</div><div class="meta">Northwest of the wetland — <b>~2,900 m</b></div></div>
+      <div class="card"><div class="name">کوه چاله باغ</div><div class="meta"><b>~3,000 m</b> — suitable for hiking</div></div>
+      <div class="card"><div class="name">کوه حمزه علی</div><div class="meta">North of the region</div></div>
+      <div class="card"><div class="name">کوه پونده <span class="alt">Kūh-e Pūndeh</span></div></div>
+      <div class="card"><div class="name">کوه تورشکی <span class="alt">Kūh-e Torshakī</span></div></div>
+    </div>
+  </div>
+
+  <!-- Springs -->
+  <div id="springs" class="tab-content">
+    <h2>💧 Springs and Water Sources</h2>
+    <p>The Choghakhor wetland is fed by several springs, named after their location.</p>
+
+    <h3>Main springs feeding the wetland</h3>
+    <div class="grid">
+      <div class="card"><div class="name">چشمه سیبک</div><div class="meta">One of the main water sources of the wetland</div></div>
+      <div class="card"><div class="name">چشمه تنگ سیاه</div><div class="meta">One of the main water sources of the wetland</div></div>
+      <div class="card"><div class="name">چشمه زوردگان</div><div class="meta">One of the main water sources of the wetland</div></div>
+      <div class="card"><div class="name">چشمه اورگان</div><div class="meta">One of the main water sources of the wetland</div></div>
+      <div class="card"><div class="name">چشمه ساکی‌آباد</div><div class="meta">One of the main water sources of the wetland</div></div>
+      <div class="card"><div class="name">چشمه گلوگرد</div><div class="meta">One of the main water sources of the wetland</div></div>
+    </div>
+
+    <h3>Secondary springs</h3>
+    <div class="grid">
+      <div class="card"><div class="name">چشمه شیرکشته</div></div>
+      <div class="card"><div class="name">چشمه احمدآباد</div></div>
+      <div class="card"><div class="name">چشمه دست‌سیبک</div></div>
+      <div class="card"><div class="name">چشمه خان</div><div class="meta">Within Bāgh-e Khān</div></div>
+      <div class="card"><div class="name">چشمه دره دراز <span class="alt">Cheshmeh-ye Darreh Derāz</span></div><div class="meta">4 km northeast of the region</div></div>
+    </div>
+
+    <h3>Rivers</h3>
+    <div class="grid">
+      <div class="card"><div class="name">رودخانه چغاخور</div><div class="meta">Main river of the region</div></div>
+      <div class="card"><div class="name">رودخانه آورگان</div><div class="meta">Main river of the region</div></div>
+    </div>
+
+    <h3>Wetland</h3>
+    <div class="card" style="border-color:var(--accent)">
+      <div class="name">تالاب چغاخور <span class="alt">Talab-e Choghakhor</span></div>
+      <div class="meta"><b>Official name:</b> Choghakhor International Wetland</div>
+      <div class="meta">Fed by 11 springs — migratory bird habitat</div>
+    </div>
+  </div>
+
+  <!-- Etymology -->
+  <div id="etymology" class="tab-content">
+    <h2>📜 Etymology</h2>
+
+    <div class="ety">
+      <strong>Meaning of "Choghakhor":</strong>
+      <p style="margin:.5em 0">The name is a compound of two elements:</p>
+      <ul>
+        <li><b>چغا (čaγā)</b> — a <strong>Turkic</strong> word meaning "meadow hill"</li>
+        <li><b>خور (xor)</b> — a <strong>Persian</strong> word meaning "sun"</li>
+      </ul>
+      <p style="margin:.5em 0">
+        Thus "Choghakhor" means <strong>"Sun meadow"</strong> or <strong>"meadow hill"</strong>.
+      </p>
+      <div class="ref">
+        This Turkic + Persian compound reflects <strong>language contact</strong> and the historical
+        population layers of the region.
+      </div>
+    </div>
+
+    <h3>Recorded pronunciations</h3>
+    <div class="grid">
+      <div class="card"><div class="name">چَقا خور <span class="alt">Chaqā Khūr</span></div></div>
+      <div class="card"><div class="name">چُغا خُور <span class="alt">Choghā Khowr</span></div></div>
+      <div class="card"><div class="name">چِغا خوُر <span class="alt">Cheghā Khowr</span></div></div>
+    </div>
+
+    <div class="note">
+      <strong>Linguistic analysis:</strong> the existence of three different pronunciations
+      (چَقا / چُغا / چِغا) indicates that:
+      <ul style="margin:.5em 0 0; padding-inline-start:1.4em;">
+        <li>the regional vocabulary has multiple parallel forms</li>
+        <li>the short vowel /a/, /o/, /e/ is unstable in this word</li>
+        <li>this phenomenon is common in toponyms of Turkic-Persian origin</li>
+      </ul>
+    </div>
+
+    <h3>Naming patterns of village names</h3>
+    <div class="ety">
+      <strong>Patterns:</strong>
+      <ul>
+        <li><b>-ābād suffix</b> (سیف‌آباد, خدرآباد, خانی‌آباد, ساکی‌آباد, احمدآباد):
+          <strong>administrative/Persian</strong> — "settled place," named after a person or tribe</li>
+        <li><b>-vand suffix</b> (سیف‌وند): <strong>tribal</strong> suffix — founder's name</li>
+        <li><b>-gerd suffix</b> (گلوگرد, دستگرد): <strong>locative</strong> — "place of turning/roundness"</li>
+        <li><b>-gān suffix</b> (اورگان, زوردگان): <strong>plural/locative</strong> — "place of"</li>
+        <li><b>Simple names</b> (سیبک, سنگچین): <strong>descriptive</strong> — based on location or feature</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="note">
+    <strong>Methodological note:</strong>
+    <ul style="margin:.5em 0 0; padding-inline-start:1.4em;">
+      <li>The etymology of "Choghakhor" requires comparative study with other Turkic-speaking regions — <em>چغا</em> appears in multiple place names (Choghā Qal'eh, Choghā Khor, Choghā).</li>
+      <li>Village names ending in <code>-ābād</code> are typically late and administrative; older names may be found in historical documents and local tradition.</li>
+      <li>Exact IPA pronunciation of all names requires audio recording from local speakers.</li>
+      <li>This page complements the "Villages of Kuhrang" and "Bakhtiari Toponyms" cards.</li>
+    </ul>
+  </div>
+
+  <h2>Sources and Standards</h2>
+  <div class="cite">
+    <p>
+      Information on this page was collected from local sources, field observation, and administrative divisions data.
+      Standards: Glottolog <code>bakh1245</code>, ISO 639-3 <code>bqi</code>, license <code>CC-BY-4.0</code>.
+    </p>
+    <p><strong>Suggested citation:</strong> Bakhtiari Comprehensive Dictionary Project (2026). "Toponyms of Choghakhor." Retrieved from https://hhbabadi-arch.github.io/bakhtiarian---dialect/choghakhor-en.html — CC-BY-4.0.</p>
+  </div>
+
+  <footer class="end">
+    <p><strong>Comprehensive Dictionary of the Bakhtiari Dialect</strong> — Intangible Heritage · Toponymy</p>
+    <p style="margin-top:10px">
+      <a href="index.html">→ Back to Home</a>
+    </p>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  const buttons = document.querySelectorAll('.tab-btn');
+  const contents = document.querySelectorAll('.tab-content');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    contents.forEach(c => c.classList.toggle('active', c.id === tabId));
+    if (history.replaceState) {
+      history.replaceState(null, '', '#' + tabId);
+    } else {
+      location.hash = tabId;
+    }
+  }
+
+  buttons.forEach(b => {
+    b.addEventListener('click', () => activate(b.dataset.tab));
+  });
+
+  if (location.hash && document.getElementById(location.hash.slice(1))) {
+    activate(location.hash.slice(1));
+  }
+
+  window.addEventListener('hashchange', () => {
+    const id = location.hash.slice(1);
+    if (id && document.getElementById(id)) {
+      activate(id);
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
