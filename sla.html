@@ -1,1 +1,705 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحلیل از منظر اکتساب زبان دوم (SLA) | فرهنگ جامع گویش بختیاری</title>
+<meta name="description" content="تحلیل علمی پروژه از منظر نظریه‌های اکتساب زبان دوم: کراشن، ویگوتسکی، سوین، لانگ، سلینکر، کامینز، فیشمن و دیگران.">
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+    --warn:#8a5a00; --warn-bg:#fff6e0;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:Tahoma,"Segoe UI","Iranian Sans",sans-serif;
+    line-height:1.9; margin:0; padding:0; background:var(--sand); color:var(--ink);
+    font-size:17px;
+  }
+  .navbar{
+    position:sticky; top:0; background:rgba(30,61,38,.96);
+    backdrop-filter:blur(8px); z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,.2); padding:10px 20px;
+  }
+  .nav-container{
+    max-width:1050px; margin:0 auto;
+    display:flex; justify-content:space-between; align-items:center;
+    flex-wrap:wrap; gap:10px;
+  }
+  .nav-brand{color:#fff; text-decoration:none; font-weight:bold; font-size:1.05em}
+  .nav-links{display:flex; gap:14px; flex-wrap:wrap}
+  .nav-links a{color:#e8f0e4; text-decoration:none; font-size:.9em}
+  .nav-links a:hover{color:#fff; text-decoration:underline}
+  header.top{
+    background:linear-gradient(135deg,var(--green-dark),var(--green));
+    color:#fff; padding:42px 20px 32px; text-align:center;
+  }
+  header.top h1{margin:0 0 8px; font-size:1.7em}
+  header.top .en{font-style:italic; opacity:.92; margin:0 0 6px; font-size:.96em}
+  header.top .sub{opacity:.9; font-size:.88em; margin:0}
+  main{max-width:1050px; margin:0 auto; padding:28px 20px 60px}
+  .back-link{display:inline-block; margin-bottom:16px; color:var(--green); text-decoration:none; font-weight:600}
+  .back-link:hover{text-decoration:underline}
+  .lead{background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 22px; margin:0 0 22px; font-size:.96em; color:var(--muted); text-align:center}
+  .toc{background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 24px; margin:20px 0 30px}
+  .toc strong{color:var(--green-dark); font-size:1.05em}
+  .toc ol{margin:8px 0 0; padding-inline-start:1.4em}
+  .toc li{margin:4px 0}
+  .toc a{color:var(--green); text-decoration:none}
+  .toc a:hover{text-decoration:underline}
+  section{margin-bottom:32px}
+  section > h2{color:var(--green-dark); border-bottom:2px solid var(--green); padding-bottom:6px; margin:24px 0 14px; font-size:1.3em}
+  h3{color:var(--green); margin-top:20px; font-size:1.05em}
+  p{margin:.8em 0; text-align:justify}
+  ul,ol{padding-inline-start:1.4em}
+  li{margin:.35em 0}
+  table{width:100%; border-collapse:collapse; margin:14px 0; background:#fff; font-size:.93em}
+  th,td{border:1px solid var(--line); padding:8px 12px; text-align:right; vertical-align:top}
+  th{background:var(--green-light); color:var(--green-dark); font-weight:700}
+  blockquote{margin:14px 0; padding:12px 16px; background:var(--green-light); border-right:4px solid var(--green); border-radius:0 8px 8px 0}
+  code{background:#f1f4f2; border:1px solid var(--line); border-radius:6px; padding:1px 6px; font-size:.9em; direction:ltr; unicode-bidi:embed; font-family:ui-monospace,Consolas,monospace}
+  .note{background:var(--warn-bg); border:1px solid #f0dcae; color:#5c4200; border-radius:10px; padding:14px 18px; margin:14px 0; font-size:.93em}
+  .cite{background:#f3f7f4; border:1px dashed #b9d3c2; border-radius:10px; padding:14px 18px; font-size:.9em}
+  .refs{font-size:.92em}
+  .refs li{margin:.5em 0}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:14px 0}
+  @media(max-width:720px){.grid{grid-template-columns:1fr}}
+  .card{background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 20px}
+  .card strong{color:var(--green-dark); display:block; margin-bottom:6px}
+
+  /* Theory cards */
+  .theory{
+    background:#fff; border:1px solid var(--line); border-radius:12px;
+    padding:16px 20px; margin:12px 0;
+    display:flex; gap:14px; align-items:flex-start;
+  }
+  .theory .num{
+    display:inline-flex; align-items:center; justify-content:center;
+    width:38px; height:38px; border-radius:8px;
+    background:var(--green); color:#fff;
+    font-weight:700; font-size:.95em; flex-shrink:0;
+  }
+  .theory .body{flex:1}
+  .theory .title{font-weight:700; color:var(--green-dark); font-size:1.02em; margin:0 0 4px}
+  .theory .author{color:var(--muted); font-size:.82em; margin:0 0 6px; font-style:italic}
+  .theory .content{font-size:.92em; color:var(--ink); margin:0 0 6px}
+  .theory .implication{
+    background:#f3f7f4; border-right:3px solid var(--green);
+    border-radius:0 6px 6px 0; padding:6px 12px; margin-top:6px;
+    font-size:.85em; color:var(--muted);
+  }
+  .theory .implication strong{color:var(--green-dark)}
+
+  /* States */
+  .state{
+    background:#fff; border:1px solid var(--line); border-radius:12px;
+    padding:16px 20px; margin:12px 0;
+  }
+  .state .label{
+    display:inline-block; padding:3px 10px; border-radius:6px;
+    background:var(--green-light); color:var(--green-dark);
+    font-size:.82em; font-weight:700; margin-bottom:8px;
+  }
+  .state .diagram{
+    background:#f9f7f2; border-radius:8px; padding:12px 16px;
+    font-family:ui-monospace,Consolas,monospace; font-size:.85em;
+    direction:ltr; text-align:left; white-space:pre; overflow-x:auto;
+    color:var(--green-dark); line-height:1.8;
+  }
+  .state .desc{color:var(--muted); font-size:.92em; margin-top:8px}
+
+  /* Bottleneck */
+  .bottleneck{
+    background:#fff; border:1px solid var(--line); border-radius:10px;
+    padding:14px 18px; margin:10px 0;
+    border-right:4px solid #c0392b;
+  }
+  .bottleneck .title{font-weight:700; color:#c0392b; margin:0 0 4px}
+  .bottleneck .theory{background:none; border:none; padding:0; margin:0; font-size:.85em; color:var(--muted)}
+
+  /* Recommendation */
+  .rec{
+    background:#fff; border:1px solid var(--line); border-radius:10px;
+    padding:12px 16px; margin:10px 0;
+    display:flex; gap:12px; align-items:flex-start;
+    border-right:4px solid var(--green);
+  }
+  .rec .num{
+    display:inline-flex; align-items:center; justify-content:center;
+    width:28px; height:28px; border-radius:50%;
+    background:var(--green); color:#fff;
+    font-weight:700; font-size:.85em; flex-shrink:0;
+  }
+  .rec .title{font-weight:700; color:var(--green-dark); margin:0 0 3px; font-size:.95em}
+  .rec .theory{font-size:.82em; color:var(--muted); margin:0; font-style:italic}
+
+  .gids-table{font-size:.88em}
+  .gids-table td.active-row{background:var(--green-light); color:var(--green-dark); font-weight:600}
+
+  footer.end{background:var(--green-dark); color:#e8f0e4; text-align:center; padding:26px 20px; margin-top:48px; font-size:.88em; line-height:1.9}
+  footer.end a{color:#b5d6b9}
+  @media(max-width:600px){
+    header.top h1{font-size:1.4em}
+    body{font-size:16px}
+    .theory{flex-direction:column; gap:8px}
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">🌿 گویش بختیاری</a>
+    <div class="nav-links">
+      <a href="index.html">صفحهٔ اصلی</a>
+      <a href="analyses.html">تحلیل‌های علمی</a>
+      <a href="morphology.html">مرفولوژی</a>
+      <a href="etymology.html">ریشه‌شناسی</a>
+    </div>
+  </div>
+</nav>
+
+<header class="top">
+  <h1>📚 تحلیل از منظر اکتساب زبان دوم (SLA)</h1>
+  <p class="en">Second Language Acquisition Perspective on the Bakhtiari Project</p>
+  <p class="sub">ده نظریه، سه حالت، پنج گلوگاه، ده پیشنهاد عملی</p>
+</header>
+
+<main>
+
+  <a class="back-link" href="index.html">← بازگشت به صفحهٔ اصلی</a>
+
+  <div class="lead">
+    پروژهٔ بختیاری یک پروژهٔ «مستندسازی» است، اما در واقع با یک پدیدهٔ زبانی دوم روبه‌روست:
+    <strong>بختیاری به‌عنوان L1</strong>، <strong>فارسی به‌عنوان L2</strong>،
+    <strong>بختیاری به‌عنوان زبان میراثی</strong> برای نسل جوان شهری.
+    این صفحه، چارچوبی نظری از SLA برای تحلیل این وضعیت ارائه می‌دهد.
+  </div>
+
+  <div class="toc" aria-label="فهرست مطالب">
+    <strong>فهرست مطالب</strong>
+    <ol>
+      <li><a href="#why">چرا SLA برای پروژهٔ بختیاری حیاتی است؟</a></li>
+      <li><a href="#theories">ده نظریهٔ کلیدی SLA</a></li>
+      <li><a href="#states">بختیاری به‌عنوان زبان اول، دوم و میراثی</a></li>
+      <li><a href="#findings">یافته‌های پیکره از منظر SLA</a></li>
+      <li><a href="#gids">جایگاه بختیاری در مقیاس GIDS فیشمن</a></li>
+      <li><a href="#bottlenecks">پنج گلوگاه چرخهٔ انتقال</a></li>
+      <li><a href="#recommendations">ده پیشنهاد عملی</a></li>
+      <li><a href="#conclusion">جمع‌بندی</a></li>
+      <li><a href="#refs">منابع</a></li>
+    </ol>
+  </div>
+
+  <!-- ۱. چرا -->
+  <section id="why">
+    <h2>۱. چرا SLA برای پروژهٔ بختیاری حیاتی است؟</h2>
+    <p>
+      پروژهٔ بختیاری معمولاً به‌عنوان پروژهٔ «مستندسازی» (documentation) طبقه‌بندی می‌شود —
+      یعنی کار با یک زبان ایستا. اما واقعیت این است که پروژه با یک <strong>نظام در حال تغییر</strong>
+      روبه‌روست:
+    </p>
+    <ul>
+      <li><strong>بختیاری به‌عنوان L1</strong> — نسل قدیم، روستاها، انتقال بین‌نسلی هنوز زنده</li>
+      <li><strong>فارسی به‌عنوان L2</strong> — آموزش، شهر، رسانه، دولت</li>
+      <li><strong>بختیاری به‌عنوان «زبان موروثی» (heritage language)</strong> — نسل جوان شهرنشین</li>
+      <li><strong>جابه‌جایی زبانی (language shift)</strong> — بختیاری ← فارسی در ۳ نسل</li>
+    </ul>
+    <blockquote>
+      آنچه پروژه مستند می‌کند، نه یک زبان ایستا، بلکه <strong>یک نظام در حال تغییر</strong>
+      است که در چارچوب SLA قابل تحلیل عمیق است — از ورودی، فیلتر عاطفی، تا فرسایش و
+      interlanguage.
+    </blockquote>
+  </section>
+
+  <!-- ۲. نظریه‌ها -->
+  <section id="theories">
+    <h2>۲. ده نظریهٔ کلیدی SLA</h2>
+    <p>
+      این نظریه‌ها، چارچوب اصلی تحلیل وضعیت بختیاری از منظر اکتساب زبان دوم هستند.
+    </p>
+
+    <div class="theory">
+      <span class="num">۱</span>
+      <div class="body">
+        <p class="title">نظریهٔ پایش (Monitor Model)</p>
+        <p class="author">Stephen Krashen (1982)</p>
+        <p class="content">
+          پنج فرضیه: (۱) تفکیک اکتساب ناخودآگاه از یادگیری خودآگاه؛ (۲) <strong>Input Hypothesis (i+1)</strong> — ورودی قابل‌فهم کمی بالاتر از سطح فعلی؛ (۳) <strong>Affective Filter</strong> — اضطراب/شرم مانع اکتساب؛ (۴) Natural Order — ترتیب طبیعی اکتساب؛ (۵) Monitor — استفاده از دانش خودآگاه برای ویرایش.
+        </p>
+        <div class="implication">
+          <strong>دلالت برای بختیاری:</strong> «شرم زبانی» که در صفحهٔ اصلی به‌عنوان عامل زوال ثبت شده، دقیقاً معادل
+          <em>Affective Filter</em> کراشن است. پروژه می‌تواند این پیوند نظری را صریح کند. نسل جوان شهری، ورودی کافی
+          (i+1) ندارد و به‌خاطر فیلتر بالا، همان ورودی محدود را هم رد می‌کند.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">۲</span>
+      <div class="body">
+        <p class="title">نظریهٔ اجتماعی-فرهنگی (Sociocultural Theory)</p>
+        <p class="author">Lev Vygotsky (1978)</p>
+        <p class="content">
+          <strong>ZPD (منطقهٔ رشد نزدیک)</strong> — فاصلهٔ بین سطح فعلی و سطح بالقوه؛
+          <strong>Scaffolding (داربست‌سازی)</strong> — کمک بزرگسال به کودک؛
+          <strong>زبان به‌عنوان ابزار اجتماعی</strong> — یادگیری از طریق تعامل.
+        </p>
+        <div class="implication">
+          <strong>دلالت:</strong> انتقال بین‌نسلی بختیاری، مصداق کامل ZPD است — پدربزرگ/مادربزرگ = داربست برای نوه. شکست این داربست (شهرنشینی) = شکست اکتساب.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">۳</span>
+      <div class="body">
+        <p class="title">فرضیهٔ خروجی (Output Hypothesis)</p>
+        <p class="author">Merrill Swain (1985)</p>
+        <p class="content">
+          <strong>درک کافی نیست</strong> — تولید (output) لازم است؛
+          <strong>Pushed output</strong> — فشار برای بیان → توجه به فرم → دقت؛
+          <strong>Noticing</strong> — کودک باید «تفاوت» را ببیند.
+        </p>
+        <div class="implication">
+          <strong>دلالت:</strong> کودکانی که فقط بختیاری را «می‌فهمند» ولی «حرف نمی‌زنند» — در وضعیت
+          <em>درک بدون تولید</em> هستند. این وضعیت، پیش‌درآمد <strong>فرسایش زبانی</strong> است.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">۴</span>
+      <div class="body">
+        <p class="title">فرضیهٔ تعامل (Interaction Hypothesis)</p>
+        <p class="author">Michael Long (1981, 1996)</p>
+        <p class="content">
+          <strong>مذاکرهٔ معنا (Negotiation of Meaning)</strong> — تعامل تعدیل‌شده → اکتساب بهتر؛
+          <strong>بازخورد منفی</strong> → اصلاح؛
+          <strong>تعدیل تعامل</strong> (مثل درخواست تکرار، تصحیح) → یادگیری.
+        </p>
+        <div class="implication">
+          <strong>دلالت:</strong> در محیط‌های شهری، تعامل طبیعی بختیاری وجود ندارد. پروژه می‌تواند
+          <strong>محیط‌های تعاملی مجازی</strong> (کلوپ، گروه، اپ) پیشنهاد دهد.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">۵</span>
+      <div class="body">
+        <p class="title">نظریهٔ بینازبانی (Interlanguage)</p>
+        <p class="author">Larry Selinker (1972)</p>
+        <p class="content">
+          زبان‌آموز یک <strong>نظام مستقل</strong> می‌سازد؛
+          <strong>Fossilization</strong> — توقف در سطح ناقص؛
+          <strong>انتقال منفی از L1</strong> — دخالت فارسی در بختیاری.
+        </p>
+        <div class="implication">
+          <strong>دلالت:</strong> «بختیاری شهرنشین» یک <em>interlanguage</em> است: با واژگان بختیاری، نحو فارسی، شناسه‌های مخلوط. پروژه می‌تواند این پدیده را <strong>«بختیاری معیار‌زده»</strong> بنامد و ثبت کند.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">۶</span>
+      <div class="body">
+        <p class="title">BICS / CALP</p>
+        <p class="author">Jim Cummins (1979, 2000)</p>
+        <p class="content">
+          <strong>BICS</strong> (مهارت ارتباطی بین‌فردی) — گفتار روزمره، بافت‌محور؛
+          <strong>CALP</strong> (توانش تحصیلی-شناختی) — خواندن، نوشتن، تحلیل.
+        </p>
+        <div class="implication">
+          <strong>دلالت:</strong> بختیاری در سطح BICS قوی و در CALP ضعیف است. <strong>سوادآموزی به بختیاری</strong> = پل زدن از BICS به CALP — یکی از گام‌های کلیدی پروژه.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">۷</span>
+      <div class="body">
+        <p class="title">GIDS (Graded Intergenerational Disruption Scale)</p>
+        <p class="author">Joshua Fishman (1991, 2001)</p>
+        <p class="content">
+          مقیاس ۸ مرحله‌ای برای سنجش «سلامت زبان». مرحلهٔ ۸ = انقراض؛ مرحلهٔ ۱ = زبان دولتی و آموزش عالی.
+        </p>
+        <div class="implication">
+          <strong>دلالت:</strong> بختیاری در مرحلهٔ <strong>۶–۵</strong> قرار دارد — انتقال بین‌نسلی هنوز زنده است ولی ضعیف شده. هدف <strong>RLS</strong> (Reversing Language Shift) باید حفظ مرحلهٔ ۶ باشد.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">۸</span>
+      <div class="body">
+        <p class="title">Heritage Language Acquisition</p>
+        <p class="author">Silvina Montrul (2016), Maria Polinsky (2018)</p>
+        <p class="content">
+          <strong>Heritage Speaker</strong> — فردی که L1 خانگی‌اش در جامعه اقلیت است و L2 (فارسی) در آن مسلط شده؛
+          <strong>Incomplete Acquisition</strong> — اکتساب ناقص (به‌خاطر قطع ورودی)؛
+          <strong>Attrition</strong> — فرسایش زبان اول بعد از تسلط L2.
+        </p>
+        <div class="implication">
+          <strong>دلالت:</strong> پروژهٔ بختیاری می‌تواند به‌عنوان <strong>منبع ورودی برای Heritage Speakers</strong> عمل کند — دقیقاً همان کاری که سایت با کتابخانهٔ دیجیتال می‌کند.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">۹</span>
+      <div class="body">
+        <p class="title">ترازبانگی (Translanguaging)</p>
+        <p class="author">Ofelia García (2009, 2014)</p>
+        <p class="content">
+          دوزبانه‌ها <strong>یک نظام واحد</strong> دارند، نه دو زبان جدا؛
+          استفادهٔ خلاقانه از هر دو ← یادگیری بهتر.
+        </p>
+        <div class="implication">
+          <strong>دلالت:</strong> به‌جای «پاکسازی» بختیاری از فارسی (تعصب زبانی)، باید <strong>ترازبانگی</strong> پذیرفته شود: بختیاری + فارسی به‌عنوان یک قابلیت. پروژه باید این را در توصیه‌هایش بگنجاند.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">۱۰</span>
+      <div class="body">
+        <p class="title">جامعه‌پذیری زبانی (Language Socialization)</p>
+        <p class="author">Elinor Ochs &amp; Bambi Schieffelin (1986)</p>
+        <p class="content">
+          زبان‌آموزی = <strong>جامعه‌پذیر شدن</strong>؛
+          کودک از طریق زبان «عضو جامعه» می‌شود؛
+          باورها، هنجارها، نقش‌ها از طریق گفتار منتقل می‌شوند.
+        </p>
+        <div class="implication">
+          <strong>دلالت:</strong> بختیاری فقط ابزار ارتباط نیست، <strong>ابزار انتقال فرهنگ</strong> است. پروژه با مستندسازی «فلسفهٔ کوچ»، «تیگ نوشت»، «گاگریو»، «دعایی‌ها» — دقیقاً همین لایه را ثبت می‌کند.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ۳. حالت‌ها -->
+  <section id="states">
+    <h2>۳. بختیاری به‌عنوان زبان اول، دوم و میراثی</h2>
+
+    <div class="state">
+      <span class="label">حالت الف: بختیاری L1، فارسی L2</span>
+      <p style="font-weight:600; margin:4px 0">روستا، نسل قدیم</p>
+      <div class="diagram">کودک ← خانه (بختیاری) → مدرسه (فارسی) → کار (فارسی)
+        ↓
+L1 قوی در BICS → L2 اضافه می‌شود</div>
+      <p class="desc">
+        <strong>ویژگی:</strong> دوزبانگی جمع‌افزا (additive bilingualism) — هر دو زبان قوی. این حالت هنوز در برخی روستاهای کوهرنگ و چهارمحال زنده است.
+      </p>
+    </div>
+
+    <div class="state">
+      <span class="label">حالت ب: فارسی L1، بختیاری میراثی</span>
+      <p style="font-weight:600; margin:4px 0">شهر، نسل جوان</p>
+      <div class="diagram">کودک ← خانه (فارسی) → مدرسه (فارسی) → مادربزرگ (بختیاری)
+        ↓
+L1 = فارسی، بختیاری = heritage/partial</div>
+      <p class="desc">
+        <strong>ویژگی:</strong> دوزبانگی کاهشی (subtractive bilingualism) — بختیاری ناقص و در حال فرسایش. این حالت در شهرهای اصفهان، اهواز، شهرکرد رایج است.
+      </p>
+    </div>
+
+    <div class="state">
+      <span class="label">حالت ج: جابه‌جایی زبانی</span>
+      <p style="font-weight:600; margin:4px 0">Language Shift در ۳ نسل</p>
+      <div class="diagram">نسل ۱ (کودک): بختیاری مسلط + فارسی مسلط
+نسل ۲ (نوه): فارسی مسلط + بختیاری درک
+نسل ۳ (نبیره): فارسی مسلط + بختیاری صفر</div>
+      <p class="desc">
+        <strong>ویژگی:</strong> جابه‌جایی کامل در ۳ نسل. این همان <strong>«قطع انتقال بین‌نسلی»</strong> است که در صفحهٔ اصلی سایت به‌عنوان یکی از ۵ عامل زوال ثبت شده.
+      </p>
+    </div>
+  </section>
+
+  <!-- ۴. یافته‌های پیکره -->
+  <section id="findings">
+    <h2>۴. یافته‌های پیکره از منظر SLA</h2>
+
+    <h3>۴.۱ گویشوران</h3>
+    <p>
+      پیکرهٔ فعلی: <strong>۲۳ گویشور</strong> (۱۸ مرد، ۴ زن، ۱ نامشخص). <strong>سن؟</strong>
+      در داده‌های فعلی درج نشده — این یک شکاف مهم SLA است.
+    </p>
+    <div class="note">
+      <strong>پیشنهاد:</strong> افزودن <code>age_group</code> به متادیتای گویشوران
+      (جوان / میان‌سال / بزرگسال) — این دادهٔ کلیدی برای تحلیل کمی SLA است.
+    </div>
+
+    <h3>۴.۲ حوزه‌های واژگانی</h3>
+    <p>
+      حوزه‌های واژگانی پیکره نشان می‌دهند چه چیزی حفظ شده و چه چیزی از دست رفته.
+      <strong>شکاف‌های واژگانی</strong> = مناطقی که L2 (فارسی) جای L1 (بختیاری) را گرفته:
+    </p>
+    <table>
+      <thead>
+        <tr><th>حوزه</th><th>حفظ شده؟</th><th>دلیل (SLA)</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>گیاهان جنگلی (بلوط)</td>
+          <td>✅ قوی</td>
+          <td>تخصصی، بدون جایگزین در فارسی</td>
+        </tr>
+        <tr>
+          <td>نان‌پزی (سوله، نو تیری)</td>
+          <td>🟡 ضعیف‌تر</td>
+          <td>در شهر جایگزین شده (نان فانتزی، صنعتی)</td>
+        </tr>
+        <tr>
+          <td>ابزار سنتی (بردر، برترنا)</td>
+          <td>🟡 ضعیف</td>
+          <td>منسوخ + جایگزین تکنولوژیک</td>
+        </tr>
+        <tr>
+          <td>فناوری مدرن (موبایل، اینترنت)</td>
+          <td>❌</td>
+          <td>فقط فارسی — واژگان جدید وارد نشده</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>۴.۳ «شرم زبانی» = Affective Filter</h3>
+    <blockquote>
+      پروژه در صفحهٔ اصلی: «شرم زبانی و کاهش منزلت» به‌عنوان عامل زوال ثبت شده.
+      در SLA این دقیقاً <strong>Affective Filter</strong> کراشن است.
+      <br><br>
+      <strong>پیشنهاد:</strong> افزودن لینک مستقیم به Krashen در تحلیل سایت — این پیوند نظری،
+      اعتبار آکادمیک پروژه را افزایش می‌دهد.
+    </blockquote>
+  </section>
+
+  <!-- ۵. GIDS -->
+  <section id="gids">
+    <h2>۵. جایگاه بختیاری در مقیاس GIDS فیشمن</h2>
+    <p>
+      مقیاس GIDS فیشمن (Graded Intergenerational Disruption Scale)، ۸ مرحله برای سنجش «سلامت زبان» دارد:
+    </p>
+    <table class="gids-table">
+      <thead>
+        <tr><th>مرحله</th><th>وضعیت</th><th>بختیاری؟</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>۸</td><td>زبان در آستانهٔ انقراض (بزرگسالان مسن تنها)</td><td>❌</td></tr>
+        <tr><td>۷</td><td>بزرگسالان جوان به زبان صحبت می‌کنند، بدون انتقال به کودک</td><td>⚠️ در شهرها</td></tr>
+        <tr class="active-row"><td><strong>۶</strong></td><td><strong>انتقال بین‌نسلی در خانه</strong></td><td><strong>✅ در روستاها (هدف حفظ)</strong></td></tr>
+        <tr><td>۵</td><td>سواد در خانه (فقط گفتاری، بدون آموزش رسمی)</td><td>✅</td></tr>
+        <tr><td>۴</td><td>آموزش مدرسه‌ای به زبان</td><td>❌</td></tr>
+        <tr><td>۳</td><td>محل کار (زبان در محیط کار)</td><td>❌</td></tr>
+        <tr><td>۲</td><td>خدمات دولتی / رسانهٔ محلی</td><td>❌</td></tr>
+        <tr><td>۱</td><td>آموزش عالی، دولت، رسانه (زبان ملی)</td><td>❌</td></tr>
+      </tbody>
+    </table>
+    <div class="note">
+      <strong>نتیجه‌گیری:</strong> بختیاری در <strong>مرحلهٔ ۶–۵</strong> قرار دارد — انتقال بین‌نسلی
+      هنوز زنده است ولی ضعیف شده. هدف <strong>RLS (Reversing Language Shift)</strong> باید
+      <strong>حفظ مرحلهٔ ۶</strong> باشد (تقویت انتقال بین‌نسلی در خانه، نه فقط آموزش مدرسه‌ای).
+    </div>
+  </section>
+
+  <!-- ۶. گلوگاه‌ها -->
+  <section id="bottlenecks">
+    <h2>۶. پنج گلوگاه چرخهٔ انتقال</h2>
+
+    <div class="bottleneck">
+      <p class="title">۱. قطع ورودی (Input Deprivation)</p>
+      <p>
+        کودک در شهر، ورودی بختیاری کافی ندارد. Krashen: <code>i+1</code> نیاز است — بدون آن،
+        اکتساب متوقف می‌شود. در غیاب محیط بختیاری‌زبان، کودک حتی <code>i</code> (سطح فعلی) را هم
+        از دست می‌دهد.
+      </p>
+      <p class="theory">نظریه: Krashen (Input Hypothesis)</p>
+    </div>
+
+    <div class="bottleneck">
+      <p class="title">۲. فیلتر عاطفی بالا (Affective Filter)</p>
+      <p>
+        کودک از «بختیاری حرف زدن» خجالت می‌کشد. Krashen: فیلتر بالا = ورودی رد می‌شود.
+        «شرم زبانی» در پیکرهٔ پروژه ثبت شده — دقیقاً مصداق این پدیده.
+      </p>
+      <p class="theory">نظریه: Krashen (Affective Filter)</p>
+    </div>
+
+    <div class="bottleneck">
+      <p class="title">۳. عدم تولید (No Output)</p>
+      <p>
+        کودک فقط می‌فهمد، حرف نمی‌زند. Swain: بدون output، دقت نمی‌آید. این وضعیت به
+        <strong>فرسایش زبانی</strong> منتهی می‌شود — ابتدا واژگان، سپس نحو.
+      </p>
+      <p class="theory">نظریه: Swain (Output Hypothesis)</p>
+    </div>
+
+    <div class="bottleneck">
+      <p class="title">۴. نبود CALP (سواد)</p>
+      <p>
+        سواد بختیاری وجود ندارد. Cummins: خواندن/نوشتن = سطح بالاتر، فناوری. بدون CALP،
+        بختیاری فقط «محاوره‌ای» می‌ماند و در برابر فارسی «کم‌ارزش» به نظر می‌رسد.
+      </p>
+      <p class="theory">نظریه: Cummins (BICS/CALP)</p>
+    </div>
+
+    <div class="bottleneck">
+      <p class="title">۵. فقدان نهاد (Institutional Absence)</p>
+      <p>
+        مدرسه، رسانه، دولت — همه فارسی. Fishman GIDS: مرحلهٔ ۶ به پایین می‌افتد. بدون نهاد
+        (مدرسه، رسانه، نهادهای عمومی)، زبان به حوزهٔ خصوصی محدود می‌شود.
+      </p>
+      <p class="theory">نظریه: Fishman (GIDS)</p>
+    </div>
+  </section>
+
+  <!-- ۷. پیشنهادها -->
+  <section id="recommendations">
+    <h2>۷. ده پیشنهاد عملی (بر پایهٔ SLA)</h2>
+
+    <div class="rec">
+      <span class="num">۱</span>
+      <div>
+        <p class="title">افزودن سن گویشوران به پیکره</p>
+        <p class="theory">GIDS · توصیف شناختی</p>
+      </div>
+    </div>
+
+    <div class="rec">
+      <span class="num">۲</span>
+      <div>
+        <p class="title">گروه‌های مکالمهٔ بین‌نسلی (پدربزرگ + نوه)</p>
+        <p class="theory">Vygotsky (ZPD, Scaffolding)</p>
+      </div>
+    </div>
+
+    <div class="rec">
+      <span class="num">۳</span>
+      <div>
+        <p class="title">محتوای صوتی i+1 (نه خیلی ساده، نه خیلی سخت)</p>
+        <p class="theory">Krashen (Input Hypothesis)</p>
+      </div>
+    </div>
+
+    <div class="rec">
+      <span class="num">۴</span>
+      <div>
+        <p class="title">خوش‌بینی زبانی در رسانه‌ها — کاهش شرم</p>
+        <p class="theory">Krashen (Affective Filter)</p>
+      </div>
+    </div>
+
+    <div class="rec">
+      <span class="num">۵</span>
+      <div>
+        <p class="title">کلاس‌های بختیاری برای نوجوانان شهری (heritage learners)</p>
+        <p class="theory">Heritage Language Acquisition</p>
+      </div>
+    </div>
+
+    <div class="rec">
+      <span class="num">۶</span>
+      <div>
+        <p class="title">سوادآموزی بختیاری — کتاب، الفبا، آموزش</p>
+        <p class="theory">Cummins (BICS → CALP)</p>
+      </div>
+    </div>
+
+    <div class="rec">
+      <span class="num">۷</span>
+      <div>
+        <p class="title">پذیرش ترازبانگی — نه پاک‌سازی</p>
+        <p class="theory">García (Translanguaging)</p>
+      </div>
+    </div>
+
+    <div class="rec">
+      <span class="num">۸</span>
+      <div>
+        <p class="title">ثبت interlanguage — «بختیاری معیار‌زده»</p>
+        <p class="theory">Selinker (Interlanguage)</p>
+      </div>
+    </div>
+
+    <div class="rec">
+      <span class="num">۹</span>
+      <div>
+        <p class="title">محیط‌های تعاملی — کلوپ، اپ، شبکه</p>
+        <p class="theory">Long (Interaction Hypothesis)</p>
+      </div>
+    </div>
+
+    <div class="rec">
+      <span class="num">۱۰</span>
+      <div>
+        <p class="title">حفظ مرحلهٔ ۶ GIDS — تمرکز بر خانه</p>
+        <p class="theory">Fishman (RLS)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ۸. جمع‌بندی -->
+  <section id="conclusion">
+    <h2>۸. جمع‌بندی</h2>
+    <p>
+      پروژهٔ بختیاری از منظر SLA <strong>یک پدیدهٔ در حال وقوع</strong> است، نه فقط یک آرشیو:
+    </p>
+    <ul>
+      <li><strong>از منظر Krashen:</strong> ورودی بختیاری در حال کاهش، فیلتر عاطفی (شرم زبانی) در حال افزایش → اکتساب متوقف.</li>
+      <li><strong>از منظر Fishman:</strong> بختیاری در مرحلهٔ ۶ GIDS (انتقال بین‌نسلی زنده ولی شکننده).</li>
+      <li><strong>از منظر Heritage Language:</strong> نسل جوان شهری = heritage speaker با اکتساب ناقص.</li>
+      <li><strong>از منظر Cummins:</strong> بختیاری در BICS قوی، در CALP غایب.</li>
+      <li><strong>از منظر Vygotsky:</strong> داربست‌سازی بین‌نسلی در حال شکستن.</li>
+    </ul>
+    <p>
+      <strong>نتیجه:</strong> پروژهٔ فعلی (مستندسازی + سایت + تحلیل‌های صرفی/UG/پراگماتیک)
+      می‌تواند به‌عنوان <strong>منبع ورودی (input)</strong> برای نسل جوان Heritage Speaker عمل کند —
+      دقیقاً همان کاری که Krashen «i+1» می‌نامد.
+    </p>
+  </section>
+
+  <!-- ۹. منابع -->
+  <section id="refs">
+    <h2>۹. منابع</h2>
+    <ol class="refs" dir="ltr" style="text-align:left">
+      <li>Cummins, J. (1979). Cognitive/academic language proficiency, linguistic interdependence, the optimum age question and some other matters. <em>Working Papers on Bilingualism</em>, 19, 121–129.</li>
+      <li>Cummins, J. (2000). <em>Language, Power and Pedagogy: Bilingual Children in the Crossfire</em>. Clevedon: Multilingual Matters.</li>
+      <li>Fishman, J. A. (1991). <em>Reversing Language Shift: Theoretical and Empirical Foundations of Assistance to Threatened Languages</em>. Clevedon: Multilingual Matters.</li>
+      <li>Fishman, J. A. (ed.) (2001). <em>Can Threatened Languages Be Saved?</em> Clevedon: Multilingual Matters.</li>
+      <li>García, O. (2009). <em>Bilingual Education in the 21st Century: A Global Perspective</em>. Oxford: Wiley-Blackwell.</li>
+      <li>García, O., &amp; Wei, L. (2014). <em>Translanguaging: Language, Bilingualism and Education</em>. London: Palgrave Macmillan.</li>
+      <li>Krashen, S. D. (1982). <em>Principles and Practice in Second Language Acquisition</em>. Oxford: Pergamon.</li>
+      <li>Krashen, S. D. (1985). <em>The Input Hypothesis: Issues and Implications</em>. London: Longman.</li>
+      <li>Long, M. H. (1981). Input, interaction, and second language acquisition. <em>Annals of the New York Academy of Sciences</em>, 379, 259–278.</li>
+      <li>Long, M. H. (1996). The role of the linguistic environment in second language acquisition. In <em>Handbook of Second Language Acquisition</em> (pp. 413–468).</li>
+      <li>Montrul, S. (2016). <em>The Acquisition of Heritage Languages</em>. Cambridge: CUP.</li>
+      <li>Ochs, E., &amp; Schieffelin, B. B. (1986). Language acquisition and socialization. In <em>Culture and Human Development</em>.</li>
+      <li>Polinsky, M. (2018). <em>Heritage Languages and Their Speakers</em>. Cambridge: CUP.</li>
+      <li>Selinker, L. (1972). Interlanguage. <em>International Review of Applied Linguistics</em>, 10(3), 209–231.</li>
+      <li>Swain, M. (1985). Communicative competence: Some roles of comprehensible input and comprehensible output in its development. In <em>Input in Second Language Acquisition</em> (pp. 235–253).</li>
+      <li>Vygotsky, L. S. (1978). <em>Mind in Society: The Development of Higher Psychological Processes</em>. Cambridge, MA: Harvard University Press.</li>
+    </ol>
+  </section>
+
+  <div class="cite">
+    <strong>استناد پیشنهادی:</strong><br>
+    پروژهٔ فرهنگ جامع گویش بختیاری (۲۰۲۶). <em>تحلیل از منظر اکتساب زبان دوم (SLA)</em>.
+    بازیابی‌شده از https://hhbabadi-arch.github.io/bakhtiarian---dialect/sla.html — CC-BY-4.0.
+  </div>
+
+</main>
+
+<footer class="end">
+  <p><strong>فرهنگ جامع گویش بختیاری</strong> — تحلیل‌های علمی · میراث ناملموس</p>
+  <p style="opacity:.85; font-size:.85em; margin-top:6px">
+    مجوز CC-BY-4.0 · Glottolog bakh1245 · ISO 639-3 bqi
+  </p>
+  <p style="margin-top:10px">
+    <a href="index.html">→ بازگشت به صفحهٔ اصلی</a>
+  </p>
+</footer>
+
+</body>
+</html>
