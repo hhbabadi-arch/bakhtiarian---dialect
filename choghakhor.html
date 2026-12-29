@@ -1,1 +1,503 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>توپونیم‌های چغاخور | فرهنگ جامع گویش بختیاری</title>
+<meta name="description" content="فهرست جامع توپونیم‌های منطقهٔ چغاخور: روستاها، کوه‌ها، چشمه‌ها، رودخانه‌ها، تالاب و وجه تسمیه.">
+<style>
+  :root{
+    --ink:#1f2a24; --muted:#5c6b63; --bg:#fbfaf7; --card:#ffffff;
+    --accent:#2f6d4f; --accent-soft:#e8f1eb; --line:#dfe6e0; --warn:#8a5a00; --warn-bg:#fff6e0;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Vazirmatn","IRANSans","Segoe UI",Tahoma,sans-serif;
+    line-height:1.9; font-size:17px;
+  }
+  .wrap{max-width:1000px; margin:0 auto; padding:28px 20px 80px}
+  header.top{
+    display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between;
+    padding:12px 0 20px; border-bottom:1px solid var(--line); margin-bottom:24px;
+  }
+  header.top a.back{color:var(--accent); text-decoration:none; font-weight:600}
+  h1{font-size:1.85rem; margin:.2em 0 .3em; color:var(--accent); line-height:1.5}
+  .lead{color:var(--muted); font-size:1.02rem; margin-bottom:1em; text-align:justify}
+  .badge{
+    display:inline-block; background:var(--accent-soft); color:var(--accent);
+    border:1px solid #cfe2d6; border-radius:999px; padding:2px 12px; font-size:.82rem; margin-inline-end:6px;
+  }
+  h2{
+    font-size:1.3rem; margin:2em 0 .5em; padding-bottom:.3em;
+    border-bottom:2px solid var(--accent-soft); color:var(--accent);
+  }
+  h3{font-size:1.05rem; margin:1.2em 0 .4em; color:var(--accent)}
+  p{margin:.7em 0; text-align:justify}
+  ul,ol{padding-inline-start:1.4em}
+  li{margin:.35em 0}
+
+  .tabs{display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 20px}
+  .tab-btn{
+    padding:9px 16px; border:1px solid var(--line);
+    background:#fff; color:var(--ink); border-radius:8px;
+    cursor:pointer; font-family:inherit; font-size:.92em;
+    font-weight:600; transition:all .2s;
+  }
+  .tab-btn:hover{background:var(--accent-soft); border-color:var(--accent)}
+  .tab-btn.active{background:var(--accent); color:#fff; border-color:var(--accent)}
+
+  .tab-content{display:none}
+  .tab-content.active{display:block}
+
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(280px, 1fr));
+    gap:14px; margin:14px 0 24px;
+  }
+  .card{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:12px; padding:14px 18px;
+    transition:box-shadow .2s, border-color .2s, transform .2s;
+    display:flex; flex-direction:column;
+  }
+  .card:hover{
+    transform:translateY(-2px);
+    box-shadow:0 4px 14px rgba(47,109,79,.1);
+    border-color:var(--accent);
+  }
+  .card .name{
+    font-weight:700; font-size:1.05rem; color:var(--accent);
+    margin-bottom:.3em;
+  }
+  .card .alt{
+    display:inline-block; background:var(--accent-soft); color:var(--accent);
+    border-radius:6px; padding:1px 8px; font-size:.78em;
+    margin-inline-start:6px; direction:ltr;
+    font-family:ui-monospace,Consolas,monospace;
+  }
+  .card .meta{
+    color:var(--muted); font-size:.86rem;
+    margin-top:4px;
+  }
+  .card .meta b{color:var(--accent)}
+  .card .tribe{
+    background:#f9f7f2; border-right:3px solid var(--accent);
+    border-radius:0 6px 6px 0; padding:6px 10px;
+    margin-top:8px; font-size:.86rem;
+    color:var(--muted);
+  }
+  .card .tribe b{color:var(--accent)}
+
+  /* Stats */
+  .stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(130px, 1fr));
+    gap:12px; margin:20px 0;
+  }
+  .stat{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:12px; padding:14px 16px; text-align:center;
+  }
+  .stat b{display:block; font-size:1.6em; color:var(--accent); line-height:1.2; margin-bottom:4px}
+  .stat span{font-size:.85em; color:var(--muted)}
+
+  /* Etymology box */
+  .ety{
+    background:#f3f7f4; border:1px dashed #b9d3c2;
+    border-radius:10px; padding:16px 20px; margin:14px 0;
+  }
+  .ety strong{color:var(--accent)}
+  .ety ul{margin:.4em 0; padding-inline-start:1.4em}
+  .ety li{margin:.3em 0; font-size:.94em}
+  .ety .ref{font-size:.85em; color:var(--muted); font-style:italic; margin-top:8px}
+
+  .note{
+    background:var(--warn-bg); border:1px solid #f0dcae; color:#5c4200;
+    border-radius:12px; padding:14px 18px; margin:16px 0; font-size:.93rem;
+  }
+  code{
+    background:#f1f4f2; border:1px solid var(--line); border-radius:6px;
+    padding:1px 6px; font-size:.9em; direction:ltr; unicode-bidi:embed;
+    font-family:ui-monospace,Consolas,monospace;
+  }
+  .cite{
+    background:#f3f7f4; border:1px dashed #b9d3c2;
+    border-radius:12px; padding:14px 18px; font-size:.9rem;
+  }
+  footer.end{
+    margin-top:48px; padding-top:20px;
+    border-top:1px solid var(--line); color:var(--muted); font-size:.88rem;
+  }
+  footer.end a{color:var(--accent); text-decoration:none; font-weight:600}
+  @media(max-width:600px){
+    h1{font-size:1.35rem}
+    body{font-size:16px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="back" href="index.html">← بازگشت به فرهنگ جامع گویش بختیاری</a>
+    <span class="badge">توپونیم‌های منطقه‌ای</span>
+    <span class="badge">چغاخور</span>
+  </header>
+
+  <h1>🏞️ توپونیم‌های منطقهٔ چغاخور</h1>
+  <p class="lead">
+    منطقهٔ چغاخور در شهرستان بروجن (چهارمحال و بختیاری)، با بافت عشایری و طبیعی،
+    <strong>توپونیم‌های متنوعی</strong> دارد: نام روستاها، کوه‌ها، چشمه‌ها، رودخانه‌ها و نام‌های تاریخی.
+    این صفحه، فهرست جامع این توپونیم‌ها را همراه با ریشه‌شناسی و تحلیل زبانی ارائه می‌دهد.
+  </p>
+
+  <div class="stats">
+    <div class="stat"><b>۱۴</b><span>روستا</span></div>
+    <div class="stat"><b>۷</b><span>کوه</span></div>
+    <div class="stat"><b>۱۱</b><span>چشمه</span></div>
+    <div class="stat"><b>۲</b><span>رودخانه</span></div>
+    <div class="stat"><b>۱</b><span>تالاب</span></div>
+  </div>
+
+  <!-- ═══════════ تب‌ها ═══════════ -->
+  <div class="tabs" role="tablist">
+    <button class="tab-btn active" data-tab="villages" role="tab">🏘️ روستاها</button>
+    <button class="tab-btn" data-tab="mountains" role="tab">⛰️ کوه‌ها</button>
+    <button class="tab-btn" data-tab="springs" role="tab">💧 چشمه‌ها و آب‌ها</button>
+    <button class="tab-btn" data-tab="etymology" role="tab">📜 وجه تسمیه</button>
+  </div>
+
+  <!-- ═══════════ روستاها ═══════════ -->
+  <div id="villages" class="tab-content active">
+    <h2>🏘️ روستاها (توپونیم‌های سکونتگاهی)</h2>
+    <p>
+      دهستان چغاخور شامل روستاهای متعددی است که نام بسیاری از آن‌ها برگرفته از
+      <strong>طوایف ساکن</strong> یا <strong>موقعیت جغرافیایی</strong> است.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <div class="name">اورگان <span class="alt">اورگون</span></div>
+        <div class="meta">مرکز دهستان — بزرگ‌ترین روستا</div>
+        <div class="tribe"><b>طایفه:</b> اورگونی (از تیره‌های زراسوند)</div>
+      </div>
+
+      <div class="card">
+        <div class="name">سیبک</div>
+        <div class="tribe"><b>طایفه:</b> خدرسرخ</div>
+        <div class="meta">نام چشمهٔ مهمی نیز هست</div>
+      </div>
+
+      <div class="card">
+        <div class="name">دستگرد</div>
+        <div class="tribe"><b>طایفه:</b> احمدخسروی</div>
+      </div>
+
+      <div class="card">
+        <div class="name">سنگچین</div>
+        <div class="tribe"><b>طایفه:</b> کایید</div>
+      </div>
+
+      <div class="card">
+        <div class="name">گلوگرد</div>
+        <div class="tribe"><b>طایفه:</b> توشمال و دیگران</div>
+      </div>
+
+      <div class="card">
+        <div class="name">سیف‌آباد</div>
+        <div class="tribe"><b>طایفه:</b> سیف‌وند</div>
+      </div>
+
+      <div class="card">
+        <div class="name">خدرآباد</div>
+        <div class="tribe"><b>طایفه:</b> خدری</div>
+      </div>
+
+      <div class="card">
+        <div class="name">خانی‌آباد</div>
+        <div class="tribe"><b>طایفه:</b> گرگه</div>
+      </div>
+
+      <div class="card">
+        <div class="name">زوردگان</div>
+        <div class="tribe"><b>طایفه:</b> علاسوند و زنبور</div>
+      </div>
+
+      <div class="card">
+        <div class="name">کلبی‌بک <span class="alt">کل بیک</span></div>
+        <div class="meta">از روستاهای منطقه</div>
+      </div>
+
+      <div class="card">
+        <div class="name">حسین‌آباد</div>
+        <div class="meta">از روستاهای منطقه</div>
+      </div>
+
+      <div class="card">
+        <div class="name">متویی</div>
+        <div class="meta">از روستاهای منطقه</div>
+      </div>
+
+      <div class="card">
+        <div class="name">ساکی‌آباد</div>
+        <div class="meta">از روستاهای منطقه</div>
+      </div>
+
+      <div class="card">
+        <div class="name">احمدآباد</div>
+        <div class="meta">از روستاهای منطقه</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ کوه‌ها ═══════════ -->
+  <div id="mountains" class="tab-content">
+    <h2>⛰️ کوه‌ها و ارتفاعات</h2>
+
+    <div class="grid">
+      <div class="card">
+        <div class="name">کوه کلار <span class="alt">Kūh-e Kalār</span></div>
+        <div class="meta">مهم‌ترین و بلندترین کوه منطقه — <b>۳۸۳۰ متر</b></div>
+        <div class="meta">در دامنه‌های آن <b>تالاب</b> قرار گرفته است</div>
+      </div>
+
+      <div class="card">
+        <div class="name">کوه برآفتاب</div>
+        <div class="meta">شمال شرق تالاب</div>
+      </div>
+
+      <div class="card">
+        <div class="name">کوه شاهپور ناز</div>
+        <div class="meta">شمال غرب تالاب — <b>~۲۹۰۰ متر</b></div>
+      </div>
+
+      <div class="card">
+        <div class="name">کوه چاله باغ</div>
+        <div class="meta"><b>~۳۰۰۰ متر</b> — گزینه‌ای مناسب برای کوهنوردی</div>
+      </div>
+
+      <div class="card">
+        <div class="name">کوه حمزه علی</div>
+        <div class="meta">شمال منطقه</div>
+      </div>
+
+      <div class="card">
+        <div class="name">کوه پونده <span class="alt">Kūh-e Pūndeh</span></div>
+        <div class="meta">از ارتفاعات اطراف</div>
+      </div>
+
+      <div class="card">
+        <div class="name">کوه تورشکی <span class="alt">Kūh-e Torshakī</span></div>
+        <div class="meta">از ارتفاعات اطراف</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ چشمه‌ها ═══════════ -->
+  <div id="springs" class="tab-content">
+    <h2>💧 چشمه‌ها و منابع آب</h2>
+    <p>
+      تالاب چغاخور از چشمه‌های متعددی تغذیه می‌شود که نام آن‌ها برگرفته از موقعیت مکانی است.
+    </p>
+
+    <h3>چشمه‌های اصلی تأمین آب تالاب</h3>
+    <div class="grid">
+      <div class="card">
+        <div class="name">چشمه سیبک</div>
+        <div class="meta">از مهم‌ترین منابع تأمین آب تالاب</div>
+      </div>
+      <div class="card">
+        <div class="name">چشمه تنگ سیاه</div>
+        <div class="meta">از مهم‌ترین منابع تأمین آب تالاب</div>
+      </div>
+      <div class="card">
+        <div class="name">چشمه زوردگان</div>
+        <div class="meta">از مهم‌ترین منابع تأمین آب تالاب</div>
+      </div>
+      <div class="card">
+        <div class="name">چشمه اورگان</div>
+        <div class="meta">از مهم‌ترین منابع تأمین آب تالاب</div>
+      </div>
+      <div class="card">
+        <div class="name">چشمه ساکی‌آباد</div>
+        <div class="meta">از مهم‌ترین منابع تأمین آب تالاب</div>
+      </div>
+      <div class="card">
+        <div class="name">چشمه گلوگرد</div>
+        <div class="meta">از مهم‌ترین منابع تأمین آب تالاب</div>
+      </div>
+    </div>
+
+    <h3>چشمه‌های فرعی</h3>
+    <div class="grid">
+      <div class="card">
+        <div class="name">چشمه شیرکشته</div>
+        <div class="meta">در تأمین آب تالاب نقش دارد</div>
+      </div>
+      <div class="card">
+        <div class="name">چشمه احمدآباد</div>
+        <div class="meta">در تأمین آب تالاب نقش دارد</div>
+      </div>
+      <div class="card">
+        <div class="name">چشمه دست‌سیبک</div>
+        <div class="meta">در تأمین آب تالاب نقش دارد</div>
+      </div>
+      <div class="card">
+        <div class="name">چشمه خان</div>
+        <div class="meta">در محدودهٔ باغ خان</div>
+      </div>
+      <div class="card">
+        <div class="name">چشمه دره دراز <span class="alt">Cheshmeh-ye Darreh Derāz</span></div>
+        <div class="meta">۴ کیلومتری شمال شرق منطقه</div>
+      </div>
+    </div>
+
+    <h3>رودخانه‌ها</h3>
+    <div class="grid">
+      <div class="card">
+        <div class="name">رودخانه چغاخور</div>
+        <div class="meta">از رودخانه‌های اصلی منطقه</div>
+      </div>
+      <div class="card">
+        <div class="name">رودخانه آورگان</div>
+        <div class="meta">از رودخانه‌های اصلی منطقه</div>
+      </div>
+    </div>
+
+    <h3>تالاب</h3>
+    <div class="card" style="border-color:var(--accent)">
+      <div class="name">تالاب چغاخور <span class="alt">Talab-e Choghakhor</span></div>
+      <div class="meta"><b>نام رسمی:</b> تالاب بین‌المللی منطقه</div>
+      <div class="meta">تغذیه‌شده از ۱۱ چشمه — زیستگاه پرندگان مهاجر</div>
+    </div>
+  </div>
+
+  <!-- ═══════════ وجه تسمیه ═══════════ -->
+  <div id="etymology" class="tab-content">
+    <h2>📜 وجه تسمیه و ریشه‌شناسی</h2>
+
+    <div class="ety">
+      <strong>معنی «چغاخور»:</strong>
+      <p style="margin:.5em 0">
+        این نام از ترکیب دو واژه ساخته شده است:
+      </p>
+      <ul>
+        <li><b>چغا (چغا / čaγā)</b> — واژهٔ <strong>ترکی</strong> به معنای «تپهٔ مرغزار»</li>
+        <li><b>خور (خور / xor)</b> — واژهٔ <strong>فارسی</strong> به معنای «خورشید»</li>
+      </ul>
+      <p style="margin:.5em 0">
+        بنابراین «چغاخور» یعنی <strong>«مرغزار خورشید»</strong> یا <strong>«تپهٔ مرغزار»</strong>.
+      </p>
+      <div class="ref">
+        این ترکیب — عنصر ترکی + عنصر فارسی — نشان‌دهندهٔ <strong>تماس زبانی</strong> و
+        لایه‌های تاریخی جمعیت این منطقه است.
+      </div>
+    </div>
+
+    <h3>تلفظ‌ها و نام‌های ثبت‌شده</h3>
+    <div class="grid">
+      <div class="card">
+        <div class="name">چَقا خور <span class="alt">Chaqā Khūr</span></div>
+        <div class="meta">صورت ثبت‌شده در منابع مختلف</div>
+      </div>
+      <div class="card">
+        <div class="name">چُغا خُور <span class="alt">Choghā Khowr</span></div>
+        <div class="meta">صورت ثبت‌شده در منابع مختلف</div>
+      </div>
+      <div class="card">
+        <div class="name">چِغا خوُر <span class="alt">Cheghā Khowr</span></div>
+        <div class="meta">صورت ثبت‌شده در منابع مختلف</div>
+      </div>
+    </div>
+
+    <div class="note">
+      <strong>تحلیل زبانی:</strong> وجود سه تلفظ متفاوت (چَقا / چُغا / چِغا) نشان می‌دهد که:
+      <ul style="margin:.5em 0 0; padding-inline-start:1.4em;">
+        <li>واژه‌نامهٔ منطقه چند صورت موازی دارد</li>
+        <li>مصوت کوتاه /a/، /o/، /e/ در این واژه ناپایدار است</li>
+        <li>این پدیده در نام‌های توپونیمیک با منشأ ترکی-فارسی رایج است</li>
+      </ul>
+    </div>
+
+    <h3>وجه تسمیهٔ نام‌های روستاها</h3>
+    <div class="ety">
+      <strong>الگوهای نام‌گذاری:</strong>
+      <ul>
+        <li><b>پسوند -آباد</b> (سیف‌آباد، خدرآباد، خانی‌آباد، ساکی‌آباد، احمدآباد):
+          نامی <strong>اداری/فارسی</strong> به معنای «محل آباد» — منسوب به شخص یا طایفه</li>
+        <li><b>پسوند -وند</b> (سیف‌وند): <strong>پسوند طایفه‌ای</strong> — نام بنیان‌گذار</li>
+        <li><b>پسوند -گرد</b> (گلوگرد، دستگرد): <strong>پسوند مکان</strong> به معنای «محل گرد/چرخش»</li>
+        <li><b>پسوند -گان</b> (اورگان، زوردگان): <strong>پسوند جمع/مکان</strong> — «جایگاه»</li>
+        <li><b>نام‌های بسیط</b> (سیبک، سنگچین): <strong>توصیفی</strong> — بر اساس موقعیت یا ویژگی</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ═══════════ یادداشت ═══════════ -->
+  <div class="note">
+    <strong>یادداشت روش‌شناختی:</strong>
+    <ul style="margin:.5em 0 0; padding-inline-start:1.4em;">
+      <li>وجه تسمیهٔ «چغاخور» نیازمند بررسی تطبیقی با دیگر مناطق ترک‌زبان است — <em>چغا</em> در نام‌های جغرافیایی متعدد (چغال‌قلعه، چغاخور، چغا) دیده می‌شود.</li>
+      <li>نام روستاهای <code>-آباد</code> معمولاً متأخر و اداری هستند؛ نام‌های قدیمی‌تر در اسناد تاریخی و باورهای محلی قابل ردیابی است.</li>
+      <li>تلفظ دقیق نام‌ها (IPA) نیازمند ثبت صوتی از گویشوران محلی است.</li>
+      <li>این صفحه، مکمل کارت «روستاهای کوهرنگ» و «توپونیم‌های بختیاری» است.</li>
+    </ul>
+  </div>
+
+  <!-- ═══════════ منابع ═══════════ -->
+  <h2>منابع و استانداردها</h2>
+  <div class="cite">
+    <p>
+      اطلاعات این صفحه از منابع محلی، مشاهدات میدانی و داده‌های تقسیمات کشوری گردآوری شده است.
+      استانداردها: Glottolog <code>bakh1245</code>، ISO 639-3 <code>bqi</code>، مجوز <code>CC-BY-4.0</code>.
+    </p>
+    <p><strong>استناد پیشنهادی:</strong> پروژهٔ فرهنگ جامع گویش بختیاری (۲۰۲۶). «توپونیم‌های چغاخور». بازیابی‌شده از https://hhbabadi-arch.github.io/bakhtiarian---dialect/choghakhor.html — CC-BY-4.0.</p>
+  </div>
+
+  <footer class="end">
+    <p><strong>فرهنگ جامع گویش بختیاری</strong> — میراث ناملموس · توپونیم‌شناسی</p>
+    <p style="margin-top:10px">
+      <a href="index.html">→ بازگشت به صفحهٔ اصلی</a>
+    </p>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  const buttons = document.querySelectorAll('.tab-btn');
+  const contents = document.querySelectorAll('.tab-content');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    contents.forEach(c => c.classList.toggle('active', c.id === tabId));
+    if (history.replaceState) {
+      history.replaceState(null, '', '#' + tabId);
+    } else {
+      location.hash = tabId;
+    }
+  }
+
+  buttons.forEach(b => {
+    b.addEventListener('click', () => activate(b.dataset.tab));
+  });
+
+  // پشتیبانی از hash در URL
+  if (location.hash && document.getElementById(location.hash.slice(1))) {
+    activate(location.hash.slice(1));
+  }
+
+  window.addEventListener('hashchange', () => {
+    const id = location.hash.slice(1);
+    if (id && document.getElementById(id)) {
+      activate(id);
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
