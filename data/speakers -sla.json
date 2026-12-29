@@ -1,1 +1,110 @@
 
+{
+  "version": "1.0",
+  "generated": "2026-12-29",
+  "project": "فرهنگ جامع گویش بختیاری",
+  "note": "این فایل اسکیمای پیشنهادی برای افزودن متادیتای SLA به گویشوران است. داده‌های واقعی باید از فیلد تکمیل شوند.",
+
+  "schema": {
+    "speaker_id": "SPK-01 تا SPK-24",
+    "age_group": "young (18-35) | middle (36-55) | older (56+)",
+    "birth_year": "عدد (اختیاری)",
+    "gender": "male | female | unspecified",
+    "birthplace": "شهر/روستا",
+    "current_residence": "شهر/روستا",
+    "residence_type": "village | town | city",
+    "education": "none | primary | secondary | higher",
+    "education_language": "فارسی (غالباً) | ترکیبی",
+    "l1": "بختیاری | فارسی",
+    "l2": "فارسی | بختیاری | سایر",
+    "language_dominance": "بختیاری | فارسی | دوزبانه متعادل",
+    "daily_use_bakhtiari": "همیشه | اغلب | گاهی | به‌ندرت | هرگز",
+    "daily_use_persian": "همیشه | اغلب | گاهی | به‌ندرت | هرگز",
+    "children_speak_bakhtiari": "بله | خیر | ندارد",
+    "grandchildren_speak_bakhtiari": "بله | خیر | ندارد",
+    "self_reported_fluency_bakhtiari": "1-5",
+    "self_reported_fluency_persian": "1-5",
+    "shame_when_speaking_bakhtiari": "بله | خیر | گاهی",
+    "willingness_to_teach_children": "بله | خیر | گاهی",
+    "gids_stage_estimate": "5-8 (تخمین بر اساس پاسخ‌ها)"
+  },
+
+  "speakers": [
+    {
+      "speaker_id": "SPK-01",
+      "age_group": null,
+      "birth_year": null,
+      "gender": "male",
+      "birthplace": null,
+      "current_residence": null,
+      "residence_type": null,
+      "education": null,
+      "education_language": null,
+      "l1": null,
+      "l2": null,
+      "language_dominance": null,
+      "daily_use_bakhtiari": null,
+      "daily_use_persian": null,
+      "children_speak_bakhtiari": null,
+      "grandchildren_speak_bakhtiari": null,
+      "self_reported_fluency_bakhtiari": null,
+      "self_reported_fluency_persian": null,
+      "shame_when_speaking_bakhtiari": null,
+      "willingness_to_teach_children": null,
+      "gids_stage_estimate": null,
+      "data_completeness": "0%"
+    }
+  ],
+
+  "aggregate_template": {
+    "total_speakers": 23,
+    "age_distribution": {
+      "young": 0,
+      "middle": 0,
+      "older": 0,
+      "unknown": 23
+    },
+    "residence_distribution": {
+      "village": 0,
+      "town": 0,
+      "city": 0,
+      "unknown": 23
+    },
+    "l1_distribution": {
+      "bakhtiari": 0,
+      "persian": 0,
+      "unknown": 23
+    },
+    "children_speak_bakhtiari_distribution": {
+      "yes": 0,
+      "no": 0,
+      "na": 0,
+      "unknown": 23
+    },
+    "gids_stage_distribution": {
+      "stage_8": 0,
+      "stage_7": 0,
+      "stage_6": 0,
+      "stage_5": 0,
+      "unknown": 23
+    }
+  },
+
+  "data_collection_notes": [
+    "این داده‌ها باید از طریق مصاحبهٔ تلفنی یا حضوری با گویشوران جمع‌آوری شود",
+    "پاسخ‌ها باید محرمانه بمانند و تنها به‌صورت تجمیعی منتشر شوند",
+    "رضایت آگاهانه باید اخذ شود (مطابق ASA Compliance)",
+    "برای هر گویشور، ۵-۷ دقیقه زمان لازم است",
+    "برای نسل جوان شهری، سؤالات باید به فارسی پرسیده شود",
+    "برای نسل قدیم روستایی، سؤالات باید به بختیاری پرسیده شود"
+  ],
+
+  "research_questions": [
+    "آیا سن با سطح تسلط بختیاری رابطه دارد؟",
+    "آیا شهرنشینی با کاهش استفادهٔ روزمرهٔ بختیاری رابطه دارد؟",
+    "آیا تحصیلات فارسی‌زبان با شرم زبانی رابطه دارد؟",
+    "آیا شرم زبانی با کاهش انتقال بین‌نسلی رابطه دارد؟",
+    "آیا گویشوران مسن‌تر، مرحلهٔ ۶ GIDS را حفظ کرده‌اند؟",
+    "آیا تفاوت هفت‌لنگ/چهارلنگ در سطح تسلط دیده می‌شود؟"
+  ]
+}
