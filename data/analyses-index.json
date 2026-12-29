@@ -1,1 +1,181 @@
 
+{
+  "version": "1.0",
+  "generated": "2026-12-29",
+  "project": "فرهنگ جامع گویش بختیاری",
+  "standards": { "glottolog": "bakh1245", "iso639_3": "bqi" },
+  "license": "CC-BY-4.0",
+
+  "analyses": [
+    {
+      "id": "ug",
+      "title": {
+        "fa": "نظریهٔ دستور جهانی (UG)",
+        "en": "Universal Grammar (UG)",
+        "ar": "النحو الكوني (UG)"
+      },
+      "summary": {
+        "fa": "از I-language/E-language تا آزمون ریزپارامتری در پیکرهٔ بختیاری",
+        "en": "From I-language/E-language to micro-parametric testing in the Bakhtiari corpus",
+        "ar": "من I-language/E-language إلى الاختبار الميكرو-بارامتري في مدونة البختيارية"
+      },
+      "files": {
+        "fa": "analyses.html#ug-fa",
+        "en": "analyses.html#ug-en",
+        "ar": "analyses.html#ug-ar"
+      },
+      "theory": "Chomsky (1965, 1981, 1995); Baker (2001)",
+      "status": "published",
+      "version": "1.0",
+      "pages": ["analyses.html"]
+    },
+    {
+      "id": "pragmatics",
+      "title": {
+        "fa": "پراگماتیسم تعاملی",
+        "en": "Interactional Pragmatics",
+        "ar": "البراغماتية التفاعلية"
+      },
+      "summary": {
+        "fa": "از آرشیو واژگانی به آزمایشگاه کنش ارتباطی",
+        "en": "From lexical archive to interactional laboratory",
+        "ar": "من الأرشيف المعجمي إلى مختبر التفاعل"
+      },
+      "files": {
+        "fa": "analyses.html#prag-fa",
+        "en": "analyses.html#prag-en",
+        "ar": "analyses.html#prag-ar"
+      },
+      "theory": "Kecskes; Tracy & Craig; Levinson; Grice; Sperber & Wilson",
+      "status": "published",
+      "version": "1.0",
+      "pages": ["analyses.html"]
+    },
+    {
+      "id": "morphology",
+      "title": {
+        "fa": "تحلیل صرفی (مرفولوژی)",
+        "en": "Morphological Analysis"
+      },
+      "summary": {
+        "fa": "صرف تصریفی، اشتقاقی، پی‌بست‌ها — ۱۰ فعل × ۱۶۸ صورت",
+        "en": "Inflectional, derivational morphology, clitics — 10 verbs × 168 forms"
+      },
+      "files": {
+        "fa": "morphology.html",
+        "en": "morphology-en.html"
+      },
+      "theory": "Booij (Construction Morphology), Halle & Marantz (DM), Blevins (WP), Dressler (Natural Morphology)",
+      "status": "published",
+      "version": "1.0",
+      "pages": ["morphology.html", "morphology-en.html"],
+      "data": "data/morphology.json"
+    },
+    {
+      "id": "etymology",
+      "title": {
+        "fa": "ریشه‌شناسی تاریخی",
+        "en": "Historical Etymology"
+      },
+      "summary": {
+        "fa": "از هندواروپایی تا امروز — ۳۰ مدخل همریشه + ۱۰ قانون آوایی",
+        "en": "From PIE to today — 30 cognate entries + 10 sound laws"
+      },
+      "files": {
+        "fa": "etymology.html",
+        "en": "etymology-en.html"
+      },
+      "theory": "Comparative method (Mayrhofer, Cheung, Bartholomae, MacKenzie)",
+      "status": "published",
+      "version": "1.0",
+      "pages": ["etymology.html", "etymology-en.html"],
+      "data": "data/etymology.json"
+    },
+    {
+      "id": "sla",
+      "title": {
+        "fa": "اکتساب زبان دوم (SLA)",
+        "en": "Second Language Acquisition (SLA)"
+      },
+      "summary": {
+        "fa": "۱۰ نظریه، ۳ حالت، ۵ گلوگاه، ۱۰ پیشنهاد",
+        "en": "10 theories, 3 states, 5 bottlenecks, 10 recommendations"
+      },
+      "files": {
+        "fa": "sla.html",
+        "en": "sla-en.html"
+      },
+      "theory": "Krashen, Vygotsky, Swain, Long, Selinker, Cummins, Fishman, Montrul, Polinsky, García, Ochs & Schieffelin",
+      "status": "published",
+      "version": "1.0",
+      "pages": ["sla.html", "sla-en.html"],
+      "data": "data/sla.json"
+    },
+    {
+      "id": "contrastive",
+      "title": {
+        "fa": "تحلیل مقابله‌ای",
+        "en": "Contrastive Analysis"
+      },
+      "summary": {
+        "fa": "بختیاری در برابر فارسی — ۴ سطح، ۵ فرضیه",
+        "en": "Bakhtiari vs. Persian — 4 levels, 5 hypotheses"
+      },
+      "files": {
+        "fa": "contrastive.html"
+      },
+      "theory": "Lado (CAH), Jarvis & Pavlenko (CLI), Aijmer & Altenberg (Corpus-based)",
+      "status": "published",
+      "version": "1.0",
+      "pages": ["contrastive.html"],
+      "data": "data/contrastive.json"
+    },
+    {
+      "id": "toponymy",
+      "title": {
+        "fa": "توپونیم‌شناسی بختیاری",
+        "en": "Bakhtiari Toponymy"
+      },
+      "summary": {
+        "fa": "۶۳ توپونیم با ریشه‌شناسی — کوهرنگ، چغاخور، و مناطق مجاور",
+        "en": "63 toponyms with etymology — Kuhrang, Choghakhor, and adjacent regions"
+      },
+      "files": {
+        "fa": "toponyms.html",
+        "en": "toponyms-en.html"
+      },
+      "theory": "Toponymy, linguistic geography",
+      "status": "published",
+      "version": "1.0",
+      "pages": ["toponyms.html", "toponyms-en.html", "choghakhor.html", "choghakhor-en.html"],
+      "data": "data/toponyms.json"
+    },
+    {
+      "id": "kuhrang",
+      "title": {
+        "fa": "مطالعات منطقه‌ای کوهرنگ",
+        "en": "Kuhrang Regional Studies"
+      },
+      "summary": {
+        "fa": "اماکن دیدنی، روستاها، و توپونیم‌های کوهرنگ",
+        "en": "Sights, villages, and toponyms of Kuhrang"
+      },
+      "files": {
+        "fa": "kuhrang-sights.html",
+        "en": "kuhrang-sights-en.html"
+      },
+      "theory": "Regional linguistics, toponymy",
+      "status": "published",
+      "version": "1.0",
+      "pages": ["kuhrang-sights.html", "kuhrang-sights-en.html", "kuhrang-villages.html", "kuhrang-villages-en.html"],
+      "data": "data/kuhrang-villages.json"
+    }
+  ],
+
+  "summary": {
+    "total_analyses": 8,
+    "languages": ["fa", "en", "ar"],
+    "total_pages": 14,
+    "total_data_files": 7
+  }
+}
