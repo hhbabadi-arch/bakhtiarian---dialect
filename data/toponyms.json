@@ -1084,13 +1084,257 @@
     },
     "description_fa": "روستایی در بازفت بالا.",
     "description_en": "A village in Bazaft-e Bala.",
+    
     "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-052",
+    "name": "تالاب چغاخور",
+    "aliases": ["Talab-e Choghakhor", "Choghakhor Wetland"],
+    "type": "other",
+    "region": "چغاخور",
+    "gloss_fa": "تالاب بین‌المللی چغاخور",
+    "gloss_en": "Choghakhor International Wetland",
+    "etymology": {
+      "components": [
+        { "form": "چغا", "gloss": "تپهٔ مرغزار (ترکی)" },
+        { "form": "خور", "gloss": "خورشید (فارسی)" }
+      ],
+      "literal_meaning": "مرغزار خورشید",
+      "confidence": "medium",
+      "note": "ترکیب عنصر ترکی + فارسی — نشان‌دهندهٔ تماس زبانی"
+    },
+    "description_fa": "تالاب بین‌المللی منطقه، تغذیه‌شده از ۱۱ چشمه، زیستگاه پرندگان مهاجر.",
+    "description_en": "International wetland, fed by 11 springs, migratory bird habitat.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-053",
+    "name": "کوه کلار",
+    "aliases": ["Kūh-e Kalār"],
+    "type": "mountain",
+    "region": "چغاخور",
+    "gloss_fa": "کوه کلار (۳۸۳۰ متر، بلندترین کوه منطقه)",
+    "gloss_en": "Kalār Mountain (3,830 m, highest peak of the region)",
+    "etymology": {
+      "components": [{ "form": "کلار", "gloss": "نام محلی" }],
+      "confidence": "low",
+      "note": "ریشه‌شناسی نیازمند بررسی تطبیقی است."
+    },
+    "description_fa": "مهم‌ترین و بلندترین کوه منطقه — در دامنه‌های آن تالاب چغاخور قرار گرفته.",
+    "description_en": "Main and highest peak of the region — Choghakhor wetland lies on its slopes.",
+    "source": "مشاهدات میدانی پروژه"
+  },
+
+  {
+    "id": "top-054",
+    "name": "اورگان",
+    "aliases": ["اورگون", "Orgān"],
+    "type": "village",
+    "region": "چغاخور",
+    "gloss_fa": "اورگان (مرکز دهستان چغاخور)",
+    "gloss_en": "Orgān (subdistrict center of Choghakhor)",
+    "etymology": {
+      "components": [
+        { "form": "اور", "gloss": "نام محلی (احتمال)" },
+        { "form": "گان", "gloss": "پسوند مکان" }
+      ],
+      "literal_meaning": "جایگاه اور",
+      "confidence": "medium"
+    },
+    "description_fa": "بزرگ‌ترین روستای دهستان چغاخور، محل سکونت طایفهٔ اورگونی از تیره‌های زراسوند.",
+    "description_en": "Largest village of Choghakhor subdistrict, home to the Orgāni tribe (Zurāsvand clan).",
+    "source": "تقسیمات کشوری"
+  },
+
+  {
+    "id": "top-055",
+    "name": "سیبک",
+    "aliases": ["Sībak"],
+    "type": "village",
+    "region": "چغاخور",
+    "gloss_fa": "سیبک (روستا و چشمه)",
+    "gloss_en": "Sībak (village and spring)",
+    "etymology": {
+      "components": [{ "form": "سیبک", "gloss": "نام محلی" }],
+      "confidence": "low"
+    },
+    "description_fa": "روستای منطقه چغاخور، محل سکونت تیرهٔ خدرسرخ؛ نام چشمهٔ مهمی نیز هست که از منابع تأمین آب تالاب است.",
+    "description_en": "A village in Choghakhor, home to the Khodar-Sorkh clan; also the name of an important spring feeding the wetland.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-056",
+    "name": "دستگرد",
+    "aliases": ["Dastgerd"],
+    "type": "village",
+    "region": "چغاخور",
+    "gloss_fa": "دستگرد",
+    "gloss_en": "Dastgerd",
+    "etymology": {
+      "components": [
+        { "form": "دست", "gloss": "دست (احتمال)" },
+        { "form": "گرد", "gloss": "گرد، دور" }
+      ],
+      "literal_meaning": "دستِ گردان (احتمال)",
+      "confidence": "low"
+    },
+    "description_fa": "روستایی در چغاخور، محل سکونت تیرهٔ احمدخسروی.",
+    "description_en": "A village in Choghakhor, home to the Ahmad-Khosravi clan.",
+    "source": "تقسیمات کشوری"
+  },
+
+  {
+    "id": "top-057",
+    "name": "سنگچین",
+    "aliases": ["Sangchīn"],
+    "type": "village",
+    "region": "چغاخور",
+    "gloss_fa": "سنگچین",
+    "gloss_en": "Sangchīn",
+    "etymology": {
+      "components": [
+        { "form": "سنگ", "gloss": "سنگ" },
+        { "form": "چین", "gloss": "چیدن، چینش" }
+      ],
+      "literal_meaning": "سنگ‌چینی‌شده",
+      "confidence": "high"
+    },
+    "description_fa": "روستایی در چغاخور، محل سکونت تیرهٔ کایید.",
+    "description_en": "A village in Choghakhor, home to the Kāyid clan.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-058",
+    "name": "گلوگرد",
+    "aliases": ["Galūgerd"],
+    "type": "village",
+    "region": "چغاخور",
+    "gloss_fa": "گلوگرد",
+    "gloss_en": "Galūgerd",
+    "etymology": {
+      "components": [
+        { "form": "گلو", "gloss": "گلو، گردنه (احتمال)" },
+        { "form": "گرد", "gloss": "گرد، دور" }
+      ],
+      "literal_meaning": "گردنهٔ گرد (احتمال)",
+      "confidence": "medium"
+    },
+    "description_fa": "روستایی در چغاخور، محل سکونت تیرهٔ توشمال و دیگران.",
+    "description_en": "A village in Choghakhor, home to the Tūshmāl clan and others.",
+    "source": "تقسیمات کشوری"
+  },
+
+  {
+    "id": "top-059",
+    "name": "زوردگان",
+    "aliases": ["Zūrdegān"],
+    "type": "village",
+    "region": "چغاخور",
+    "gloss_fa": "زوردگان",
+    "gloss_en": "Zūrdegān",
+    "etymology": {
+      "components": [
+        { "form": "زور", "gloss": "زور، نیرو (احتمال)" },
+        { "form": "دگان", "gloss": "پسوند مکان" }
+      ],
+      "literal_meaning": "جایگاه زور (احتمال)",
+      "confidence": "low"
+    },
+    "description_fa": "روستایی در چغاخور، محل سکونت تیره‌های علاسوند و زنبور.",
+    "description_en": "A village in Choghakhor, home to the Alāsvand and Zanbur clans.",
+    "source": "تقسیمات کشوری"
+  },
+
+  {
+    "id": "top-060",
+    "name": "سیف‌آباد",
+    "aliases": ["Seifābād"],
+    "type": "village",
+    "region": "چغاخور",
+    "gloss_fa": "سیف‌آباد",
+    "gloss_en": "Seifābād",
+    "etymology": {
+      "components": [
+        { "form": "سیف", "gloss": "نام خاص" },
+        { "form": "آباد", "gloss": "محل آباد" }
+      ],
+      "literal_meaning": "آبادِ سیف",
+      "confidence": "high"
+    },
+    "description_fa": "روستایی در چغاخور، محل سکونت تیرهٔ سیف‌وند.",
+    "description_en": "A village in Choghakhor, home to the Seifvand clan.",
+    "source": "تقسیمات کشوری"
+  },
+
+  {
+    "id": "top-061",
+    "name": "خدرآباد",
+    "aliases": ["Khodarābād"],
+    "type": "village",
+    "region": "چغاخور",
+    "gloss_fa": "خدرآباد",
+    "gloss_en": "Khodarābād",
+    "etymology": {
+      "components": [
+        { "form": "خدر", "gloss": "نام خاص (خضر)" },
+        { "form": "آباد", "gloss": "محل آباد" }
+      ],
+      "literal_meaning": "آبادِ خضر",
+      "confidence": "high"
+    },
+    "description_fa": "روستایی در چغاخور، محل سکونت تیرهٔ خدری.",
+    "description_en": "A village in Choghakhor, home to the Khodari clan.",
+    "source": "تقسیمات کشوری"
+  },
+
+  {
+    "id": "top-062",
+    "name": "خانی‌آباد",
+    "aliases": ["Khāniābād"],
+    "type": "village",
+    "region": "چغاخور",
+    "gloss_fa": "خانی‌آباد",
+    "gloss_en": "Khāniābād",
+    "etymology": {
+      "components": [
+        { "form": "خانی", "gloss": "منسوب به خان" },
+        { "form": "آباد", "gloss": "محل آباد" }
+      ],
+      "literal_meaning": "آبادِ خان",
+      "confidence": "high"
+    },
+    "description_fa": "روستایی در چغاخور، محل سکونت تیرهٔ گرگه.",
+    "description_en": "A village in Choghakhor, home to the Gorgah clan.",
+    "source": "تقسیمات کشوری"
+  },
+
+  {
+    "id": "top-063",
+    "name": "چشمه تنگ سیاه",
+    "aliases": ["Tang-e Sīāh Spring"],
+    "type": "spring",
+    "region": "چغاخور",
+    "gloss_fa": "چشمه تنگ سیاه (از منابع اصلی آب تالاب)",
+    "gloss_en": "Tang-e Sīāh Spring (main water source of the wetland)",
+    "etymology": {
+      "components": [
+        { "form": "تنگ", "gloss": "تنگه، گردنه" },
+        { "form": "سیاه", "gloss": "سیاه" }
+      ],
+      "literal_meaning": "تنگهٔ سیاه",
+      "confidence": "high"
+    },
+    "description_fa": "از مهم‌ترین منابع تأمین آب تالاب چغاخور.",
+    "description_en": "One of the main water sources of the Choghakhor wetland.",
+    "source": "مشاهدات میدانی پروژه"
   }
 
 ],
-
-  ],
-
   "summary": {
     "total_toponyms": 31,
     "by_type": {
