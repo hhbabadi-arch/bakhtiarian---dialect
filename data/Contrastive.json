@@ -1,1 +1,138 @@
 
+{
+  "version": "1.0",
+  "generated": "2026-12-29",
+  "project": "فرهنگ جامع گویش بختیاری",
+  "standards": { "glottolog": "bakh1245", "iso639_3": "bqi" },
+  "license": "CC-BY-4.0",
+
+  "theories": [
+    {
+      "id": "cah",
+      "name_fa": "فرضیهٔ مقابله‌ای (CAH)",
+      "name_en": "Contrastive Analysis Hypothesis",
+      "author": "Lado (1957)",
+      "summary_fa": "شباهت‌ها = انتقال مثبت، تفاوت‌ها = انتقال منفی و خطا",
+      "status": "نسخهٔ قوی (پیش‌بینی خطا) رد شد؛ نسخهٔ ضعیف (توضیح خطا) باقی است"
+    },
+    {
+      "id": "distance",
+      "name_fa": "فاصلهٔ زبانی چندسطحی",
+      "name_en": "Multi-level Linguistic Distance",
+      "author": "رویکردهای نوع‌شناختی معاصر",
+      "summary_fa": "شباهت در ویژگی‌های منفرد، تنظیم پارامترها، و سطح دستور",
+      "status": "چارچوب پذیرفته‌شده برای مقابلهٔ معاصر"
+    },
+    {
+      "id": "cli",
+      "name_fa": "تأثیر بینازبانی (CLI)",
+      "name_en": "Crosslinguistic Influence",
+      "author": "Jarvis & Pavlenko (2008)",
+      "summary_fa": "تأثیر ویژگی‌به‌ویژگی، نه انتقال یکجا",
+      "status": "چارچوب SLA معاصر"
+    },
+    {
+      "id": "corpus-contrastive",
+      "name_fa": "مقابلهٔ پیکره‌بنیاد",
+      "name_en": "Corpus-based Contrastive Analysis",
+      "author": "Aijmer & Altenberg (2013)",
+      "summary_fa": "پیکره‌های موازی/مقایسه‌ای + روش‌های کمّی",
+      "status": "رویکرد غالب در مقابلهٔ معاصر"
+    }
+  ],
+
+  "comparison_levels": [
+    {
+      "id": "level-1",
+      "name_fa": "سطح صرفی",
+      "name_en": "Morphological",
+      "features": [
+        { "feature": "ستاک‌های فعلی", "bakhtiari": "رَهدن/رَفتن، گدن/گُفتن، دیثَن/دیدن", "persian": "رفتن/رفتن، گفتن/گفتن، دیدن/دیدن", "distance": "high", "note": "بازماندگی ایرانی میانه" },
+        { "feature": "شناسه‌های شخص/شمار", "bakhtiari": "-م، -ی، -ه، -یم، -ید، -ن", "persian": "-م، -ی، -د، -یم، -ید، -ند", "distance": "medium", "note": "3sg -ه (بختیاری) در برابر -د (فارسی)" },
+        { "feature": "پیشوند استمراری", "bakhtiari": "اِیـ (ey-)", "persian": "می‌ـ (mi-)", "distance": "high", "note": "صورت متمایز" },
+        { "feature": "مصدرساز", "bakhtiari": "-ن (-ن)", "persian": "-ن", "distance": "low", "note": "هم‌ارز" },
+        { "feature": "ساخت ارگتیو", "bakhtiari": "ارگتیو شکافته در گذشتۀ متعدی (احتمالاً)", "persian": "ندارد", "distance": "high", "note": "نیازمند آزمون میدانی" }
+      ]
+    },
+    {
+      "id": "level-2",
+      "name_fa": "سطح نحوی",
+      "name_en": "Syntactic",
+      "features": [
+        { "feature": "ترتیب SOV", "bakhtiari": "SOV", "persian": "SOV", "distance": "low", "note": "مشترک" },
+        { "feature": "جایگاه پی‌بست", "bakhtiari": "میزبان‌های متنوع (فعل، اسم، حرف اضافه)", "persian": "میزبان‌های محدودتر", "distance": "medium", "note": "نیازمند پیکرهٔ کنترل‌شده" },
+        { "feature": "pro-drop", "bakhtiari": "بله", "persian": "بله", "distance": "low", "note": "مشترک" },
+        { "feature": "جایگاه wh", "bakhtiari": "wh-in-situ", "persian": "wh-in-situ", "distance": "low", "note": "مشترک" }
+      ]
+    },
+    {
+      "id": "level-3",
+      "name_fa": "سطح واژگانی",
+      "name_en": "Lexical",
+      "features": [
+        { "feature": "واژگان پایه", "bakhtiari": "او (آب)، تَش (آتش)، گورگ (گرگ)", "persian": "آب، آتش، گرگ", "distance": "medium", "note": "هم‌ریشه اما صورت متمایز" },
+        { "feature": "واژگان زیست‌بوم", "bakhtiari": "بلوط، چویل، کلوس (غنی)", "persian": "بلوط، آویشن، کرفس کوهی (کمتر)", "distance": "high", "note": "تخصصی" },
+        { "feature": "نان‌پزی", "bakhtiari": "سوله، نو تیری", "persian": "نان محلی، نان سنتی", "distance": "high", "note": "فرهنگی" },
+        { "feature": "ابزار سنتی", "bakhtiari": "بردر، برترنا", "persian": "آسیاب سنگی، غلطک", "distance": "high", "note": "فرهنگی" }
+      ]
+    },
+    {
+      "id": "level-4",
+      "name_fa": "سطح کاربردشناسی",
+      "name_en": "Pragmatic",
+      "features": [
+        { "feature": "تعارف", "bakhtiari": "ترکیب ادب مثبت و منفی", "persian": "تعارف گسترده", "distance": "medium", "note": "نیازمند تحلیل پراگماتیک" },
+        { "feature": "کنش گفتاری نفرین", "bakhtiari": "وجه دعایی غنی (خدا پشتت را بشکند)", "persian": "وجود دارد اما کم‌بسامدتر", "distance": "high", "note": "کنش نهادی‌شده" },
+        { "feature": "ضرب‌المثل", "bakhtiari": "غنای بسیار (بلوط، کوچ، دام)", "persian": "غنای متوسط", "distance": "high", "note": "فرهنگی" }
+      ]
+    }
+  ],
+
+  "hypotheses": [
+    {
+      "id": "H1",
+      "text_fa": "بختیاری و فارسی در سطح SOV و pro-drop شباهت دارند، اما در ستاک‌های فعلی و پیشوند استمراری تفاوت‌های نظام‌مند دارند",
+      "test": "مقایسهٔ جدولی ۳۳ فعل + ۱۰ فعل فارسی",
+      "confidence": "high"
+    },
+    {
+      "id": "H2",
+      "text_fa": "ساخت ارگتیو در بختیاری (اگر وجود داشته باشد) یک پارامتر متمایز با فارسی است",
+      "test": "جفت‌های کمینه از گویشوران",
+      "confidence": "medium"
+    },
+    {
+      "id": "H3",
+      "text_fa": "واژگان فرهنگی (نان، ابزار، زیست‌بوم) فاصلهٔ واژگانی بالایی با فارسی دارند",
+      "test": "مقایسهٔ بسامدی پیکرهٔ واژگانی",
+      "confidence": "high"
+    },
+    {
+      "id": "H4",
+      "text_fa": "گویشوران شهری، بختیاری معیار‌زده (interlanguage) تولید می‌کنند",
+      "test": "ضبط و مقایسهٔ گفتار شهری/روستایی",
+      "confidence": "medium"
+    },
+    {
+      "id": "H5",
+      "text_fa": "جایگاه پی‌بست در بختیاری آزادتر از فارسی است",
+      "test": "جستجوی پیکره‌ای + آزمون قضاوت",
+      "confidence": "low"
+    }
+  ],
+
+  "distance_levels": {
+    "low": "هم‌ارز ساختاری — انتقال مثبت بالا",
+    "medium": "تفاوت جزئی — انتقال منفی محدود",
+    "high": "تفاوت نظام‌مند — نیازمند آموزش صریح"
+  },
+
+  "recommendations": [
+    { "id": "r1", "text_fa": "ساخت پیکرهٔ موازی بختیاری-فارسی برای ۳۳ فعل", "level": "level-1" },
+    { "id": "r2", "text_fa": "تدوین جدول مقابله‌ای ستاک‌های فعلی", "level": "level-1" },
+    { "id": "r3", "text_fa": "آزمون جفت‌های کمینه برای ارگتیو", "level": "level-1" },
+    { "id": "r4", "text_fa": "مقایسهٔ پیکره‌بنیاد واژگان فرهنگی", "level": "level-3" },
+    { "id": "r5", "text_fa": "تحلیل مقابله‌ای پراگماتیک (کنش‌های گفتاری)", "level": "level-4" },
+    { "id": "r6", "text_fa": "تدوین دستور مقابله‌ای بختیاری-فارسی", "level": "all" }
+  ]
+}
