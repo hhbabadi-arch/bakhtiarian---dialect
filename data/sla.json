@@ -1,1 +1,178 @@
 
+{
+  "version": "1.0",
+  "generated": "2026-12-29",
+  "project": "فرهنگ جامع گویش بختیاری",
+  "standards": { "glottolog": "bakh1245", "iso639_3": "bqi" },
+  "license": "CC-BY-4.0",
+
+  "theories": [
+    {
+      "id": "krashen",
+      "name_fa": "نظریهٔ پایش (Monitor Model)",
+      "name_en": "Monitor Model",
+      "author": "Stephen Krashen (1982)",
+      "keywords": ["input", "i+1", "affective filter", "acquisition", "learning"],
+      "implication_fa": "شرم زبانی = Affective Filter",
+      "implication_en": "Language shame = Affective Filter",
+      "bakhtiari_link": "شرم زبانی (عامل زوال در سایت)"
+    },
+    {
+      "id": "vygotsky",
+      "name_fa": "نظریهٔ اجتماعی-فرهنگی",
+      "name_en": "Sociocultural Theory",
+      "author": "Lev Vygotsky (1978)",
+      "keywords": ["ZPD", "scaffolding", "social interaction"],
+      "implication_fa": "انتقال بین‌نسلی = ZPD",
+      "implication_en": "Intergenerational transmission = ZPD",
+      "bakhtiari_link": "پدربزرگ/مادربزرگ = داربست"
+    },
+    {
+      "id": "swain",
+      "name_fa": "فرضیهٔ خروجی",
+      "name_en": "Output Hypothesis",
+      "author": "Merrill Swain (1985)",
+      "keywords": ["output", "pushed output", "noticing"],
+      "implication_fa": "درک بدون تولید → فرسایش",
+      "implication_en": "Comprehension without production → attrition",
+      "bakhtiari_link": "کودکان شهری فقط می‌فهمند"
+    },
+    {
+      "id": "long",
+      "name_fa": "فرضیهٔ تعامل",
+      "name_en": "Interaction Hypothesis",
+      "author": "Michael Long (1981, 1996)",
+      "keywords": ["negotiation of meaning", "modified interaction", "negative feedback"],
+      "implication_fa": "نیاز به محیط‌های تعاملی مجازی",
+      "implication_en": "Need for virtual interactive environments",
+      "bakhtiari_link": "کلوپ، اپ، شبکه"
+    },
+    {
+      "id": "selinker",
+      "name_fa": "نظریهٔ بینازبانی",
+      "name_en": "Interlanguage",
+      "author": "Larry Selinker (1972)",
+      "keywords": ["interlanguage", "fossilization", "transfer"],
+      "implication_fa": "بختیاری معیار‌زده = interlanguage",
+      "implication_en": "Persianized Bakhtiari = interlanguage",
+      "bakhtiari_link": "بختیاری شهرنشین"
+    },
+    {
+      "id": "cummins",
+      "name_fa": "BICS / CALP",
+      "name_en": "BICS / CALP",
+      "author": "Jim Cummins (1979, 2000)",
+      "keywords": ["BICS", "CALP", "literacy"],
+      "implication_fa": "بختیاری در BICS قوی، در CALP غایب",
+      "implication_en": "Bakhtiari strong in BICS, absent in CALP",
+      "bakhtiari_link": "سوادآموزی بختیاری"
+    },
+    {
+      "id": "fishman",
+      "name_fa": "GIDS",
+      "name_en": "GIDS",
+      "author": "Joshua Fishman (1991, 2001)",
+      "keywords": ["GIDS", "RLS", "vitality"],
+      "implication_fa": "بختیاری در مرحلهٔ ۶–۵ GIDS",
+      "implication_en": "Bakhtiari at GIDS stage 6–5",
+      "bakhtiari_link": "هدف: حفظ مرحلهٔ ۶"
+    },
+    {
+      "id": "heritage",
+      "name_fa": "اکتساب زبان میراثی",
+      "name_en": "Heritage Language Acquisition",
+      "author": "Montrul (2016), Polinsky (2018)",
+      "keywords": ["heritage speaker", "incomplete acquisition", "attrition"],
+      "implication_fa": "نسل جوان شهری = heritage speaker",
+      "implication_en": "Urban youth = heritage speakers",
+      "bakhtiari_link": "پروژه به‌عنوان منبع ورودی"
+    },
+    {
+      "id": "translanguaging",
+      "name_fa": "ترازبانگی",
+      "name_en": "Translanguaging",
+      "author": "Ofelia García (2009, 2014)",
+      "keywords": ["translanguaging", "bilingual system"],
+      "implication_fa": "پذیرش ترازبانگی، نه پاک‌سازی",
+      "implication_en": "Accept translanguaging, not purification",
+      "bakhtiari_link": "بختیاری + فارسی"
+    },
+    {
+      "id": "socialization",
+      "name_fa": "جامعه‌پذیری زبانی",
+      "name_en": "Language Socialization",
+      "author": "Ochs & Schieffelin (1986)",
+      "keywords": ["socialization", "cultural transmission"],
+      "implication_fa": "بختیاری = ابزار انتقال فرهنگ",
+      "implication_en": "Bakhtiari = tool of cultural transmission",
+      "bakhtiari_link": "فلسفهٔ کوچ، گاگریو"
+    }
+  ],
+
+  "states": [
+    {
+      "id": "state-a",
+      "label_fa": "بختیاری L1، فارسی L2",
+      "label_en": "Bakhtiari as L1, Persian as L2",
+      "context_fa": "روستا، نسل قدیم",
+      "context_en": "Villages, older generation",
+      "bilingualism_type": "additive",
+      "gids_stage": 6
+    },
+    {
+      "id": "state-b",
+      "label_fa": "فارسی L1، بختیاری میراثی",
+      "label_en": "Persian as L1, Bakhtiari as heritage",
+      "context_fa": "شهر، نسل جوان",
+      "context_en": "Cities, younger generation",
+      "bilingualism_type": "subtractive",
+      "gids_stage": 7
+    },
+    {
+      "id": "state-c",
+      "label_fa": "جابه‌جایی زبانی",
+      "label_en": "Language Shift",
+      "context_fa": "۳ نسل",
+      "context_en": "3 generations",
+      "bilingualism_type": "shift",
+      "gids_stage": "6 → 8"
+    }
+  ],
+
+  "gids": {
+    "current_stage": 6,
+    "range": "6–5",
+    "goal": "preserve stage 6 (home transmission)",
+    "stages": [
+      { "stage": 8, "condition_fa": "زبان در آستانهٔ انقراض", "condition_en": "Near extinction", "bakhtiari": false },
+      { "stage": 7, "condition_fa": "بزرگسالان جوان صحبت می‌کنند، بدون انتقال به کودک", "condition_en": "Young adults speak, no transmission to children", "bakhtiari": "partial" },
+      { "stage": 6, "condition_fa": "انتقال بین‌نسلی در خانه", "condition_en": "Intergenerational transmission at home", "bakhtiari": true, "note": "goal: preserve" },
+      { "stage": 5, "condition_fa": "سواد در خانه", "condition_en": "Literacy at home", "bakhtiari": true },
+      { "stage": 4, "condition_fa": "آموزش مدرسه‌ای", "condition_en": "School-based education", "bakhtiari": false },
+      { "stage": 3, "condition_fa": "محل کار", "condition_en": "Workplace", "bakhtiari": false },
+      { "stage": 2, "condition_fa": "خدمات دولتی / رسانه", "condition_en": "Local government / media", "bakhtiari": false },
+      { "stage": 1, "condition_fa": "آموزش عالی، دولت، رسانه", "condition_en": "Higher education, state, media", "bakhtiari": false }
+    ]
+  },
+
+  "bottlenecks": [
+    { "id": "b1", "name_fa": "قطع ورودی", "name_en": "Input Deprivation", "theory": "krashen" },
+    { "id": "b2", "name_fa": "فیلتر عاطفی بالا", "name_en": "High Affective Filter", "theory": "krashen" },
+    { "id": "b3", "name_fa": "عدم تولید", "name_en": "No Output", "theory": "swain" },
+    { "id": "b4", "name_fa": "نبود CALP", "name_en": "No CALP (Literacy)", "theory": "cummins" },
+    { "id": "b5", "name_fa": "فقدان نهاد", "name_en": "Institutional Absence", "theory": "fishman" }
+  ],
+
+  "recommendations": [
+    { "id": "r1", "name_fa": "افزودن سن گویشوران", "name_en": "Add speaker age", "theory": "fishman" },
+    { "id": "r2", "name_fa": "گروه‌های مکالمهٔ بین‌نسلی", "name_en": "Intergenerational conversation groups", "theory": "vygotsky" },
+    { "id": "r3", "name_fa": "محتوای صوتی i+1", "name_en": "i+1 audio content", "theory": "krashen" },
+    { "id": "r4", "name_fa": "خوش‌بینی زبانی در رسانه", "name_en": "Positive language attitudes in media", "theory": "krashen" },
+    { "id": "r5", "name_fa": "کلاس‌های بختیاری برای نوجوانان شهری", "name_en": "Bakhtiari classes for urban teenagers", "theory": "heritage" },
+    { "id": "r6", "name_fa": "سوادآموزی بختیاری", "name_en": "Bakhtiari literacy", "theory": "cummins" },
+    { "id": "r7", "name_fa": "پذیرش ترازبانگی", "name_en": "Accept translanguaging", "theory": "translanguaging" },
+    { "id": "r8", "name_fa": "ثبت interlanguage", "name_en": "Document interlanguage", "theory": "selinker" },
+    { "id": "r9", "name_fa": "محیط‌های تعاملی", "name_en": "Interactive environments", "theory": "long" },
+    { "id": "r10", "name_fa": "حفظ مرحلهٔ ۶ GIDS", "name_en": "Preserve GIDS stage 6", "theory": "fishman" }
+  ]
+}
