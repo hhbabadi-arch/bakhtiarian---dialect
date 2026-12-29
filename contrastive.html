@@ -1,1 +1,458 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحلیل مقابله‌ای | فرهنگ جامع گویش بختیاری</title>
+<meta name="description" content="تحلیل مقابله‌ای بختیاری-فارسی بر پایهٔ نظریه‌های معاصر: فاصلهٔ زبانی، تأثیر بینازبانی، مقابلهٔ پیکره‌بنیاد.">
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+    --warn:#8a5a00; --warn-bg:#fff6e0;
+    --high:#c0392b; --high-bg:#fdecea;
+    --medium:#8a5a00; --medium-bg:#fff6e0;
+    --low:#1e7e34; --low-bg:#d4edda;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:Tahoma,"Segoe UI","Iranian Sans",sans-serif;
+    line-height:1.9; margin:0; padding:0; background:var(--sand); color:var(--ink);
+    font-size:17px;
+  }
+  .navbar{position:sticky; top:0; background:rgba(30,61,38,.96); backdrop-filter:blur(8px); z-index:1000; box-shadow:0 2px 10px rgba(0,0,0,.2); padding:10px 20px}
+  .nav-container{max-width:1050px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px}
+  .nav-brand{color:#fff; text-decoration:none; font-weight:bold; font-size:1.05em}
+  .nav-links{display:flex; gap:14px; flex-wrap:wrap}
+  .nav-links a{color:#e8f0e4; text-decoration:none; font-size:.9em}
+  .nav-links a:hover{color:#fff; text-decoration:underline}
+  header.top{background:linear-gradient(135deg,var(--green-dark),var(--green)); color:#fff; padding:42px 20px 32px; text-align:center}
+  header.top h1{margin:0 0 8px; font-size:1.7em}
+  header.top .en{font-style:italic; opacity:.92; margin:0 0 6px; font-size:.96em}
+  header.top .sub{opacity:.9; font-size:.88em; margin:0}
+  main{max-width:1050px; margin:0 auto; padding:28px 20px 60px}
+  .back-link{display:inline-block; margin-bottom:16px; color:var(--green); text-decoration:none; font-weight:600}
+  .back-link:hover{text-decoration:underline}
+  .lead{background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 22px; margin:0 0 22px; font-size:.96em; color:var(--muted); text-align:center}
+  .toc{background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 24px; margin:20px 0 30px}
+  .toc strong{color:var(--green-dark); font-size:1.05em}
+  .toc ol{margin:8px 0 0; padding-inline-start:1.4em}
+  .toc li{margin:4px 0}
+  .toc a{color:var(--green); text-decoration:none}
+  .toc a:hover{text-decoration:underline}
+  section{margin-bottom:32px}
+  section > h2{color:var(--green-dark); border-bottom:2px solid var(--green); padding-bottom:6px; margin:24px 0 14px; font-size:1.3em}
+  h3{color:var(--green); margin-top:20px; font-size:1.05em}
+  p{margin:.8em 0; text-align:justify}
+  ul,ol{padding-inline-start:1.4em}
+  li{margin:.35em 0}
+  table{width:100%; border-collapse:collapse; margin:14px 0; background:#fff; font-size:.93em}
+  th,td{border:1px solid var(--line); padding:8px 12px; text-align:right; vertical-align:top}
+  th{background:var(--green-light); color:var(--green-dark); font-weight:700}
+  blockquote{margin:14px 0; padding:12px 16px; background:var(--green-light); border-right:4px solid var(--green); border-radius:0 8px 8px 0}
+  code{background:#f1f4f2; border:1px solid var(--line); border-radius:6px; padding:1px 6px; font-size:.9em; direction:ltr; unicode-bidi:embed; font-family:ui-monospace,Consolas,monospace}
+  .note{background:var(--warn-bg); border:1px solid #f0dcae; color:#5c4200; border-radius:10px; padding:14px 18px; margin:14px 0; font-size:.93em}
+  .cite{background:#f3f7f4; border:1px dashed #b9d3c2; border-radius:10px; padding:14px 18px; font-size:.9em}
+  .refs{font-size:.92em}
+  .refs li{margin:.5em 0}
+
+  /* Theory cards */
+  .theory{background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 20px; margin:12px 0; display:flex; gap:14px; align-items:flex-start}
+  .theory .num{display:inline-flex; align-items:center; justify-content:center; width:38px; height:38px; border-radius:8px; background:var(--green); color:#fff; font-weight:700; font-size:.95em; flex-shrink:0}
+  .theory .body{flex:1}
+  .theory .title{font-weight:700; color:var(--green-dark); font-size:1.02em; margin:0 0 4px}
+  .theory .author{color:var(--muted); font-size:.82em; margin:0 0 6px; font-style:italic}
+  .theory .content{font-size:.92em; color:var(--ink); margin:0 0 6px}
+  .theory .implication{background:#f3f7f4; border-right:3px solid var(--green); border-radius:0 6px 6px 0; padding:6px 12px; margin-top:6px; font-size:.85em; color:var(--muted)}
+  .theory .implication strong{color:var(--green-dark)}
+
+  /* Distance badges */
+  .dist{display:inline-block; padding:1px 8px; border-radius:4px; font-size:.75em; font-weight:700}
+  .dist.high{background:var(--high-bg); color:var(--high)}
+  .dist.medium{background:var(--medium-bg); color:var(--medium)}
+  .dist.low{background:var(--low-bg); color:var(--low)}
+
+  /* Level cards */
+  .level{background:#fff; border:1px solid var(--line); border-radius:12px; margin:14px 0; overflow:hidden}
+  .level summary{padding:14px 20px; cursor:pointer; background:linear-gradient(135deg,var(--green-light),#fff); font-weight:700; color:var(--green); font-size:1.02em; list-style:none; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--line)}
+  .level summary::-webkit-details-marker{display:none}
+  .level summary::after{content:"▼"; font-size:.75em; color:var(--muted); transition:transform .2s}
+  .level[open] summary::after{transform:rotate(180deg)}
+  .level .content{padding:12px 18px 16px}
+
+  /* Hypothesis */
+  .hyp{background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px 16px; margin:10px 0; border-right:4px solid var(--green); display:flex; gap:10px; align-items:flex-start}
+  .hyp .id{display:inline-flex; align-items:center; justify-content:center; width:36px; height:36px; border-radius:6px; background:var(--green); color:#fff; font-weight:700; font-size:.85em; flex-shrink:0}
+  .hyp .body{flex:1}
+  .hyp .text{font-weight:600; color:var(--green-dark); margin:0 0 4px; font-size:.95em}
+  .hyp .test{font-size:.85em; color:var(--muted); margin:0}
+  .hyp .conf{display:inline-block; margin-top:4px; padding:1px 8px; border-radius:4px; font-size:.75em; font-weight:700}
+  .hyp .conf.high{background:var(--low-bg); color:var(--low)}
+  .hyp .conf.medium{background:var(--medium-bg); color:var(--medium)}
+  .hyp .conf.low{background:var(--high-bg); color:var(--high)}
+
+  /* Recommendation */
+  .rec{background:#fff; border:1px solid var(--line); border-radius:10px; padding:10px 14px; margin:8px 0; display:flex; gap:10px; align-items:center; border-right:4px solid var(--green)}
+  .rec .num{display:inline-flex; align-items:center; justify-content:center; width:26px; height:26px; border-radius:50%; background:var(--green); color:#fff; font-weight:700; font-size:.8em; flex-shrink:0}
+  .rec .text{font-size:.93em; margin:0}
+
+  footer.end{background:var(--green-dark); color:#e8f0e4; text-align:center; padding:26px 20px; margin-top:48px; font-size:.88em; line-height:1.9}
+  footer.end a{color:#b5d6b9}
+  @media(max-width:600px){
+    header.top h1{font-size:1.4em}
+    body{font-size:16px}
+    .theory{flex-direction:column; gap:8px}
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">🌿 گویش بختیاری</a>
+    <div class="nav-links">
+      <a href="index.html">صفحهٔ اصلی</a>
+      <a href="analyses.html">تحلیل‌های علمی</a>
+      <a href="morphology.html">مرفولوژی</a>
+      <a href="sla.html">SLA</a>
+    </div>
+  </div>
+</nav>
+
+<header class="top">
+  <h1>⚖️ تحلیل مقابله‌ای (Contrastive Analysis)</h1>
+  <p class="en">Contrastive Analysis: Bakhtiari vs. Standard Persian</p>
+  <p class="sub">از فرضیهٔ کلاسیک تا مقابلهٔ پیکره‌بنیاد معاصر — چهار سطح، پنج فرضیه</p>
+</header>
+
+<main>
+
+  <a class="back-link" href="index.html">← بازگشت به صفحهٔ اصلی</a>
+
+  <div class="lead">
+    تحلیل مقابله‌ای پروژهٔ «فرهنگ جامع گویش بختیاری» بر پایهٔ نظریه‌های معاصر:
+    فاصلهٔ زبانی چندسطحی، تأثیر بینازبانی ویژگی‌محور، و روش‌های پیکره‌بنیاد —
+    با چهار سطح مقابله (صرفی، نحوی، واژگانی، کاربردشناسی).
+  </div>
+
+  <div class="toc" aria-label="فهرست مطالب">
+    <strong>فهرست مطالب</strong>
+    <ol>
+      <li><a href="#history">از فرضیهٔ مقابله‌ای تا مقابلهٔ معاصر</a></li>
+      <li><a href="#theories">چهار نظریهٔ کلیدی</a></li>
+      <li><a href="#levels">چهار سطح مقابله</a></li>
+      <li><a href="#hypotheses">پنج فرضیهٔ قابل آزمون</a></li>
+      <li><a href="#distance">فاصلهٔ زبانی و تأثیر بینازبانی</a></li>
+      <li><a href="#corpus">مقابلهٔ پیکره‌بنیاد</a></li>
+      <li><a href="#recommendations">پیشنهادهای عملی</a></li>
+      <li><a href="#conclusion">جمع‌بندی</a></li>
+      <li><a href="#refs">منابع</a></li>
+    </ol>
+  </div>
+
+  <!-- ۱. تاریخ -->
+  <section id="history">
+    <h2>۱. از فرضیهٔ مقابله‌ای تا مقابلهٔ معاصر</h2>
+    <p>
+      <strong>فرضیهٔ مقابله‌ای (CAH)</strong> — که با <strong>Lado (1957)</strong> گره خورده — بر این باور بود که
+      دشواری یادگیری زبان دوم با میزان تفاوت‌های ساختاری میان L1 و L2 رابطهٔ مستقیم دارد؛ شباهت‌ها
+      به «انتقال مثبت» و تفاوت‌ها به «انتقال منفی» و خطا می‌انجامند. نسخهٔ قوی این فرضیه مدعی
+      <strong>پیش‌بینی خطاها</strong> بود، اما از دههٔ ۱۹۷۰ به بعد با انتقادهای جدی روبه‌رو شد:
+    </p>
+    <ul>
+      <li>بسیاری از خطاها نه از L1، بلکه از <strong>راهبردهای یادگیری</strong>، <strong>بیش‌تعمیم</strong> و
+        <strong>عوامل شناختی</strong> سرچشمه می‌گیرند</li>
+      <li>«دشواری» لزوماً با «خطا» برابر نیست</li>
+      <li>اعتبار تجربی CAH نیازمند آزمون بود</li>
+    </ul>
+    <blockquote>
+      مقابلهٔ معاصر از «پیش‌بینی خطا» فاصله گرفته و به <strong>تحلیل دقیق شباهت‌ها و تفاوت‌ها</strong>
+      برای درک <strong>فاصلهٔ زبانی (linguistic distance)</strong> و
+      <strong>تأثیر بینازبانی (crosslinguistic influence)</strong> می‌پردازد.
+    </blockquote>
+  </section>
+
+  <!-- ۲. نظریه‌ها -->
+  <section id="theories">
+    <h2>۲. چهار نظریهٔ کلیدی</h2>
+
+    <div class="theory">
+      <span class="num">۱</span>
+      <div class="body">
+        <p class="title">فرضیهٔ مقابله‌ای (CAH)</p>
+        <p class="author">Robert Lado (1957)</p>
+        <p class="content">
+          شباهت‌ها = انتقال مثبت؛ تفاوت‌ها = انتقال منفی و خطا. نسخهٔ قوی مدعی پیش‌بینی خطاها بود.
+        </p>
+        <div class="implication">
+          <strong>دلالت برای بختیاری:</strong> شباهت‌های SOV، pro-drop، و wh-in-situ = انتقال مثبت بالا.
+          تفاوت‌های ستاک فعلی، پیشوند استمراری، و ارگتیو = انتقال منفی و منشأ خطا.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">۲</span>
+      <div class="body">
+        <p class="title">فاصلهٔ زبانی چندسطحی</p>
+        <p class="author">رویکردهای نوع‌شناختی معاصر</p>
+        <p class="content">
+          سه سطح: (۱) شباهت در ویژگی‌های منفرد؛ (۲) شباهت در تنظیم پارامترها؛ (۳) فاصلهٔ سطح دستور.
+        </p>
+        <div class="implication">
+          <strong>دلالت:</strong> بختیاری و فارسی در برخی ویژگی‌ها نزدیک (SOV، pro-drop) و در برخی
+          (ارگتیو، ستاک‌ها) متمایزند. این «فاصلهٔ چندسطحی» مبنای آموزش هدفمند است.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">۳</span>
+      <div class="body">
+        <p class="title">تأثیر بینازبانی (CLI)</p>
+        <p class="author">Jarvis &amp; Pavlenko (2008)</p>
+        <p class="content">
+          تأثیر L1 بر L2 <strong>ویژگی‌به‌ویژگی (property-by-property)</strong> است، نه «انتقال یکجا».
+          شدت تأثیر به فاصلهٔ همان ویژگی بستگی دارد.
+        </p>
+        <div class="implication">
+          <strong>دلالت:</strong> خطاهای فارسی‌زده در بختیاری را می‌توان بر اساس فاصلهٔ
+          <em>ویژگی‌محور</em> تحلیل کرد، نه «ضعف در بختیاری».
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">۴</span>
+      <div class="body">
+        <p class="title">مقابلهٔ پیکره‌بنیاد</p>
+        <p class="author">Aijmer &amp; Altenberg (2013)</p>
+        <p class="content">
+          روش‌های کمّی بر پایهٔ <strong>پیکره‌های موازی (parallel)</strong> و
+          <strong>مقایسه‌ای (comparable)</strong>؛ ترکیب تحلیل‌های اکتشافی و تأییدی.
+        </p>
+        <div class="implication">
+          <strong>دلالت:</strong> پیکرهٔ فعلی (۱٬۸۰۰+ مدخل، ۳۳ فعل، ۱۶۲ صورت) زیرساخت لازم برای
+          مطالعۀ مقابله‌ای پیکره‌بنیاد با فارسی را دارد.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ۳. سطوح -->
+  <section id="levels">
+    <h2>۳. چهار سطح مقابله</h2>
+
+    <details class="level" open>
+      <summary>سطح ۱ — صرفی (Morphological)</summary>
+      <div class="content">
+        <table>
+          <thead><tr><th>ویژگی</th><th>بختیاری</th><th>فارسی</th><th>فاصله</th></tr></thead>
+          <tbody>
+            <tr><td>ستاک‌های فعلی</td><td>رَهدن/رَفتن، گدن/گُفتن، دیثَن/دیدن</td><td>رفتن/رفتن، گفتن/گفتن، دیدن/دیدن</td><td><span class="dist high">بالا</span></td></tr>
+            <tr><td>شناسه‌های شخص/شمار</td><td>-م، -ی، -ه، -یم، -ید، -ن</td><td>-م، -ی، -د، -یم، -ید، -ند</td><td><span class="dist medium">متوسط</span></td></tr>
+            <tr><td>پیشوند استمراری</td><td>اِیـ (ey-)</td><td>می‌ـ (mi-)</td><td><span class="dist high">بالا</span></td></tr>
+            <tr><td>مصدرساز</td><td>-ن</td><td>-ن</td><td><span class="dist low">پایین</span></td></tr>
+            <tr><td>ساخت ارگتیو</td><td>ارگتیو شکافته در گذشتۀ متعدی (احتمالاً)</td><td>ندارد</td><td><span class="dist high">بالا</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+
+    <details class="level">
+      <summary>سطح ۲ — نحوی (Syntactic)</summary>
+      <div class="content">
+        <table>
+          <thead><tr><th>ویژگی</th><th>بختیاری</th><th>فارسی</th><th>فاصله</th></tr></thead>
+          <tbody>
+            <tr><td>ترتیب SOV</td><td>SOV</td><td>SOV</td><td><span class="dist low">پایین</span></td></tr>
+            <tr><td>جایگاه پی‌بست</td><td>میزبان‌های متنوع</td><td>میزبان‌های محدودتر</td><td><span class="dist medium">متوسط</span></td></tr>
+            <tr><td>pro-drop</td><td>بله</td><td>بله</td><td><span class="dist low">پایین</span></td></tr>
+            <tr><td>جایگاه wh</td><td>wh-in-situ</td><td>wh-in-situ</td><td><span class="dist low">پایین</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+
+    <details class="level">
+      <summary>سطح ۳ — واژگانی (Lexical)</summary>
+      <div class="content">
+        <table>
+          <thead><tr><th>حوزه</th><th>بختیاری</th><th>فارسی</th><th>فاصله</th></tr></thead>
+          <tbody>
+            <tr><td>واژگان پایه</td><td>او، تَش، گورگ</td><td>آب، آتش، گرگ</td><td><span class="dist medium">متوسط</span></td></tr>
+            <tr><td>زیست‌بوم</td><td>بلوط، چویل، کلوس (غنی)</td><td>بلوط، آویشن، کرفس کوهی (کمتر)</td><td><span class="dist high">بالا</span></td></tr>
+            <tr><td>نان‌پزی</td><td>سوله، نو تیری</td><td>نان محلی، نان سنتی</td><td><span class="dist high">بالا</span></td></tr>
+            <tr><td>ابزار سنتی</td><td>بردر، برترنا</td><td>آسیاب سنگی، غلطک</td><td><span class="dist high">بالا</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+
+    <details class="level">
+      <summary>سطح ۴ — کاربردشناسی (Pragmatic)</summary>
+      <div class="content">
+        <table>
+          <thead><tr><th>ویژگی</th><th>بختیاری</th><th>فارسی</th><th>فاصله</th></tr></thead>
+          <tbody>
+            <tr><td>تعارف</td><td>ترکیب ادب مثبت و منفی</td><td>تعارف گسترده</td><td><span class="dist medium">متوسط</span></td></tr>
+            <tr><td>کنش گفتاری نفرین</td><td>وجه دعایی غنی</td><td>وجود دارد اما کم‌بسامدتر</td><td><span class="dist high">بالا</span></td></tr>
+            <tr><td>ضرب‌المثل</td><td>غنای بسیار (بلوط، کوچ، دام)</td><td>غنای متوسط</td><td><span class="dist high">بالا</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <!-- ۴. فرضیه‌ها -->
+  <section id="hypotheses">
+    <h2>۴. پنج فرضیهٔ قابل آزمون</h2>
+
+    <div class="hyp">
+      <span class="id">H1</span>
+      <div class="body">
+        <p class="text">بختیاری و فارسی در سطح SOV و pro-drop شباهت دارند، اما در ستاک‌های فعلی و پیشوند استمراری تفاوت‌های نظام‌مند دارند.</p>
+        <p class="test">آزمون: مقایسهٔ جدولی ۳۳ فعل + ۱۰ فعل فارسی</p>
+        <span class="conf high">اعتماد بالا</span>
+      </div>
+    </div>
+
+    <div class="hyp">
+      <span class="id">H2</span>
+      <div class="body">
+        <p class="text">ساخت ارگتیو در بختیاری (اگر وجود داشته باشد) یک پارامتر متمایز با فارسی است.</p>
+        <p class="test">آزمون: جفت‌های کمینه از گویشوران</p>
+        <span class="conf medium">اعتماد متوسط</span>
+      </div>
+    </div>
+
+    <div class="hyp">
+      <span class="id">H3</span>
+      <div class="body">
+        <p class="text">واژگان فرهنگی (نان، ابزار، زیست‌بوم) فاصلهٔ واژگانی بالایی با فارسی دارند.</p>
+        <p class="test">آزمون: مقایسهٔ بسامدی پیکرهٔ واژگانی</p>
+        <span class="conf high">اعتماد بالا</span>
+      </div>
+    </div>
+
+    <div class="hyp">
+      <span class="id">H4</span>
+      <div class="body">
+        <p class="text">گویشوران شهری، بختیاری معیار‌زده (interlanguage) تولید می‌کنند.</p>
+        <p class="test">آزمون: ضبط و مقایسهٔ گفتار شهری/روستایی</p>
+        <span class="conf medium">اعتماد متوسط</span>
+      </div>
+    </div>
+
+    <div class="hyp">
+      <span class="id">H5</span>
+      <div class="body">
+        <p class="text">جایگاه پی‌بست در بختیاری آزادتر از فارسی است.</p>
+        <p class="test">آزمون: جستجوی پیکره‌ای + آزمون قضاوت</p>
+        <span class="conf low">اعتماد کم</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ۵. فاصله -->
+  <section id="distance">
+    <h2>۵. فاصلهٔ زبانی و تأثیر بینازبانی</h2>
+    <p>
+      در چارچوب‌های معاصر، <strong>فاصلهٔ زبانی</strong> نه یک عدد ثابت، بلکه <strong>چندسطحی</strong> است:
+      شباهت در ویژگی‌های منفرد، تنظیم پارامترها، و سطح دستور. تأثیر بینازبانی نیز
+      <strong>ویژگی‌به‌ویژگی (property-by-property)</strong> عمل می‌کند، نه «انتقال یکجا».
+    </p>
+    <p>
+      این یافته‌ها برای پروژهٔ بختیاری دو پیامد عملی دارند:
+    </p>
+    <ol>
+      <li><strong>تحلیل خطاهای گویشوران شهری:</strong> خطاهای فارسی‌زده در بختیاری را می‌توان بر اساس
+        فاصلهٔ ویژگی‌محور تحلیل کرد، نه «ضعف در بختیاری».</li>
+      <li><strong>آموزش:</strong> محتوای آموزشی باید بر ویژگی‌هایی تمرکز کند که فاصلهٔ ساختاری بیشتری
+        با فارسی دارند (ارگتیو، ستاک‌ها، جایگاه پی‌بست)، نه بر کل زبان به‌صورت یکپارچه.</li>
+    </ol>
+  </section>
+
+  <!-- ۶. پیکره -->
+  <section id="corpus">
+    <h2>۶. مقابلهٔ پیکره‌بنیاد</h2>
+    <p>
+      مقابلهٔ معاصر بر <strong>داده‌های پیکره‌ای</strong> و <strong>روش‌های کمّی</strong> استوار است.
+      تمایز میان <strong>پیکره‌های موازی (parallel)</strong> و <strong>مقایسه‌ای (comparable)</strong>
+      برای مطالعات تطبیقی حیاتی است.
+    </p>
+    <blockquote>
+      پروژهٔ بختیاری با <strong>۱٬۸۰۰+ مدخل</strong>، <strong>۳۳ فعل با ۱۶۲+ صورت</strong>، و
+      <strong>پیکرهٔ فولکلور</strong>، زیرساخت لازم برای یک مطالعهٔ مقابله‌ای پیکره‌بنیاد با فارسی
+      را دارد.
+    </blockquote>
+    <p><strong>گام‌های پیشنهادی:</strong></p>
+    <ul>
+      <li>ساخت <strong>پیکرهٔ موازی بختیاری-فارسی</strong> (برای مقایسهٔ ساخت‌های دستوری)</li>
+      <li>ساخت <strong>پیکرهٔ مقایسه‌ای</strong> (برای مقایسهٔ بسامد واژگان و الگوهای صرفی)</li>
+      <li>استخراج <strong>شاخص‌های فاصلهٔ زبانی</strong> (lexical, morphological, syntactic)</li>
+    </ul>
+  </section>
+
+  <!-- ۷. پیشنهادها -->
+  <section id="recommendations">
+    <h2>۷. پیشنهادهای عملی</h2>
+
+    <div class="rec"><span class="num">۱</span><p class="text">ساخت پیکرهٔ موازی بختیاری-فارسی برای ۳۳ فعل</p></div>
+    <div class="rec"><span class="num">۲</span><p class="text">تدوین جدول مقابله‌ای ستاک‌های فعلی</p></div>
+    <div class="rec"><span class="num">۳</span><p class="text">آزمون جفت‌های کمینه برای ارگتیو</p></div>
+    <div class="rec"><span class="num">۴</span><p class="text">مقایسهٔ پیکره‌بنیاد واژگان فرهنگی</p></div>
+    <div class="rec"><span class="num">۵</span><p class="text">تحلیل مقابله‌ای پراگماتیک (کنش‌های گفتاری)</p></div>
+    <div class="rec"><span class="num">۶</span><p class="text">تدوین دستور مقابله‌ای بختیاری-فارسی</p></div>
+  </section>
+
+  <!-- ۸. جمع‌بندی -->
+  <section id="conclusion">
+    <h2>۸. جمع‌بندی</h2>
+    <p>
+      پروژهٔ بختیاری از منظر مقابله‌ای <strong>یک منبع طبیعی برای آزمون فرضیه‌های فاصلهٔ زبانی و
+      تأثیر بینازبانی</strong> است. پیکرهٔ فعلی می‌تواند در چهار محور به مقابلهٔ علمی خدمت کند:
+    </p>
+    <ol>
+      <li><strong>مقابلهٔ ساختاری نظام‌مند</strong> میان بختیاری و فارسی در چهار سطح: صرف، نحو، واژگان، کاربردشناسی.</li>
+      <li><strong>ساخت پیکرهٔ موازی/مقایسه‌ای</strong> برای مطالعات کمّی مقابله‌ای.</li>
+      <li><strong>آزمون فرضیه‌های فاصلهٔ زبانی</strong> با استفاده از داده‌های گویشوران شهری و روستایی.</li>
+      <li><strong>تدوین دستور مقابله‌ای بختیاری-فارسی</strong> به‌عنوان مبنای آموزش و تولید محتوا.</li>
+    </ol>
+  </section>
+
+  <!-- ۹. منابع -->
+  <section id="refs">
+    <h2>۹. منابع</h2>
+    <ol class="refs" dir="ltr" style="text-align:left">
+      <li>Aijmer, K., &amp; Altenberg, B. (eds.) (2013). <em>English Corpus Linguistics: Studies in Honour of Jan Svartvik</em>. London: Routledge.</li>
+      <li>Jarvis, S., &amp; Pavlenko, A. (2008). <em>Crosslinguistic Influence in Language and Cognition</em>. New York: Routledge.</li>
+      <li>Lado, R. (1957). <em>Linguistics Across Cultures: Applied Linguistics for Language Teachers</em>. Ann Arbor: University of Michigan Press.</li>
+      <li>Odlin, T. (1989). <em>Language Transfer: Cross-linguistic Influence in Language Learning</em>. Cambridge: CUP.</li>
+      <li>Ringbom, H. (2007). <em>Cross-linguistic Similarity in Foreign Language Learning</em>. Clevedon: Multilingual Matters.</li>
+      <li>Whorf, B. L. (1941). Languages and logic. <em>Technology Review</em>, 43, 250–272.</li>
+    </ol>
+  </section>
+
+  <div class="cite">
+    <strong>استناد پیشنهادی:</strong><br>
+    پروژهٔ فرهنگ جامع گویش بختیاری (۲۰۲۶). <em>تحلیل مقابله‌ای: بختیاری در برابر فارسی</em>.
+    بازیابی‌شده از https://hhbabadi-arch.github.io/bakhtiarian---dialect/contrastive.html — CC-BY-4.0.
+  </div>
+
+</main>
+
+<footer class="end">
+  <p><strong>فرهنگ جامع گویش بختیاری</strong> — تحلیل‌های علمی · میراث ناملموس</p>
+  <p style="opacity:.85; font-size:.85em; margin-top:6px">
+    مجوز CC-BY-4.0 · Glottolog bakh1245 · ISO 639-3 bqi
+  </p>
+  <p style="margin-top:10px">
+    <a href="index.html">→ بازگشت به صفحهٔ اصلی</a>
+  </p>
+</footer>
+
+</body>
+</html>
