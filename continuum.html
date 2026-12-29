@@ -1,1 +1,563 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>پیوستار زبانی: لری، لکی، کردی و بختیاری | فرهنگ جامع گویش بختیاری</title>
+<meta name="description" content="تحلیل پیوستار زبانی غرب ایران: مرزهای لری لرستانی، لری کهگیلویه و بویراحمدی، لکی، کردی جنوبی و بختیاری — تمایزات و اشتراکات.">
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+    --warn:#8a5a00; --warn-bg:#fff6e0;
+    --k:#8b2a2a; --k-bg:#fdecea;
+    --l:#8a5a00; --l-bg:#fff6e0;
+    --ln:#5c4a2a; --ln-bg:#f3ede0;
+    --ls:#2f5d3a; --ls-bg:#e8f0e4;
+    --b:#1e3d26; --b-bg:#d4edda;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:Tahoma,"Segoe UI","Iranian Sans",sans-serif;
+    line-height:1.9; margin:0; padding:0; background:var(--sand); color:var(--ink);
+    font-size:17px;
+  }
+  .navbar{position:sticky; top:0; background:rgba(30,61,38,.96); backdrop-filter:blur(8px); z-index:1000; box-shadow:0 2px 10px rgba(0,0,0,.2); padding:10px 20px}
+  .nav-container{max-width:1100px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px}
+  .nav-brand{color:#fff; text-decoration:none; font-weight:bold; font-size:1.05em}
+  .nav-links{display:flex; gap:14px; flex-wrap:wrap}
+  .nav-links a{color:#e8f0e4; text-decoration:none; font-size:.9em}
+  .nav-links a:hover{color:#fff; text-decoration:underline}
+  header.top{background:linear-gradient(135deg,var(--green-dark),var(--green)); color:#fff; padding:42px 20px 32px; text-align:center}
+  header.top h1{margin:0 0 8px; font-size:1.7em}
+  header.top .en{font-style:italic; opacity:.92; margin:0 0 6px; font-size:.96em}
+  header.top .sub{opacity:.9; font-size:.88em; margin:0}
+  main{max-width:1100px; margin:0 auto; padding:28px 20px 60px}
+  .back-link{display:inline-block; margin-bottom:16px; color:var(--green); text-decoration:none; font-weight:600}
+  .back-link:hover{text-decoration:underline}
+  .lead{background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 22px; margin:0 0 22px; font-size:.96em; color:var(--muted); text-align:center}
+  .toc{background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 24px; margin:20px 0 30px}
+  .toc strong{color:var(--green-dark); font-size:1.05em}
+  .toc ol{margin:8px 0 0; padding-inline-start:1.4em}
+  .toc li{margin:4px 0}
+  .toc a{color:var(--green); text-decoration:none}
+  .toc a:hover{text-decoration:underline}
+  section{margin-bottom:32px}
+  section > h2{color:var(--green-dark); border-bottom:2px solid var(--green); padding-bottom:6px; margin:24px 0 14px; font-size:1.3em}
+  h3{color:var(--green); margin-top:20px; font-size:1.05em}
+  p{margin:.8em 0; text-align:justify}
+  ul,ol{padding-inline-start:1.4em}
+  li{margin:.35em 0}
+  table{width:100%; border-collapse:collapse; margin:14px 0; background:#fff; font-size:.92em}
+  th,td{border:1px solid var(--line); padding:8px 12px; text-align:right; vertical-align:top}
+  th{background:var(--green-light); color:var(--green-dark); font-weight:700}
+  blockquote{margin:14px 0; padding:12px 16px; background:var(--green-light); border-right:4px solid var(--green); border-radius:0 8px 8px 0}
+  code{background:#f1f4f2; border:1px solid var(--line); border-radius:6px; padding:1px 6px; font-size:.9em; direction:ltr; unicode-bidi:embed; font-family:ui-monospace,Consolas,monospace}
+  .note{background:var(--warn-bg); border:1px solid #f0dcae; color:#5c4200; border-radius:10px; padding:14px 18px; margin:14px 0; font-size:.93em}
+  .cite{background:#f3f7f4; border:1px dashed #b9d3c2; border-radius:10px; padding:14px 18px; font-size:.9em}
+  .refs{font-size:.92em}
+  .refs li{margin:.5em 0}
+
+  /* Continuum axis */
+  .axis{
+    background:#fff; border:1px solid var(--line); border-radius:12px;
+    padding:18px; margin:14px 0; overflow-x:auto;
+  }
+  .axis-scale{display:flex; align-items:center; gap:0; min-width:700px}
+  .axis-point{
+    flex:1; text-align:center; padding:14px 8px;
+    border-radius:10px; position:relative;
+    font-size:.85em; font-weight:700;
+  }
+  .axis-point.k{background:var(--k-bg); color:var(--k)}
+  .axis-point.l{background:var(--l-bg); color:var(--l)}
+  .axis-point.ln{background:var(--ln-bg); color:var(--ln)}
+  .axis-point.ls{background:var(--ls-bg); color:var(--ls)}
+  .axis-point.b{background:var(--b-bg); color:var(--b)}
+  .axis-point .label{display:block; font-size:.9em}
+  .axis-point .sub{display:block; font-weight:400; font-size:.72em; margin-top:4px; opacity:.85}
+  .axis-line{
+    height:4px; background:linear-gradient(to left, var(--b), var(--ls), var(--ln), var(--l), var(--k));
+    border-radius:2px; margin:6px 20px;
+  }
+
+  /* Sound law card */
+  .law{
+    background:#fff; border:1px solid var(--line); border-radius:12px;
+    padding:14px 20px; margin:12px 0;
+    border-right:4px solid var(--green);
+  }
+  .law .title{font-weight:700; color:var(--green-dark); margin:0 0 8px; font-size:1em}
+  .law .grid5{
+    display:grid; grid-template-columns:repeat(auto-fit, minmax(120px, 1fr));
+    gap:8px; margin:8px 0;
+  }
+  .law .cell{
+    background:#f9f7f2; border:1px solid var(--line);
+    border-radius:6px; padding:6px 10px; text-align:center;
+    font-size:.85em;
+  }
+  .law .cell .lang{display:block; font-size:.72em; color:var(--muted); margin-bottom:2px}
+  .law .cell .form{font-weight:700; color:var(--green-dark); font-family:ui-monospace,Consolas,monospace}
+  .law .cell.k .form{color:var(--k)}
+  .law .cell.l .form{color:var(--l)}
+  .law .cell.ln .form{color:var(--ln)}
+  .law .cell.ls .form{color:var(--ls)}
+  .law .cell.b .form{color:var(--b)}
+  .law .note-line{font-size:.85em; color:var(--muted); margin-top:6px; font-style:italic}
+
+  /* Stat chips */
+  .chips{display:flex; flex-wrap:wrap; gap:8px; margin:12px 0}
+  .chip{
+    display:inline-block; padding:4px 12px; border-radius:999px;
+    font-size:.82em; font-weight:600;
+  }
+  .chip.k{background:var(--k-bg); color:var(--k)}
+  .chip.l{background:var(--l-bg); color:var(--l)}
+  .chip.ln{background:var(--ln-bg); color:var(--ln)}
+  .chip.ls{background:var(--ls-bg); color:var(--ls)}
+  .chip.b{background:var(--b-bg); color:var(--b)}
+
+  /* Hypothesis */
+  .hyp{background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px 16px; margin:10px 0; border-right:4px solid var(--green); display:flex; gap:10px; align-items:flex-start}
+  .hyp .id{display:inline-flex; align-items:center; justify-content:center; width:36px; height:36px; border-radius:6px; background:var(--green); color:#fff; font-weight:700; font-size:.85em; flex-shrink:0}
+  .hyp .body{flex:1}
+  .hyp .text{font-weight:600; color:var(--green-dark); margin:0 0 4px; font-size:.95em}
+  .hyp .conf{display:inline-block; margin-top:4px; padding:1px 8px; border-radius:4px; font-size:.75em; font-weight:700}
+  .hyp .conf.high{background:#d4edda; color:#1e7e34}
+  .hyp .conf.medium{background:#fff3cd; color:#856404}
+  .hyp .conf.low{background:#f8d7da; color:#842029}
+
+  /* Two-column grid */
+  .grid2{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:14px 0}
+  @media(max-width:720px){.grid2{grid-template-columns:1fr}}
+  .card{background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 20px}
+  .card strong{color:var(--green-dark); display:block; margin-bottom:6px}
+
+  /* Position box */
+  .position{
+    background:linear-gradient(135deg, var(--b-bg), #fff);
+    border:2px solid var(--b); border-radius:12px;
+    padding:16px 22px; margin:16px 0;
+  }
+  .position h3{color:var(--b); margin-top:0}
+
+  footer.end{background:var(--green-dark); color:#e8f0e4; text-align:center; padding:26px 20px; margin-top:48px; font-size:.88em; line-height:1.9}
+  footer.end a{color:#b5d6b9}
+  @media(max-width:600px){
+    header.top h1{font-size:1.4em}
+    body{font-size:16px}
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">🌿 گویش بختیاری</a>
+    <div class="nav-links">
+      <a href="index.html">صفحهٔ اصلی</a>
+      <a href="analyses.html">تحلیل‌های علمی</a>
+      <a href="contrastive.html">مقابله‌ای</a>
+      <a href="toponyms.html">توپونیم‌ها</a>
+    </div>
+  </div>
+</nav>
+
+<header class="top">
+  <h1>🌉 پیوستار زبانی غرب ایران</h1>
+  <p class="en">The Western Iranian Linguistic Continuum</p>
+  <p class="sub">لری لرستانی · لری کهگیلویه و بویراحمدی · لکی · کردی جنوبی · بختیاری</p>
+</header>
+
+<main>
+
+  <a class="back-link" href="index.html">← بازگشت به صفحهٔ اصلی</a>
+
+  <div class="lead">
+    گونه‌های زبانی غرب ایران نه زبان‌هایی کاملاً مجزا، بلکه <strong>پیوستاری زبانی</strong> را تشکیل می‌دهند.
+    در یک سر، <strong>کردی جنوبی و لکی</strong> و در سر دیگر، <strong>بختیاری</strong>؛
+    و <strong>لری لرستانی</strong> در میانهٔ این طیف. این صفحه، مرزها، تمایزات و اشتراکات را
+    تحلیل می‌کند.
+  </div>
+
+  <div class="toc" aria-label="فهرست مطالب">
+    <strong>فهرست مطالب</strong>
+    <ol>
+      <li><a href="#axis">نقشهٔ کلی: پیوستار</a></li>
+      <li><a href="#languages">گونه‌های پیوستار</a></li>
+      <li><a href="#laws">قوانین آواییِ امضاکننده</a></li>
+      <li><a href="#vocab">مقایسهٔ واژگانی</a></li>
+      <li><a href="#shared">اشتراکات ساختاری</a></li>
+      <li><a href="#divergent">تمایزات ساختاری</a></li>
+      <li><a href="#position">جایگاه بختیاری در پیوستار</a></li>
+      <li><a href="#hypotheses">فرضیه‌ها</a></li>
+      <li><a href="#conclusion">جمع‌بندی</a></li>
+      <li><a href="#refs">منابع</a></li>
+    </ol>
+  </div>
+
+  <!-- ۱. محور -->
+  <section id="axis">
+    <h2>۱. نقشهٔ کلی: پیوستار</h2>
+    <p>
+      پیوستار زبانی غرب ایران را می‌توان به‌صورت یک <strong>محور شمال-جنوب</strong> نمایش داد:
+    </p>
+
+    <div class="axis">
+      <div class="axis-scale">
+        <div class="axis-point k">
+          <span class="label">کردی جنوبی</span>
+          <span class="sub">کلهری، ایلامی</span>
+        </div>
+        <div class="axis-point l">
+          <span class="label">لکی</span>
+          <span class="sub">گذار</span>
+        </div>
+        <div class="axis-point ln">
+          <span class="label">لری شمالی</span>
+          <span class="sub">لرستانی</span>
+        </div>
+        <div class="axis-point ls">
+          <span class="label">لری جنوبی</span>
+          <span class="sub">کهگیلویه، ممسنی</span>
+        </div>
+        <div class="axis-point b">
+          <span class="label">بختیاری</span>
+          <span class="sub">هفت‌لنگ، چهارلنگ</span>
+        </div>
+      </div>
+      <div class="axis-line"></div>
+      <p style="text-align:center; font-size:.85em; color:var(--muted); margin:8px 0 0">
+        ← گرایش به کردی | گرایش به فارسی →
+      </p>
+    </div>
+
+    <div class="chips">
+      <span class="chip k">[h] غالب</span>
+      <span class="chip l">[h] غالب</span>
+      <span class="chip ln">[h] + [x]</span>
+      <span class="chip ls">[x] غالب</span>
+      <span class="chip b">[x] غالب</span>
+    </div>
+  </section>
+
+  <!-- ۲. گونه‌ها -->
+  <section id="languages">
+    <h2>۲. گونه‌های پیوستار</h2>
+    <table>
+      <thead>
+        <tr><th>گونه</th><th>شاخه</th><th>گونه‌های فرعی</th><th>ویژگی شاخص</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>کردی جنوبی</strong></td>
+          <td>ایرانی شمال‌غربی</td>
+          <td>کلهری، ایلامی، فیلی</td>
+          <td>[h] غالب، بدون ارگتیو</td>
+        </tr>
+        <tr>
+          <td><strong>لکی</strong></td>
+          <td>ایرانی شمال‌غربی (یا گذار)</td>
+          <td>لکی شمالی، جنوبی</td>
+          <td>[h] غالب، [v] در برابر [b]</td>
+        </tr>
+        <tr>
+          <td><strong>لری شمالی</strong></td>
+          <td>ایرانی جنوب‌غربی</td>
+          <td>خرم‌آبادی، بروجردی، الشتری</td>
+          <td>[h] و [x] هر دو</td>
+        </tr>
+        <tr>
+          <td><strong>لری جنوبی</strong></td>
+          <td>ایرانی جنوب‌غربی</td>
+          <td>کهگیلویه و بویراحمدی، ممسنی، شول</td>
+          <td>[x] غالب، ارگتیو محدود</td>
+        </tr>
+        <tr>
+          <td><strong>بختیاری</strong></td>
+          <td>ایرانی جنوب‌غربی</td>
+          <td>هفت‌لنگ، چهارلنگ</td>
+          <td>[x] غالب، ارگتیو (نیازمند آزمون)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="note">
+      <strong>نکتهٔ طبقه‌بندی:</strong> لکی در جایگاه <strong>گذار</strong> است. برخی آن را گویشی از کردی
+      جنوبی می‌دانند و برخی دیگر زبانی مستقل یا گونه‌ای در حال انتقال میان کردی و لری.
+    </div>
+  </section>
+
+  <!-- ۳. قوانین آوایی -->
+  <section id="laws">
+    <h2>۳. قوانین آواییِ امضاکننده</h2>
+
+    <div class="law">
+      <div class="title">[h] در برابر [x]</div>
+      <p>در یک سر پیوستار (کردی/لکی) [h] و در سر دیگر (بختیاری) [x] غالب است. لری شمالی هر دو را به کار می‌برد.</p>
+      <div class="grid5">
+        <div class="cell k"><span class="lang">کردی جنوبی</span><span class="form">xāne</span></div>
+        <div class="cell l"><span class="lang">لکی</span><span class="form">xāne</span></div>
+        <div class="cell ln"><span class="lang">لری شمالی</span><span class="form">xāne / hāne</span></div>
+        <div class="cell ls"><span class="lang">لری جنوبی</span><span class="form">xune</span></div>
+        <div class="cell b"><span class="lang">بختیاری</span><span class="form">xune / hune</span></div>
+      </div>
+      <div class="note-line">مثال: «خانه» — در بختیاری هم [x] و هم [h] دیده می‌شود، اما [x] بسامد بیشتری دارد.</div>
+    </div>
+
+    <div class="law">
+      <div class="title">تحول *d به z</div>
+      <p>«داماد»: در کردی و لکی <code>zoma</code> (با z)، در لری و بختیاری <code>duma</code> (با d).</p>
+      <div class="grid5">
+        <div class="cell k"><span class="lang">کردی جنوبی</span><span class="form">zāwā / zoma</span></div>
+        <div class="cell l"><span class="lang">لکی</span><span class="form">zoma</span></div>
+        <div class="cell ln"><span class="lang">لری شمالی</span><span class="form">duma</span></div>
+        <div class="cell ls"><span class="lang">لری جنوبی</span><span class="form">duma</span></div>
+        <div class="cell b"><span class="lang">بختیاری</span><span class="form">duma</span></div>
+      </div>
+      <div class="note-line">این تحول، یکی از شواهد اصلی تفکیک شمال/جنوب پیوستار است.</div>
+    </div>
+
+    <div class="law">
+      <div class="title">تناوب [b] و [v]</div>
+      <p>«باد»: در کردی و لکی <code>vād / وا</code>، در لری و بختیاری <code>bād</code>.</p>
+      <div class="grid5">
+        <div class="cell k"><span class="lang">کردی جنوبی</span><span class="form">bā / vā</span></div>
+        <div class="cell l"><span class="lang">لکی</span><span class="form">vād</span></div>
+        <div class="cell ln"><span class="lang">لری شمالی</span><span class="form">bād</span></div>
+        <div class="cell ls"><span class="lang">لری جنوبی</span><span class="form">bād</span></div>
+        <div class="cell b"><span class="lang">بختیاری</span><span class="form">bād</span></div>
+      </div>
+    </div>
+
+    <div class="law">
+      <div class="title">ساخت ارگتیو شکافته</div>
+      <p>در کردی جنوبی (کلهری) ارگتیو وجود ندارد؛ در بختیاری و برخی گونه‌های لری دیده می‌شود.</p>
+      <div class="grid5">
+        <div class="cell k"><span class="lang">کردی جنوبی</span><span class="form">ندارد</span></div>
+        <div class="cell l"><span class="lang">لکی</span><span class="form">ندارد</span></div>
+        <div class="cell ln"><span class="lang">لری شمالی</span><span class="form">محدود</span></div>
+        <div class="cell ls"><span class="lang">لری جنوبی</span><span class="form">دارد (احتمالاً)</span></div>
+        <div class="cell b"><span class="lang">بختیاری</span><span class="form">دارد (نیازمند آزمون)</span></div>
+      </div>
+      <div class="note-line">مثال: «مَن گُفتُم» — در بختیاری (گذشتهٔ متعدی).</div>
+    </div>
+  </section>
+
+  <!-- ۴. واژگان -->
+  <section id="vocab">
+    <h2>۴. مقایسهٔ واژگانی</h2>
+    <p>
+      بخش قابل‌توجهی از واژگان پایه میان این زبان‌ها مشترک است، که نشان‌دهندهٔ ریشهٔ مشترک
+      ایرانی آن‌هاست. اما تفاوت‌های واژگانی نیز چشمگیر است.
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>معنا</th>
+          <th>بختیاری</th>
+          <th>لری جنوبی</th>
+          <th>لری شمالی</th>
+          <th>لکی</th>
+          <th>کردی جنوبی</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>مادر</td><td>دا</td><td>دِی / دای</td><td>دایه / دا</td><td>دایه؟</td><td>دایک</td></tr>
+        <tr><td>پدر</td><td>بو / بَبو</td><td>بُو / بُووه</td><td>بابا</td><td>باوه؟</td><td>باو</td></tr>
+        <tr><td>داماد</td><td>دُما</td><td>دُما</td><td>دُما</td><td>زُما</td><td>زاوا</td></tr>
+        <tr><td>باد</td><td>باد</td><td>باد</td><td>باد</td><td>واد</td><td>با</td></tr>
+        <tr><td>برف</td><td>برف</td><td>برف</td><td>برف</td><td>ورف</td><td>بەفر</td></tr>
+        <tr><td>دیوانه</td><td>لیوه</td><td>لیوه؟</td><td>لیوه؟</td><td>لیوه</td><td>شێت</td></tr>
+        <tr><td>آب</td><td>او / اَو</td><td>او / اَو</td><td>او</td><td>ئاو / اَو</td><td>ئاو</td></tr>
+        <tr><td>آتش</td><td>تَش</td><td>تَش</td><td>تَش</td><td>ئاگر؟</td><td>ئاگر</td></tr>
+        <tr><td>خوب</td><td>خُو</td><td>خُو</td><td>خُو</td><td>خوو؟</td><td>باش / خۆش</td></tr>
+        <tr><td>چشم</td><td>تیه</td><td>تیه</td><td>چشم</td><td>چم؟</td><td>چاو</td></tr>
+      </tbody>
+    </table>
+
+    <div class="note">
+      <strong>توجه:</strong> علامت «؟» نشان‌دهندهٔ نیازمند تأیید با منابع بیشتر است. برخی واژه‌ها
+      (مانند «لیوه») در لکی و بختیاری مشترک‌اند؛ برخی دیگر (مانند «دایه» در لکی برای مادر) نیازمند
+      بررسی دقیق‌تر هستند.
+    </div>
+
+    <blockquote>
+      <strong>نکتهٔ کلیدی:</strong> «لری جنوبی» و «بختیاری» بیشترین شباهت واژگانی را دارند
+      (حدود ۸۶٪)؛ شباهت لری جنوبی با لری شمالی حدود ۷۸٪ گزارش شده است.
+    </blockquote>
+  </section>
+
+  <!-- ۵. اشتراکات -->
+  <section id="shared">
+    <h2>۵. اشتراکات ساختاری</h2>
+    <div class="grid2">
+      <div class="card">
+        <strong>ترتیب SOV</strong>
+        <p>مشترک بین همهٔ گونه‌ها — از کردی جنوبی تا بختیاری.</p>
+      </div>
+      <div class="card">
+        <strong>pro-drop</strong>
+        <p>حذف ضمیر فاعلی در همهٔ گونه‌ها رایج است.</p>
+      </div>
+      <div class="card">
+        <strong>واژگان پایهٔ ایرانی</strong>
+        <p>همریشگی از نیای مشترک ایرانی (آب، آتش، ماه، ستاره...).</p>
+      </div>
+      <div class="card">
+        <strong>پسوند اضافه (ezafe)</strong>
+        <p>ساخت اضافه در همهٔ گونه‌ها مشترک است — هرچند صورت‌های آوایی متفاوت.</p>
+      </div>
+      <div class="card">
+        <strong>ساخت ملکی با پی‌بست</strong>
+        <p>پی‌بست‌های شخصی (<code>-م</code>، <code>-ت</code>، <code>-ش</code>) در همهٔ گونه‌ها.</p>
+      </div>
+      <div class="card">
+        <strong>وجه دعایی</strong>
+        <p>کنش گفتاری نفرین/آرزو در همهٔ گونه‌ها دیده می‌شود.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ۶. تمایزات -->
+  <section id="divergent">
+    <h2>۶. تمایزات ساختاری</h2>
+    <table>
+      <thead>
+        <tr><th>ویژگی</th><th>بختیاری (جنوب)</th><th>کردی جنوبی (شمال)</th><th>محور</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>[h] / [x]</td><td>[x] غالب</td><td>[h] غالب</td><td>شمال-جنوب</td></tr>
+        <tr><td>*d→z</td><td>d (duma)</td><td>z (zoma)</td><td>شمال-جنوب</td></tr>
+        <tr><td>[b] / [v]</td><td>b (bād)</td><td>v (vād)</td><td>شمال-جنوب</td></tr>
+        <tr><td>ارگتیو</td><td>دارد (احتمالاً)</td><td>ندارد</td><td>جنوبی-شمالی</td></tr>
+        <tr><td>پیشوند استمراری</td><td>اِیـ (ey-)</td><td>دە / دِ (da/de-)</td><td>متمایز</td></tr>
+        <tr><td>شناسهٔ ۳sg</td><td>-ه (-e)</td><td>-د / -ئ (-d / -')</td><td>متمایز</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ۷. جایگاه بختیاری -->
+  <section id="position">
+    <h2>۷. جایگاه بختیاری در پیوستار</h2>
+
+    <div class="position">
+      <h3>بختیاری در سرِ جنوبی پیوستار</h3>
+      <p>
+        بختیاری در سر جنوبی پیوستار قرار دارد و <strong>نزدیک‌ترین خویشاوند</strong> آن
+        <strong>لری جنوبی</strong> (کهگیلویه و بویراحمدی، ممسنی) است.
+      </p>
+      <p><strong>شواهد:</strong></p>
+      <ul>
+        <li>ساخت ارگتیو شکافته (در صورت تأیید)</li>
+        <li>واژگان مشترک با لری جنوبی (<code>دا</code>، <code>دُما</code>، <code>تَش</code>)</li>
+        <li>فقدان [v] در جایگاه‌هایی که لکی/کردی دارد</li>
+        <li>پیشوند استمراری <code>اِیـ</code> (متمایز از کردی <code>دە</code>)</li>
+      </ul>
+      <p>
+        <strong>دورترین گونه‌ها از بختیاری:</strong> لکی و کردی جنوبی.
+      </p>
+    </div>
+  </section>
+
+  <!-- ۸. فرضیه‌ها -->
+  <section id="hypotheses">
+    <h2>۸. فرضیه‌های قابل آزمون</h2>
+
+    <div class="hyp">
+      <span class="id">H1</span>
+      <div class="body">
+        <p class="text">بختیاری و لری جنوبی بیشترین شباهت واژگانی و ساختاری را دارند (در برابر لکی و کردی).</p>
+        <span class="conf high">اعتماد بالا</span>
+      </div>
+    </div>
+
+    <div class="hyp">
+      <span class="id">H2</span>
+      <div class="body">
+        <p class="text">مرز کردی/لکی/لری/بختیاری یک پیوستار است، نه مرزهای قطعی.</p>
+        <span class="conf high">اعتماد بالا</span>
+      </div>
+    </div>
+
+    <div class="hyp">
+      <span class="id">H3</span>
+      <div class="body">
+        <p class="text">ساخت ارگتیو در بختیاری و لری جنوبی وجود دارد، اما در کردی جنوبی و لکی نیست.</p>
+        <span class="conf medium">اعتماد متوسط</span>
+      </div>
+    </div>
+
+    <div class="hyp">
+      <span class="id">H4</span>
+      <div class="body">
+        <p class="text">تناوب [h]/[x] از شواهد اصلی تفکیک شمال/جنوب پیوستار است.</p>
+        <span class="conf high">اعتماد بالا</span>
+      </div>
+    </div>
+
+    <div class="hyp">
+      <span class="id">H5</span>
+      <div class="body">
+        <p class="text">واژه‌های مشترک پایه، نشان‌دهندهٔ ریشهٔ ایرانی آغازین مشترک است.</p>
+        <span class="conf high">اعتماد بالا</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ۹. جمع‌بندی -->
+  <section id="conclusion">
+    <h2>۹. جمع‌بندی</h2>
+    <p>
+      مرزهای زبانی میان لری، لکی، کردی و بختیاری مرزهایی <strong>سیال و پیوسته</strong> هستند،
+      نه خطوطی قاطع. تمایزات اصلی در <strong>ویژگی‌های آوایی</strong> (مانند [h]/[x] و
+      [b]/[v]) و <strong>ساخت‌های دستوری</strong> (مانند وجود یا عدم وجود ارگتیو) نمود پیدا
+      می‌کند.
+    </p>
+    <p>
+      در سطح واژگانی نیز با وجود اشتراکات گسترده، تفاوت‌های معناداری در واژگان پایه و ساختاری
+      وجود دارد که هویت هر یک از این گونه‌ها را متمایز می‌سازد.
+    </p>
+    <p>
+      <strong>پروژهٔ بختیاری</strong> با ثبت هم‌زمان گویشوران هفت‌لنگ و چهارلنگ و ۱۲ منطقه،
+      دادهٔ لازم برای آزمون فرضیه‌های این پیوستار را فراهم می‌کند.
+    </p>
+  </section>
+
+  <!-- ۱۰. منابع -->
+  <section id="refs">
+    <h2>۱۰. منابع</h2>
+    <ol class="refs" dir="ltr" style="text-align:left">
+      <li>Anonby, E. (2003). Lori. In <em>Encyclopaedia Iranica</em>.</li>
+      <li>Stilo, D. (2012). Iranian languages. In <em>World Atlas of Language Structures</em>.</li>
+      <li>Windfuhr, G. (ed.) (2009). <em>The Iranian Languages</em>. London: Routledge.</li>
+      <li>محمدی‌فر، م. (۱۳۹۴). لکی: گویش یا زبان؟ <em>فصلنامهٔ کردی‌پژوهی</em>.</li>
+      <li>ثمره، ی. (۱۳۸۷). <em>آواشناسی لری</em>. تهران.</li>
+      <li>کردی‌پژوهی (فصلنامه). مقالات متعدد دربارهٔ مرز کردی-لکی.</li>
+    </ol>
+  </section>
+
+  <div class="cite">
+    <strong>استناد پیشنهادی:</strong><br>
+    پروژهٔ فرهنگ جامع گویش بختیاری (۲۰۲۶). <em>پیوستار زبانی غرب ایران</em>.
+    بازیابی‌شده از https://hhbabadi-arch.github.io/bakhtiarian---dialect/continuum.html — CC-BY-4.0.
+  </div>
+
+</main>
+
+<footer class="end">
+  <p><strong>فرهنگ جامع گویش بختیاری</strong> — تحلیل‌های علمی · میراث ناملموس</p>
+  <p style="opacity:.85; font-size:.85em; margin-top:6px">
+    مجوز CC-BY-4.0 · Glottolog bakh1245 · ISO 639-3 bqi
+  </p>
+  <p style="margin-top:10px">
+    <a href="index.html">→ بازگشت به صفحهٔ اصلی</a>
+  </p>
+</footer>
+
+</body>
+</html>
