@@ -1,1 +1,201 @@
 
+{
+  "version": "1.0",
+  "generated": "2026-12-29",
+  "project": "فرهنگ جامع گویش بختیاری",
+  "standards": { "glottolog": "bakh1245", "iso639_3": "bqi" },
+  "license": "CC-BY-4.0",
+  "note": "پیوستار زبانی غرب ایران: کردی، لکی، لری (شمالی/جنوبی)، بختیاری. داده‌ها از منابع زبان‌شناختی معاصر (Anonby, Stilo, محمدی‌فر، ثمره، کردی‌پژوهی).",
+
+  "languages": [
+    {
+      "id": "kurdish-south",
+      "name_fa": "کردی جنوبی",
+      "name_en": "Southern Kurdish",
+      "variants": ["کلهری", "ایلامی", "فیلی", "لکی (مناقشه)"],
+      "branch": "ایرانی شمال‌غربی",
+      "gulf": "north",
+      "note": "شاخهٔ ایرانی شمال‌غربی؛ با لری و لکی مرز سیال."
+    },
+    {
+      "id": "laki",
+      "name_fa": "لکی",
+      "name_en": "Laki",
+      "variants": ["لکی شمالی", "لکی جنوبی"],
+      "branch": "ایرانی شمال‌غربی (یا گذار)",
+      "gulf": "middle-north",
+      "note": "جایگاه گذار؛ برخی گویش کردی جنوبی، برخی زبان مستقل."
+    },
+    {
+      "id": "luri-north",
+      "name_fa": "لری شمالی (لرستانی)",
+      "name_en": "Northern Luri (Lorestani)",
+      "variants": ["خرم‌آبادی", "بروجردی", "الشتری"],
+      "branch": "ایرانی جنوب‌غربی",
+      "gulf": "middle",
+      "note": "میانهٔ پیوستار؛ هر دو همخوان [h] و [x]."
+    },
+    {
+      "id": "luri-south",
+      "name_fa": "لری جنوبی",
+      "name_en": "Southern Luri",
+      "variants": ["بختیاری", "کهگیلویه و بویراحمدی", "ممسنی", "شول"],
+      "branch": "ایرانی جنوب‌غربی",
+      "gulf": "middle-south",
+      "note": "به فارسی نوین نزدیک‌تر؛ [x] غالب."
+    },
+    {
+      "id": "bakhtiari",
+      "name_fa": "بختیاری",
+      "name_en": "Bakhtiari",
+      "variants": ["هفت‌لنگ", "چهارلنگ"],
+      "branch": "ایرانی جنوب‌غربی",
+      "gulf": "south",
+      "note": "سر پیوستار؛ به فارسی نوین نزدیک‌تر."
+    }
+  ],
+
+  "continuum_axis": {
+    "north": {
+      "label_fa": "کردی جنوبی / لکی",
+      "features": ["[h] غالب", "بدون ارگتیو", "*d→z (zoma)", "[v] (باد→واد)", "نزدیک به کردی"]
+    },
+    "middle": {
+      "label_fa": "لری شمالی (لرستانی)",
+      "features": ["[h] و [x] هر دو", "ارگتیو محدود", "*d→d (duma)", "[b] (باد)", "میانه"]
+    },
+    "south": {
+      "label_fa": "لری جنوبی / بختیاری",
+      "features": ["[x] غالب", "ارگتیو شکافته", "*d→d (duma)", "[b] (باد)", "نزدیک به فارسی"]
+    }
+  },
+
+  "sound_laws": [
+    {
+      "id": "h-x",
+      "name_fa": "همخوان [h] در برابر [x]",
+      "name_en": "[h] vs. [x]",
+      "kurdish_south": "h",
+      "laki": "h",
+      "luri_north": "h + x",
+      "luri_south": "x",
+      "bakhtiari": "x",
+      "note_fa": "در یک سر پیوستار (کردی/لکی) [h] و در سر دیگر (بختیاری) [x] غالب است. لری شمالی هر دو را به کار می‌برد.",
+      "example_fa": "«خانه»: کردی xāne/xāne، بختیاری xune/hune"
+    },
+    {
+      "id": "d-z",
+      "name_fa": "تحول *d به z",
+      "name_en": "*d → z",
+      "kurdish_south": "z",
+      "laki": "z",
+      "luri_north": "d",
+      "luri_south": "d",
+      "bakhtiari": "d",
+      "note_fa": "«داماد»: در کردی و لکی zoma، در لری و بختیاری duma.",
+      "example_fa": "داماد: zoma (کردی/لکی) — duma (لری/بختیاری)"
+    },
+    {
+      "id": "b-v",
+      "name_fa": "تناوب [b] و [v]",
+      "name_en": "[b] vs. [v]",
+      "kurdish_south": "v",
+      "laki": "v",
+      "luri_north": "b",
+      "luri_south": "b",
+      "bakhtiari": "b",
+      "note_fa": "«باد»: در کردی و لکی vād/وا، در لری و بختیاری bād.",
+      "example_fa": "باد: vād (کردی/لکی) — bād (لری/بختیاری)"
+    },
+    {
+      "id": "w-m-b",
+      "name_fa": "تناوب [w] و [m]/[b]",
+      "name_en": "[w] vs. [m]/[b]",
+      "kurdish_south": "w",
+      "laki": "w",
+      "luri_north": "w / m",
+      "luri_south": "w (کمتر)",
+      "bakhtiari": "w (کمتر)",
+      "note_fa": "در لری شمالی و لکی رایج، در بختیاری بسامد کمتر.",
+      "example_fa": "آب: āw (کردی/لکی) — āw/āv (لری) — ow (بختیاری)"
+    },
+    {
+      "id": "ergative",
+      "name_fa": "ساخت ارگتیو شکافته",
+      "name_en": "Split Ergativity",
+      "kurdish_south": "ندارد",
+      "laki": "ندارد",
+      "luri_north": "محدود",
+      "luri_south": "دارد (احتمالاً)",
+      "bakhtiari": "دارد (نیازمند آزمون)",
+      "note_fa": "در کردی جنوبی (کلهری) ارگتیو وجود ندارد؛ در بختیاری و برخی گونه‌های لری دیده می‌شود.",
+      "example_fa": "گذشتهٔ متعدی: «مَن گُفتُم» در بختیاری"
+    }
+  ],
+
+  "vocabulary_comparison": [
+    { "gloss_fa": "مادر", "bakhtiari": "دا", "luri_south": "دِی / دای", "luri_north": "دایه / دا", "laki": "دایه؟", "kurdish_south": "دایک" },
+    { "gloss_fa": "پدر", "bakhtiari": "بو / بَبو", "luri_south": "بُو / بُووه", "luri_north": "بابا", "laki": "باوه؟", "kurdish_south": "باو" },
+    { "gloss_fa": "داماد", "bakhtiari": "دُما", "luri_south": "دُما", "luri_north": "دُما", "laki": "زُما", "kurdish_south": "زاوا" },
+    { "gloss_fa": "باد", "bakhtiari": "باد", "luri_south": "باد", "luri_north": "باد", "laki": "واد", "kurdish_south": "با" },
+    { "gloss_fa": "برف", "bakhtiari": "برف", "luri_south": "برف", "luri_north": "برف", "laki": "ورف", "kurdish_south": "بەفر" },
+    { "gloss_fa": "دیوانه", "bakhtiari": "لیوه", "luri_south": "لیوه؟", "luri_north": "لیوه؟", "laki": "لیوه", "kurdish_south": "شێت" },
+    { "gloss_fa": "آب", "bakhtiari": "او / اَو", "luri_south": "او / اَو", "luri_north": "او", "laki": "ئاو / اَو", "kurdish_south": "ئاو" },
+    { "gloss_fa": "آتش", "bakhtiari": "تَش", "luri_south": "تَش", "luri_north": "تَش", "laki": "ئاگر؟", "kurdish_south": "ئاگر" },
+    { "gloss_fa": "خوب", "bakhtiari": "خُو", "luri_south": "خُو", "luri_north": "خُو", "laki": "خوو؟", "kurdish_south": "باش / خۆش" },
+    { "gloss_fa": "چشم", "bakhtiari": "تیه", "luri_south": "تیه", "luri_north": "چشم", "laki": "چم؟", "kurdish_south": "چاو" }
+  ],
+
+  "shared_features": [
+    { "feature_fa": "ترتیب SOV", "note_fa": "مشترک بین همهٔ گونه‌ها" },
+    { "feature_fa": "pro-drop", "note_fa": "مشترک بین همهٔ گونه‌ها" },
+    { "feature_fa": "واژگان پایهٔ ایرانی", "note_fa": "همریشگی از نیای مشترک ایرانی" },
+    { "feature_fa": "پسوند اضافه (ezafe)", "note_fa": "مشترک" },
+    { "feature_fa": "ساخت ملکی با پی‌بست", "note_fa": "مشترک" }
+  ],
+
+  "divergent_features": [
+    { "feature_fa": "[h]/[x]", "bakhtiari": "x", "kurdish": "h", "note": "شمال-جنوب" },
+    { "feature_fa": "*d→z", "bakhtiari": "d", "kurdish": "z", "note": "شمال-جنوب" },
+    { "feature_fa": "[b]/[v]", "bakhtiari": "b", "kurdish": "v", "note": "شمال-جنوب" },
+    { "feature_fa": "ارگتیو", "bakhtiari": "دارد", "kurdish": "ندارد", "note": "جنوبی-شمالی" },
+    { "feature_fa": "پیشوند استمراری", "bakhtiari": "اِیـ", "kurdish": "دە / دِ", "note": "متمایز" },
+    { "feature_fa": "شناسهٔ ۳sg", "bakhtiari": "-ه", "kurdish": "-د/-ئ", "note": "متمایز" }
+  ],
+
+  "bakhtiari_position": {
+    "gulf": "south",
+    "closest_to": ["لری جنوبی (کهگیلویه و بویراحمدی)", "لری ممسنی"],
+    "further_from": ["لکی", "کردی جنوبی"],
+    "evidence": [
+      "ساخت ارگتیو شکافته (در صورت تأیید)",
+      "واژگان مشترک با لری جنوبی (دا، دُما، تَش)",
+      "فقدان [v] در جایگاه‌هایی که لکی/کردی دارد",
+      "پیشوند استمراری اِیـ (متمایز از کردی دە)"
+    ]
+  },
+
+  "hypotheses": [
+    { "id": "H1", "text_fa": "بختیاری و لری جنوبی بیشترین شباهت واژگانی و ساختاری را دارند (در برابر لکی و کردی).", "confidence": "high" },
+    { "id": "H2", "text_fa": "مرز کردی/لکی/لری/بختیاری یک پیوستار است، نه مرزهای قطعی.", "confidence": "high" },
+    { "id": "H3", "text_fa": "ساخت ارگتیو در بختیاری و لری جنوبی وجود دارد، اما در کردی جنوبی و لکی نیست.", "confidence": "medium" },
+    { "id": "H4", "text_fa": "تناوب [h]/[x] از شواهد اصلی تفکیک شمال/جنوب پیوستار است.", "confidence": "high" },
+    { "id": "H5", "text_fa": "واژه‌های مشترک پایه، نشان‌دهندهٔ ریشهٔ ایرانی آغازین مشترک است.", "confidence": "high" }
+  ],
+
+  "research_questions": [
+    "آیا گویشوران بختیاری و لری جنوبی یکدیگر را بدون آموزش می‌فهمند؟",
+    "آیا مرز زبانی با مرز سیاسی همخوان است؟",
+    "آیا لکی به کردی نزدیک‌تر است یا به لری؟",
+    "نقش تماس زبانی در واژگان مشترک چیست؟",
+    "آیا بختیاری و لری جنوبی یک زبان واحد محسوب می‌شوند؟"
+  ],
+
+  "references": [
+    "Anonby, E. (2003). Lori. In Encyclopaedia Iranica.",
+    "Stilo, D. (2012). Iranian languages. In World Atlas of Language Structures.",
+    "محمدی‌فر، م. (۱۳۹۴). لکی: گویش یا زبان؟",
+    "ثمره، ی. (۱۳۸۷). آواشناسی لری.",
+    "کردی‌پژوهی (فصلنامه). مقالات متعدد دربارهٔ مرز کردی-لکی."
+  ]
+}
