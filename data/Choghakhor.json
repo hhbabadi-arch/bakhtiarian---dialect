@@ -1,1 +1,119 @@
 
+
+{
+  "version": "1.0",
+  "generated": "2026-12-29",
+  "project": "فرهنگ جامع گویش بختیاری",
+  "region": "چغاخور",
+  "region_en": "Choghakhor",
+  "county": "بروجن",
+  "province": "چهارمحال و بختیاری",
+  "standards": { "glottolog": "bakh1245", "iso639_3": "bqi" },
+  "license": "CC-BY-4.0",
+buy
+  "summary": {
+    "villages": 14,
+    "mountains": 7,
+    "springs": 11,
+    "rivers": 2,
+    "wetland": 1,
+    "main_peak_m": 3830,
+    "main_peak_name": "کلار"
+  },
+
+  "etymology": {
+    "name": "چغاخور",
+    "name_en": "Choghakhor",
+    "components": [
+      { "form": "چغا", "lang": "ترکی", "lang_en": "Turkic", "gloss": "تپهٔ مرغزار", "gloss_en": "meadow hill" },
+      { "form": "خور", "lang": "فارسی", "lang_en": "Persian", "gloss": "خورشید", "gloss_en": "sun" }
+    ],
+    "literal_meaning_fa": "مرغزار خورشید / تپهٔ مرغزار",
+    "literal_meaning_en": "Sun meadow / meadow hill",
+    "confidence": "medium",
+    "note_fa": "ترکیب عنصر ترکی + عنصر فارسی — نشان‌دهندهٔ تماس زبانی و لایه‌های تاریخی جمعیت منطقه.",
+    "note_en": "A Turkic + Persian compound — reflecting language contact and historical population layers in the region.",
+    "pronunciations": [
+      { "form": "چَقا خور", "ipa": "/tʃæɡɒː xuːr/", "translit": "Chaqā Khūr" },
+      { "form": "چُغا خُور", "ipa": "/tʃoɣɒː xowr/", "translit": "Choghā Khowr" },
+      { "form": "چِغا خوُر", "ipa": "/tʃeɣɒː xowr/", "translit": "Cheghā Khowr" }
+    ]
+  },
+
+  "villages": [
+    { "id": "v-org", "name": "اورگان", "aliases": ["اورگون"], "note_fa": "مرکز دهستان — بزرگ‌ترین روستا", "note_en": "Subdistrict center — largest village", "tribe": "اورگونی (از تیره‌های زراسوند)" },
+    { "id": "v-sibak", "name": "سیبک", "note_fa": "نام چشمهٔ مهمی نیز هست", "note_en": "Also the name of an important spring", "tribe": "خدرسرخ" },
+    { "id": "v-dastgerd", "name": "دستگرد", "tribe": "احمدخسروی" },
+    { "id": "v-sangchin", "name": "سنگچین", "tribe": "کایید" },
+    { "id": "v-galugerd", "name": "گلوگرد", "tribe": "توشمال و دیگران" },
+    { "id": "v-seifabad", "name": "سیف‌آباد", "tribe": "سیف‌وند" },
+    { "id": "v-khadrabad", "name": "خدرآباد", "tribe": "خدری" },
+    { "id": "v-khaniabad", "name": "خانی‌آباد", "tribe": "گرگه" },
+    { "id": "v-zurdegan", "name": "زوردگان", "tribe": "علاسوند و زنبور" },
+    { "id": "v-kalbi", "name": "کلبی‌بک", "aliases": ["کل بیک"] },
+    { "id": "v-hosseinabad", "name": "حسین‌آباد" },
+    { "id": "v-matooyi", "name": "متویی" },
+    { "id": "v-sakiabad", "name": "ساکی‌آباد" },
+    { "id": "v-ahmadabad", "name": "احمدآباد" }
+  ],
+
+  "mountains": [
+    { "id": "m-kalar", "name": "کوه کلار", "name_en": "Kūh-e Kalār", "elevation_m": 3830, "note_fa": "مهم‌ترین و بلندترین کوه منطقه — در دامنه‌های آن تالاب قرار گرفته", "note_en": "Main and highest peak — the wetland lies on its slopes" },
+    { "id": "m-baraftab", "name": "کوه برآفتاب", "name_en": "Kūh-e Bar-Āftāb", "note_fa": "شمال شرق تالاب", "note_en": "Northeast of the wetland" },
+    { "id": "m-shahpurnaz", "name": "کوه شاهپور ناز", "name_en": "Kūh-e Shahpūr Nāz", "elevation_m": 2900, "note_fa": "شمال غرب تالاب", "note_en": "Northwest of the wetland" },
+    { "id": "m-chalebagh", "name": "کوه چاله باغ", "name_en": "Kūh-e Chāleh Bāgh", "elevation_m": 3000, "note_fa": "گزینه‌ای مناسب برای کوهنوردی", "note_en": "Suitable for hiking" },
+    { "id": "m-hamzeali", "name": "کوه حمزه علی", "name_en": "Kūh-e Hamzeh Alī", "note_fa": "شمال منطقه", "note_en": "North of the region" },
+    { "id": "m-pundeh", "name": "کوه پونده", "name_en": "Kūh-e Pūndeh" },
+    { "id": "m-torshaki", "name": "کوه تورشکی", "name_en": "Kūh-e Torshakī" }
+  ],
+
+  "springs": {
+    "main": [
+      { "id": "s-sibak", "name": "چشمه سیبک", "name_en": "Sībak Spring", "note_fa": "از مهم‌ترین منابع تأمین آب تالاب", "note_en": "One of the main water sources of the wetland" },
+      { "id": "s-tangsiah", "name": "چشمه تنگ سیاه", "name_en": "Tang-e Sīāh Spring", "note_fa": "از مهم‌ترین منابع تأمین آب تالاب", "note_en": "One of the main water sources of the wetland" },
+      { "id": "s-zurdegan", "name": "چشمه زوردگان", "name_en": "Zūrdegān Spring", "note_fa": "از مهم‌ترین منابع تأمین آب تالاب", "note_en": "One of the main water sources of the wetland" },
+      { "id": "s-org", "name": "چشمه اورگان", "name_en": "Orgān Spring", "note_fa": "از مهم‌ترین منابع تأمین آب تالاب", "note_en": "One of the main water sources of the wetland" },
+      { "id": "s-sakiabad", "name": "چشمه ساکی‌آباد", "name_en": "Sākīābād Spring", "note_fa": "از مهم‌ترین منابع تأمین آب تالاب", "note_en": "One of the main water sources of the wetland" },
+      { "id": "s-galugerd", "name": "چشمه گلوگرد", "name_en": "Galūgerd Spring", "note_fa": "از مهم‌ترین منابع تأمین آب تالاب", "note_en": "One of the main water sources of the wetland" }
+    ],
+    "secondary": [
+      { "id": "s-shirkoshteh", "name": "چشمه شیرکشته", "name_en": "Shīrkoshteh Spring" },
+      { "id": "s-ahmadabad", "name": "چشمه احمدآباد", "name_en": "Ahmadābād Spring" },
+      { "id": "s-dastsibak", "name": "چشمه دست‌سیبک", "name_en": "Dast-Sībak Spring" },
+      { "id": "s-khan", "name": "چشمه خان", "name_en": "Khān Spring", "note_fa": "در محدودهٔ باغ خان", "note_en": "Within Bāgh-e Khān" },
+      { "id": "s-darrehderaz", "name": "چشمه دره دراز", "name_en": "Cheshmeh-ye Darreh Derāz", "note_fa": "۴ کیلومتری شمال شرق منطقه", "note_en": "4 km northeast of the region" }
+    ]
+  },
+
+  "rivers": [
+    { "id": "r-choghakhor", "name": "رودخانه چغاخور", "name_en": "Choghakhor River" },
+    { "id": "r-avorgan", "name": "رودخانه آورگان", "name_en": "Āvorgān River" }
+  ],
+
+  "wetland": {
+    "id": "w-choghakhor",
+    "name": "تالاب چغاخور",
+    "name_en": "Talab-e Choghakhor",
+    "official_name": "تالاب بین‌المللی چغاخور",
+    "official_name_en": "Choghakhor International Wetland",
+    "fed_by": ["s-sibak", "s-tangsiah", "s-zurdegan", "s-org", "s-sakiabad", "s-galugerd", "s-shirkoshteh", "s-ahmadabad", "s-dastsibak", "s-khan", "s-darrehderaz"],
+    "note_fa": "زیستگاه پرندگان مهاجر — تالاب بین‌المللی",
+    "note_en": "Migratory bird habitat — international wetland"
+  },
+
+  "naming_patterns": [
+    { "suffix": "-آباد", "origin": "اداری/فارسی", "origin_en": "administrative/Persian", "example": "سیف‌آباد، خدرآباد، خانی‌آباد، ساکی‌آباد، احمدآباد", "note_fa": "منسوب به شخص یا طایفه", "note_en": "Named after a person or tribe" },
+    { "suffix": "-وند", "origin": "طایفه‌ای", "origin_en": "tribal", "example": "سیف‌وند", "note_fa": "نام بنیان‌گذار", "note_en": "Founder's name" },
+    { "suffix": "-گرد", "origin": "مکان", "origin_en": "locative", "example": "گلوگرد، دستگرد", "note_fa": "محل گرد/چرخش", "note_en": "Place of turning/roundness" },
+    { "suffix": "-گان", "origin": "جمع/مکان", "origin_en": "plural/locative", "example": "اورگان، زوردگان", "note_fa": "جایگاه", "note_en": "Place of" },
+    { "suffix": "—", "origin": "توصیفی", "origin_en": "descriptive", "example": "سیبک، سنگچین", "note_fa": "بر اساس موقعیت یا ویژگی", "note_en": "Based on location or feature" }
+  ],
+
+  "pending_verification": [
+    "وجه تسمیهٔ «چغاخور» — نیازمند بررسی تطبیقی با دیگر مناطق ترک‌زبان",
+    "نام روستاهای -آباد معمولاً متأخر و اداری هستند؛ نام‌های قدیمی‌تر نیازمند ردیابی در اسناد",
+    "تلفظ دقیق IPA همهٔ نام‌ها — نیازمند ثبت صوتی از گویشوران محلی",
+    "ارتفاع دقیق قله‌های پونده و تورشکی",
+    "تفاوت تلفظ‌های «چغاخور» — کدام صورت رایج‌تر است؟"
+  ]
+}
