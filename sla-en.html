@@ -1,1 +1,531 @@
 
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Language Acquisition (SLA) Perspective | Comprehensive Dictionary of the Bakhtiari Dialect</title>
+<meta name="description" content="Scientific analysis of the Bakhtiari project from Second Language Acquisition theory: Krashen, Vygotsky, Swain, Long, Selinker, Cummins, Fishman, and others.">
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+    --warn:#8a5a00; --warn-bg:#fff6e0;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.75; margin:0; padding:0; background:var(--sand); color:var(--ink);
+    font-size:17px;
+  }
+  .navbar{position:sticky; top:0; background:rgba(30,61,38,.96); backdrop-filter:blur(8px); z-index:1000; box-shadow:0 2px 10px rgba(0,0,0,.2); padding:10px 20px}
+  .nav-container{max-width:1050px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px}
+  .nav-brand{color:#fff; text-decoration:none; font-weight:bold; font-size:1.05em}
+  .nav-links{display:flex; gap:14px; flex-wrap:wrap}
+  .nav-links a{color:#e8f0e4; text-decoration:none; font-size:.9em}
+  .nav-links a:hover{color:#fff; text-decoration:underline}
+  header.top{background:linear-gradient(135deg,var(--green-dark),var(--green)); color:#fff; padding:42px 20px 32px; text-align:center}
+  header.top h1{margin:0 0 8px; font-size:1.7em}
+  header.top .en{font-style:italic; opacity:.92; margin:0 0 6px; font-size:.96em}
+  header.top .sub{opacity:.9; font-size:.88em; margin:0}
+  main{max-width:1050px; margin:0 auto; padding:28px 20px 60px}
+  .back-link{display:inline-block; margin-bottom:16px; color:var(--green); text-decoration:none; font-weight:600}
+  .back-link:hover{text-decoration:underline}
+  .lead{background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 22px; margin:0 0 22px; font-size:.96em; color:var(--muted); text-align:center}
+  .toc{background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 24px; margin:20px 0 30px}
+  .toc strong{color:var(--green-dark); font-size:1.05em}
+  .toc ol{margin:8px 0 0; padding-inline-start:1.4em}
+  .toc li{margin:4px 0}
+  .toc a{color:var(--green); text-decoration:none}
+  .toc a:hover{text-decoration:underline}
+  section{margin-bottom:32px}
+  section > h2{color:var(--green-dark); border-bottom:2px solid var(--green); padding-bottom:6px; margin:24px 0 14px; font-size:1.3em}
+  h3{color:var(--green); margin-top:20px; font-size:1.05em}
+  p{margin:.8em 0; text-align:justify}
+  ul,ol{padding-inline-start:1.4em}
+  li{margin:.35em 0}
+  table{width:100%; border-collapse:collapse; margin:14px 0; background:#fff; font-size:.93em}
+  th,td{border:1px solid var(--line); padding:8px 12px; text-align:left; vertical-align:top}
+  th{background:var(--green-light); color:var(--green-dark); font-weight:700}
+  blockquote{margin:14px 0; padding:12px 16px; background:var(--green-light); border-left:4px solid var(--green); border-radius:0 8px 8px 0}
+  code{background:#f1f4f2; border:1px solid var(--line); border-radius:6px; padding:1px 6px; font-size:.9em; font-family:ui-monospace,Consolas,monospace}
+  .note{background:var(--warn-bg); border:1px solid #f0dcae; color:#5c4200; border-radius:10px; padding:14px 18px; margin:14px 0; font-size:.93em}
+  .cite{background:#f3f7f4; border:1px dashed #b9d3c2; border-radius:10px; padding:14px 18px; font-size:.9em}
+  .refs{font-size:.92em}
+  .refs li{margin:.5em 0}
+  .theory{background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 20px; margin:12px 0; display:flex; gap:14px; align-items:flex-start}
+  .theory .num{display:inline-flex; align-items:center; justify-content:center; width:38px; height:38px; border-radius:8px; background:var(--green); color:#fff; font-weight:700; font-size:.95em; flex-shrink:0}
+  .theory .body{flex:1}
+  .theory .title{font-weight:700; color:var(--green-dark); font-size:1.02em; margin:0 0 4px}
+  .theory .author{color:var(--muted); font-size:.82em; margin:0 0 6px; font-style:italic}
+  .theory .content{font-size:.92em; color:var(--ink); margin:0 0 6px}
+  .theory .implication{background:#f3f7f4; border-left:3px solid var(--green); border-radius:0 6px 6px 0; padding:6px 12px; margin-top:6px; font-size:.85em; color:var(--muted)}
+  .theory .implication strong{color:var(--green-dark)}
+  .state{background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 20px; margin:12px 0}
+  .state .label{display:inline-block; padding:3px 10px; border-radius:6px; background:var(--green-light); color:var(--green-dark); font-size:.82em; font-weight:700; margin-bottom:8px}
+  .state .diagram{background:#f9f7f2; border-radius:8px; padding:12px 16px; font-family:ui-monospace,Consolas,monospace; font-size:.85em; white-space:pre; overflow-x:auto; color:var(--green-dark); line-height:1.8}
+  .state .desc{color:var(--muted); font-size:.92em; margin-top:8px}
+  .bottleneck{background:#fff; border:1px solid var(--line); border-radius:10px; padding:14px 18px; margin:10px 0; border-left:4px solid #c0392b}
+  .bottleneck .title{font-weight:700; color:#c0392b; margin:0 0 4px}
+  .bottleneck .theory-line{font-size:.85em; color:var(--muted); margin:0; font-style:italic}
+  .rec{background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px 16px; margin:10px 0; display:flex; gap:12px; align-items:flex-start; border-left:4px solid var(--green)}
+  .rec .num{display:inline-flex; align-items:center; justify-content:center; width:28px; height:28px; border-radius:50%; background:var(--green); color:#fff; font-weight:700; font-size:.85em; flex-shrink:0}
+  .rec .title{font-weight:700; color:var(--green-dark); margin:0 0 3px; font-size:.95em}
+  .rec .theory-line{font-size:.82em; color:var(--muted); margin:0; font-style:italic}
+  .gids-table{font-size:.88em}
+  .gids-table td.active-row{background:var(--green-light); color:var(--green-dark); font-weight:600}
+  footer.end{background:var(--green-dark); color:#e8f0e4; text-align:center; padding:26px 20px; margin-top:48px; font-size:.88em; line-height:1.9}
+  footer.end a{color:#b5d6b9}
+  @media(max-width:600px){ header.top h1{font-size:1.4em} body{font-size:16px} .theory{flex-direction:column; gap:8px} }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">🌿 Bakhtiari Dialect</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="analyses.html">Scientific Analyses</a>
+      <a href="morphology-en.html">Morphology</a>
+      <a href="etymology-en.html">Etymology</a>
+      <a href="sla.html">نسخهٔ فارسی</a>
+    </div>
+  </div>
+</nav>
+
+<header class="top">
+  <h1>📚 Second Language Acquisition (SLA) Perspective</h1>
+  <p class="en">SLA Perspective on the Bakhtiari Project</p>
+  <p class="sub">Ten theories · Three states · Five bottlenecks · Ten recommendations</p>
+</header>
+
+<main>
+
+  <a class="back-link" href="index.html">← Back to Home</a>
+
+  <div class="lead">
+    The Bakhtiari project is nominally a "documentation" project, but in reality it faces a second-language
+    phenomenon: <strong>Bakhtiari as L1</strong>, <strong>Persian as L2</strong>, and
+    <strong>Bakhtiari as a heritage language</strong> for the urban younger generation.
+    This page provides a SLA framework for analyzing this situation.
+  </div>
+
+  <div class="toc" aria-label="Table of contents">
+    <strong>Table of Contents</strong>
+    <ol>
+      <li><a href="#why">Why SLA matters for the Bakhtiari project</a></li>
+      <li><a href="#theories">Ten key SLA theories</a></li>
+      <li><a href="#states">Bakhtiari as L1, L2, and heritage language</a></li>
+      <li><a href="#findings">Corpus findings through an SLA lens</a></li>
+      <li><a href="#gids">Bakhtiari's position on Fishman's GIDS</a></li>
+      <li><a href="#bottlenecks">Five bottlenecks in the transmission cycle</a></li>
+      <li><a href="#recommendations">Ten practical recommendations</a></li>
+      <li><a href="#conclusion">Conclusion</a></li>
+      <li><a href="#refs">References</a></li>
+    </ol>
+  </div>
+
+  <section id="why">
+    <h2>1. Why SLA matters for the Bakhtiari project</h2>
+    <p>
+      The Bakhtiari project is usually classified as a <em>documentation</em> project — i.e. work on a
+      static language. But in reality the project faces a <strong>system in change</strong>:
+    </p>
+    <ul>
+      <li><strong>Bakhtiari as L1</strong> — older generation, villages; intergenerational transmission still alive</li>
+      <li><strong>Persian as L2</strong> — education, city, media, state</li>
+      <li><strong>Bakhtiari as a heritage language</strong> — urban younger generation</li>
+      <li><strong>Language shift</strong> — Bakhtiari → Persian within three generations</li>
+    </ul>
+    <blockquote>
+      What the project documents is not a static language but a <strong>system in change</strong>
+      that can be deeply analyzed through SLA — from input and affective filter to attrition and
+      interlanguage.
+    </blockquote>
+  </section>
+
+  <section id="theories">
+    <h2>2. Ten key SLA theories</h2>
+
+    <div class="theory">
+      <span class="num">1</span>
+      <div class="body">
+        <p class="title">Monitor Model</p>
+        <p class="author">Stephen Krashen (1982)</p>
+        <p class="content">
+          Five hypotheses: (1) acquisition vs. learning; (2) <strong>Input Hypothesis (i+1)</strong> —
+          comprehensible input slightly above current level; (3) <strong>Affective Filter</strong> —
+          anxiety/shame blocks acquisition; (4) Natural Order; (5) Monitor — conscious editing.
+        </p>
+        <div class="implication">
+          <strong>Implication for Bakhtiari:</strong> the "language shame" recorded on the home page is exactly
+          Krashen's <em>Affective Filter</em>. Urban youth lack sufficient input (i+1) and, because of a high
+          filter, reject even the limited input available.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">2</span>
+      <div class="body">
+        <p class="title">Sociocultural Theory</p>
+        <p class="author">Lev Vygotsky (1978)</p>
+        <p class="content">
+          <strong>ZPD</strong> — zone of proximal development; <strong>Scaffolding</strong>;
+          language as a social tool.
+        </p>
+        <div class="implication">
+          <strong>Implication:</strong> intergenerational transmission is a perfect instance of ZPD —
+          grandparents as scaffold for grandchildren. The breakdown of this scaffold (urbanization) breaks
+          acquisition.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">3</span>
+      <div class="body">
+        <p class="title">Output Hypothesis</p>
+        <p class="author">Merrill Swain (1985)</p>
+        <p class="content">
+          Comprehension is not enough; <strong>pushed output</strong>; <strong>noticing</strong>.
+        </p>
+        <div class="implication">
+          <strong>Implication:</strong> children who understand Bakhtiari but don't speak it are in a
+          <em>comprehension-without-production</em> state — a prelude to <strong>attrition</strong>.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">4</span>
+      <div class="body">
+        <p class="title">Interaction Hypothesis</p>
+        <p class="author">Michael Long (1981, 1996)</p>
+        <p class="content">
+          <strong>Negotiation of meaning</strong>; modified interaction; negative feedback.
+        </p>
+        <div class="implication">
+          <strong>Implication:</strong> urban environments lack natural Bakhtiari interaction. The project can
+          propose <strong>virtual interaction spaces</strong> (clubs, apps, groups).
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">5</span>
+      <div class="body">
+        <p class="title">Interlanguage</p>
+        <p class="author">Larry Selinker (1972)</p>
+        <p class="content">
+          The learner builds an <strong>independent system</strong>; <strong>fossilization</strong>;
+          negative transfer from L1.
+        </p>
+        <div class="implication">
+          <strong>Implication:</strong> "urban Bakhtiari" is an <em>interlanguage</em> — Bakhtiari lexicon,
+          Persian syntax, mixed agreement. The project can call this
+          <strong>"Persianized Bakhtiari"</strong> and document it.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">6</span>
+      <div class="body">
+        <p class="title">BICS / CALP</p>
+        <p class="author">Jim Cummins (1979, 2000)</p>
+        <p class="content">
+          <strong>BICS</strong> — basic interpersonal communication skills; <strong>CALP</strong> — cognitive
+          academic language proficiency.
+        </p>
+        <div class="implication">
+          <strong>Implication:</strong> Bakhtiari is strong in BICS and absent in CALP. <strong>Literacy in
+          Bakhtiari</strong> = bridging BICS to CALP.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">7</span>
+      <div class="body">
+        <p class="title">GIDS</p>
+        <p class="author">Joshua Fishman (1991, 2001)</p>
+        <p class="content">
+          An 8-stage scale for language vitality (8 = extinction; 1 = state/education language).
+        </p>
+        <div class="implication">
+          <strong>Implication:</strong> Bakhtiari is at <strong>stage 6–5</strong> — intergenerational
+          transmission still alive but weakening. <strong>RLS</strong> goal: preserve stage 6 (home transmission).
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">8</span>
+      <div class="body">
+        <p class="title">Heritage Language Acquisition</p>
+        <p class="author">Silvina Montrul (2016), Maria Polinsky (2018)</p>
+        <p class="content">
+          <strong>Heritage speaker</strong>; <strong>incomplete acquisition</strong>; <strong>attrition</strong>.
+        </p>
+        <div class="implication">
+          <strong>Implication:</strong> the project can serve as <strong>input</strong> for heritage speakers —
+          exactly what the digital library does.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">9</span>
+      <div class="body">
+        <p class="title">Translanguaging</p>
+        <p class="author">Ofelia García (2009, 2014)</p>
+        <p class="content">
+          Bilinguals have <strong>one integrated system</strong>, not two separate languages.
+        </p>
+        <div class="implication">
+          <strong>Implication:</strong> accept <strong>translanguaging</strong> rather than "purifying"
+          Bakhtiari of Persian.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">10</span>
+      <div class="body">
+        <p class="title">Language Socialization</p>
+        <p class="author">Elinor Ochs &amp; Bambi Schieffelin (1986)</p>
+        <p class="content">
+          Language learning = <strong>becoming a member of society</strong>; beliefs, norms, roles are
+          transmitted through speech.
+        </p>
+        <div class="implication">
+          <strong>Implication:</strong> Bakhtiari is not merely a communication tool — it is a tool of
+          <strong>cultural transmission</strong>. The project's documentation of "philosophy of migration,"
+          "tig-e nevešt," "gāgeriv," etc. captures exactly this layer.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="states">
+    <h2>3. Bakhtiari as L1, L2, and heritage language</h2>
+
+    <div class="state">
+      <span class="label">State A: Bakhtiari as L1, Persian as L2</span>
+      <p style="font-weight:600; margin:4px 0">Villages, older generation</p>
+      <div class="diagram">Child ← Home (Bakhtiari) → School (Persian) → Work (Persian)
+        ↓
+Strong L1 in BICS → L2 added (additive bilingualism)</div>
+      <p class="desc">
+        <strong>Feature:</strong> additive bilingualism — both languages strong. Still alive in some villages of
+        Kuhrang and Chaharmahal.
+      </p>
+    </div>
+
+    <div class="state">
+      <span class="label">State B: Persian as L1, Bakhtiari as heritage</span>
+      <p style="font-weight:600; margin:4px 0">Cities, younger generation</p>
+      <div class="diagram">Child ← Home (Persian) → School (Persian) → Grandmother (Bakhtiari)
+        ↓
+L1 = Persian; Bakhtiari = heritage/partial</div>
+      <p class="desc">
+        <strong>Feature:</strong> subtractive bilingualism — Bakhtiari incomplete and undergoing attrition.
+        Common in Isfahan, Ahvaz, Shahrekord.
+      </p>
+    </div>
+
+    <div class="state">
+      <span class="label">State C: Language Shift</span>
+      <p style="font-weight:600; margin:4px 0">Three-generation shift</p>
+      <div class="diagram">Gen 1 (child): Bakhtiari fluent + Persian fluent
+Gen 2 (grandchild): Persian fluent + Bakhtiari comprehension
+Gen 3 (great-grandchild): Persian fluent + Bakhtiari zero</div>
+      <p class="desc">
+        <strong>Feature:</strong> full shift in 3 generations. This is the "intergenerational transmission
+        breakdown" recorded on the home page as one of the five decline factors.
+      </p>
+    </div>
+  </section>
+
+  <section id="findings">
+    <h2>4. Corpus findings through an SLA lens</h2>
+
+    <h3>4.1 Speakers</h3>
+    <p>
+      Current corpus: <strong>23 speakers</strong> (18 men, 4 women, 1 unspecified). <strong>Age?</strong>
+      Not in the current data — a critical SLA gap.
+    </p>
+    <div class="note">
+      <strong>Recommendation:</strong> add <code>age_group</code> to speaker metadata
+      (young / middle / older) — a key variable for quantitative SLA analysis.
+    </div>
+
+    <h3>4.2 Lexical domains</h3>
+    <table>
+      <thead>
+        <tr><th>Domain</th><th>Preserved?</th><th>SLA reason</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Forest plants (oak)</td><td>✅ Strong</td><td>Specialized, no Persian replacement</td></tr>
+        <tr><td>Bread-making (suleh, no-tiri)</td><td>🟡 Weaker</td><td>Replaced in cities (fancy/industrial bread)</td></tr>
+        <tr><td>Traditional tools (bardar, barterana)</td><td>🟡 Weak</td><td>Obsolete + replaced by technology</td></tr>
+        <tr><td>Modern technology</td><td>❌</td><td>Persian-only; no new vocabulary</td></tr>
+      </tbody>
+    </table>
+
+    <h3>4.3 "Language shame" = Affective Filter</h3>
+    <blockquote>
+      The project lists "language shame and declining prestige" as a factor of decline. In SLA this is
+      exactly Krashen's <strong>Affective Filter</strong>.
+      <br><br>
+      <strong>Recommendation:</strong> add a direct reference to Krashen — this theoretical link strengthens
+      the project's academic credibility.
+    </blockquote>
+  </section>
+
+  <section id="gids">
+    <h2>5. Bakhtiari's position on Fishman's GIDS</h2>
+    <table class="gids-table">
+      <thead>
+        <tr><th>Stage</th><th>Condition</th><th>Bakhtiari?</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>8</td><td>Near extinction (only elderly)</td><td>❌</td></tr>
+        <tr><td>7</td><td>Young adults speak, but no transmission to children</td><td>⚠️ in cities</td></tr>
+        <tr class="active-row"><td><strong>6</strong></td><td><strong>Intergenerational transmission at home</strong></td><td><strong>✅ in villages (goal: preserve)</strong></td></tr>
+        <tr><td>5</td><td>Literacy at home (spoken only, no formal education)</td><td>✅</td></tr>
+        <tr><td>4</td><td>School-based education in the language</td><td>❌</td></tr>
+        <tr><td>3</td><td>Workplace language</td><td>❌</td></tr>
+        <tr><td>2</td><td>Local government services / media</td><td>❌</td></tr>
+        <tr><td>1</td><td>Higher education, state, media (national language)</td><td>❌</td></tr>
+      </tbody>
+    </table>
+    <div class="note">
+      <strong>Conclusion:</strong> Bakhtiari is at <strong>stage 6–5</strong> — intergenerational transmission
+      still alive but weakening. The <strong>RLS</strong> (Reversing Language Shift) goal should be
+      <strong>preserving stage 6</strong> (strengthening home transmission, not just school-based teaching).
+    </div>
+  </section>
+
+  <section id="bottlenecks">
+    <h2>6. Five bottlenecks in the transmission cycle</h2>
+
+    <div class="bottleneck">
+      <p class="title">1. Input Deprivation</p>
+      <p>
+        Children in the city lack sufficient Bakhtiari input. Krashen: <code>i+1</code> is needed — without it,
+        acquisition stops. Without a Bakhtiari-speaking environment, the child loses even <code>i</code> (the
+        current level).
+      </p>
+      <p class="theory-line">Theory: Krashen (Input Hypothesis)</p>
+    </div>
+
+    <div class="bottleneck">
+      <p class="title">2. High Affective Filter</p>
+      <p>
+        Children are ashamed to speak Bakhtiari. Krashen: high filter = input rejected. The
+        "language shame" recorded in the project corpus is exactly this phenomenon.
+      </p>
+      <p class="theory-line">Theory: Krashen (Affective Filter)</p>
+    </div>
+
+    <div class="bottleneck">
+      <p class="title">3. No Output</p>
+      <p>
+        Children only understand, but don't speak. Swain: without output, precision doesn't develop.
+        This leads to <strong>attrition</strong> — first lexicon, then syntax.
+      </p>
+      <p class="theory-line">Theory: Swain (Output Hypothesis)</p>
+    </div>
+
+    <div class="bottleneck">
+      <p class="title">4. No CALP (Literacy)</p>
+      <p>
+        There is no Bakhtiari literacy. Cummins: reading/writing = higher level, technology. Without CALP,
+        Bakhtiari remains "colloquial" and appears "less valuable" against Persian.
+      </p>
+      <p class="theory-line">Theory: Cummins (BICS/CALP)</p>
+    </div>
+
+    <div class="bottleneck">
+      <p class="title">5. Institutional Absence</p>
+      <p>
+        School, media, state — all Persian. Fishman GIDS: stage 6 drops. Without institutions (schools, media,
+        public bodies), the language is confined to the private sphere.
+      </p>
+      <p class="theory-line">Theory: Fishman (GIDS)</p>
+    </div>
+  </section>
+
+  <section id="recommendations">
+    <h2>7. Ten practical recommendations (SLA-based)</h2>
+
+    <div class="rec"><span class="num">1</span><div><p class="title">Add speaker age to the corpus</p><p class="theory-line">GIDS · cognitive description</p></div></div>
+    <div class="rec"><span class="num">2</span><div><p class="title">Intergenerational conversation groups (grandparent + grandchild)</p><p class="theory-line">Vygotsky (ZPD, Scaffolding)</p></div></div>
+    <div class="rec"><span class="num">3</span><div><p class="title">i+1 audio content (not too easy, not too hard)</p><p class="theory-line">Krashen (Input Hypothesis)</p></div></div>
+    <div class="rec"><span class="num">4</span><div><p class="title">Positive language attitudes in media — reduce shame</p><p class="theory-line">Krashen (Affective Filter)</p></div></div>
+    <div class="rec"><span class="num">5</span><div><p class="title">Bakhtiari classes for urban teenagers (heritage learners)</p><p class="theory-line">Heritage Language Acquisition</p></div></div>
+    <div class="rec"><span class="num">6</span><div><p class="title">Bakhtiari literacy — books, alphabet, education</p><p class="theory-line">Cummins (BICS → CALP)</p></div></div>
+    <div class="rec"><span class="num">7</span><div><p class="title">Accept translanguaging — not purification</p><p class="theory-line">García (Translanguaging)</p></div></div>
+    <div class="rec"><span class="num">8</span><div><p class="title">Document interlanguage — "Persianized Bakhtiari"</p><p class="theory-line">Selinker (Interlanguage)</p></div></div>
+    <div class="rec"><span class="num">9</span><div><p class="title">Interactive environments — clubs, apps, networks</p><p class="theory-line">Long (Interaction Hypothesis)</p></div></div>
+    <div class="rec"><span class="num">10</span><div><p class="title">Preserve GIDS stage 6 — focus on the home</p><p class="theory-line">Fishman (RLS)</p></div></div>
+  </section>
+
+  <section id="conclusion">
+    <h2>8. Conclusion</h2>
+    <p>From an SLA perspective, the Bakhtiari project is <strong>an event in progress</strong>, not merely an archive:</p>
+    <ul>
+      <li><strong>Krashen:</strong> Bakhtiari input declining, affective filter (language shame) rising → acquisition stalled.</li>
+      <li><strong>Fishman:</strong> Bakhtiari at GIDS stage 6 (transmission alive but fragile).</li>
+      <li><strong>Heritage Language:</strong> urban youth = heritage speakers with incomplete acquisition.</li>
+      <li><strong>Cummins:</strong> Bakhtiari strong in BICS, absent in CALP.</li>
+      <li><strong>Vygotsky:</strong> intergenerational scaffolding collapsing.</li>
+    </ul>
+    <p>
+      <strong>Conclusion:</strong> the project can serve as <strong>input</strong> for the younger heritage
+      speakers — exactly what Krashen calls "i+1."
+    </p>
+  </section>
+
+  <section id="refs">
+    <h2>9. References</h2>
+    <ol class="refs">
+      <li>Cummins, J. (1979). Cognitive/academic language proficiency, linguistic interdependence, the optimum age question and some other matters. <em>Working Papers on Bilingualism</em>, 19, 121–129.</li>
+      <li>Cummins, J. (2000). <em>Language, Power and Pedagogy</em>. Clevedon: Multilingual Matters.</li>
+      <li>Fishman, J. A. (1991). <em>Reversing Language Shift</em>. Clevedon: Multilingual Matters.</li>
+      <li>Fishman, J. A. (ed.) (2001). <em>Can Threatened Languages Be Saved?</em> Clevedon: Multilingual Matters.</li>
+      <li>García, O. (2009). <em>Bilingual Education in the 21st Century</em>. Oxford: Wiley-Blackwell.</li>
+      <li>García, O., &amp; Wei, L. (2014). <em>Translanguaging</em>. London: Palgrave Macmillan.</li>
+      <li>Krashen, S. D. (1982). <em>Principles and Practice in Second Language Acquisition</em>. Oxford: Pergamon.</li>
+      <li>Krashen, S. D. (1985). <em>The Input Hypothesis</em>. London: Longman.</li>
+      <li>Long, M. H. (1981). Input, interaction, and second language acquisition. <em>Annals of the NY Academy of Sciences</em>, 379, 259–278.</li>
+      <li>Long, M. H. (1996). The role of the linguistic environment in second language acquisition. In <em>Handbook of SLA</em> (pp. 413–468).</li>
+      <li>Montrul, S. (2016). <em>The Acquisition of Heritage Languages</em>. Cambridge: CUP.</li>
+      <li>Ochs, E., &amp; Schieffelin, B. B. (1986). Language acquisition and socialization. In <em>Culture and Human Development</em>.</li>
+      <li>Polinsky, M. (2018). <em>Heritage Languages and Their Speakers</em>. Cambridge: CUP.</li>
+      <li>Selinker, L. (1972). Interlanguage. <em>IRAL</em>, 10(3), 209–231.</li>
+      <li>Swain, M. (1985). Communicative competence. In <em>Input in Second Language Acquisition</em> (pp. 235–253).</li>
+      <li>Vygotsky, L. S. (1978). <em>Mind in Society</em>. Cambridge, MA: Harvard University Press.</li>
+    </ol>
+  </section>
+
+  <div class="cite">
+    <strong>Suggested citation:</strong><br>
+    Bakhtiari Comprehensive Dictionary Project (2026). <em>Second Language Acquisition (SLA) Perspective</em>.
+    Retrieved from https://hhbabadi-arch.github.io/bakhtiarian---dialect/sla-en.html — CC-BY-4.0.
+  </div>
+
+</main>
+
+<footer class="end">
+  <p><strong>Comprehensive Dictionary of the Bakhtiari Dialect</strong> — Scientific Analyses · Intangible Heritage</p>
+  <p style="opacity:.85; font-size:.85em; margin-top:6px">License CC-BY-4.0 · Glottolog bakh1245 · ISO 639-3 bqi</p>
+  <p style="margin-top:10px"><a href="index.html">→ Back to Home</a></p>
+</footer>
+
+</body>
+</html>
