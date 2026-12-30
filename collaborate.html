@@ -1,1 +1,384 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>همکاری پژوهشی | فرهنگ جامع گویش بختیاری</title>
+<meta name="description" content="دعوت به همکاری پژوهشی در پروژهٔ فرهنگ جامع گویش بختیاری — برای زبان‌شناسان، گویش‌شناسان، ایران‌شناسان، و گویشوران بختیاری.">
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+    --gold:#b8860b; --gold-light:#fdf6e3;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:Tahoma,"Segoe UI","Iranian Sans",sans-serif;
+    line-height:1.9; margin:0; padding:0; background:var(--sand); color:var(--ink);
+    font-size:17px;
+  }
+  .navbar{position:sticky; top:0; background:rgba(30,61,38,.96); backdrop-filter:blur(8px); z-index:1000; box-shadow:0 2px 10px rgba(0,0,0,.2); padding:10px 20px}
+  .nav-container{max-width:900px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px}
+  .nav-brand{color:#fff; text-decoration:none; font-weight:bold; font-size:1.05em}
+  .nav-links{display:flex; gap:14px; flex-wrap:wrap}
+  .nav-links a{color:#e8f0e4; text-decoration:none; font-size:.9em}
+  .nav-links a:hover{color:#fff; text-decoration:underline}
+  header.top{background:linear-gradient(135deg,var(--green-dark),var(--green)); color:#fff; padding:48px 20px 38px; text-align:center}
+  header.top h1{margin:0 0 10px; font-size:1.8em}
+  header.top .en{font-style:italic; opacity:.92; margin:0 0 8px; font-size:1em}
+  header.top .sub{opacity:.9; font-size:.9em; margin:0}
+  main{max-width:900px; margin:0 auto; padding:28px 20px 70px}
+  .back-link{display:inline-block; margin-bottom:16px; color:var(--green); text-decoration:none; font-weight:600}
+  .back-link:hover{text-decoration:underline}
+  h2{color:var(--green-dark); border-bottom:2px solid var(--green); padding-bottom:6px; margin:36px 0 14px; font-size:1.35em}
+  h3{color:var(--green); margin-top:22px; font-size:1.08em}
+  p{margin:.8em 0; text-align:justify}
+  ul,ol{padding-inline-start:1.4em}
+  li{margin:.4em 0}
+
+  .intro-box{
+    background:linear-gradient(135deg, var(--gold-light), #fff);
+    border:1px solid #f0dcae; border-radius:14px;
+    padding:22px 26px; margin:16px 0;
+    border-right:4px solid var(--gold);
+  }
+  .intro-box h3{color:var(--gold); margin:0 0 10px; font-size:1.15em}
+
+  /* Role cards */
+  .roles{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:16px 0}
+  @media(max-width:720px){.roles{grid-template-columns:1fr}}
+  .role{
+    background:#fff; border:1px solid var(--line); border-radius:12px;
+    padding:18px 22px;
+    transition:border-color .2s, transform .2s, box-shadow .2s;
+  }
+  .role:hover{border-color:var(--green); transform:translateY(-2px); box-shadow:0 4px 14px rgba(47,93,58,.1)}
+  .role .role-icon{display:inline-block; font-size:1.8em; margin-bottom:8px}
+  .role h4{margin:0 0 6px; color:var(--green-dark); font-size:1.05em}
+  .role p{margin:0 0 8px; font-size:.9em; color:var(--muted)}
+  .role ul{margin:6px 0 0; padding-inline-start:1.4em; font-size:.86em; color:var(--muted)}
+  .role ul li{margin:.25em 0}
+
+  /* Steps */
+  .steps{counter-reset: step; margin:16px 0}
+  .step{
+    background:#fff; border:1px solid var(--line); border-radius:10px;
+    padding:14px 18px 14px 60px; margin:12px 0;
+    position:relative; counter-increment: step;
+  }
+  .step::before{
+    content: counter(step);
+    position: absolute; right: 16px; top: 14px;
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 34px; height: 34px; border-radius: 50%;
+    background: var(--green); color: #fff;
+    font-weight: 700; font-size: 1em;
+  }
+  .step h4{margin:0 0 4px; color:var(--green-dark); font-size:.98em}
+  .step p{margin:0; font-size:.88em; color:var(--muted)}
+
+  /* Contact grid */
+  .contact-grid{
+    display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr));
+    gap:12px; margin:16px 0;
+  }
+  .contact-item{
+    background:#fff; border:1px solid var(--line); border-radius:10px;
+    padding:14px 16px; text-decoration:none; color:var(--ink);
+    display:flex; align-items:center; gap:10px;
+    transition:border-color .2s, transform .2s;
+  }
+  .contact-item:hover{border-color:var(--green); transform:translateY(-2px)}
+  .contact-item .ci-icon{font-size:1.6em; flex-shrink:0}
+  .contact-item .ci-body{flex:1}
+  .contact-item .ci-label{font-weight:700; color:var(--green-dark); font-size:.95em; margin:0 0 2px}
+  .contact-item .ci-value{color:var(--muted); font-size:.82em; margin:0; font-family:ui-monospace,Consolas,monospace; direction:ltr; text-align:right}
+
+  /* Note */
+  .note{background:#fff6e0; border:1px solid #f0dcae; color:#5c4200; border-radius:10px; padding:14px 18px; margin:14px 0; font-size:.92em}
+  .cite{background:#f3f7f4; border:1px dashed #b9d3c2; border-radius:10px; padding:14px 18px; font-size:.9em}
+  footer.end{background:var(--green-dark); color:#e8f0e4; text-align:center; padding:26px 20px; margin-top:48px; font-size:.88em; line-height:1.9}
+  footer.end a{color:#b5d6b9}
+  @media(max-width:600px){
+    header.top h1{font-size:1.4em}
+    body{font-size:16px}
+    .step{padding:12px 14px 12px 54px}
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">🌿 گویش بختیاری</a>
+    <div class="nav-links">
+      <a href="index.html">صفحهٔ اصلی</a>
+      <a href="analyses.html">تحلیل‌های علمی</a>
+      <a href="about.html">دربارهٔ مؤلف</a>
+    </div>
+  </div>
+</nav>
+
+<header class="top">
+  <h1>🤝 همکاری پژوهشی</h1>
+  <p class="en">Research Collaboration</p>
+  <p class="sub">با هم می‌سازیم — این پیکره از آنِ همه است</p>
+</header>
+
+<main>
+
+  <a class="back-link" href="index.html">← بازگشت به صفحهٔ اصلی</a>
+
+  <div class="intro-box">
+    <h3>📖 چرا همکاری؟</h3>
+    <p>
+      «زکات علم، نشر آن است.» پروژهٔ «فرهنگ جامع گویش بختیاری» با این باور ساخته شده که دانش
+      باید در اختیار همه باشد و با همکاری جمعی رشد کند. اگر در حوزهٔ زبان‌شناسی، گویش‌شناسی،
+      ایران‌شناسی، یا آموزش زبان فعالیت دارید — یا اگر گویشور بختیاری هستید — این صفحه برای شماست.
+    </p>
+  </div>
+
+  <!-- Roles -->
+  <section id="roles">
+    <h2>چه کسانی می‌توانند همکاری کنند؟</h2>
+
+    <div class="roles">
+
+      <div class="role">
+        <span class="role-icon">🔬</span>
+        <h4>زبان‌شناسان</h4>
+        <p>پژوهشگران حوزه‌های صرف، نحو، آواشناسی، ریشه‌شناسی، و زبان‌شناسی تاریخی.</p>
+        <ul>
+          <li>افزودن تحلیل‌های جدید</li>
+          <li>راستی‌آزمایی داده‌های موجود</li>
+          <li>نقد روش‌شناختی</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <span class="role-icon">🗺️</span>
+        <h4>گویش‌شناسان و ایران‌شناسان</h4>
+        <p>متخصصان گویش‌های ایرانی، توپونیم‌شناسی، و مطالعات منطقه‌ای.</p>
+        <ul>
+          <li>افزودن توپونیم‌های جدید</li>
+          <li>مقایسهٔ گویشی</li>
+          <li>مطالعات پیوستار زبانی</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <span class="role-icon">📚</span>
+        <h4>مدرسان زبان</h4>
+        <p>مدرسان و پژوهشگران حوزهٔ آموزش زبان، تهیهٔ محتوای آموزشی، و طراحی برنامهٔ درسی.</p>
+        <ul>
+          <li>تولید محتوای آموزشی بختیاری</li>
+          <li>طراحی درس‌های زبان</li>
+          <li>تدوین دستور مقابله‌ای</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <span class="role-icon">👥</span>
+        <h4>گویشوران بختیاری</h4>
+        <p>صاحبان اصلی زبان — گویشوران هفت‌لنگ، چهارلنگ، و مناطق مختلف.</p>
+        <ul>
+          <li>ثبت واژه‌های جدید</li>
+          <li>ثبت روایت‌های شفاهی</li>
+          <li>ثبت ضرب‌المثل، بیت، و فولکلور</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <span class="role-icon">🌍</span>
+        <h4>مترجمان</h4>
+        <p>مترجمان زبان‌های انگلیسی، عربی، فرانسوی، و آلمانی برای بخش چندزبانهٔ پروژه.</p>
+        <ul>
+          <li>ترجمهٔ تحلیل‌های علمی</li>
+          <li>ترجمهٔ مقالات و صفحات</li>
+          <li>بازبینی ترجمه‌های موجود</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <span class="role-icon">💻</span>
+        <h4>توسعه‌دهندگان</h4>
+        <p>برنامه‌نویسان، طراحان وب، و متخصصان داده برای بهبود زیرساخت فنی پروژه.</p>
+        <ul>
+          <li>توسعهٔ API</li>
+          <li>بهبود جستجو</li>
+          <li>طراحی صفحه‌های تعاملی</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- How to collaborate -->
+  <section id="how">
+    <h2>چگونه همکاری کنیم؟</h2>
+
+    <div class="steps">
+
+      <div class="step">
+        <h4>۱. تماس اولیه</h4>
+        <p>از طریق ایمیل، تلگرام، یا واتس‌اپ با مؤلف پروژه تماس بگیرید و زمینهٔ تخصصی و علاقهٔ خود را بیان کنید.</p>
+      </div>
+
+      <div class="step">
+        <h4>۲. گفتگوی مقدماتی</h4>
+        <p>در یک گفتگوی کوتاه، حوزهٔ همکاری، انتظارات، و شیوهٔ مشارکت مشخص می‌شود.</p>
+      </div>
+
+      <div class="step">
+        <h4>۳. انتخاب نقش</h4>
+        <p>نقش شما در پروژه (پژوهشگر، گویشور، مترجم، توسعه‌دهنده) و سطح دسترسی مشخص می‌شود.</p>
+      </div>
+
+      <div class="step">
+        <h4>۴. شروع همکاری</h4>
+        <p>مشارکت شما در پروژه آغاز می‌شود — با ذکر نام شما در بخش «همکاران» (در صورت تمایل).</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contribution types -->
+  <section id="contribute">
+    <h2>چه چیزهایی می‌توانید اضافه کنید؟</h2>
+
+    <div style="background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 22px; margin:14px 0;">
+      <h3 style="margin-top:0">📖 حوزهٔ واژگانی</h3>
+      <ul>
+        <li>واژه‌های ناشناخته یا کم‌کاربرد</li>
+        <li>مترادف‌ها و صورت‌های محلی</li>
+        <li>واژگان تخصصی (گیاهان، حیوانات، ابزار، مشاغل)</li>
+      </ul>
+    </div>
+
+    <div style="background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 22px; margin:14px 0;">
+      <h3 style="margin-top:0">📜 حوزهٔ فرهنگی</h3>
+      <ul>
+        <li>ضرب‌المثل‌ها، بیت‌ها، و ترانه‌های محلی</li>
+        <li>روایت‌های شفاهی و افسانه‌ها</li>
+        <li>آیین‌ها، مراسم، و باورها</li>
+        <li>داستان‌های مرتبط با توپونیم‌ها (مثل «بید بی کس»)</li>
+      </ul>
+    </div>
+
+    <div style="background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 22px; margin:14px 0;">
+      <h3 style="margin-top:0">🔬 حوزهٔ علمی</h3>
+      <ul>
+        <li>تحلیل‌های صرفی، نحوی، آوایی</li>
+        <li>تحلیل‌های ریشه‌شناختی و تاریخی-تطبیقی</li>
+        <li>تحلیل‌های پراگماتیک و کاربردشناسی</li>
+        <li>مطالعات SLA و مقابله‌ای</li>
+      </ul>
+    </div>
+
+    <div style="background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 22px; margin:14px 0;">
+      <h3 style="margin-top:0">🎙️ حوزهٔ صوتی</h3>
+      <ul>
+        <li>ضبط صدای گویشوران (با رضایت آگاهانه)</li>
+        <li>تلفظ دقیق نام‌های مکانی و واژگان</li>
+        <li>ضبط روایت‌های شفاهی و بیت‌ها</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>راه‌های تماس</h2>
+
+    <div class="contact-grid">
+      <a class="contact-item" href="mailto:your-email@example.com">
+        <span class="ci-icon">📧</span>
+        <div class="ci-body">
+          <p class="ci-label">ایمیل</p>
+          <p class="ci-value">your-email@example.com</p>
+        </div>
+      </a>
+      <a class="contact-item" href="https://t.me/your_telegram_id">
+        <span class="ci-icon">✈️</span>
+        <div class="ci-body">
+          <p class="ci-label">تلگرام</p>
+          <p class="ci-value">@your_telegram_id</p>
+        </div>
+      </a>
+      <a class="contact-item" href="https://wa.me/989xxxxxxxxx">
+        <span class="ci-icon">💬</span>
+        <div class="ci-body">
+          <p class="ci-label">واتس‌اپ</p>
+          <p class="ci-value">+98 9xx xxx xxxx</p>
+        </div>
+      </a>
+      <a class="contact-item" href="https://instagram.com/your_instagram">
+        <span class="ci-icon">📸</span>
+        <div class="ci-body">
+          <p class="ci-label">اینستاگرام</p>
+          <p class="ci-value">@your_instagram</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="note">
+      <strong>نکته:</strong> در پیام اولیه، لطفاً زمینهٔ تخصصی، حوزهٔ علاقهٔ همکاری، و در صورت
+      تمایل، نمونه‌ای از کار یا پیشنهاد خود را بنویسید تا گفتگو مؤثرتر باشد.
+    </div>
+  </section>
+
+  <!-- Ethics -->
+  <section id="ethics">
+    <h2>اصول اخلاقی همکاری</h2>
+
+    <div style="background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 22px; margin:14px 0;">
+      <ul style="margin:0">
+        <li><strong>ذکر منبع:</strong> همهٔ محتوا با مجوز <code>CC-BY-4.0</code> منتشر می‌شود — استفادهٔ مجدد با ذکر منبع آزاد است.</li>
+        <li><strong>رضایت آگاهانه:</strong> برای ضبط صدا یا ثبت روایت از گویشوران، رضایت‌نامهٔ آگاهانه اخذ می‌شود (مطابق <code>ASA Compliance</code>).</li>
+        <li><strong>احترام به گویشوران:</strong> نام گویشوران تنها با اجازهٔ آن‌ها منتشر می‌شود؛ در غیر این صورت، شناسهٔ ناشناس (<code>SPK-01</code> و...) به کار می‌رود.</li>
+        <li><strong>صداقت علمی:</strong> هر ادعای علمی با ذکر منبع، سطح اعتماد، و محدودیت‌های روش‌شناختی ثبت می‌شود.</li>
+        <li><strong>پرهیز از تعصب زبانی:</strong> همهٔ گونه‌های بختیاری (هفت‌لنگ، چهارلنگ، و زیرشاخه‌ها) ارزش برابر دارند.</li>
+        <li><strong>نقدپذیری:</strong> همهٔ نقدها و پیشنهادها با احترام بررسی می‌شوند.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Thanks -->
+  <section id="thanks">
+    <h2>سپاس از همکاران</h2>
+
+    <p>
+      این پروژه مدیون زحمات و همکاری بسیاری از افراد است:
+    </p>
+    <ul>
+      <li><strong>۲۳ گویشور بختیاری</strong> — از ۱۲ منطقهٔ چهارمحال و بختیاری، خوزستان، و اصفهان</li>
+      <li><strong>پژوهشگران و مدرسان زبان</strong> — که با نظرات و نقدهای خود به غنای پروژه افزودند</li>
+      <li><strong>گویشوران و علاقه‌مندان</strong> — که واژه‌ها، بیت‌ها، و روایت‌های شفاهی خود را در اختیار گذاشتند</li>
+      <li><strong>مترجمان</strong> — که محتوای چندزبانهٔ پروژه را ممکن ساختند</li>
+    </ul>
+    <p>
+      <strong>نام شما</strong> — در صورت تمایل، به لیست همکاران اضافه خواهد شد.
+    </p>
+  </section>
+
+  <div class="cite">
+    <strong>استناد پیشنهادی:</strong><br>
+    پروژهٔ فرهنگ جامع گویش بختیاری (۲۰۲۶). <em>همکاری پژوهشی</em>.
+    بازیابی‌شده از https://hhbabadi-arch.github.io/bakhtiarian---dialect/collaborate.html — CC-BY-4.0.
+  </div>
+
+</main>
+
+<footer class="end">
+  <p><strong>فرهنگ جامع گویش بختیاری</strong> — میراث ناملموس · با هم می‌سازیم</p>
+  <p style="opacity:.85; font-size:.85em; margin-top:6px">
+    مجوز CC-BY-4.0 · Glottolog bakh1245 · ISO 639-3 bqi
+  </p>
+  <p style="margin-top:10px">
+    <a href="index.html">→ بازگشت به صفحهٔ اصلی</a>
+  </p>
+</footer>
+
+</body>
+</html>
