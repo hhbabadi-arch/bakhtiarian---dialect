@@ -621,14 +621,57 @@
       },
       "sound_laws": ["loss of final vowel / case ending"],
       "confidence": "high",
-      "source": "Mayrhofer EWAia s.v. mām"
-    }
+      
+          "source": "Mayrhofer EWAia s.v. mām"
+  },
 
-  ],
+  {
+    "entry_id": "etym-ardal-031",
+    "form": "اردل",
+    "aliases": ["Ardal"],
+    "gloss_fa": "اردل (شهرستان)",
+    "gloss_en": "Ardal (county)",
+    "pie": "—",
+    "proto_iranian": "—",
+    "cognates": {
+      "sanskrit": "—",
+      "avestan": "—",
+      "old_persian": "—",
+      "middle_persian": "—",
+      "new_persian": "Ardal"
+    },
+    "sound_laws": [],
+    "confidence": "low",
+    "source": "—",
+    "note": "ریشه‌شناسی نامشخص — نیازمند بررسی تطبیقی با «اردکان» (یزد) و «اردستان» (اصفهان)."
+  },
 
-  "summary": {
-    "total_entries": 30,
-    "false_cognates": 2,
+  {
+    "entry_id": "etym-gur-032",
+    "form": "گور",
+    "aliases": ["gūr", "gowr"],
+    "gloss_fa": "گور، قبر",
+    "gloss_en": "grave, tomb",
+    "pie": "uncertain",
+    "proto_iranian": "*gōra- (احتمال)",
+    "cognates": {
+      "sanskrit": "—",
+      "avestan": "—",
+      "old_persian": "—",
+      "middle_persian": "gōr",
+      "new_persian": "gūr"
+    },
+    "sound_laws": ["*ō → ū (Middle→New Persian)"],
+    "confidence": "medium",
+    "source": "MacKenzie (1971), s.v. gōr",
+    "note": "ارتباط با «گبر» (gabr) مورد بحث است — برخی از آرامی grbʾ «مرد» می‌دانند. «گور» = «قبر» در پارسی میانه مستند است. توپونیم‌ها: بَردگوری، گورمیزه."
+  }
+
+],
+
+"summary": {
+  "total_entries": 32,
+  "false_cognates": 2,
     "sound_laws_count": 10,
     "confidence_distribution": {
       "high": 25,
