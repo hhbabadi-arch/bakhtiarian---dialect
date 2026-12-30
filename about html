@@ -312,7 +312,11 @@
         تماس باشید.
       </p>
       
-    
+    <div class="cta-links">
+  <a href="mailto:your-email@example.com">📧 ایمیل</a>
+  <a href="https://t.me/your_telegram_id">✈️ تلگرام</a>
+  <a href="collaborate.html">🤝 همکاری پژوهشی</a>
+</div>
     </div>
   </section>
 
