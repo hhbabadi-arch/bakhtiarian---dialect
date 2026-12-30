@@ -181,7 +181,13 @@
 <body>
 
 <nav class="navbar">
-  
+  <div class="nav-links">
+  <a href="index.html">صفحهٔ اصلی</a>
+  <a href="analyses.html">تحلیل‌های علمی</a>
+  <a href="language.html">مقالات</a>
+  <a href="about-en.html">English</a>
+  <a href="collaborate.html">🤝 همکاری</a>
+</div>
   </div>
 </nav>
 
