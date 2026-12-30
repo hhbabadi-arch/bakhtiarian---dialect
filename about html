@@ -311,11 +311,8 @@
         همکاری هستید — یا اگر گویشور بختیاری هستید و می‌خواهید دانش خود را ثبت کنید — با ما در
         تماس باشید.
       </p>
-      <div class="cta-links">
-        <a href="mailto:your-email@example.com">📧 ایمیل</a>
-        <a href="https://t.me/your_telegram_id">✈️ تلگرام</a>
-        <a href="index.html#contact">📬 صفحهٔ تماس</a>
-      </div>
+      
+    
     </div>
   </section>
 
