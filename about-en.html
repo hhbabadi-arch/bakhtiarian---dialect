@@ -1,1 +1,311 @@
 
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About the Author &amp; Project Philosophy | Comprehensive Dictionary of the Bakhtiari Dialect</title>
+<meta name="description" content="About the author of the Bakhtiari Comprehensive Dictionary Project — a linguist fluent in four languages, and his philosophy of open science.">
+<style>
+  :root{
+    --green:#2f5d3a; --green-light:#e8f0e4; --green-dark:#1e3d26;
+    --sand:#faf7f0; --ink:#222; --muted:#555; --line:#d8d2c4;
+    --gold:#b8860b; --gold-light:#fdf6e3;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.75; margin:0; padding:0; background:var(--sand); color:var(--ink);
+    font-size:17px;
+  }
+  .navbar{position:sticky; top:0; background:rgba(30,61,38,.96); backdrop-filter:blur(8px); z-index:1000; box-shadow:0 2px 10px rgba(0,0,0,.2); padding:10px 20px}
+  .nav-container{max-width:900px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px}
+  .nav-brand{color:#fff; text-decoration:none; font-weight:bold; font-size:1.05em}
+  .nav-links{display:flex; gap:14px; flex-wrap:wrap}
+  .nav-links a{color:#e8f0e4; text-decoration:none; font-size:.9em}
+  .nav-links a:hover{color:#fff; text-decoration:underline}
+  header.top{background:linear-gradient(135deg,var(--green-dark),var(--green)); color:#fff; padding:48px 20px 38px; text-align:center}
+  header.top h1{margin:0 0 10px; font-size:1.8em}
+  header.top .en{font-style:italic; opacity:.92; margin:0 0 8px; font-size:1em}
+  header.top .sub{opacity:.9; font-size:.9em; margin:0}
+  main{max-width:900px; margin:0 auto; padding:28px 20px 70px}
+  .back-link{display:inline-block; margin-bottom:16px; color:var(--green); text-decoration:none; font-weight:600}
+  .back-link:hover{text-decoration:underline}
+  h2{color:var(--green-dark); border-bottom:2px solid var(--green); padding-bottom:6px; margin:36px 0 14px; font-size:1.35em}
+  h3{color:var(--green); margin-top:22px; font-size:1.08em}
+  p{margin:.8em 0; text-align:justify}
+  ul,ol{padding-inline-start:1.4em}
+  li{margin:.4em 0}
+
+  .author-card{
+    background:#fff; border:1px solid var(--line);
+    border-radius:14px; padding:22px 26px;
+    margin:14px 0 24px;
+    display:flex; gap:20px; align-items:flex-start;
+    box-shadow:0 2px 10px rgba(47,93,58,.06);
+  }
+  .author-avatar{
+    display:inline-flex; align-items:center; justify-content:center;
+    width:80px; height:80px; border-radius:50%;
+    background:linear-gradient(135deg,var(--green-dark),var(--green));
+    color:#fff; font-size:2em; font-weight:700; flex-shrink:0;
+    box-shadow:0 4px 12px rgba(47,93,58,.25);
+  }
+  .author-info{flex:1}
+  .author-info h3{margin:0 0 4px; color:var(--green-dark); font-size:1.2em; border:none; padding:0}
+  .author-info .role{color:var(--muted); font-size:.92em; margin:0 0 10px; font-style:italic}
+  .author-info p{margin:.5em 0; font-size:.94em}
+
+  .lang-chips{display:flex; flex-wrap:wrap; gap:8px; margin:10px 0}
+  .lang-chip{display:inline-block; background:var(--green-light); color:var(--green-dark); border:1px solid #cfe2d6; border-radius:999px; padding:3px 14px; font-size:.85em; font-weight:600}
+
+  .philosophy{
+    background:linear-gradient(135deg, var(--gold-light), #fff);
+    border:1px solid #f0dcae; border-radius:14px;
+    padding:22px 26px; margin:16px 0;
+    border-left:4px solid var(--gold);
+  }
+  .philosophy h3{color:var(--gold); margin:0 0 10px; font-size:1.15em}
+  .philosophy p{margin:.6em 0}
+
+  .quote-block{
+    background:#f3efe4; border-left:4px solid var(--green);
+    border-radius:8px 0 0 8px;
+    padding:16px 22px; margin:20px 0;
+    font-style:italic; font-size:1.05em; color:var(--green-dark);
+  }
+  .quote-block .source{display:block; margin-top:10px; font-size:.85em; color:var(--muted); font-style:normal}
+  .quote-block .arabic{
+    display:block; direction:rtl; text-align:right;
+    font-family:"Amiri","Noto Naskh Arabic",Tahoma,sans-serif;
+    font-size:1.15em; margin-bottom:6px;
+  }
+
+  .principles{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:16px 0}
+  @media(max-width:720px){.principles{grid-template-columns:1fr}}
+  .principle{background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 20px; transition:border-color .2s, transform .2s, box-shadow .2s}
+  .principle:hover{border-color:var(--green); transform:translateY(-2px); box-shadow:0 4px 12px rgba(47,93,58,.1)}
+  .principle .icon{display:inline-block; font-size:1.6em; margin-bottom:6px}
+  .principle h4{margin:0 0 6px; color:var(--green-dark); font-size:1em}
+  .principle p{margin:0; font-size:.9em; color:var(--muted)}
+
+  .cta{
+    background:linear-gradient(135deg, var(--green-dark), var(--green));
+    color:#fff; border-radius:14px; padding:26px 30px; margin:24px 0; text-align:center;
+  }
+  .cta h3{margin:0 0 10px; color:#fff; font-size:1.2em}
+  .cta p{margin:.5em 0; opacity:.95; font-size:.95em}
+  .cta .cta-links{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:16px}
+  .cta .cta-links a{display:inline-block; padding:10px 20px; background:rgba(255,255,255,.15); color:#fff; border:1px solid rgba(255,255,255,.3); border-radius:8px; text-decoration:none; font-weight:600; font-size:.9em; transition:all .2s}
+  .cta .cta-links a:hover{background:rgba(255,255,255,.25)}
+
+  .note{background:#fff6e0; border:1px solid #f0dcae; color:#5c4200; border-radius:10px; padding:14px 18px; margin:14px 0; font-size:.92em}
+  .cite{background:#f3f7f4; border:1px dashed #b9d3c2; border-radius:10px; padding:14px 18px; font-size:.9em}
+  footer.end{background:var(--green-dark); color:#e8f0e4; text-align:center; padding:26px 20px; margin-top:48px; font-size:.88em; line-height:1.9}
+  footer.end a{color:#b5d6b9}
+  @media(max-width:600px){
+    header.top h1{font-size:1.4em}
+    body{font-size:16px}
+    .author-card{flex-direction:column; text-align:center; align-items:center}
+    .author-avatar{width:70px; height:70px; font-size:1.8em}
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">🌿 Bakhtiari Dialect</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="analyses.html">Analyses</a>
+      <a href="language.html">Articles</a>
+      <a href="about.html">نسخهٔ فارسی</a>
+    </div>
+  </div>
+</nav>
+
+<header class="top">
+  <h1>👤 About the Author &amp; Project Philosophy</h1>
+  <p class="en">About the Author &amp; Project Philosophy</p>
+  <p class="sub">Science is a shared heritage — not a hidden treasure</p>
+</header>
+
+<main>
+
+  <a class="back-link" href="index.html">← Back to Home</a>
+
+  <section id="author">
+    <h2>About the Author</h2>
+
+    <div class="author-card">
+      <div class="author-avatar">H</div>
+      <div class="author-info">
+        <h3>Hamid Reza Habibi Babadi</h3>
+        <p class="role">Linguist · Language Instructor · Author of the Bakhtiari Comprehensive Dictionary Project</p>
+
+        <div class="lang-chips">
+          <span class="lang-chip">🇬🇧 English</span>
+          <span class="lang-chip">🇫🇷 Français</span>
+          <span class="lang-chip">🇸🇦 العربية</span>
+          <span class="lang-chip">🇩🇪 Deutsch</span>
+        </div>
+
+        <p>
+          A researcher and language instructor fluent in <strong>English, French, Arabic, and German</strong>,
+          active in the fields of <strong>language teaching</strong> and <strong>linguistics</strong>.
+          This multilingual expertise is reflected in the project's multilingual content — five-language
+          scientific articles, trilingual analyses, and comparative documentation.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="philosophy">
+    <h2>Project Philosophy</h2>
+
+    <div class="philosophy">
+      <h3>📖 Knowledge does not belong in dark rooms</h3>
+      <p>
+        The author believes that <strong>knowledge must not be confined to dark rooms and archives</strong>.
+        What has been gathered should be made available to its audience in a fitting form — so that it can
+        be usefully used, and so that others may add to it.
+      </p>
+      <p>
+        The heritage of the past, if kept in dark rooms, archives, and private bookshelves, is
+        <strong>valuable, yes</strong>, but as the elders have said:
+      </p>
+    </div>
+
+    <div class="quote-block">
+      <span class="arabic">زكاة العلم نشره</span>
+      «The alms-giving (zakāt) of knowledge is its dissemination.»
+      <span class="source">— Classical Arabic saying / well-known tradition on the sharing of knowledge</span>
+    </div>
+
+    <p>
+      Therefore, the "Comprehensive Dictionary of the Bakhtiari Dialect" project makes all of its
+      achievements — from the lexical and morphological corpus to the scientific analyses, structured
+      data, and interactive pages — <strong>freely and openly available</strong>. The structured data
+      (JSON) can be downloaded and reused by researchers, and the scientific pages are ready for
+      academic citation.
+    </p>
+  </section>
+
+  <section id="principles">
+    <h2>Governing Principles</h2>
+
+    <div class="principles">
+      <div class="principle">
+        <span class="icon">🔓</span>
+        <h4>Open Access</h4>
+        <p>All content is published under <code>CC-BY-4.0</code> — free to use, redistribute, and adapt with attribution.</p>
+      </div>
+      <div class="principle">
+        <span class="icon">🤝</span>
+        <h4>Collaboration</h4>
+        <p>The author welcomes comments, critiques, and contributions — science grows collectively.</p>
+      </div>
+      <div class="principle">
+        <span class="icon">🔍</span>
+        <h4>Methodological Transparency</h4>
+        <p>Every analysis is published with sources, confidence level, and methodological caveats — honesty comes first.</p>
+      </div>
+      <div class="principle">
+        <span class="icon">📚</span>
+        <h4>International Standards</h4>
+        <p>The project follows <code>Glottolog</code>, <code>ISO 639-3</code>, and <code>CC-BY-4.0</code>.</p>
+      </div>
+      <div class="principle">
+        <span class="icon">🌍</span>
+        <h4>Multilingualism</h4>
+        <p>Content is available in Persian, English, Arabic, French, and German — for a global audience.</p>
+      </div>
+      <div class="principle">
+        <span class="icon">🎯</span>
+        <h4>Long-Term Goal</h4>
+        <p>Inscription of the Bakhtiari dialect in UNESCO's Intangible Cultural Heritage list (<code>ICH-02</code>) as living heritage.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="collaborate">
+    <h2>Invitation to Collaborate</h2>
+
+    <div class="cta">
+      <h3>🤝 Built Together</h3>
+      <p>
+        The author welcomes the valuable insights of scholars and researchers. Adding new findings to
+        this corpus will make it more fruitful for everyone in the future.
+      </p>
+      <p>
+        If you work in linguistics, dialectology, Iranian studies, or language teaching and would like
+        to collaborate — or if you are a Bakhtiari speaker who would like to contribute your knowledge —
+        please get in touch.
+      </p>
+      <div class="cta-links">
+        <a href="mailto:your-email@example.com">📧 Email</a>
+        <a href="https://t.me/your_telegram_id">✈️ Telegram</a>
+        <a href="collaborate.html">🤝 Collaborate</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="why-open">
+    <h2>Why Open Access?</h2>
+
+    <p>
+      The history of science shows that <strong>scientific progress depends on the free exchange of ideas</strong>.
+      Many great discoveries have grown from dialogue, critique, and additions by others to the work of
+      predecessors. If knowledge is locked away — by persons or institutions — it does not grow, and may
+      eventually be forgotten.
+    </p>
+
+    <div class="note">
+      <strong>Three key reasons for open access in the Bakhtiari project:</strong>
+      <ul style="margin:.5em 0 0; padding-inline-start:1.4em;">
+        <li><strong>The language is endangered</strong> — closed documentation accelerates extinction. The more people know, the more they preserve.</li>
+        <li><strong>Researchers need data</strong> — without open access to the corpus, independent research is impossible.</li>
+        <li><strong>The speech community owns the language</strong> — this heritage belongs to them, not to private archives.</li>
+      </ul>
+    </div>
+
+    <div class="quote-block">
+      «If knowledge stays on private shelves, though it has value, its value is like a treasure in a
+      tomb — of no use to anyone.»
+      <span class="source">— Adapted from the project author's words</span>
+    </div>
+  </section>
+
+  <section id="summary">
+    <h2>At a Glance</h2>
+    <table style="width:100%; border-collapse:collapse; margin:14px 0; background:#fff; font-size:.92em;">
+      <tbody>
+        <tr><th style="text-align:left; padding:10px 14px; background:var(--green-light); color:var(--green-dark); border:1px solid var(--line); width:35%;">Author</th><td style="padding:10px 14px; border:1px solid var(--line);">Hamid Reza Habibi Babadi</td></tr>
+        <tr><th style="text-align:left; padding:10px 14px; background:var(--green-light); color:var(--green-dark); border:1px solid var(--line);">Fields</th><td style="padding:10px 14px; border:1px solid var(--line);">Linguistics, language teaching, language documentation</td></tr>
+        <tr><th style="text-align:left; padding:10px 14px; background:var(--green-light); color:var(--green-dark); border:1px solid var(--line);">Working languages</th><td style="padding:10px 14px; border:1px solid var(--line);">Persian (native), English, French, Arabic, German</td></tr>
+        <tr><th style="text-align:left; padding:10px 14px; background:var(--green-light); color:var(--green-dark); border:1px solid var(--line);">Key philosophy</th><td style="padding:10px 14px; border:1px solid var(--line);">«The zakāt of knowledge is its dissemination» — open access to knowledge</td></tr>
+        <tr><th style="text-align:left; padding:10px 14px; background:var(--green-light); color:var(--green-dark); border:1px solid var(--line);">License</th><td style="padding:10px 14px; border:1px solid var(--line);">CC-BY-4.0 — free use, redistribution, and adaptation with attribution</td></tr>
+        <tr><th style="text-align:left; padding:10px 14px; background:var(--green-light); color:var(--green-dark); border:1px solid var(--line);">Standards</th><td style="padding:10px 14px; border:1px solid var(--line);">Glottolog <code>bakh1245</code> · ISO 639-3 <code>bqi</code></td></tr>
+        <tr><th style="text-align:left; padding:10px 14px; background:var(--green-light); color:var(--green-dark); border:1px solid var(--line);">Long-term goal</th><td style="padding:10px 14px; border:1px solid var(--line);">UNESCO Intangible Cultural Heritage inscription (ICH-02)</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="cite">
+    <strong>Suggested citation:</strong><br>
+    Bakhtiari Comprehensive Dictionary Project (2026). <em>About the Author &amp; Project Philosophy</em>.
+    Retrieved from https://hhbabadi-arch.github.io/bakhtiarian---dialect/about-en.html — CC-BY-4.0.
+  </div>
+
+</main>
+
+<footer class="end">
+  <p><strong>Comprehensive Dictionary of the Bakhtiari Dialect</strong> — Intangible Heritage · Documentation, Preservation, and Dissemination</p>
+  <p style="opacity:.85; font-size:.85em; margin-top:6px">License CC-BY-4.0 · Glottolog bakh1245 · ISO 639-3 bqi</p>
+  <p style="margin-top:10px"><a href="index.html">→ Back to Home</a></p>
+</footer>
+
+</body>
+</html>
