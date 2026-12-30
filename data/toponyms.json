@@ -1364,3 +1364,47 @@
     ]
   }
 }
+
+{
+  "id": "top-064",
+  "name": "اردل",
+  "aliases": ["Ardal"],
+  "type": "town",
+  "region": "چهارمحال و بختیاری",
+  "gloss_fa": "اردل (شهرستان اردل)",
+  "gloss_en": "Ardal (Ardal County)",
+  "etymology": {
+    "components": [
+      { "form": "اردل", "gloss": "نام محلی (احتمال: از ریشهٔ «ارد» + پسوند «ـل»)" }
+    ],
+    "literal_meaning": "نام محلی — ریشه‌شناسی نیازمند بررسی تطبیقی",
+    "confidence": "low",
+    "note": "ریشه‌شناسی «اردل» نیازمند بررسی تطبیقی با منابع ایرانی باستان و گویش‌های منطقه است."
+  },
+  "description_fa": "شهرستان اردل در استان چهارمحال و بختیاری؛ یکی از شهرستان‌های بختیاری‌نشین منطقه.",
+  "description_en": "Ardal County in Chaharmahal and Bakhtiari Province; one of the Bakhtiari-inhabited counties.",
+  "source": "تقسیمات کشوری + تحلیل پروژه"
+},
+
+{
+  "id": "top-065",
+  "name": "گورمیزه",
+  "aliases": ["Gourmizeh", "Gūrmīzeh"],
+  "type": "mountain",
+  "region": "اردل",
+  "gloss_fa": "گورمیزه (منطقه، کوه، و پروژهٔ تونل)",
+  "gloss_en": "Gourmizeh (region, mountain, and tunnel project)",
+  "etymology": {
+    "components": [
+      { "form": "گور", "gloss": "گور، قبر (بختیاری)" },
+      { "form": "میزه", "gloss": "میز، سکو (احتمال)" }
+    ],
+    "literal_meaning": "گورِ سکو (احتمال) / گورِ میزمانند",
+    "confidence": "medium",
+    "note": "«گور» در بختیاری به‌معنای «قبر» است (همان ریشهٔ «بَردگوری» = گور سنگی). ترکیب «گور+میزه» احتمالاً به گورهای صخره‌ای یا ساختار سنگی اشاره دارد."
+  },
+  "description_fa": "نام منطقه، کوه، و پروژهٔ تونل راهسازی معروف در شهرستان اردل.",
+  "description_en": "Name of a region, mountain, and famous road-tunnel project in Ardal County.",
+  "cultural_note": "پیوند ریشه‌شناختی با «بَردگوری» (گور سنگی) — هر دو از ریشهٔ «گور» به‌معنای قبر در بختیاری.",
+  "source": "مشاهدات میدانی + تقسیمات کشوری"
+}
