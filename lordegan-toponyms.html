@@ -1,1 +1,379 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>توپونیم‌های لردگان | فرهنگ جامع گویش بختیاری</title>
+<meta name="description" content="فهرست جامع توپونیم‌های شهرستان لردگان: روستاها، نام‌های شهری، وجه تسمیه و الگوهای نام‌گذاری.">
+<style>
+  :root{
+    --ink:#1f2a24; --muted:#5c6b63; --bg:#fbfaf7; --card:#ffffff;
+    --accent:#2f6d4f; --accent-soft:#e8f1eb; --line:#dfe6e0; --warn:#8a5a00; --warn-bg:#fff6e0;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Vazirmatn","IRANSans","Segoe UI",Tahoma,sans-serif;
+    line-height:1.9; font-size:17px;
+  }
+  .wrap{max-width:1000px; margin:0 auto; padding:28px 20px 80px}
+  header.top{
+    display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between;
+    padding:12px 0 20px; border-bottom:1px solid var(--line); margin-bottom:24px;
+  }
+  header.top a.back{color:var(--accent); text-decoration:none; font-weight:600}
+  h1{font-size:1.85rem; margin:.2em 0 .3em; color:var(--accent); line-height:1.5}
+  .lead{color:var(--muted); font-size:1.02rem; margin-bottom:1em; text-align:justify}
+  .badge{
+    display:inline-block; background:var(--accent-soft); color:var(--accent);
+    border:1px solid #cfe2d6; border-radius:999px; padding:2px 12px; font-size:.82rem; margin-inline-end:6px;
+  }
+  h2{
+    font-size:1.3rem; margin:2em 0 .5em; padding-bottom:.3em;
+    border-bottom:2px solid var(--accent-soft); color:var(--accent);
+  }
+  h3{font-size:1.05rem; margin:1.2em 0 .4em; color:var(--accent)}
+  p{margin:.7em 0; text-align:justify}
+  ul,ol{padding-inline-start:1.4em}
+  li{margin:.35em 0}
+
+  .stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(140px, 1fr));
+    gap:12px; margin:20px 0;
+  }
+  .stat{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:12px; padding:14px 16px; text-align:center;
+  }
+  .stat b{display:block; font-size:1.6em; color:var(--accent); line-height:1.2; margin-bottom:4px}
+  .stat span{font-size:.85em; color:var(--muted)}
+
+  .tabs{display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 20px}
+  .tab-btn{
+    padding:9px 16px; border:1px solid var(--line);
+    background:#fff; color:var(--ink); border-radius:8px;
+    cursor:pointer; font-family:inherit; font-size:.92em;
+    font-weight:600; transition:all .2s;
+  }
+  .tab-btn:hover{background:var(--accent-soft); border-color:var(--accent)}
+  .tab-btn.active{background:var(--accent); color:#fff; border-color:var(--accent)}
+
+  .tab-content{display:none}
+  .tab-content.active{display:block}
+
+  /* Category accordion */
+  .cat{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:12px; margin:14px 0; overflow:hidden;
+  }
+  .cat summary{
+    padding:14px 20px; cursor:pointer;
+    background:linear-gradient(135deg, var(--accent-soft), #fff);
+    font-weight:700; color:var(--accent); font-size:1.02em;
+    list-style:none; display:flex; justify-content:space-between; align-items:center;
+    border-bottom:1px solid var(--line);
+  }
+  .cat summary::-webkit-details-marker{display:none}
+  .cat summary::after{
+    content:"▼"; font-size:.75em; color:var(--muted);
+    transition:transform .2s;
+  }
+  .cat[open] summary::after{transform:rotate(180deg)}
+  .cat .summary-meta{font-size:.85em; color:var(--muted); font-weight:400}
+  .cat .villages{
+    padding:14px 18px 18px;
+    display:flex; flex-wrap:wrap; gap:8px;
+  }
+  .v-chip{
+    display:inline-block; padding:4px 12px;
+    background:#f3f4f1; border:1px solid var(--line);
+    border-radius:8px; font-size:.9em; color:var(--ink);
+  }
+
+  /* Etymology card */
+  .ety-card{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:14px; padding:16px 20px; margin:14px 0;
+    transition:box-shadow .2s, border-color .2s;
+  }
+  .ety-card:hover{border-color:var(--accent); box-shadow:0 4px 14px rgba(47,109,79,.1)}
+  .ety-card .name{
+    font-weight:700; font-size:1.1rem; color:var(--accent);
+    margin-bottom:.3em;
+  }
+  .ety-card .alt{
+    display:inline-block; background:var(--accent-soft); color:var(--accent);
+    border-radius:6px; padding:1px 8px; font-size:.78em;
+    margin-inline-start:6px; direction:ltr;
+    font-family:ui-monospace,Consolas,monospace;
+  }
+  .ety-card .meta{color:var(--muted); font-size:.88rem; margin-top:4px}
+  .ety-card .meta b{color:var(--accent)}
+  .ety-card .etym{
+    background:#f3f7f4; border-right:3px solid var(--accent);
+    border-radius:0 6px 6px 0; padding:8px 14px; margin-top:8px;
+    font-size:.85rem; color:var(--muted);
+  }
+  .ety-card .etym strong{color:var(--accent)}
+  .ety-card .note{
+    background:var(--warn-bg); border:1px solid #f0dcae;
+    color:#5c4200; border-radius:6px; padding:6px 10px;
+    margin-top:6px; font-size:.82rem;
+  }
+
+  /* Pattern cards */
+  .patterns{
+    display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));
+    gap:12px; margin:14px 0;
+  }
+  .pattern{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:10px; padding:14px 16px;
+  }
+  .pattern .prefix{
+    font-weight:700; color:var(--accent);
+    font-family:ui-monospace,Consolas,monospace;
+    font-size:.95em; margin-bottom:4px;
+  }
+  .pattern .meaning{color:var(--ink); font-size:.9em; margin-bottom:4px}
+  .pattern .example{
+    color:var(--muted); font-size:.82em; margin-bottom:6px;
+  }
+  .pattern .note{color:var(--muted); font-size:.8em; font-style:italic}
+
+  /* Urban names */
+  .urban-list{
+    display:flex; flex-wrap:wrap; gap:8px; margin:14px 0;
+  }
+  .urban-chip{
+    display:inline-block; padding:5px 14px;
+    background:var(--card); border:1px solid var(--line);
+    border-radius:999px; font-size:.88em;
+  }
+
+  .cite{background:#f3f7f4; border:1px dashed #b9d3c2; border-radius:12px; padding:14px 18px; font-size:.9rem}
+  footer.end{margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:.88rem}
+  footer.end a{color:var(--accent); text-decoration:none; font-weight:600}
+  .empty-msg{text-align:center; padding:30px; color:var(--muted); font-size:.95em}
+  @media(max-width:600px){
+    h1{font-size:1.35rem}
+    body{font-size:16px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="back" href="index.html">← بازگشت به فرهنگ جامع گویش بختیاری</a>
+    <span class="badge">توپونیم‌های منطقه‌ای</span>
+    <span class="badge">لردگان</span>
+  </header>
+
+  <h1>🏘️ توپونیم‌های شهرستان لردگان</h1>
+  <p class="lead">
+    شهرستان لردگان در استان چهارمحال و بختیاری، با بافت عشایری و طبیعی، <strong>توپونیم‌های
+    متنوعی</strong> دارد: روستاها، نام‌های شهری، و نام‌های محلی با وجه تسمیه‌های گویا. این صفحه،
+    فهرست جامع این توپونیم‌ها را همراه با تحلیل زبانی و الگوهای نام‌گذاری ارائه می‌دهد.
+  </p>
+
+  <div class="stats" id="stats">
+    <div class="stat"><b id="stat-villages">—</b><span>روستا</span></div>
+    <div class="stat"><b id="stat-categories">—</b><span>دستهٔ نام‌گذاری</span></div>
+    <div class="stat"><b id="stat-etymologies">—</b><span>وجه تسمیهٔ تفصیلی</span></div>
+    <div class="stat"><b id="stat-patterns">—</b><span>الگوی نام‌گذاری</span></div>
+  </div>
+
+  <div class="tabs" role="tablist">
+    <button class="tab-btn active" data-tab="villages" role="tab">🏘️ روستاها</button>
+    <button class="tab-btn" data-tab="etymologies" role="tab">📜 وجه تسمیه</button>
+    <button class="tab-btn" data-tab="patterns" role="tab">🔤 الگوهای نام‌گذاری</button>
+    <button class="tab-btn" data-tab="urban" role="tab">🏙️ نام‌های شهری</button>
+  </div>
+
+  <div id="villages" class="tab-content active">
+    <h2>🏘️ روستاها و آبادی‌ها</h2>
+    <p>
+      روستاهای شهرستان لردگان بر اساس <strong>پیشوند نام</strong> دسته‌بندی شده‌اند. روی هر دسته
+      کلیک کنید تا فهرست روستاها را ببینید.
+    </p>
+    <div id="villages-container">
+      <p class="empty-msg">در حال بارگذاری…</p>
+    </div>
+  </div>
+
+  <div id="etymologies" class="tab-content">
+    <h2>📜 وجه تسمیه — ۵ روستای شاخص</h2>
+    <p>
+      پنج روستای لردگان با وجه تسمیه‌های گویا و مستند — با تحلیل زبانی و ریشه‌شناختی.
+    </p>
+    <div id="etymologies-container">
+      <p class="empty-msg">در حال بارگذاری…</p>
+    </div>
+  </div>
+
+  <div id="patterns" class="tab-content">
+    <h2>🔤 الگوهای نام‌گذاری</h2>
+    <p>
+      الگوهای پرکاربرد نام‌گذاری در توپونیم‌های لردگان — بر اساس پیشوندها و معانی.
+    </p>
+    <div id="patterns-container">
+      <p class="empty-msg">در حال بارگذاری…</p>
+    </div>
+  </div>
+
+  <div id="urban" class="tab-content">
+    <h2>🏙️ نام‌های شهری و محلات</h2>
+    <p>
+      نام‌های شهری، شهرک‌ها، و محلات شهر لردگان.
+    </p>
+    <div id="urban-container">
+      <p class="empty-msg">در حال بارگذاری…</p>
+    </div>
+  </div>
+
+  <div class="cite">
+    <strong>استناد پیشنهادی:</strong><br>
+    پروژهٔ فرهنگ جامع گویش بختیاری (۲۰۲۶). «توپونیم‌های شهرستان لردگان».
+    بازیابی‌شده از https://hhbabadi-arch.github.io/bakhtiarian---dialect/lordegan-toponyms.html — CC-BY-4.0.
+  </div>
+
+  <footer class="end">
+    <p><strong>فرهنگ جامع گویش بختیاری</strong> — میراث ناملموس · توپونیم‌شناسی</p>
+    <p style="margin-top:10px">
+      <a href="toponyms.html">🗺️ فهرست توپونیم‌ها</a> ·
+      <a href="choghakhor.html">🏞️ چغاخور</a> ·
+      <a href="gur-toponyms.html">🪦 ریشه‌گور</a> ·
+      <a href="index.html">🏠 صفحهٔ اصلی</a>
+    </p>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  const dataUrl = 'data/lordegan.json';
+  let DATA = null;
+
+  const villagesContainer = document.getElementById('villages-container');
+  const etymologiesContainer = document.getElementById('etymologies-container');
+  const patternsContainer = document.getElementById('patterns-container');
+  const urbanContainer = document.getElementById('urban-container');
+
+  const statVillages = document.getElementById('stat-villages');
+  const statCategories = document.getElementById('stat-categories');
+  const statEtymologies = document.getElementById('stat-etymologies');
+  const statPatterns = document.getElementById('stat-patterns');
+
+  function renderCategory(key, cat){
+    const count = cat.villages.length;
+    const note = cat.note ? `<p style="padding:0 18px; margin:8px 0 0; color:var(--muted); font-size:.88em;">${cat.note}</p>` : '';
+    return `<details class="cat" ${key === 'water' ? 'open' : ''}>
+      <summary>
+        <span>${cat.label_fa}</span>
+        <span class="summary-meta">${count} روستا</span>
+      </summary>
+      ${note}
+      <div class="villages">
+        ${cat.villages.map(v => `<span class="v-chip">${v}</span>`).join('')}
+      </div>
+    </details>`;
+  }
+
+  function renderEtymology(e){
+    const comps = (e.etymology.components || []).map(c =>
+      `<li><code>${c.form}</code> = ${c.gloss}</li>`
+    ).join('');
+    const conf = e.etymology.confidence === 'high' ? 'اعتماد بالا' :
+                 e.etymology.confidence === 'medium' ? 'اعتماد متوسط' : 'اعتماد کم';
+    const confCls = e.etymology.confidence;
+    return `<div class="ety-card">
+      <div class="name">${e.name} ${e.aliases?.length ? `<span class="alt">${e.aliases.join(' · ')}</span>` : ''}</div>
+      <div class="meta"><b>معنا:</b> ${e.gloss_fa}</div>
+      <div class="meta">${e.description_fa || ''}</div>
+      <div class="etym">
+        <strong>ساخت:</strong>
+        <ul style="margin:.3em 0 0; padding-inline-start:1.4em">${comps}</ul>
+        <div style="margin-top:6px"><strong>معنای لفظی:</strong> ${e.etymology.literal_meaning}</div>
+        <div style="margin-top:4px; font-size:.85em">سطح اعتماد: ${conf}</div>
+        ${e.etymology.note ? `<div class="note"><strong>یادداشت:</strong> ${e.etymology.note}</div>` : ''}
+      </div>
+    </div>`;
+  }
+
+  function renderPattern(p){
+    return `<div class="pattern">
+      <div class="prefix">${p.prefix}</div>
+      <div class="meaning">${p.meaning_fa}</div>
+      <div class="example">مثال: ${p.example}</div>
+      <div class="note">${p.note_fa}</div>
+    </div>`;
+  }
+
+  function updateStats(){
+    let totalVillages = 0;
+    Object.values(DATA.villages_by_category).forEach(cat => {
+      totalVillages += cat.villages.length;
+    });
+    statVillages.textContent = totalVillages;
+    statCategories.textContent = Object.keys(DATA.villages_by_category).length;
+    statEtymologies.textContent = DATA.etymologies.length;
+    statPatterns.textContent = DATA.naming_patterns.length;
+  }
+
+  function render(){
+    if (!DATA) return;
+
+    let villagesHtml = '';
+    Object.entries(DATA.villages_by_category).forEach(([key, cat]) => {
+      villagesHtml += renderCategory(key, cat);
+    });
+    villagesContainer.innerHTML = villagesHtml;
+
+    etymologiesContainer.innerHTML = DATA.etymologies.map(renderEtymology).join('');
+
+    patternsContainer.innerHTML = `<div class="patterns">${DATA.naming_patterns.map(renderPattern).join('')}</div>`;
+
+    urbanContainer.innerHTML = `<div class="urban-list">${DATA.urban_names.map(u => `<span class="urban-chip">${u}</span>`).join('')}</div>`;
+  }
+
+  // Tabs
+  const buttons = document.querySelectorAll('.tab-btn');
+  const contents = document.querySelectorAll('.tab-content');
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    contents.forEach(c => c.classList.toggle('active', c.id === tabId));
+    if (history.replaceState) history.replaceState(null, '', '#' + tabId);
+  }
+  buttons.forEach(b => b.addEventListener('click', () => activate(b.dataset.tab)));
+  if (location.hash && document.getElementById(location.hash.slice(1))) {
+    activate(location.hash.slice(1));
+  }
+  window.addEventListener('hashchange', () => {
+    const id = location.hash.slice(1);
+    if (id && document.getElementById(id)) activate(id);
+  });
+
+  async function loadData(){
+    try {
+      const res = await fetch(dataUrl);
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      DATA = await res.json();
+      updateStats();
+      render();
+    } catch (e) {
+      const msg = '<p class="empty-msg" style="color:var(--warn)">خطا در بارگذاری <code>data/lordegan.json</code>. مسیر و انکودینگ فایل را بررسی کنید.</p>';
+      [villagesContainer, etymologiesContainer, patternsContainer, urbanContainer].forEach(el => el.innerHTML = msg);
+      console.error('lordegan.json load error:', e);
+    }
+  }
+
+  loadData();
+})();
+</script>
+
+</body>
+</html>
