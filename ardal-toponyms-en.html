@@ -1,1 +1,358 @@
 
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toponyms of Ardal | Comprehensive Dictionary of the Bakhtiari Dialect</title>
+<meta name="description" content="Complete list of Ardal County toponyms: villages, cities, naming patterns, historical names, and etymologies.">
+<style>
+  :root{
+    --ink:#1f2a24; --muted:#5c6b63; --bg:#fbfaf7; --card:#ffffff;
+    --accent:#2f6d4f; --accent-soft:#e8f1eb; --line:#dfe6e0; --warn:#8a5a00; --warn-bg:#fff6e0;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.75; font-size:17px;
+  }
+  .wrap{max-width:1000px; margin:0 auto; padding:28px 20px 80px}
+  header.top{
+    display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between;
+    padding:12px 0 20px; border-bottom:1px solid var(--line); margin-bottom:24px;
+  }
+  header.top a.back{color:var(--accent); text-decoration:none; font-weight:600}
+  h1{font-size:1.85rem; margin:.2em 0 .3em; color:var(--accent); line-height:1.4}
+  .lead{color:var(--muted); font-size:1.02rem; margin-bottom:1em; text-align:justify}
+  .badge{
+    display:inline-block; background:var(--accent-soft); color:var(--accent);
+    border:1px solid #cfe2d6; border-radius:999px; padding:2px 12px; font-size:.82rem; margin-inline-end:6px;
+  }
+  h2{
+    font-size:1.3rem; margin:2em 0 .5em; padding-bottom:.3em;
+    border-bottom:2px solid var(--accent-soft); color:var(--accent);
+  }
+  h3{font-size:1.05rem; margin:1.2em 0 .4em; color:var(--accent)}
+  p{margin:.7em 0; text-align:justify}
+  ul,ol{padding-inline-start:1.4em}
+  li{margin:.35em 0}
+
+  .stats{display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:12px; margin:20px 0}
+  .stat{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; text-align:center}
+  .stat b{display:block; font-size:1.6em; color:var(--accent); line-height:1.2; margin-bottom:4px}
+  .stat span{font-size:.85em; color:var(--muted)}
+
+  .tabs{display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 20px}
+  .tab-btn{
+    padding:9px 16px; border:1px solid var(--line);
+    background:#fff; color:var(--ink); border-radius:8px;
+    cursor:pointer; font-family:inherit; font-size:.92em;
+    font-weight:600; transition:all .2s;
+  }
+  .tab-btn:hover{background:var(--accent-soft); border-color:var(--accent)}
+  .tab-btn.active{background:var(--accent); color:#fff; border-color:var(--accent)}
+
+  .tab-content{display:none}
+  .tab-content.active{display:block}
+
+  .cat{background:var(--card); border:1px solid var(--line); border-radius:12px; margin:14px 0; overflow:hidden}
+  .cat summary{
+    padding:14px 20px; cursor:pointer;
+    background:linear-gradient(135deg, var(--accent-soft), #fff);
+    font-weight:700; color:var(--accent); font-size:1.02em;
+    list-style:none; display:flex; justify-content:space-between; align-items:center;
+    border-bottom:1px solid var(--line);
+  }
+  .cat summary::-webkit-details-marker{display:none}
+  .cat summary::after{content:"▼"; font-size:.75em; color:var(--muted); transition:transform .2s}
+  .cat[open] summary::after{transform:rotate(180deg)}
+  .cat .summary-meta{font-size:.85em; color:var(--muted); font-weight:400}
+  .cat .villages{padding:14px 18px 18px; display:flex; flex-wrap:wrap; gap:8px}
+  .v-chip{
+    display:inline-block; padding:4px 12px;
+    background:#f3f4f1; border:1px solid var(--line);
+    border-radius:8px; font-size:.9em; color:var(--ink);
+    font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif;
+  }
+  .v-chip .note{
+    display:block; font-size:.78em; color:var(--muted);
+    font-weight:400; margin-top:2px;
+  }
+
+  .city-list{display:flex; flex-wrap:wrap; gap:10px; margin:14px 0}
+  .city-chip{
+    display:inline-block; padding:8px 18px;
+    background:var(--accent); color:#fff;
+    border-radius:999px; font-weight:700;
+    font-size:.95em;
+    font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif;
+  }
+
+  .district-block{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:12px; padding:16px 20px; margin:14px 0;
+  }
+  .district-block h3{margin-top:0}
+  .subdistrict-chip{
+    display:inline-block; padding:4px 12px;
+    background:var(--accent-soft); color:var(--accent);
+    border-radius:8px; font-size:.88em;
+    margin:4px 4px 0 0;
+    font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif;
+  }
+
+  .pattern-card{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:10px; padding:14px 16px; margin:10px 0;
+  }
+  .pattern-card .prefix{
+    font-weight:700; color:var(--accent);
+    font-family:ui-monospace,Consolas,monospace;
+    font-size:.95em; margin-bottom:4px;
+    direction:rtl; text-align:right;
+  }
+  .pattern-card .meaning{color:var(--ink); font-size:.9em; margin-bottom:4px; direction:rtl; text-align:right}
+  .pattern-card .example{color:var(--muted); font-size:.82em; direction:rtl; text-align:right}
+  .pattern-card .note{color:var(--muted); font-size:.8em; font-style:italic; margin-top:4px; direction:rtl; text-align:right}
+
+  .hist-card{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:12px; padding:16px 20px; margin:12px 0;
+    border-left:4px solid var(--accent);
+  }
+  .hist-card .name{font-weight:700; color:var(--accent); font-size:1.05em}
+  .hist-card .source{color:var(--muted); font-size:.85em; margin:4px 0}
+  .hist-card .note{color:var(--muted); font-size:.82em; margin-top:4px; font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif; direction:rtl; text-align:right}
+
+  .note-box{
+    background:var(--warn-bg); border:1px solid #f0dcae; color:#5c4200;
+    border-radius:12px; padding:14px 18px; margin:16px 0; font-size:.93rem;
+    font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif; direction:rtl; text-align:right;
+  }
+  .cite{background:#f3f7f4; border:1px dashed #b9d3c2; border-radius:12px; padding:14px 18px; font-size:.9rem}
+  footer.end{margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:.88rem}
+  footer.end a{color:var(--accent); text-decoration:none; font-weight:600}
+  .empty-msg{text-align:center; padding:30px; color:var(--muted); font-size:.95em}
+  @media(max-width:600px){ h1{font-size:1.35rem} body{font-size:16px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="back" href="index.html">← Back to the Comprehensive Dictionary of Bakhtiari</a>
+    <span class="badge">Regional Toponyms</span>
+    <span class="badge">Ardal</span>
+    <a href="ardal-toponyms.html" style="color:var(--accent); text-decoration:none; font-size:.85rem; font-weight:600;">نسخهٔ فارسی ←</a>
+  </header>
+
+  <h1>🏘️ Toponyms of Ardal County</h1>
+  <p class="lead">
+    Ardal County in Chaharmahal and Bakhtiari Province, with two districts (Markazi and Miyankuh)
+    and multiple subdistricts, has a rich set of <strong>toponyms</strong>: cities, villages,
+    historical names, and local names. This page presents a comprehensive list with linguistic
+    analysis and naming patterns.
+  </p>
+
+  <div class="stats" id="stats">
+    <div class="stat"><b id="stat-villages">—</b><span>Villages</span></div>
+    <div class="stat"><b id="stat-cities">—</b><span>Cities</span></div>
+    <div class="stat"><b id="stat-categories">—</b><span>Naming categories</span></div>
+    <div class="stat"><b id="stat-patterns">—</b><span>Naming patterns</span></div>
+  </div>
+
+  <div class="tabs" role="tablist">
+    <button class="tab-btn active" data-tab="villages" role="tab">🏘️ Villages</button>
+    <button class="tab-btn" data-tab="cities" role="tab">🏙️ Cities</button>
+    <button class="tab-btn" data-tab="patterns" role="tab">🔤 Naming Patterns</button>
+    <button class="tab-btn" data-tab="historical" role="tab">📜 Historical Names</button>
+  </div>
+
+  <div id="villages" class="tab-content active">
+    <h2>🏘️ Villages and Settlements</h2>
+    <p>
+      The villages of Ardal County are grouped by <strong>name prefix</strong>. Click on each
+      category to view the village list.
+    </p>
+    <div id="villages-container"><p class="empty-msg">Loading…</p></div>
+  </div>
+
+  <div id="cities" class="tab-content">
+    <h2>🏙️ Cities and Districts</h2>
+    <div id="cities-container"><p class="empty-msg">Loading…</p></div>
+  </div>
+
+  <div id="patterns" class="tab-content">
+    <h2>🔤 Naming Patterns</h2>
+    <p>
+      Common naming patterns in the toponyms of Ardal — based on prefixes and meanings.
+    </p>
+    <div id="patterns-container"><p class="empty-msg">Loading…</p></div>
+  </div>
+
+  <div id="historical" class="tab-content">
+    <h2>📜 Historical Names (Gazetteer of Persia)</h2>
+    <p>
+      Names recorded in international sources (Gazetteer of Persia) near Ardal.
+    </p>
+    <div id="historical-container"><p class="empty-msg">Loading…</p></div>
+  </div>
+
+  <div class="note-box" id="pending-box" style="display:none"></div>
+
+  <div class="cite">
+    <strong>Suggested citation:</strong><br>
+    Bakhtiari Comprehensive Dictionary Project (2026). "Toponyms of Ardal County."
+    Retrieved from https://hhbabadi-arch.github.io/bakhtiarian---dialect/ardal-toponyms-en.html — CC-BY-4.0.
+  </div>
+
+  <footer class="end">
+    <p><strong>Comprehensive Dictionary of the Bakhtiari Dialect</strong> — Intangible Heritage · Toponymy</p>
+    <p style="margin-top:10px">
+      <a href="toponyms-en.html">🗺️ Toponyms Index</a> ·
+      <a href="ardal-toponyms.html">نسخهٔ فارسی</a> ·
+      <a href="index.html">🏠 Home</a>
+    </p>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  const dataUrl = 'data/ardal.json';
+  let DATA = null;
+
+  const villagesContainer = document.getElementById('villages-container');
+  const citiesContainer = document.getElementById('cities-container');
+  const patternsContainer = document.getElementById('patterns-container');
+  const historicalContainer = document.getElementById('historical-container');
+  const pendingBox = document.getElementById('pending-box');
+
+  const PREFIX_EN = {
+    'چم': 'Cham (seasonal river)',
+    'چشمه': 'Cheshmeh (spring)',
+    'دره': 'Darreh (valley)',
+    'شهرک': 'Shahrak (new town)',
+    'ـآباد': '-abad (settled place)',
+    'ده': 'Deh (village)',
+    'تنگ': 'Tang (gorge)',
+    'سر': 'Sar (top)',
+    'بَرد': 'Bard (stone)',
+    'لَشتر': 'Lashtar (rock)',
+    'دورک': 'Durak (small valley)'
+  };
+
+  function renderCategory(key, cat){
+    const count = cat.villages.length;
+    const note = cat.note ? `<p style="padding:0 18px; margin:8px 0 0; color:var(--muted); font-size:.88em; direction:rtl; text-align:right;">${cat.note}</p>` : '';
+    return `<details class="cat" ${key === 'cham' ? 'open' : ''}>
+      <summary>
+        <span style="font-family:'Vazirmatn','Segoe UI',Tahoma,sans-serif;">${cat.label_fa}</span>
+        <span class="summary-meta">${count} villages</span>
+      </summary>
+      ${note}
+      <div class="villages">
+        ${cat.villages.map(v => `<span class="v-chip">${v}</span>`).join('')}
+      </div>
+    </details>`;
+  }
+
+  function renderCity(c){
+    return `<span class="city-chip">${c}</span>`;
+  }
+
+  function renderPattern(p){
+    return `<div class="pattern-card">
+      <div class="prefix">${p.prefix}</div>
+      <div class="meaning">${p.meaning_fa}</div>
+      <div class="example">Example: ${p.example}</div>
+      <div class="note">${p.note_fa}</div>
+    </div>`;
+  }
+
+  function renderHistorical(h){
+    return `<div class="hist-card">
+      <div class="name">${h.name}</div>
+      <div class="source">Source: ${h.source}</div>
+      <div class="note">${h.note_fa}</div>
+    </div>`;
+  }
+
+  function updateStats(){
+    let totalVillages = 0;
+    Object.values(DATA.villages_by_category).forEach(cat => {
+      totalVillages += cat.villages.length;
+    });
+    document.getElementById('stat-villages').textContent = totalVillages;
+    document.getElementById('stat-cities').textContent = DATA.cities.length;
+    document.getElementById('stat-categories').textContent = Object.keys(DATA.villages_by_category).length;
+    document.getElementById('stat-patterns').textContent = DATA.naming_patterns.length;
+  }
+
+  function render(){
+    if (!DATA) return;
+
+    let villagesHtml = '';
+    Object.entries(DATA.villages_by_category).forEach(([key, cat]) => {
+      villagesHtml += renderCategory(key, cat);
+    });
+    villagesContainer.innerHTML = villagesHtml;
+
+    let citiesHtml = '<div class="city-list">' + DATA.cities.map(renderCity).join('') + '</div>';
+    citiesHtml += '<h3>Districts and Subdistricts</h3>';
+    DATA.districts.forEach(d => {
+      citiesHtml += `<div class="district-block">
+        <h3>📍 ${d.name} District</h3>
+        <div>${d.subdistricts.map(s => `<span class="subdistrict-chip">${s}</span>`).join('')}</div>
+      </div>`;
+    });
+    citiesContainer.innerHTML = citiesHtml;
+
+    patternsContainer.innerHTML = DATA.naming_patterns.map(renderPattern).join('');
+    historicalContainer.innerHTML = DATA.historical_names.map(renderHistorical).join('');
+
+    if (DATA.pending_verification && DATA.pending_verification.length) {
+      pendingBox.style.display = 'block';
+      pendingBox.innerHTML = '<strong>Pending verification:</strong><ul style="margin:.5em 0 0; padding-inline-start:1.4em;">' +
+        DATA.pending_verification.map(x => `<li>${x}</li>`).join('') + '</ul>';
+    }
+  }
+
+  const buttons = document.querySelectorAll('.tab-btn');
+  const contents = document.querySelectorAll('.tab-content');
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    contents.forEach(c => c.classList.toggle('active', c.id === tabId));
+    if (history.replaceState) history.replaceState(null, '', '#' + tabId);
+  }
+  buttons.forEach(b => b.addEventListener('click', () => activate(b.dataset.tab)));
+  if (location.hash && document.getElementById(location.hash.slice(1))) {
+    activate(location.hash.slice(1));
+  }
+  window.addEventListener('hashchange', () => {
+    const id = location.hash.slice(1);
+    if (id && document.getElementById(id)) activate(id);
+  });
+
+  async function loadData(){
+    try {
+      const res = await fetch(dataUrl);
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      DATA = await res.json();
+      updateStats();
+      render();
+    } catch (e) {
+      const msg = '<p class="empty-msg" style="color:var(--warn)">Error loading <code>data/ardal.json</code>. Please check the path and file encoding.</p>';
+      [villagesContainer, citiesContainer, patternsContainer, historicalContainer].forEach(el => el.innerHTML = msg);
+      console.error('ardal.json load error:', e);
+    }
+  }
+
+  loadData();
+})();
+</script>
+
+</body>
+</html>
