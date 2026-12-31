@@ -1472,7 +1472,96 @@
     },
     "description_fa": "شهری در شهرستان اردل — نام آن به کوه اشاره دارد.",
     "description_en": "A town in Ardal County — the name refers to a mountain.",
-    "source": "تقسیمات کشوری + تحلیل پروژه"
+
+        "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-074",
+    "name": "فریدن",
+    "aliases": ["Faridan", "Partikan", "Parīdūn"],
+    "type": "region",
+    "region": "اصفهان",
+    "gloss_fa": "فریدن (منطقه)",
+    "gloss_en": "Faridan (region)",
+    "etymology": {
+      "components": [
+        { "form": "پرتیکان", "gloss": "«محل باشکوه» — منسوب به قبیلهٔ «پاری‌تاکن» (ایرانی باستان)" },
+        { "form": "پریدون", "gloss": "صورت میانی پس از پارتها" },
+        { "form": "فریدون / فریدن", "gloss": "تبدیل «پ» به «ف» (عدم وجود «پ» در عربی)" }
+      ],
+      "literal_meaning": "«محل باشکوه» — یا تغییریافتهٔ نام «فریدون» (پادشاه اسطوره‌ای)",
+      "confidence": "medium",
+      "note": "یازده صورت تاریخی ثبت شده: پاراتاکن، پارتاکن، پرتکین، پاراتاکین، پرکان، پاره‌تاکن، پریتکان، پری‌تاکن، فریدون، فریدین، فریدن."
+    },
+    "description_fa": "منطقه‌ای در غرب استان اصفهان با پیشینهٔ باستانی — نام آن از «پرتیکان» (محل باشکوه) یا از «فریدون» (پادشاه اسطوره‌ای) گرفته شده است.",
+    "description_en": "A region in western Isfahan Province with ancient roots — named either from 'Partikan' (glorious place) or 'Fereydun' (the mythical king).",
+    "source": "منابع تاریخی + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-075",
+    "name": "فریدون‌شهر",
+    "aliases": ["Fereydunshahr", "Akhureh-ye Bala", "Supeli"],
+    "type": "town",
+    "region": "اصفهان",
+    "gloss_fa": "فریدون‌شهر (شهر)",
+    "gloss_en": "Fereydunshahr (town)",
+    "etymology": {
+      "components": [
+        { "form": "آخوره", "gloss": "از «آخور» (اصطبل) و «آخورسالار» (رئیس اصطبل) — ساسانی" },
+        { "form": "فریدون‌شهر", "gloss": "«باشکوه و جلال» — نامگذاری جدید (۱۳۵۹ ش)" }
+      ],
+      "literal_meaning": "«شهرِ فریدون» (باشکوه) — یا از «آخوره» (محل اصطبل ساسانی)",
+      "confidence": "high",
+      "note": "تا ۱۳۵۹ شمسی «آخورهٔ بالا» نامیده می‌شد. گرجی‌ها آن را «سوپلی» (Supeli) می‌نامند — واژه‌ای گرجی."
+    },
+    "description_fa": "شهری در غرب استان اصفهان — نام پیشین آن «آخورهٔ بالا» (تا ۱۳۵۹ ش) بود؛ گرجی‌ها آن را «سوپلی» می‌نامند.",
+    "description_en": "A town in western Isfahan Province — its former name was 'Akhureh-ye Bala' (until 1980); Georgians call it 'Supeli'.",
+    "source": "منابع تاریخی + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-076",
+    "name": "مشهد کاوه",
+    "aliases": ["Mashhad-e Kaveh"],
+    "type": "village",
+    "region": "فریدن",
+    "gloss_fa": "مشهد کاوه (آرامگاه کاوه آهنگر)",
+    "gloss_en": "Mashhad-e Kaveh (tomb of Kaveh the Blacksmith)",
+    "etymology": {
+      "components": [
+        { "form": "مشهد", "gloss": "محل شهادت، زیارتگاه" },
+        { "form": "کاوه", "gloss": "کاوه آهنگر — قهرمان اسطوره‌ای" }
+      ],
+      "literal_meaning": "«زیارتگاه کاوه»",
+      "confidence": "high",
+      "note": "روستایی که آرامگاه کاوه آهنگر به آن نسبت داده می‌شود — پیوند اسطوره‌ای."
+    },
+    "description_fa": "روستایی در فریدن که آرامگاه کاوه آهنگر به آن نسبت داده می‌شود.",
+    "description_en": "A village in Faridan to which the tomb of Kaveh the Blacksmith is attributed.",
+    "source": "منابع محلی + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-077",
+    "name": "خویگان علیا",
+    "aliases": ["Khoygan-e Olya"],
+    "type": "village",
+    "region": "فریدون‌شهر",
+    "gloss_fa": "خویگان علیا (روستای ارمنی‌نشین)",
+    "gloss_en": "Khoygan-e Olya (Armenian village)",
+    "etymology": {
+      "components": [
+        { "form": "خویگان", "gloss": "نام محلی (احتمال: از «خوی» + «گان»)" },
+        { "form": "علیا", "gloss": "بالا" }
+      ],
+      "literal_meaning": "«خویگانِ بالا»",
+      "confidence": "medium"
+    },
+    "description_fa": "روستایی ارمنی‌نشین با سه کلیسا — نمونه‌ای از همزیستی چندفرهنگی در منطقه.",
+    "description_en": "An Armenian-populated village with three churches — an example of multicultural coexistence.",
+    "source": "منابع محلی + تحلیل پروژه"
   }
 
 ],
