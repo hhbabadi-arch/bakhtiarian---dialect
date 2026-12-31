@@ -1,1 +1,253 @@
 
+{
+  "version": "1.0",
+  "generated": "2026-12-31",
+  "project": "فرهنگ جامع گویش بختیاری",
+  "region": "فریدن و فریدون‌شهر",
+  "region_en": "Faridan and Fereydunshahr",
+  "province": "اصفهان",
+  "standards": { "glottolog": "bakh1245", "iso639_3": "bqi" },
+  "license": "CC-BY-4.0",
+  "note": "توپونیم‌های منطقهٔ فریدن و فریدون‌شهر — غرب اصفهان. این منطقه از نظر زبانی چندلایه است: ایرانی باستان، ساسانی، اسطوره‌ای، گرجی، ارمنی.",
+
+  "summary": {
+    "main_toponyms": 2,
+    "historical_variants": 11,
+    "villages_sample": 8,
+    "linguistic_layers": 5
+  },
+
+  "main_toponyms": [
+    {
+      "id": "faridan",
+      "name": "فریدن",
+      "name_en": "Faridan",
+      "type": "region",
+      "gloss_fa": "فریدن (منطقه)",
+      "gloss_en": "Faridan (region)",
+      "etymology": {
+        "root_fa": "پرتیکان (Partikan) — «محل باشکوه»",
+        "root_en": "Partikan — 'glorious place'",
+        "components": [
+          { "form": "پرتیکان", "lang": "ایرانی باستان", "gloss": "محل باشکوه — منسوب به قبیلهٔ «پاری‌تاکن»" },
+          { "form": "پریدون", "lang": "پس از پارتها", "gloss": "صورت میانی" },
+          { "form": "فریدون / فریدن", "lang": "عربی/فارسی", "gloss": "تبدیل «پ» به «ف» (عدم وجود «پ» در عربی)" }
+        ],
+        "literal_meaning_fa": "«محل باشکوه» — یا تغییریافتهٔ نام «فریدون» (پادشاه اسطوره‌ای)",
+        "literal_meaning_en": "'Glorious place' — or a transformed form of 'Fereydun' (the mythical king)",
+        "confidence": "medium",
+        "note_fa": "دو تفسیر موازی: (۱) از «پرتیکان» (محل باشکوه) — ریشهٔ تاریخی؛ (۲) تغییریافتهٔ «فریدون» — ریشهٔ اسطوره‌ای. تغییر «پ» → «ف» به‌خاطر عدم وجود «پ» در عربی رخ داده."
+      },
+      "historical_variants": [
+        "پاراتاکن", "پارتاکن", "پرتکین", "پاراتاکین", "پرکان",
+        "پاره‌تاکن", "پریتکان", "پری‌تاکن", "فریدون", "فریدین", "فریدن"
+      ],
+      "description_fa": "منطقه‌ای در غرب استان اصفهان با پیشینهٔ باستانی — نام آن از «پرتیکان» (محل باشکوه) یا از «فریدون» (پادشاه اسطوره‌ای) گرفته شده است.",
+      "description_en": "A region in western Isfahan Province with ancient roots — named either from 'Partikan' (glorious place) or 'Fereydun' (the mythical king).",
+      "source": "منابع تاریخی + تحلیل پروژه"
+    },
+
+    {
+      "id": "fereydunshahr",
+      "name": "فریدون‌شهر",
+      "name_en": "Fereydunshahr",
+      "type": "town",
+      "gloss_fa": "فریدون‌شهر (شهر)",
+      "gloss_en": "Fereydunshahr (town)",
+      "etymology": {
+        "root_fa": "آخورهٔ بالا (Akhureh-ye Bala) — نام پیشین تا ۱۳۵۹ ش",
+        "root_en": "Akhureh-ye Bala — former name until 1980",
+        "components": [
+          { "form": "آخوره", "lang": "ساسانی", "gloss": "از «آخور» (اصطبل) و «آخورسالار» (رئیس اصطبل)" },
+          { "form": "فریدون‌شهر", "lang": "فارسی", "gloss": "«باشکوه و جلال» — نامگذاری جدید (۱۳۵۹ ش)" }
+        ],
+        "literal_meaning_fa": "«شهرِ فریدون» (باشکوه و جلال) — یا از «آخوره» (محل اصطبل ساسانی)",
+        "literal_meaning_en": "'City of Fereydun' (glorious) — or from 'Akhureh' (Sasanian stable site)",
+        "confidence": "high",
+        "note_fa": "تا ۱۳۵۹ شمسی «آخورهٔ بالا» نامیده می‌شد. «آخوره» از «آخور» (اصطبل) و «آخورسالار» (رئیس اصطبل) ساسانی. نام «فریدون‌شهر» به‌معنای «باشکوه و جلال» در ۱۳۵۹ ش جایگزین شد."
+      },
+      "georgian_name": "سوپلی (Supeli)",
+      "georgian_note_fa": "گرجی‌های ساکن این شهر، آن را «سوپلی» (Supeli) می‌نامند — واژه‌ای گرجی.",
+      "description_fa": "شهری در غرب استان اصفهان — نام پیشین آن «آخورهٔ بالا» (تا ۱۳۵۹ ش) بود؛ گرجی‌ها آن را «سوپلی» می‌نامند.",
+      "description_en": "A town in western Isfahan Province — its former name was 'Akhureh-ye Bala' (until 1980); Georgians call it 'Supeli'.",
+      "source": "منابع تاریخی + تحلیل پروژه"
+    }
+  ],
+
+  "villages_sample": [
+    {
+      "name": "مشهد کاوه",
+      "name_en": "Mashhad-e Kaveh",
+      "type": "village",
+      "note_fa": "روستایی که آرامگاه کاوه آهنگر به آن نسبت داده می‌شود.",
+      "note_en": "A village to which the tomb of Kaveh the Blacksmith is attributed.",
+      "etymology": {
+        "components": [
+          { "form": "مشهد", "gloss": "محل شهادت، زیارتگاه" },
+          { "form": "کاوه", "gloss": "کاوه آهنگر — قهرمان اسطوره‌ای" }
+        ],
+        "literal_meaning": "«زیارتگاه کاوه»",
+        "confidence": "high"
+      }
+    },
+    {
+      "name": "اسکندری",
+      "name_en": "Eskandari",
+      "type": "village",
+      "note_fa": "نام دو بخش «اسکندری بر آفتاب» و «نسار اسکندری» — منسوب به اسکندر مقدونی.",
+      "note_en": "Two parts: 'Eskandari Bar Aftab' and 'Nesar-e Eskandari' — attributed to Alexander the Great.",
+      "variants": ["اسکندری بر آفتاب", "نسار اسکندری"],
+      "etymology": {
+        "components": [
+          { "form": "اسکندر", "gloss": "اسکندر مقدونی" },
+          { "form": "ـی", "gloss": "پسوند نسبت" }
+        ],
+        "literal_meaning": "«منسوب به اسکندر»",
+        "confidence": "high"
+      }
+    },
+    {
+      "name": "عنایشت",
+      "name_en": "Anayesht",
+      "type": "village",
+      "note_fa": "از روستاهای شهرستان فریدون‌شهر.",
+      "note_en": "A village in Fereydunshahr County.",
+      "etymology": {
+        "components": [{ "form": "عنایشت", "gloss": "نام محلی — ریشه‌شناسی نیازمند بررسی" }],
+        "confidence": "low"
+      }
+    },
+    {
+      "name": "حصور",
+      "name_en": "Hassur",
+      "type": "village",
+      "note_fa": "از روستاهای شهرستان فریدن.",
+      "note_en": "A village in Faridan County.",
+      "etymology": {
+        "components": [{ "form": "حصور", "gloss": "نام محلی — ریشه‌شناسی نیازمند بررسی" }],
+        "confidence": "low"
+      }
+    },
+    {
+      "name": "خویگان علیا",
+      "name_en": "Khoygan-e Olya",
+      "type": "village",
+      "note_fa": "روستایی ارمنی‌نشین با سه کلیسا.",
+      "note_en": "An Armenian-populated village with three churches.",
+      "etymology": {
+        "components": [
+          { "form": "خویگان", "gloss": "نام محلی (احتمال: از «خوی» + «گان»)" },
+          { "form": "علیا", "gloss": "بالا" }
+        ],
+        "literal_meaning": "«خویگانِ بالا»",
+        "confidence": "medium"
+      },
+      "cultural_note_fa": "روستای ارمنی‌نشین — سه کلیسا در آن وجود دارد. نمونه‌ای از همزیستی چندفرهنگی در منطقه.",
+      "cultural_note_en": "Armenian-populated village — three churches. An example of multicultural coexistence in the region."
+    },
+    {
+      "name": "مصیر",
+      "name_en": "Masir",
+      "type": "village",
+      "note_fa": "از آبادی‌های دهستان برف‌انبار در شهرستان فریدون‌شهر.",
+      "note_en": "A settlement in Barf Anbar subdistrict, Fereydunshahr County.",
+      "etymology": {
+        "components": [{ "form": "مصیر", "gloss": "نام محلی" }],
+        "confidence": "low"
+      }
+    },
+    {
+      "name": "کاهکان",
+      "name_en": "Kahkan",
+      "type": "village",
+      "note_fa": "از آبادی‌های دهستان برف‌انبار در شهرستان فریدون‌شهر.",
+      "note_en": "A settlement in Barf Anbar subdistrict, Fereydunshahr County.",
+      "etymology": {
+        "components": [
+          { "form": "کاه", "gloss": "کاه" },
+          { "form": "کان", "gloss": "پسوند مکان" }
+        ],
+        "literal_meaning": "«محل کاه»",
+        "confidence": "medium"
+      }
+    },
+    {
+      "name": "دهنو",
+      "name_en": "Dehnow",
+      "type": "village",
+      "note_fa": "از آبادی‌های دهستان برف‌انبار در شهرستان فریدون‌شهر.",
+      "note_en": "A settlement in Barf Anbar subdistrict, Fereydunshahr County.",
+      "etymology": {
+        "components": [
+          { "form": "ده", "gloss": "روستا" },
+          { "form": "نو", "gloss": "جدید" }
+        ],
+        "literal_meaning": "«روستای جدید»",
+        "confidence": "high"
+      }
+    }
+  ],
+
+  "linguistic_layers": [
+    {
+      "layer_fa": "ایرانی باستان",
+      "layer_en": "Ancient Iranian",
+      "evidence": "پرتیکان (Partikan) — «محل باشکوه»",
+      "example": "فریدن < پرتیکان"
+    },
+    {
+      "layer_fa": "ساسانی",
+      "layer_en": "Sasanian",
+      "evidence": "آخوره (Akhureh) — از «آخور» (اصطبل) و «آخورسالار»",
+      "example": "فریدون‌شهر < آخورهٔ بالا"
+    },
+    {
+      "layer_fa": "اسطوره‌ای",
+      "layer_en": "Mythological",
+      "evidence": "فریدون (پادشاه اسطوره‌ای) — کاوه آهنگر (مشهد کاوه)",
+      "example": "فریدن < فریدون؛ مشهد کاوه"
+    },
+    {
+      "layer_fa": "گرجی",
+      "layer_en": "Georgian",
+      "evidence": "سوپلی (Supeli) — نام گرجی فریدون‌شهر",
+      "example": "فریدون‌شهر = سوپلی در زبان گرجی"
+    },
+    {
+      "layer_fa": "ارمنی",
+      "layer_en": "Armenian",
+      "evidence": "خویگان علیا — روستای ارمنی‌نشین با سه کلیسا",
+      "example": "خویگان علیا"
+    },
+    {
+      "layer_fa": "عربی-اسلامی",
+      "layer_en": "Arabic-Islamic",
+      "evidence": "تبدیل «پ» به «ف» (عدم وجود «پ» در عربی)؛ «مشهد»",
+      "example": "پرتیکان < فریدن"
+    }
+  ],
+
+  "naming_patterns": [
+    { "pattern": "پرتیکان → پریدون → فریدون → فریدن", "type": "تحول آوایی", "note_fa": "تبدیل «پ» به «ف» به‌خاطر عدم وجود «پ» در عربی" },
+    { "pattern": "آخوره → فریدون‌شهر", "type": "تغییر نام رسمی (۱۳۵۹ ش)", "note_fa": "تغییر نام رسمی در ۱۳۵۹ شمسی" },
+    { "pattern": "اسکندر + ی", "type": "نام‌گذاری منسوب", "note_fa": "منسوب به اسکندر مقدونی" },
+    { "pattern": "مشهد + کاوه", "type": "نام‌گذاری زیارتی-اسطوره‌ای", "note_fa": "زیارتگاه کاوه آهنگر" },
+    { "pattern": "خوی + گان", "type": "ترکیب مکان‌ساز", "note_fa": "روستای ارمنی‌نشین" },
+    { "pattern": "کاه + کان", "type": "ترکیب مکان‌ساز", "note_fa": "محل کاه" },
+    { "pattern": "ده + نو", "type": "ترکیب توصیفی", "note_fa": "روستای جدید" }
+  ],
+
+  "pending_verification": [
+    "ریشه‌شناسی «عنایشت» و «حصور» — نام‌های محلی با ریشه‌شناسی نامشخص",
+    "تلفظ دقیق نام‌ها (IPA) — نیازمند ثبت صوتی از گویشوران",
+    "ارتباط «پرتیکان» با قبیلهٔ «پاری‌تاکن» — نیازمند بررسی تطبیقی",
+    "تاریخ دقیق تغییر نام «آخوره» به «فریدون‌شهر» — نیازمند تأیید در اسناد",
+    "نام‌های ارمنی و گرجی — نیازمند بررسی تطبیقی با منابع ارمنی‌شناسی"
+  ],
+
+  "cross_references": [
+    { "page": "faridan-toponyms.html", "note_fa": "صفحهٔ اختصاصی منطقه" },
+    { "page": "toponyms.html", "note_fa": "فهرست کلی توپونیم‌ها" },
+    { "page": "etymology.html", "note_fa": "ریشه‌شناسی تاریخی" }
+  ]
+}
