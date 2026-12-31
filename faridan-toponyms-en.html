@@ -1,1 +1,332 @@
 
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toponyms of Faridan and Fereydunshahr | Comprehensive Dictionary of the Bakhtiari Dialect</title>
+<meta name="description" content="Toponyms of the Faridan and Fereydunshahr region: etymology, historical names, linguistic layers, and villages.">
+<style>
+  :root{
+    --ink:#1f2a24; --muted:#5c6b63; --bg:#fbfaf7; --card:#ffffff;
+    --accent:#2f6d4f; --accent-soft:#e8f1eb; --line:#dfe6e0; --warn:#8a5a00; --warn-bg:#fff6e0;
+    --gold:#b8860b; --gold-light:#fdf6e3;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.75; font-size:17px;
+  }
+  .wrap{max-width:1000px; margin:0 auto; padding:28px 20px 80px}
+  header.top{
+    display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between;
+    padding:12px 0 20px; border-bottom:1px solid var(--line); margin-bottom:24px;
+  }
+  header.top a.back{color:var(--accent); text-decoration:none; font-weight:600}
+  h1{font-size:1.85rem; margin:.2em 0 .3em; color:var(--accent); line-height:1.4}
+  .lead{color:var(--muted); font-size:1.02rem; margin-bottom:1em; text-align:justify}
+  .badge{
+    display:inline-block; background:var(--accent-soft); color:var(--accent);
+    border:1px solid #cfe2d6; border-radius:999px; padding:2px 12px; font-size:.82rem; margin-inline-end:6px;
+  }
+  h2{font-size:1.3rem; margin:2em 0 .5em; padding-bottom:.3em; border-bottom:2px solid var(--accent-soft); color:var(--accent)}
+  h3{font-size:1.05rem; margin:1.2em 0 .4em; color:var(--accent)}
+  p{margin:.7em 0; text-align:justify}
+  ul,ol{padding-inline-start:1.4em}
+  li{margin:.35em 0}
+
+  .stats{display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:12px; margin:20px 0}
+  .stat{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; text-align:center}
+  .stat b{display:block; font-size:1.6em; color:var(--accent); line-height:1.2; margin-bottom:4px}
+  .stat span{font-size:.85em; color:var(--muted)}
+
+  .tabs{display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 20px}
+  .tab-btn{
+    padding:9px 16px; border:1px solid var(--line);
+    background:#fff; color:var(--ink); border-radius:8px;
+    cursor:pointer; font-family:inherit; font-size:.92em;
+    font-weight:600; transition:all .2s;
+  }
+  .tab-btn:hover{background:var(--accent-soft); border-color:var(--accent)}
+  .tab-btn.active{background:var(--accent); color:#fff; border-color:var(--accent)}
+  .tab-content{display:none}
+  .tab-content.active{display:block}
+
+  .toponym-card{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:14px; padding:20px 24px; margin:16px 0;
+    border-left:4px solid var(--accent);
+  }
+  .toponym-card .name{font-size:1.4em; font-weight:700; color:var(--accent); margin:0 0 6px; font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif}
+  .toponym-card .en{font-style:italic; color:var(--muted); font-size:.95em; margin-bottom:10px}
+  .toponym-card .meta{color:var(--muted); font-size:.9rem; margin:4px 0}
+  .toponym-card .meta b{color:var(--accent)}
+  .toponym-card .variants{display:flex; flex-wrap:wrap; gap:6px; margin:10px 0}
+  .toponym-card .v{
+    display:inline-block; padding:3px 12px;
+    background:var(--accent-soft); color:var(--accent);
+    border-radius:6px; font-size:.85em;
+    font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif;
+  }
+  .toponym-card .etym{
+    background:#f3f7f4; border-left:3px solid var(--accent);
+    border-radius:0 6px 6px 0; padding:10px 14px; margin-top:10px;
+    font-size:.9em;
+  }
+  .toponym-card .etym strong{color:var(--accent)}
+  .toponym-card .etym ul{margin:.4em 0; padding-inline-start:1.4em}
+  .toponym-card .etym .rtl{font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif; direction:rtl; text-align:right}
+
+  .villages-grid{display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:14px; margin:14px 0}
+  .v-card{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 18px}
+  .v-card .v-name{font-weight:700; color:var(--accent); font-size:1.05em; margin-bottom:4px; font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif}
+  .v-card .v-en{color:var(--muted); font-size:.85em; font-style:italic}
+  .v-card .v-note{color:var(--ink); font-size:.9em; margin-top:6px; font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif; direction:rtl; text-align:right}
+  .v-card .v-etym{
+    background:#f3f7f4; border-right:3px solid var(--accent);
+    border-radius:0 6px 6px 0; padding:6px 10px; margin-top:8px;
+    font-size:.85em; color:var(--muted);
+    font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif; direction:rtl; text-align:right;
+  }
+  .v-card .v-cultural{
+    background:var(--gold-light); border:1px solid #f0dcae;
+    color:#5c4200; border-radius:6px; padding:6px 10px;
+    margin-top:6px; font-size:.82em;
+    font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif; direction:rtl; text-align:right;
+  }
+
+  .layers{display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:14px; margin:14px 0}
+  .layer{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:12px; padding:16px 20px;
+    transition:border-color .2s, transform .2s;
+  }
+  .layer:hover{border-color:var(--accent); transform:translateY(-2px)}
+  .layer .layer-name{font-weight:700; color:var(--accent); margin-bottom:6px; font-size:1.05em; font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif; direction:rtl; text-align:right}
+  .layer .layer-evidence{color:var(--ink); font-size:.9em; margin-bottom:6px}
+  .layer .layer-example{
+    background:var(--accent-soft); color:var(--accent);
+    border-radius:6px; padding:4px 10px;
+    font-family:ui-monospace,Consolas,monospace; font-size:.85em;
+    display:inline-block;
+  }
+
+  .pattern-card{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:10px; padding:14px 18px; margin:10px 0;
+    border-left:4px solid var(--gold);
+  }
+  .pattern-card .pattern{
+    font-weight:700; color:var(--accent);
+    font-family:ui-monospace,Consolas,monospace;
+    font-size:.95em; margin-bottom:6px;
+  }
+  .pattern-card .type{color:var(--gold); font-size:.85em; font-weight:600; margin-bottom:4px}
+  .pattern-card .note{color:var(--muted); font-size:.85em; font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif; direction:rtl; text-align:right}
+
+  .cite{background:#f3f7f4; border:1px dashed #b9d3c2; border-radius:12px; padding:14px 18px; font-size:.9rem}
+  footer.end{margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:.88rem}
+  footer.end a{color:var(--accent); text-decoration:none; font-weight:600}
+  .empty-msg{text-align:center; padding:30px; color:var(--muted); font-size:.95em}
+  @media(max-width:600px){ h1{font-size:1.35rem} body{font-size:16px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="back" href="index.html">← Back to the Comprehensive Dictionary of Bakhtiari</a>
+    <span class="badge">Regional Toponyms</span>
+    <span class="badge">Faridan · Fereydunshahr</span>
+    <a href="faridan-toponyms.html" style="color:var(--accent); text-decoration:none; font-size:.85rem; font-weight:600;">نسخهٔ فارسی ←</a>
+  </header>
+
+  <h1>🏔️ Toponyms of Faridan and Fereydunshahr</h1>
+  <p class="lead">
+    The Faridan and Fereydunshahr region in western Isfahan Province is historically and
+    linguistically rich. Its place names reflect <strong>multiple cultural and linguistic
+    layers</strong>: Ancient Iranian, Sasanian, mythological, Georgian, and Armenian.
+  </p>
+
+  <div class="stats" id="stats">
+    <div class="stat"><b id="stat-main">—</b><span>Main toponyms</span></div>
+    <div class="stat"><b id="stat-variants">—</b><span>Historical names</span></div>
+    <div class="stat"><b id="stat-villages">—</b><span>Villages</span></div>
+    <div class="stat"><b id="stat-layers">—</b><span>Linguistic layers</span></div>
+  </div>
+
+  <div class="tabs" role="tablist">
+    <button class="tab-btn active" data-tab="main" role="tab">📍 Main Toponyms</button>
+    <button class="tab-btn" data-tab="villages" role="tab">🏘️ Villages</button>
+    <button class="tab-btn" data-tab="layers" role="tab">🌐 Linguistic Layers</button>
+    <button class="tab-btn" data-tab="patterns" role="tab">🔤 Naming Patterns</button>
+  </div>
+
+  <div id="main" class="tab-content active">
+    <h2>📍 Main Toponyms: Faridan and Fereydunshahr</h2>
+    <div id="main-container"><p class="empty-msg">Loading…</p></div>
+  </div>
+
+  <div id="villages" class="tab-content">
+    <h2>🏘️ Villages — Sample</h2>
+    <div id="villages-container"><p class="empty-msg">Loading…</p></div>
+  </div>
+
+  <div id="layers" class="tab-content">
+    <h2>🌐 Linguistic Layers of the Region</h2>
+    <div id="layers-container"><p class="empty-msg">Loading…</p></div>
+  </div>
+
+  <div id="patterns" class="tab-content">
+    <h2>🔤 Naming Patterns</h2>
+    <div id="patterns-container"><p class="empty-msg">Loading…</p></div>
+  </div>
+
+  <div class="cite">
+    <strong>Suggested citation:</strong><br>
+    Bakhtiari Comprehensive Dictionary Project (2026). "Toponyms of Faridan and Fereydunshahr."
+    Retrieved from https://hhbabadi-arch.github.io/bakhtiarian---dialect/faridan-toponyms-en.html — CC-BY-4.0.
+  </div>
+
+  <footer class="end">
+    <p><strong>Comprehensive Dictionary of the Bakhtiari Dialect</strong> — Intangible Heritage · Toponymy</p>
+    <p style="margin-top:10px">
+      <a href="toponyms-en.html">🗺️ Toponyms Index</a> ·
+      <a href="faridan-toponyms.html">نسخهٔ فارسی</a> ·
+      <a href="index.html">🏠 Home</a>
+    </p>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  const dataUrl = 'data/faridan.json';
+  let DATA = null;
+
+  const mainContainer = document.getElementById('main-container');
+  const villagesContainer = document.getElementById('villages-container');
+  const layersContainer = document.getElementById('layers-container');
+  const patternsContainer = document.getElementById('patterns-container');
+
+  function renderMainToponym(t){
+    const ety = t.etymology || {};
+    const variantsHtml = (t.historical_variants || []).length
+      ? `<div class="variants">${t.historical_variants.map(v => `<span class="v">${v}</span>`).join('')}</div>`
+      : '';
+    const componentsHtml = (ety.components || []).length
+      ? `<ul>${ety.components.map(c => `<li><strong>${c.form}</strong> (${c.lang}) — <span class="rtl">${c.gloss}</span></li>`).join('')}</ul>`
+      : '';
+    const georgianHtml = t.georgian_name
+      ? `<div class="meta"><b>Georgian name:</b> <code>${t.georgian_name}</code> — <span class="rtl">${t.georgian_note_fa || ''}</span></div>`
+      : '';
+    return `<div class="toponym-card">
+      <div class="name">${t.name}</div>
+      <div class="en">${t.name_en} — ${t.gloss_en || ''}</div>
+      <div class="meta"><b>Type:</b> ${t.type}</div>
+      <div class="meta"><b>Meaning:</b> ${ety.literal_meaning_en || ''}</div>
+      <div class="meta"><b>Description:</b> ${t.description_en || ''}</div>
+      ${georgianHtml}
+      ${variantsHtml ? '<div class="meta"><b>Historical variants:</b></div>' + variantsHtml : ''}
+      <div class="etym">
+        <strong>Etymology:</strong>
+        ${componentsHtml}
+        ${ety.note_fa ? `<div class="rtl" style="margin-top:6px;"><strong>Note:</strong> ${ety.note_fa}</div>` : ''}
+      </div>
+    </div>`;
+  }
+
+  function renderVillage(v){
+    const ety = v.etymology || {};
+    const etyHtml = ety.literal_meaning
+      ? `<div class="v-etym"><strong>Literal meaning:</strong> <span style="font-family:'Vazirmatn','Segoe UI',Tahoma,sans-serif; direction:rtl; text-align:right;">${ety.literal_meaning}</span></div>`
+      : '';
+    const culturalHtml = v.cultural_note_en || v.cultural_note_fa
+      ? `<div class="v-cultural">${v.cultural_note_en || v.cultural_note_fa}</div>`
+      : '';
+    const variantsHtml = (v.variants || []).length
+      ? `<div class="v-note" style="font-family:'Vazirmatn','Segoe UI',Tahoma,sans-serif; direction:rtl; text-align:right;"><b>Variants:</b> ${v.variants.join(' · ')}</div>`
+      : '';
+    return `<div class="v-card">
+      <div class="v-name">${v.name}</div>
+      <div class="v-en">${v.name_en || ''}</div>
+      <div class="v-note">${v.note_en || v.note_fa || ''}</div>
+      ${variantsHtml}
+      ${etyHtml}
+      ${culturalHtml}
+    </div>`;
+  }
+
+  function renderLayer(l){
+    return `<div class="layer">
+      <div class="layer-name">${l.layer_en || l.layer_fa}</div>
+      <div class="layer-evidence"><b>Evidence:</b> ${l.evidence}</div>
+      <div class="layer-example">${l.example}</div>
+    </div>`;
+  }
+
+  function renderPattern(p){
+    return `<div class="pattern-card">
+      <div class="pattern">${p.pattern}</div>
+      <div class="type">${p.type}</div>
+      <div class="note">${p.note_fa}</div>
+    </div>`;
+  }
+
+  function updateStats(){
+    document.getElementById('stat-main').textContent = DATA.main_toponyms.length;
+    let totalVariants = 0;
+    DATA.main_toponyms.forEach(t => {
+      totalVariants += (t.historical_variants || []).length;
+    });
+    document.getElementById('stat-variants').textContent = totalVariants;
+    document.getElementById('stat-villages').textContent = DATA.villages_sample.length;
+    document.getElementById('stat-layers').textContent = DATA.linguistic_layers.length;
+  }
+
+  function render(){
+    if (!DATA) return;
+    mainContainer.innerHTML = DATA.main_toponyms.map(renderMainToponym).join('');
+    villagesContainer.innerHTML = `<div class="villages-grid">${DATA.villages_sample.map(renderVillage).join('')}</div>`;
+    layersContainer.innerHTML = `<div class="layers">${DATA.linguistic_layers.map(renderLayer).join('')}</div>`;
+    patternsContainer.innerHTML = DATA.naming_patterns.map(renderPattern).join('');
+  }
+
+  const buttons = document.querySelectorAll('.tab-btn');
+  const contents = document.querySelectorAll('.tab-content');
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    contents.forEach(c => c.classList.toggle('active', c.id === tabId));
+    if (history.replaceState) history.replaceState(null, '', '#' + tabId);
+  }
+  buttons.forEach(b => b.addEventListener('click', () => activate(b.dataset.tab)));
+  if (location.hash && document.getElementById(location.hash.slice(1))) {
+    activate(location.hash.slice(1));
+  }
+  window.addEventListener('hashchange', () => {
+    const id = location.hash.slice(1);
+    if (id && document.getElementById(id)) activate(id);
+  });
+
+  async function loadData(){
+    try {
+      const res = await fetch(dataUrl);
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      DATA = await res.json();
+      updateStats();
+      render();
+    } catch (e) {
+      const msg = '<p class="empty-msg" style="color:var(--warn)">Error loading <code>data/faridan.json</code>. Please check the path and file encoding.</p>';
+      [mainContainer, villagesContainer, layersContainer, patternsContainer].forEach(el => el.innerHTML = msg);
+      console.error('faridan.json load error:', e);
+    }
+  }
+
+  loadData();
+})();
+</script>
+
+</body>
+</html>
