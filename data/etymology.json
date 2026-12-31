@@ -665,7 +665,56 @@
     "confidence": "medium",
     "source": "MacKenzie (1971), s.v. gōr",
      (gabr) مورد بحث است — برخی از آرامی grbʾ «مرد» می‌دانند. «گور» = «قبر» در پارسی میانه مستند است. توپونیم‌ها: بَردگوری، گورمیزه."
-  
+
+        "note": "ارتباط با «گبر» (gabr) مورد بحث است — برخی از آرامی grbʾ «مرد» می‌دانند. «گور» = «قبر» در پارسی میانه مستند است. توپونیم‌ها: بَردگوری، گورمیزه."
+  },
+
+  {
+    "entry_id": "etym-bard-033",
+    "form": "بَرد",
+    "aliases": ["bard"],
+    "gloss_fa": "سنگ",
+    "gloss_en": "stone",
+    "pie": "uncertain",
+    "proto_iranian": "*bard- / *barda- (احتمال)",
+    "cognates": {
+      "sanskrit": "—",
+      "avestan": "—",
+      "old_persian": "—",
+      "middle_persian": "bard",
+      "new_persian": "bard (poetic: stone)"
+    },
+    "sound_laws": ["*a → a (stable)"],
+    "confidence": "medium",
+    "source": "MacKenzie (1971), s.v. bard",
+    "note": "«بَرد» = سنگ در پارسی میانه و بختیاری. حضور گسترده در توپونیم‌های بختیاری: بَردگوری (گور سنگی)، بردبر (سنگ‌بُر)، بردشلاندان، بردکارخانه."
+  },
+
+  {
+    "entry_id": "etym-lashtar-034",
+    "form": "لَشتر",
+    "aliases": ["laštar", "lashtar"],
+    "gloss_fa": "صخره، تخته‌سنگ",
+    "gloss_en": "rock, cliff, slab",
+    "pie": "uncertain",
+    "proto_iranian": "—",
+    "cognates": {
+      "sanskrit": "—",
+      "avestan": "—",
+      "old_persian": "—",
+      "middle_persian": "—",
+      "new_persian": "—"
+    },
+    "sound_laws": [],
+    "confidence": "low",
+    "source": "—",
+    "note": "ریشه‌شناسی نامشخص. واژهٔ محلی برای «صخره، تخته‌سنگ». در توپونیم‌های اردل: لشتر، لشترگورویی، لشترکی سعید، لاخشک."
+  }
+
+],
+
+"summary": {
+  "total_entries": 34,
   "false_cognates": 2,
     "sound_laws_count": 10,
     "confidence_distribution": {
