@@ -1413,6 +1413,73 @@
   },
 
   {
+    "id": "top-071",
+    "name": "دشتک",
+    "aliases": ["Dashtak"],
+    "type": "town",
+    "region": "اردل",
+    "gloss_fa": "دشتک (شهر)",
+    "gloss_en": "Dashtak (town)",
+    "etymology": {
+      "components": [
+        { "form": "دشت", "gloss": "دشت، جلگه" },
+        { "form": "ـَک", "gloss": "پسوند مصغر" }
+      ],
+      "literal_meaning": "دشتِ کوچک",
+      "confidence": "high"
+    },
+    "description_fa": "شهری در شهرستان اردل.",
+    "description_en": "A town in Ardal County.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-072",
+    "name": "کاج",
+    "aliases": ["Kāj"],
+    "type": "town",
+    "region": "اردل",
+    "gloss_fa": "کاج (شهر)",
+    "gloss_en": "Kāj (town)",
+    "etymology": {
+      "components": [
+        { "form": "کاج", "gloss": "درخت کاج (یا نام محلی)" }
+      ],
+      "literal_meaning": "کاج — یا نام محلی با ریشهٔ نامشخص",
+      "confidence": "medium",
+      "note": "در گویش بختیاری، «کاج» به‌معنای درخت کاج است — اما احتمالاً نام محلی با ریشه‌ای متفاوت باشد."
+    },
+    "description_fa": "شهری در شهرستان اردل.",
+    "description_en": "A town in Ardal County.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  },
+
+  {
+    "id": "top-073",
+    "name": "الیکوه",
+    "aliases": ["Alikuh"],
+    "type": "town",
+    "region": "اردل",
+    "gloss_fa": "الیکوه (شهر)",
+    "gloss_en": "Alikuh (town)",
+    "etymology": {
+      "components": [
+        { "form": "الی", "gloss": "نام محلی (احتمال)" },
+        { "form": "کوه", "gloss": "کوه" }
+      ],
+      "literal_meaning": "کوهِ الی (احتمال)",
+      "confidence": "medium"
+    },
+    "description_fa": "شهری در شهرستان اردل — نام آن به کوه اشاره دارد.",
+    "description_en": "A town in Ardal County — the name refers to a mountain.",
+    "source": "تقسیمات کشوری + تحلیل پروژه"
+  }
+
+],
+    "source": "مشاهدات میدانی + تقسیمات کشوری"
+  },
+
+  {
     "id": "top-066",
     "name": "کلمتین",
     "aliases": ["Kalmatin"],
