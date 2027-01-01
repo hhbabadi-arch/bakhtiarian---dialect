@@ -767,7 +767,11 @@ function searchWords() {
 
   resultsDiv.innerHTML = results.map(item => {
     
-      
+      const sensesHtml =
+  item.senses && item.senses.length > 0
+    ? '<div style="color:var(--muted); font-size:.85em; margin-top:6px; line-height:1.8;">'
+      + item.senses.map(s => "• " + s).join("<br>") + "</div>"
+    : "";
     return `<div style="background:#fff; border:1px solid var(--line); border-radius:8px; padding:10px 15px; margin-bottom:8px;">
       <b style="color:var(--green-dark);">${item.bakhtiari}</b> — ${item.persian}
       ${sensesHtml}
