@@ -1,1 +1,536 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خلق واژه: از نیاز تا قرارداد | فرهنگ جامع گویش بختیاری</title>
+<meta name="description" content="تحلیل خاستگاه زبان و خلق واژه: از نیاز به ارتباط تا قرارداد، از گفتار تا حکاکی بر سنگ — با پیوند به پیکرهٔ بختیاری.">
+<style>
+  :root{
+    --ink:#1f2a24; --muted:#5c6b63; --bg:#fbfaf7; --card:#ffffff;
+    --accent:#2f6d4f; --accent-soft:#e8f1eb; --line:#dfe6e0; --warn:#8a5a00; --warn-bg:#fff6e0;
+    --gold:#b8860b; --gold-bg:#fdf6e3;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Vazirmatn","IRANSans","Segoe UI",Tahoma,sans-serif;
+    line-height:1.9; font-size:17px;
+  }
+  .wrap{max-width:900px; margin:0 auto; padding:28px 20px 80px}
+  header.top{
+    display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between;
+    padding:12px 0 20px; border-bottom:1px solid var(--line); margin-bottom:24px;
+  }
+  header.top a.back{color:var(--accent); text-decoration:none; font-weight:600}
+  h1{font-size:1.85rem; margin:.2em 0 .3em; color:var(--accent); line-height:1.5}
+  .lead{color:var(--muted); font-size:1.02rem; margin-bottom:1em; text-align:justify}
+  .badge{
+    display:inline-block; background:var(--accent-soft); color:var(--accent);
+    border:1px solid #cfe2d6; border-radius:999px; padding:2px 12px; font-size:.82rem; margin-inline-end:6px;
+  }
+  h2{
+    font-size:1.3rem; margin:2em 0 .5em; padding-bottom:.3em;
+    border-bottom:2px solid var(--accent-soft); color:var(--accent);
+  }
+  h3{font-size:1.05rem; margin:1.2em 0 .4em; color:var(--accent)}
+  p{margin:.7em 0; text-align:justify}
+  ul,ol{padding-inline-start:1.4em}
+  li{margin:.35em 0}
+
+  .reflection{
+    background:linear-gradient(135deg, var(--gold-bg), #fff);
+    border:1px solid #f0dcae; border-radius:14px;
+    padding:20px 26px; margin:16px 0;
+    border-right:4px solid var(--gold);
+    font-size:1.02em; line-height:2;
+  }
+  .reflection p{margin:.6em 0}
+  .reflection .source{
+    display:block; margin-top:12px; font-size:.85em;
+    color:var(--muted); font-style:italic; font-weight:400;
+  }
+
+  .toc{background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 24px; margin:20px 0 30px}
+  .toc strong{color:var(--accent); font-size:1.05em}
+  .toc ol{margin:8px 0 0; padding-inline-start:1.4em}
+  .toc li{margin:4px 0}
+  .toc a{color:var(--accent); text-decoration:none}
+  .toc a:hover{text-decoration:underline}
+
+  .card{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:12px; padding:16px 20px; margin:14px 0;
+  }
+
+  .theory{
+    background:#fff; border:1px solid var(--line); border-radius:12px;
+    padding:16px 20px; margin:12px 0;
+    display:flex; gap:14px; align-items:flex-start;
+  }
+  .theory .num{
+    display:inline-flex; align-items:center; justify-content:center;
+    width:38px; height:38px; border-radius:8px;
+    background:var(--accent); color:#fff;
+    font-weight:700; font-size:.95em; flex-shrink:0;
+  }
+  .theory .body{flex:1}
+  .theory .title{font-weight:700; color:var(--accent); font-size:1.02em; margin:0 0 4px}
+  .theory .author{color:var(--muted); font-size:.82em; margin:0 0 6px; font-style:italic}
+  .theory .content{font-size:.92em; margin:0 0 6px}
+  .theory .implication{
+    background:#f3f7f4; border-right:3px solid var(--accent);
+    border-radius:0 6px 6px 0; padding:6px 12px; margin-top:6px;
+    font-size:.85em; color:var(--muted);
+  }
+
+  .mechanism-grid{
+    display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
+    gap:12px; margin:14px 0;
+  }
+  .mechanism{
+    background:var(--card); border:1px solid var(--line);
+    border-radius:10px; padding:14px 18px;
+  }
+  .mechanism h4{margin:0 0 4px; color:var(--accent); font-size:1em}
+  .mechanism p{margin:0; font-size:.88em; color:var(--muted)}
+  .mechanism .example{
+    display:inline-block; margin-top:6px;
+    background:var(--accent-soft); color:var(--accent);
+    padding:2px 10px; border-radius:6px;
+    font-family:ui-monospace,Consolas,monospace; font-size:.85em;
+  }
+
+  table{width:100%; border-collapse:collapse; margin:14px 0; background:#fff; font-size:.92em}
+  th,td{border:1px solid var(--line); padding:8px 12px; text-align:right; vertical-align:top}
+  th{background:var(--accent-soft); color:var(--accent); font-weight:700}
+
+  .note{
+    background:var(--warn-bg); border:1px solid #f0dcae; color:#5c4200;
+    border-radius:10px; padding:14px 18px; margin:14px 0; font-size:.93em;
+  }
+  code{
+    background:#f1f4f2; border:1px solid var(--line); border-radius:6px;
+    padding:1px 6px; font-size:.9em; direction:ltr; unicode-bidi:embed;
+    font-family:ui-monospace,Consolas,monospace;
+  }
+  .cite{background:#f3f7f4; border:1px dashed #b9d3c2; border-radius:12px; padding:14px 18px; font-size:.9rem}
+  .refs{font-size:.92em}
+  .refs li{margin:.5em 0}
+  footer.end{margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:.88rem}
+  footer.end a{color:var(--accent); text-decoration:none; font-weight:600}
+  @media(max-width:600px){
+    h1{font-size:1.35rem}
+    body{font-size:16px}
+    .theory{flex-direction:column; gap:8px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="back" href="index.html">← بازگشت به فرهنگ جامع گویش بختیاری</a>
+    <span class="badge">تأمل فلسفی-زبان‌شناختی</span>
+    <span class="badge">خاستگاه زبان</span>
+  </header>
+
+  <h1>🌱 خلق واژه: از نیاز تا قرارداد</h1>
+  <p class="lead">
+    واژه از نیاز زاده می‌شود؛ در ارتباط شکل می‌گیرد؛ با تکرار به قرارداد تبدیل می‌شود؛
+    و با حکاکی بر سنگ و خاک، از لحظهٔ گذرا به حافظهٔ ماندگار پیوند می‌خورد.
+    این صفحه، از سادگی آغاز می‌گوید تا پیچیدگی امروز — و پیوند این سیر را با پیکرهٔ بختیاری نشان می‌دهد.
+  </p>
+
+  <div class="reflection">
+    <p>
+      «خلق واژه ابتدا نیاز بوده و بعد بر اثر نیاز به ارتباط انسان‌ها با هم و انتقال نیت و قصد
+      خود به همدیگر و نشان دادن علائم و نشانه‌ها و تکرار آن‌ها و ناخواسته قرارداد و ملکهٔ ذهن
+      شدن آن نشانه — و با پیشرفت و نیاز بیشتر بشر به استفاده از مواهب طبیعی، واژه با حالات
+      متفاوت و بستگی به شرایط جغرافیایی توسط بشر خلق شد.»
+    </p>
+    <p>
+      «روی سنگ و خاک این علائم را حک می‌کردند؛ یک گام فراتر رفت و علاوه بر گفتار به حکاکی روی
+      آوردند. و این پدیدهٔ بسیار پیچیده به همان سادگی شروع شد که امروزه هزاران وجه دارد و
+      هزاران گونه وجود دارد که سیر تکاملی خود را می‌پیمایند…»
+    </p>
+    <span class="source">— تأمل آغازین، مؤلف پروژه</span>
+  </div>
+
+  <div class="toc" aria-label="فهرست مطالب">
+    <strong>فهرست مطالب</strong>
+    <ol>
+      <li><a href="#need">نیاز، نخستین انگیزه</a></li>
+      <li><a href="#convention">از نشانه تا قرارداد: ملکهٔ ذهن</a></li>
+      <li><a href="#theory">چارچوب نظری: چهار رویکرد</a></li>
+      <li><a href="#mechanisms">سازوکارهای خلق واژه</a></li>
+      <li><a href="#geography">جغرافیا و بومی‌گرایی واژگانی</a></li>
+      <li><a href="#writing">از گفتار تا حکاکی بر سنگ</a></li>
+      <li><a href="#complexity">از سادگی آغازین به پیچیدگی امروز</a></li>
+      <li><a href="#bakhtiari">پیوند با پیکرهٔ بختیاری</a></li>
+      <li><a href="#conclusion">جمع‌بندی</a></li>
+      <li><a href="#refs">منابع</a></li>
+    </ol>
+  </div>
+
+  <!-- ۱. نیاز -->
+  <section id="need">
+    <h2>۱. نیاز، نخستین انگیزه</h2>
+    <p>
+      زبان، از دل یک <strong>نیازِ بنیادین</strong> زاده شد: نیاز به انتقال «قصد» و «نیت» از
+      یک ذهن به ذهن دیگر. این نگاه، امروزه در نظریه‌های کارکردگرایانه و تکاملی زبان جایگاه
+      مرکزی دارد:
+    </p>
+    <ul>
+      <li><strong>زبان برای «انجام کار»:</strong> انسان نیاز داشت که دیگری را به کاری وادارد، از خطری آگاه سازد، یا در شکار و دفاع همکاری کند.</li>
+      <li><strong>انتقال نیت:</strong> نه انتقال «واژه»، بلکه انتقال «مقصود» — واژه فقط ابزار شد.</li>
+      <li><strong>نشانه‌های پیش‌زبانی:</strong> اشاره، آواهای هشدار، حالت چهره — همه پیش از واژه بودند.</li>
+    </ul>
+    <div class="note">
+      <strong>نکته:</strong> زبان نه از «نامیدن اشیا» آغاز شد، بلکه از <strong>کنش</strong> آغاز شد —
+      از «هشدار بده»، «کمک بخواه»، «بیا». نامیدن اشیا، گامی پس از این نیازهای فوری بود.
+    </div>
+  </section>
+
+  <!-- ۲. قرارداد -->
+  <section id="convention">
+    <h2>۲. از نشانه تا قرارداد: ملکهٔ ذهن</h2>
+    <p>
+      هر نشانهٔ زبانی، در آغاز یک <strong>ابتکار لحظه‌ای</strong> است — اما با <strong>تکرار</strong>
+      به قرارداد تبدیل می‌شود. سه مرحله:
+    </p>
+    <ol>
+      <li><strong>ابداع:</strong> کسی برای نخستین بار آوایی را به معنایی پیوند می‌زند.</li>
+      <li><strong>تکرار:</strong> دیگران آن را می‌شنوند، می‌پذیرند، تکرار می‌کنند.</li>
+      <li><strong>ملکهٔ ذهن:</strong> پیوند آوا–معنا در حافظهٔ جمعی تثبیت می‌شود؛ دیگر قابل بازگشت نیست.</li>
+    </ol>
+    <p>
+      این همان چیزی است که فردینان دو سوسور آن را <strong>«دلبخواهی بودن نشانه»</strong>
+      می‌نامد — پیوند «آوا» و «معنا» طبیعی نیست، بلکه <strong>قراردادی</strong> است. اما همین
+      قرارداد، در ذهن گویشوران به اندازهٔ یک واقعیت طبیعی محکم است.
+    </p>
+  </section>
+
+  <!-- ۳. نظریه -->
+  <section id="theory">
+    <h2>۳. چارچوب نظری: چهار رویکرد</h2>
+
+    <div class="theory">
+      <span class="num">۱</span>
+      <div class="body">
+        <p class="title">نشانه‌شناسی (Semiotics)</p>
+        <p class="author">چارلز سندرز پیرس (۱۹۳۱)</p>
+        <p class="content">
+          هر نشانه یکی از سه گونه است: <strong>شمایلی</strong> (Icon) — شبیه به چیز؛
+          <strong>نمایه‌ای</strong> (Index) — اشاره به رابطهٔ علّی؛
+          <strong>نمادین</strong> (Symbol) — قراردادی و دلبخواهی.
+        </p>
+        <div class="implication">
+          <strong>دلالت:</strong> واژه‌های زبانی، نمادین‌اند — ولی ریشهٔ بسیاری از آن‌ها
+          شمایلی یا نمایه‌ای بوده است. مثلاً نام‌آواها (نام پرندگان) شمایلی‌اند؛ نام مکان‌ها
+          اغلب نمایه‌ای (نشان‌دهندهٔ ویژگی جغرافیایی).
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">۲</span>
+      <div class="body">
+        <p class="title">دلبخواهی بودن نشانه (L'arbitraire du signe)</p>
+        <p class="author">فردینان دو سوسور (۱۹۱۶)</p>
+        <p class="content">
+          پیوند «دال» (صوت) و «مدلول» (معنا) طبیعی نیست، بلکه <strong>قراردادی</strong> است.
+          «آب» می‌توانست «آو» یا «شه» باشد؛ اما در هر زبان، قرارداد جمعی تعیین کرده.
+        </p>
+        <div class="implication">
+          <strong>دلالت:</strong> «او» در بختیاری، «آب» در فارسی، «water» در انگلیسی —
+          همه یک مدلول دارند، اما دال‌ها متفاوت‌اند. این تفاوت، نه «خطا» است و نه «بدویت»؛
+          بلکه تجلی قرارداد جمعی در هر جامعهٔ زبانی.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">۳</span>
+      <div class="body">
+        <p class="title">خاستگاه اجتماعی زبان</p>
+        <p class="author">لِو ویگوتسکی (۱۹۳۴)</p>
+        <p class="content">
+          زبان از <strong>تعامل اجتماعی</strong> زاده می‌شود؛ ابتدا ابزار ارتباط میان
+          افراد است، سپس به ابزار تفکر درونی («گفتار درونی») تبدیل می‌شود.
+        </p>
+        <div class="implication">
+          <strong>دلالت:</strong> «قرارداد زبانی» و «ملکهٔ ذهن» — همان مسیر
+          «میان‌ذهنی ← درون‌ذهنی» ویگوتسکی است.
+        </div>
+      </div>
+    </div>
+
+    <div class="theory">
+      <span class="num">۴</span>
+      <div class="body">
+        <p class="title">کارکردگرایی زبان</p>
+        <p class="author">مایکل هالیدی (۱۹۷۸)</p>
+        <p class="content">
+          زبان، <strong>معنای اجتماعی</strong> می‌سازد — برای انجام کار، انتقال اندیشه، و
+          شکل‌دهی به روابط انسانی.
+        </p>
+        <div class="implication">
+          <strong>دلالت:</strong> واژه‌ها فقط نام نیستند؛ ابزار «انجام دادن» و «بودن با هم»اند.
+          واژگان جنگ و صلح بختیاری (خون بس، خین و چو) نمونهٔ عالی این کارکرد اجتماعی‌اند.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ۴. سازوکارها -->
+  <section id="mechanisms">
+    <h2>۴. سازوکارهای خلق واژه</h2>
+
+    <div class="mechanism-grid">
+      <div class="mechanism">
+        <h4>🔗 ترکیب (Compounding)</h4>
+        <p>پیوند دو واژهٔ مستقل برای ساخت معنای نو</p>
+        <span class="example">بَرد + گور → بَردگوری</span>
+      </div>
+      <div class="mechanism">
+        <h4>🌿 اشتقاق (Derivation)</h4>
+        <p>افزودن پیشوند یا پسوند برای تغییر معنا</p>
+        <span class="example">گور + ی → گوری</span>
+      </div>
+      <div class="mechanism">
+        <h4>🎭 استعاره (Metaphor)</h4>
+        <p>انتقال معنا بر پایهٔ شباهت</p>
+        <span class="example">گل بگریو («گل گریان»)</span>
+      </div>
+      <div class="mechanism">
+        <h4>➡️ مجاز مرسل (Metonymy)</h4>
+        <p>انتقال معنا بر پایهٔ مجاورت</p>
+        <span class="example">«گور» (قبر) → «سنگ گبری»</span>
+      </div>
+      <div class="mechanism">
+        <h4>🔊 نام‌آوا (Onomatopoeia)</h4>
+        <p>ساخت واژه از تقلید صوت</p>
+        <span class="example">قوروس (خروس)</span>
+      </div>
+      <div class="mechanism">
+        <h4>🚶 وام‌گیری (Borrowing)</h4>
+        <p>گرفتن واژه از زبان دیگر</p>
+        <span class="example">قوروس از xurōs</span>
+      </div>
+      <div class="mechanism">
+        <h4>🏞️ نام‌گذاری توصیفی</h4>
+        <p>ساختن واژه بر پایهٔ ویژگی شیء</p>
+        <span class="example">چاله شتر خوس</span>
+      </div>
+      <div class="mechanism">
+        <h4>🔀 تغییر معنایی</h4>
+        <p>گسترش یا تخصیص معنای واژهٔ موجود</p>
+        <span class="example">انگشت → «خاکستر»</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ۵. جغرافیا -->
+  <section id="geography">
+    <h2>۵. جغرافیا و بومی‌گرایی واژگانی</h2>
+    <p>
+      یکی از ایده‌های محوری در تأمل شما، «بستگی واژه به شرایط جغرافیایی» است — و این در
+      زبان‌شناسی به‌عنوان <strong>بومی‌گرایی واژگانی (linguistic ecology)</strong> شناخته می‌شود.
+    </p>
+
+    <p>
+      هر جامعه در هر زیست‌بوم، واژگان خود را بر اساس نیازهای محیطی می‌سازد. پیکرهٔ بختیاری
+      نمونهٔ درخشانی از این پدیده است:
+    </p>
+
+    <table>
+      <thead>
+        <tr><th>حوزه</th><th>غنا در بختیاری</th><th>علت</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>درخت بلوط</td>
+          <td>۱۰+ واژه (گِمو، کوزِه، جِفت، رِبگِه، شیل، کِلگ، ...)</td>
+          <td>بلوط، درخت اصلی جنگل‌های زاگرس</td>
+        </tr>
+        <tr>
+          <td>گیاهان کوهی</td>
+          <td>چویل، کلوس، لوه، شوخستو، مهلیم</td>
+          <td>زیست‌بوم کوهستانی و کوچ</td>
+        </tr>
+        <tr>
+          <td>دام و دامداری</td>
+          <td>ماگا، ورزا، ملقر، چپش، کاوه، شیشک</td>
+          <td>اقتصاد عشایری</td>
+        </tr>
+        <tr>
+          <td>نان سنتی</td>
+          <td>سوله، نو تیری، بردر، برترنا</td>
+          <td>فرهنگ پخت نان محلی</td>
+        </tr>
+        <tr>
+          <td>جنگ و صلح</td>
+          <td>خین و چو، خون بس، گزر، برنو</td>
+          <td>ساختار ایلی و نهادهای سنتی</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="note">
+      <strong>نکته:</strong> «کم‌واژگانی» یک زبان در حوزه‌ای خاص، نشانهٔ «کم‌توانی» نیست؛
+      نشانهٔ <strong>کم‌نیازی</strong> است. بختیاری در حوزهٔ فناوری مدرن کم‌واژه است، اما در
+      حوزهٔ زیست‌بوم کوهستانی، بسیار غنی‌تر از فارسی معیار است.
+    </div>
+  </section>
+
+  <!-- ۶. نوشتار -->
+  <section id="writing">
+    <h2>۶. از گفتار تا حکاکی بر سنگ</h2>
+    <p>
+      گفتار، <strong>گذرا</strong> است — در لحظه می‌آید و می‌رود. انسان برای غلبه بر این
+      «ناپایداری»، به حکاکی روی سنگ و خاک رو آورد. این گام، دو پیامد بنیادین داشت:
+    </p>
+    <ul>
+      <li><strong>حافظهٔ بیرونی:</strong> واژه از ذهن به جهان بیرون منتقل شد — می‌توانست از نسل به نسل بماند.</li>
+      <li><strong>استقلال از حضور:</strong> واژه می‌توانست بی‌حضور گوینده هم خوانده شود.</li>
+    </ul>
+
+    <h3>حکاکی بر سنگ در جهان ایرانی</h3>
+    <ul>
+      <li><strong>کتیبه‌های هخامنشی:</strong> بیستون، نقش رستم — واژه بر سنگ، برای هزاره‌ها.</li>
+      <li><strong>کتیبه‌های پهلوی:</strong> در نقش‌های ساسانی، واژه‌های دینی و سیاسی.</li>
+      <li><strong>سنگ‌نوشته‌های مقابر:</strong> نام، تاریخ، و دعا بر سنگ‌قبر.</li>
+    </ul>
+
+    <h3>توپونیم به‌عنوان حکاکی زبانی بر زمین</h3>
+    <p>
+      اما حکاکی بر سنگ، تنها در کتیبه نبود. <strong>نام‌گذاری مکان</strong> — همان
+      «حکاکی زبانی بر زمین» است. نامی که بر یک کوه، چشمه، یا دره می‌نشیند،
+      <strong>حافظه‌ای است که بر جغرافیا نوشته می‌شود</strong>.
+    </p>
+    <div class="card">
+      <p>
+        در پروژهٔ بختیاری، توپونیم‌هایی چون <strong>بَردگوری</strong> («گور سنگی»)،
+        <strong>گورمیزه</strong> («گورِ سکو مانند»)، <strong>بردبر</strong> («سنگ‌بُر»)
+        و <strong>کلازری</strong> («سرزمین سنگ‌های بزرگِ کنار رودخانهٔ سرد») دقیقاً
+        همین نقش را دارند — <strong>سنگ، نام، و تاریخ</strong> در یک واژه گره خورده‌اند.
+      </p>
+    </div>
+
+    <div class="note">
+      <strong>پیوند با مبحث «بَردگوری»:</strong> بَردگوری هم نام یک مقبرهٔ سنگی است، هم
+      خودِ سنگ حافظه است، هم واژه بر سنگ حک شده. سه لایهٔ حکاکی در یک واژه:
+      <em>جسد بر سنگ، واژه بر سنگ، نام بر مکان</em>.
+    </div>
+  </section>
+
+  <!-- ۷. پیچیدگی -->
+  <section id="complexity">
+    <h2>۷. از سادگی آغازین به پیچیدگی امروز</h2>
+    <p>
+      گفتید که این پدیده «به همان سادگی شروع شد» و امروز «هزاران وجه و هزاران گونه» دارد.
+      درست است — و پیکرهٔ بختیاری، خود نمونه‌ای از این پیچیدگی است:
+    </p>
+    <ul>
+      <li><strong>۲۳ گویشور از ۱۲ منطقه</strong> — یعنی حداقل ۱۲ گونهٔ منطقه‌ای.</li>
+      <li><strong>دو شاخهٔ هفت‌لنگ و چهارلنگ</strong> — یعنی دو گونة اجتماعی-تاریخی.</li>
+      <li><strong>+۱٬۸۰۰ مدخل واژگانی</strong> — از ساده‌ترین («آب») تا پیچیده‌ترین («خین و چو»).</li>
+      <li><strong>+۱۶۲ صورت صرفی</strong> — برای ۳۳ فعل، یعنی غنای صرفی.</li>
+      <li><strong>+۵۳ توپونیم</strong> — یعنی حکاکی زبانی بر جغرافیا.</li>
+    </ul>
+
+    <p>
+      این پیچیدگی، نه از «نظم» آمده، بلکه از <strong>تکرار هزارسالهٔ نیازها</strong> آمده —
+      همان مسیری که از یک آوای هشدار در شکارگاه، به «خون بس» در مراسم صلح ایلی رسیده است.
+    </p>
+  </section>
+
+  <!-- ۸. بختیاری -->
+  <section id="bakhtiari">
+    <h2>۸. پیوند با پیکرهٔ بختیاری</h2>
+    <p>
+      پروژهٔ «فرهنگ جامع گویش بختیاری» در واقع <strong>مستندسازی همین سیر</strong> است —
+      اما نه در قالب یک روایت تاریخی، بلکه در قالب <strong>داده‌های ساخت‌یافته</strong>.
+    </p>
+
+    <div class="card">
+      <h3>🎯 آنچه پیکره نشان می‌دهد</h3>
+      <ul>
+        <li><strong>واژگان زیست‌بوم:</strong> بازتاب نیازهای محیطی (بلوط، گیاهان کوهی، دام).</li>
+        <li><strong>واژگان جنگ و صلح:</strong> بازتاب نیازهای اجتماعی (نهادهای ایلی، آیین‌های صلح).</li>
+        <li><strong>توپونیم‌ها:</strong> بازتاب حکاکی زبانی بر جغرافیا (بَردگوری، گورمیزه).</li>
+        <li><strong>ریشه‌شناسی تاریخی:</strong> بازتاب سیر تحول از ایرانی باستان تا امروز.</li>
+        <li><strong>تحلیل‌های صرفی و مقابله‌ای:</strong> بازتاب ساختار درونی زبان.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>📚 صفحات مرتبط در پروژه</h3>
+      <ul>
+        <li><a href="etymology.html" style="color:var(--accent); font-weight:600;">ریشه‌شناسی تاریخی</a> — سیر تحول واژه از ایرانی باستان تا امروز</li>
+        <li><a href="toponyms.html" style="color:var(--accent); font-weight:600;">توپونیم‌های بختیاری</a> — حکاکی زبانی بر جغرافیا</li>
+        <li><a href="bard-gowri.html" style="color:var(--accent); font-weight:600;">بَردگوری</a> — سنگ، گور، و واژه در یک مدخل</li>
+        <li><a href="gur-toponyms.html" style="color:var(--accent); font-weight:600;">توپونیم‌های ریشه‌گور</a> — «گور» به‌عنوان حکاکی زبانی</li>
+        <li><a href="war-peace.html" style="color:var(--accent); font-weight:600;">واژگان جنگ و صلح</a> — نهادهای اجتماعی در واژه</li>
+        <li><a href="morphology.html" style="color:var(--accent); font-weight:600;">تحلیل صرفی</a> — سازوکارهای ساخت واژه</li>
+        <li><a href="continuum.html" style="color:var(--accent); font-weight:600;">پیوستار زبانی غرب ایران</a> — تنوع گونه‌ها</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ۹. جمع‌بندی -->
+  <section id="conclusion">
+    <h2>۹. جمع‌بندی</h2>
+    <p>
+      سیر خلق واژه، سیر <strong>از نیاز به نشانه، از نشانه به قرارداد، از قرارداد به ملکهٔ ذهن،
+      و از ملکهٔ ذهن به حکاکی بر سنگ</strong> است. در هر گام، پیچیدگی افزوده می‌شود — اما
+      <strong>سادگی آغازین</strong> هرگز از بین نمی‌رود؛ فقط در زیر لایه‌های تازه پنهان می‌شود.
+    </p>
+    <p>
+      پیکرهٔ بختیاری، <strong>همهٔ این لایه‌ها را یکجا</strong> در خود دارد: از ساده‌ترین
+      واژه‌ها («او» = آب) تا پیچیده‌ترین نهادهای اجتماعی («خین و چو» = پیمان اتحاد)؛ از
+      واژگان زیست‌بوم تا توپونیم‌های کهن؛ از ریشه‌های ایرانی باستان تا گونه‌های امروزین.
+    </p>
+    <p>
+      و اگر این پیکره، امروز در قالب دیجیتال و به‌صورت آزاد در دسترس همگان است،
+      <strong>خودْ گامی دیگر در همان سیر است</strong> — از حکاکی بر سنگ، به حکاکی در فضای
+      دیجیتال؛ تا واژه‌ها از گذر زمان در امان بمانند و به نسل‌های بعد برسند.
+    </p>
+  </section>
+
+  <!-- ۱۰. منابع -->
+  <section id="refs">
+    <h2>۱۰. منابع</h2>
+    <ol class="refs" dir="ltr" style="text-align:left">
+      <li>Peirce, C. S. (1931). <em>Collected Papers of Charles Sanders Peirce</em>. Cambridge, MA: Harvard University Press.</li>
+      <li>Saussure, F. de (1916). <em>Cours de linguistique générale</em>. Paris: Payot.</li>
+      <li>Vygotsky, L. S. (1934). <em>Thought and Language</em>. Cambridge, MA: MIT Press.</li>
+      <li>Halliday, M. A. K. (1978). <em>Language as Social Semiotic</em>. London: Edward Arnold.</li>
+      <li>Hockett, C. F. (1960). The origin of speech. <em>Scientific American</em>, 203(3), 88–96.</li>
+      <li>Tomasello, M. (2008). <em>Origins of Human Communication</em>. Cambridge, MA: MIT Press.</li>
+      <li>Deutscher, G. (2005). <em>The Unfolding of Language</em>. New York: Metropolitan Books.</li>
+    </ol>
+  </section>
+
+  <div class="cite">
+    <strong>استناد پیشنهادی:</strong><br>
+    پروژهٔ فرهنگ جامع گویش بختیاری (۲۰۲۶). <em>خلق واژه: از نیاز تا قرارداد</em>.
+    بازیابی‌شده از https://hhbabadi-arch.github.io/bakhtiarian---dialect/word-creation.html — CC-BY-4.0.
+  </div>
+
+  <footer class="end">
+    <p><strong>فرهنگ جامع گویش بختیاری</strong> — تأمل فلسفی-زبان‌شناختی</p>
+    <p style="margin-top:10px">
+      <a href="index.html">🏠 صفحهٔ اصلی</a> ·
+      <a href="etymology.html">🗺️ ریشه‌شناسی</a> ·
+      <a href="toponyms.html">🗺️ توپونیم‌ها</a> ·
+      <a href="war-peace.html">⚔️ جنگ و صلح</a>
+    </p>
+  </footer>
+
+</div>
+</body>
+</html>
